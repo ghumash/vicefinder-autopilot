@@ -1,0 +1,101 @@
+# Монтаж ролика ViceFinder на сервере GitHub (исходник - 03_Vice_Explained/pipeline/cloud/render.yml в репозитории Claude;
+# здесь - .github/workflows/render.yml в ghumash/vicefinder-autopilot). Как render.yml у Live From Vice.
+# Задание = jobs/<папка>/explainer.json (формат - шапка render/make_explainer.py) + "sources": [{"file": "src/a.mp4",
+#   "lfv_asset": "<id>.mp4" (файл автопоиска Live From Vice, релиз «jobs» в ghumash/lfv-autopilot) | "url": "...",
+#   "section": [s, e] (кусок записи стрима), "game": "x,y,w,h" (для вертикального Reels - только игра, без вебки и надписей)}].
+# Результат: релиз «clips» - <папка>.mp4, <папка>_cover.jpg, <папка>_cover_yt.jpg; в репозиторий - jobs/<папка>/
+# check.json, story.jpg, cover.jpg, cover_yt.jpg, rendered.txt (или failed.txt) - для проверки облачным редактором.
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "папка ролика"
+        required: true
+  push:
+    branches: [main]
+    paths: ["jobs/*/explainer.json"]
+permissions:
+  contents: write
+concurrency:
+  group: render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/kokoro
+          key: kokoro-v1.0
+      - name: tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q demucs kokoro-onnx==0.6.1 soundfile numpy pillow yt-dlp
+          mkdir -p ~/kokoro && cd ~/kokoro
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -f $f ] || curl -sL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+          ffmpeg -hide_banner -filters | grep -q rubberband && echo "rubberband: да" || echo "rubberband: нет - atempo"
+      - name: which videos
+        id: list
+        run: |
+          if [ -n "${{ github.event.inputs.folder }}" ]; then echo "folders=${{ github.event.inputs.folder }}" >> $GITHUB_OUTPUT
+          else echo "folders=$(git diff --name-only $(git cat-file -e ${{ github.event.before }} 2>/dev/null && echo ${{ github.event.before }} || echo HEAD~1) HEAD -- 'jobs/*/explainer.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+      - name: render
+        env:
+          GROQ_API_KEY: ${{ secrets.VF_GROQ_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          LFV_TOKEN: ${{ secrets.VF_LFV_TOKEN }}
+          KOKORO_DIR: /home/runner/kokoro
+          VF_DEMUCS_PY: python
+        run: |
+          for f in ${{ steps.list.outputs.folders }}; do
+            echo "=== $f"; w="work/$f"; mkdir -p "$w/src"
+            cp jobs/$f/explainer.json "$w/"; rm -f "jobs/$f/failed.txt"
+            python -X utf8 - "$w" <<'PY' > "$w/fetch.log" 2>&1 || { tail -20 "$w/fetch.log" > "jobs/$f/failed.txt"; echo "fetch failed: $f"; continue; }
+          import json, os, subprocess, sys; from pathlib import Path
+          w = Path(sys.argv[1]); c = json.loads((w / "explainer.json").read_text(encoding="utf-8"))
+          for s in c.get("sources", []):
+              out = w / s["file"]; raw = out.with_suffix(".raw.mp4"); out.parent.mkdir(parents=True, exist_ok=True)
+              if s.get("lfv_asset"):
+                  subprocess.run(["gh", "release", "download", "jobs", "-R", "ghumash/lfv-autopilot", "-p", s["lfv_asset"],
+                                  "-O", str(raw)], check=True, env={**os.environ, "GH_TOKEN": os.environ["LFV_TOKEN"]})
+              else:
+                  a, b = s["section"]
+                  subprocess.run(["yt-dlp", "-q", "-f", "bv*[height<=1080]+ba/b[height<=1080]/b", "--download-sections",
+                                  f"*{a}-{b}", "--force-keyframes-at-cuts", "--merge-output-format", "mp4", "-o", str(raw), s["url"]], check=True)
+              vf = "scale=-2:1080,pad=1920:1080:(ow-iw)/2:0,setsar=1"       # всё -> кадр 1920x1080, игра по центру
+              if s.get("game"):
+                  x, y, gw, gh = s["game"].split(",")
+                  vf = f"crop={gw}:{gh}:{x}:{y}," + vf
+              subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf", vf, "-c:v", "libx264", "-crf", "16",
+                              "-preset", "fast", "-c:a", "aac", "-b:a", "192k", str(out)], check=True)
+              raw.unlink()
+          PY
+            if ! python -X utf8 render/make_explainer.py "$w/explainer.json" > "$w/render.log" 2>&1; then
+              cat "$w/render.log"; tail -30 "$w/render.log" > "jobs/$f/failed.txt"; echo "render failed: $f"
+            fi
+            cat "$w/render.log"
+            [ -f "$w/clip.mp4" ] || continue
+            cp "$w/clip.mp4" "$w/$f.mp4"; cp "$w/cover.jpg" "$w/${f}_cover.jpg"; cp "$w/cover_yt.jpg" "$w/${f}_cover_yt.jpg"
+            gh release view clips >/dev/null 2>&1 || gh release create clips -t clips -n "готовые ролики"
+            gh release upload clips "$w/$f.mp4" "$w/${f}_cover.jpg" "$w/${f}_cover_yt.jpg" --clobber
+            for x in check.json story.jpg cover.jpg cover_yt.jpg words.json; do [ -f "$w/$x" ] && cp "$w/$x" "jobs/$f/"; done
+            date -u +%FT%TZ > "jobs/$f/rendered.txt"
+          done
+      - name: save results
+        run: |
+          git config user.name "vf-render"
+          git config user.email "vf-render@users.noreply.github.com"
+          git add jobs
+          git diff --cached --quiet && exit 0
+          git commit -m "render: ${{ steps.list.outputs.folders }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

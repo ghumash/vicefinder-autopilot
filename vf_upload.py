@@ -32,6 +32,8 @@ ET = ZoneInfo("America/New_York")
 SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]
 TOKEN = Path(os.environ.get("VF_YT_TOKEN_FILE") or Path.home() / ".config" / "vicefinder" / "yt_token.json")
 QUEUE = HERE / "upload_queue.json"
+PUBS = Path(os.environ.get("VF_PUBLICATIONS") or ROOT / "Документы" / "Публикации.md")   # в облаке - publications.md робота
+CLIPS = Path(os.environ.get("VF_CLIPS") or ROOT / "clips")
 TAGS = ["GTA 6", "GTA VI", "GTA 6 guide", "GTA 6 tips", "GTA 6 how to", "GTA 6 secrets", "GTA 6 locations",
         "Grand Theft Auto 6", "ViceFinder"]
 LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}"}
@@ -92,6 +94,18 @@ def free_slot(taken: list, after: datetime) -> datetime:
     sys.exit("нет свободного слота на 60 дней")
 
 
+def fast_slot(taken: list) -> datetime:
+    """Свежая тема - в тот же день (правило Live From Vice 2026-11-25): ближайший целый час 9-23 ET через 50+ мин,
+    в который не выходит другой ролик (±25 мин)."""
+    t = (datetime.now(timezone.utc) + timedelta(minutes=50)).astimezone(ET).replace(minute=0, second=0, microsecond=0)
+    t += timedelta(hours=1)
+    for _ in range(72):
+        if 9 <= t.hour <= 23 and not any(abs((t - x).total_seconds()) < 1500 for x in taken):
+            return t
+        t += timedelta(hours=1)
+    return free_slot(taken, datetime.now(timezone.utc) + timedelta(hours=1))
+
+
 def credits(cfg: dict, folder: Path) -> list[str]:
     """Кредит авторов кадров: "credit" из explainer.json + стример из clip.json каждого исходника Live From Vice."""
     out = [cfg["credit"]] if cfg.get("credit") else []
@@ -140,7 +154,7 @@ def upload(yt, folder: Path, at: datetime, dry: bool) -> str:
 
 
 def log(folder: Path, vid: str, at: datetime):
-    p = ROOT / "Документы" / "Публикации.md"
+    p = PUBS
     if not p.exists():
         p.write_text("# Публикации ViceFinder\n\nПишет `pipeline/vf_upload.py`. Время - ET (Нью-Йорк).\n\n"
                      "| Папка | Название | Выход (ET) | YouTube |\n|---|---|---|---|\n", encoding="utf-8")
@@ -151,13 +165,13 @@ def log(folder: Path, vid: str, at: datetime):
 
 def thumbs(yt):
     import re
-    rows = (ROOT / "Документы" / "Публикации.md").read_text(encoding="utf-8").splitlines()
+    rows = PUBS.read_text(encoding="utf-8").splitlines()
     for r in rows:
         m = re.match(r"\| (\S+) \|.*youtube.com/shorts/([\w-]+)", r)
-        if not m or not (ROOT / "clips" / m[1] / "cover_yt.jpg").exists():
+        if not m or not (CLIPS / m[1] / "cover_yt.jpg").exists():
             continue
         try:
-            yt.thumbnails().set(videoId=m[2], media_body=MediaFileUpload(str(ROOT / "clips" / m[1] / "cover_yt.jpg"),
+            yt.thumbnails().set(videoId=m[2], media_body=MediaFileUpload(str(CLIPS / m[1] / "cover_yt.jpg"),
                                                                          mimetype="image/jpeg")).execute()
             print(f"ok: обложка {m[1]}")
         except Exception as e:  # noqa: BLE001
@@ -170,6 +184,7 @@ def main():
     ap.add_argument("folder", nargs="?")
     ap.add_argument("--at")
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--fast", action="store_true", help="ближайший свободный час 9-23 ET, а не сетка 5 слотов")
     a = ap.parse_args()
     yt = service(interactive=a.cmd == "auth")
     if a.cmd == "auth":
@@ -179,9 +194,10 @@ def main():
         return thumbs(yt)
     taken = [] if a.dry else scheduled(yt)
     after = datetime.now(timezone.utc) + timedelta(minutes=50)
-    folders = [Path(a.folder)] if a.cmd == "up" else [ROOT / "clips" / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
+    folders = [Path(a.folder)] if a.cmd == "up" else [CLIPS / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
     for f in folders:
-        at = datetime.strptime(a.at, "%Y-%m-%d %H:%M").replace(tzinfo=ET) if a.at else free_slot(taken, after)
+        at = (datetime.strptime(a.at, "%Y-%m-%d %H:%M").replace(tzinfo=ET) if a.at
+              else fast_slot(taken) if a.fast else free_slot(taken, after))
         try:
             vid = upload(yt, f.resolve(), at, a.dry)
         except Exception as e:  # noqa: BLE001

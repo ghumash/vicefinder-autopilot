@@ -1,0 +1,54 @@
+# Выход одобренного ролика ViceFinder на YouTube (исходник - 03_Vice_Explained/pipeline/cloud/publish.yml в репозитории
+# Claude; здесь - .github/workflows/publish.yml в ghumash/vicefinder-autopilot). Как publish.yml у Live From Vice.
+# jobs/<папка>/approved.txt (ставит облачный редактор) -> ролик и обложки из релиза «clips» -> vf_upload.py up --fast:
+# private с publishAt на ближайший свободный час 9-23 ET (свежее - в тот же день), обложка cover_yt.jpg ->
+# jobs/<папка>/published.json и строка в publications.md.
+name: publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["jobs/*/approved.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: publish
+        env:
+          VF_YT_TOKEN: ${{ secrets.VF_YT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          VF_PUBLICATIONS: publications.md
+          VF_CLIPS: work
+        run: |
+          pip install -q google-api-python-client google-auth google-auth-oauthlib
+          mkdir -p ~/.config/vicefinder && printf '%s' "$VF_YT_TOKEN" > ~/.config/vicefinder/yt_token.json
+          for a in jobs/*/approved.txt; do
+            [ -f "$a" ] || continue; d=$(dirname "$a"); f=$(basename "$d"); [ -f "$d/published.json" ] && continue
+            w="work/$f"; mkdir -p "$w"; cp "$d/explainer.json" "$w/"
+            gh release download clips -p "$f.mp4" -O "$w/clip.mp4"
+            gh release download clips -p "${f}_cover_yt.jpg" -O "$w/cover_yt.jpg" || true
+            out=$(python -X utf8 vf_upload.py up "$w" --fast 2>&1) || { echo "$out"; echo "$out" | grep -q uploadLimitExceeded && break; continue; }
+            echo "$out"
+            vid=$(echo "$out" | grep -o 'youtube.com/shorts/[A-Za-z0-9_-]*' | tail -1 | cut -d/ -f3)
+            at=$(echo "$out" | grep -o 'в [0-9-]* [0-9:]* ET' | tail -1)
+            printf '{"youtube": "%s", "at": "%s", "uploaded": "%s"}\n' "$vid" "$at" "$(date -u +%FT%TZ)" > "$d/published.json"
+          done
+      - name: save
+        run: |
+          git config user.name "vf-publish"
+          git config user.email "vf-publish@users.noreply.github.com"
+          git add jobs publications.md 2>/dev/null || git add jobs
+          git diff --cached --quiet && exit 0
+          git commit -m "publish: new videos scheduled"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

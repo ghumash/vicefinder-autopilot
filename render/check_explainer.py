@@ -1,0 +1,206 @@
+"""Тесты готового ролика Vice Explained. Правила - Документы/Тесты.md (номера пунктов совпадают).
+
+Запуск: python -X utf8 check_explainer.py <папка ролика>  (сам запускается в конце make_explainer.py)
+Код выхода 0 - всё прошло, 1 - есть ошибки: ролик Тиграну не показывать, пока не исправлено.
+Отчёт - check.json рядом с роликом. Глазами после тестов: story.jpg и cover.jpg (п. 12).
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from make_explainer import FONT_FILE, H, SAFE_X0, SAFE_X1, SUB_Y, W  # noqa: E402
+
+HOOK_T = (0.15, 2.6)          # хук на экране (см. subtitles в make_explainer.py)
+HOOK_TOP, HOOK_FS, SUB_FS = 260, 112, 104
+
+
+def sh(cmd) -> str:
+    return subprocess.run([str(c) for c in cmd], capture_output=True, text=True, encoding="utf-8",
+                          errors="replace").stderr
+
+
+def ass_events(path: Path, style: str):
+    ev = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("Dialogue:") and f",{style}," in line:
+            p = line.split(",", 9)
+            t = lambda s: sum(float(x) * m for x, m in zip(s.split(":"), (3600, 60, 1)))
+            ev.append((t(p[1]), t(p[2]), re.sub(r"\{.*?\}", "", p[9]).strip()))
+    return sorted(ev)
+
+
+def lines(text: str, size: int) -> int:
+    """Сколько строк займёт текст в безопасной зоне (libass WrapStyle 0 - строки поровну по ширине)."""
+    import math
+    f = ImageFont.truetype(str(FONT_FILE), size)
+    return max(1, math.ceil((f.getlength(text) + 18) / (SAFE_X1 - SAFE_X0)))
+
+
+def hits(a, b) -> bool:
+    return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+
+
+COVER_MIN = {"luma": 55, "contrast": 35, "sharp": 300}   # фон под текстом (Тигран 2026-11-26: видно, что происходит)
+
+
+def cover_quality(path) -> dict:
+    """Зона объекта обложки (y 1000-1640, внутри сетки 3:4): яркость 0-255, контраст (разброс яркости), резкость (дисперсия краёв)."""
+    from PIL import Image, ImageFilter, ImageStat
+    im = Image.open(path).convert("L").resize((1080, 1920)).crop((60, 1000, 1020, 1640))
+    st = ImageStat.Stat(im)
+    return {"luma": round(st.mean[0]), "contrast": round(st.stddev[0]),
+            "sharp": round(ImageStat.Stat(im.filter(ImageFilter.FIND_EDGES)).var[0])}
+
+
+def main(folder: str) -> int:
+    d = Path(folder).resolve()
+    cfg = json.loads((d / "explainer.json").read_text(encoding="utf-8"))
+    clip = d / cfg.get("out", "clip.mp4")
+    tl = json.loads((d / "timeline.json").read_text(encoding="utf-8"))
+    words = json.loads((d / "words.json").read_text(encoding="utf-8"))["words"]
+    err, warn, info = [], [], {}
+
+    # 1. формат и длина
+    pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:"
+                                    "format=duration", "-of", "json", str(clip)], capture_output=True, text=True).stdout)
+    dur = float(pr["format"]["duration"])
+    v = next((s for s in pr["streams"] if s["codec_type"] == "video"), {})
+    info["duration"] = round(dur, 1)
+    if (v.get("width"), v.get("height")) != (W, H):
+        err.append(f"1. размер {v.get('width')}x{v.get('height')}, нужен {W}x{H}")
+    if not 12 <= dur <= 35:
+        err.append(f"1. длина {dur:.1f} с, нужно 12-35 с")
+
+    # 2. субтитры не накладываются друг на друга и не висят
+    subs = ass_events(d / "subs.ass", "Sub")
+    for (s0, e0, t0), (s1, e1, t1) in zip(subs, subs[1:]):
+        if s1 < e0 - 0.001:
+            err.append(f"2. субтитры наложились: «{t0}» до {e0:.2f} с и «{t1}» с {s1:.2f} с")
+    long_ = [f"«{t}» {e - s:.1f} с" for s, e, t in subs if e - s > 1.5]
+    if long_:
+        err.append(f"2. субтитр висит дольше 1,5 с: {long_[:3]}")
+
+    # 3. субтитры и хук влезают в безопасную зону (хук <= 2 строк, субтитр - 1 строка)
+    hook = re.sub(r"\*", "", cfg["hook"]).upper()
+    hook_lines = lines(hook, HOOK_FS)
+    if hook_lines > 2:
+        err.append(f"3. хук в {hook_lines} строки - сократить до 2")
+    wide = sorted({t for _, _, t in subs if lines(t, SUB_FS) > 1})
+    if wide:
+        err.append(f"3. субтитр не влезает в одну строку: {wide[:3]}")
+
+    # 4. метка и подпись на карте не наезжают на хук и субтитры
+    sub_y = SUB_Y[cfg.get("layout", "full")]
+    hook_box = [SAFE_X0, HOOK_TOP, SAFE_X1, HOOK_TOP + hook_lines * 128]
+    sub_box = [SAFE_X0, sub_y - 70, SAFE_X1, sub_y + 70]
+    bad = set()
+    for t, *box in tl["overlays"]:
+        if HOOK_T[0] <= t <= HOOK_T[1] and hits(box, hook_box):
+            bad.add(f"хук на {t:.1f} с")
+        if any(s <= t <= e for s, e, _ in subs) and hits(box, sub_box):
+            bad.add(f"субтитры на {t:.1f} с")
+    if bad:
+        err.append(f"4. метка карты наезжает: {sorted(bad)[:4]}")
+
+    # 5. порядок кадров: сначала сам объект, потом карта; смена плана каждые ~2 с
+    shots = tl["shots"]
+    if shots and shots[0]["kind"] == "map":
+        err.append("5. первый кадр - карта; сначала показываем объект (что ищем), потом карту")
+    slow = [f"{s['at']:.1f} с ({s['len']:.1f} с)" for s in shots[:-1] if s["len"] > 4.5]
+    if slow:
+        err.append(f"5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): {slow}")
+    used, rep = [], []
+    for s in shots:
+        if s["kind"] == "src":
+            if any(u["src"] == s["src"] and min(u["to"], s["to"]) - max(u["from"], s["from"]) > 0.5 for u in used):
+                rep.append(f"{s['at']:.1f} с")
+            used.append(s)
+    if rep:
+        warn.append(f"5. кусок исходника показан второй раз: {rep}")
+
+    # 6. голос: сразу с первой секунды, без пауз, нужный темп
+    vo = d / "voice.wav"
+    if words and words[0]["start"] > 0.3:
+        err.append(f"6. первое слово на {words[0]['start']:.2f} с - голос должен начинаться сразу")
+    max_pause = cfg["voice"].get("max_pause", 0.08)
+    sil = [(float(e), float(dd)) for e, dd in re.findall(
+        r"silence_end: ([\d.]+) \| silence_duration: ([\d.]+)",
+        sh(["ffmpeg", "-hide_banner", "-i", vo, "-af", f"silencedetect=n=-42dB:d={max_pause + 0.06}", "-f", "null",
+            "-"]))]
+    vdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                 str(vo)], capture_output=True, text=True).stdout)
+    inner = [f"{e - dd:.1f} с ({dd:.2f})" for e, dd in sil if e < vdur - 0.05]
+    if inner:
+        err.append(f"6. паузы в голосе длиннее {max_pause + 0.06:.2f} с: {inner[:4]}")
+    if words:
+        wps = len(words) / max(0.1, words[-1]["end"] - words[0]["start"])
+        info["wps"] = round(wps, 2)
+        want = cfg["voice"].get("wps")
+        if want and abs(wps - want) / want > 0.12:
+            err.append(f"6. темп {wps:.2f} слова/с, задано {want}")
+    wjf = Path(folder) / "words.json"                  # голос не должен «плыть»: ускорение записи ≤ ±10% (Тигран
+    tempo = json.loads(wjf.read_text(encoding="utf-8")).get("tempo", 1) if wjf.exists() else 1   # 2026-11-26)
+    info["voice_tempo"] = tempo
+    if abs(tempo - 1) > 0.1:
+        err.append(f"6. голос ускорен в {tempo} раза - тембр меняется, Kokoro должен читать сам (speed)")
+
+    # 7. звук: -14 LUFS, пик, музыка
+    loud = sh(["ffmpeg", "-hide_banner", "-i", clip, "-af", "ebur128=peak=true", "-f", "null", "-"])
+    lufs, peak = re.findall(r"I:\s+(-?[\d.]+) LUFS", loud), re.findall(r"Peak:\s+(-?[\d.]+) dBFS", loud)
+    if not lufs:
+        err.append("7. нет звука")
+    else:
+        info["lufs"], info["true_peak"] = float(lufs[-1]), float(peak[-1]) if peak else None
+        if abs(float(lufs[-1]) + 14) > 1:
+            err.append(f"7. громкость {lufs[-1]} LUFS, нужно -14 ±1")
+        if peak and float(peak[-1]) > -1:
+            err.append(f"7. пик {peak[-1]} дБ, нужно не выше -1")
+    if cfg.get("music") and not (Path(__file__).parent / cfg["music"][2:]).exists():
+        err.append(f"7. нет файла музыки {cfg['music']}")
+    if not cfg.get("music"):
+        warn.append("7. без музыки (стандарт канала - тихая музыка под голосом)")
+
+    # 8. картинка: нет чёрных кадров и зависаний
+    bl = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", sh(
+        ["ffmpeg", "-hide_banner", "-i", clip, "-vf", "blackdetect=d=0.3:pix_th=0.08", "-an", "-f", "null", "-"]))
+    if bl:
+        err.append(f"8. чёрный кадр: {bl[:3]}")
+    fz = re.findall(r"freeze_start: ([\d.]+)", sh(
+        ["ffmpeg", "-hide_banner", "-i", clip, "-t", f"{dur - 0.2:.2f}", "-vf", "freezedetect=n=0.002:d=0.8",
+         "-an", "-f", "null", "-"]))
+    if fz:
+        err.append(f"8. картинка зависла с {fz[:3]} с")
+
+    # 9. обложка есть и стоит последним кадром
+    if not (d / "cover.jpg").exists():
+        err.append("9. нет cover.jpg")
+    else:
+        if not (d / "cover_yt.jpg").exists():
+            err.append("9. нет cover_yt.jpg (обложка YouTube, рамка отступает от краёв)")
+        q = cover_quality(d / "cover.jpg")
+        info["cover"] = q
+        if q["luma"] < COVER_MIN["luma"] or q["contrast"] < COVER_MIN["contrast"] or q["sharp"] < COVER_MIN["sharp"]:
+            err.append(f"9. фон обложки тёмный или мыльный {q} (нужно {COVER_MIN}) - другой кадр, светлее и чётче")
+
+    # 10. whoosh - только после карты и на отмеченных стыках (не на каждой склейке)
+    if len(tl["whoosh"]) > 3:
+        err.append(f"10. whoosh {len(tl['whoosh'])} раз - не больше 3")
+
+    report = {"ok": not err, "errors": err, "warnings": warn, "info": info}
+    (d / "check.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"check {d.name}: {'OK' if not err else 'ОШИБКИ'} {info}")
+    for e in err:
+        print("  ✗", e)
+    for w in warn:
+        print("  !", w)
+    return 0 if not err else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1]))
