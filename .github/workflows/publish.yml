@@ -32,6 +32,7 @@ jobs:
         run: |
           pip install -q google-api-python-client google-auth google-auth-oauthlib
           mkdir -p ~/.config/vicefinder && printf '%s' "$VF_YT_TOKEN" > ~/.config/vicefinder/yt_token.json
+          python -X utf8 -c "import vf_upload; vf_upload.service(interactive=False); print('ok: вход в Vice Finder')"
           for a in jobs/*/approved.txt; do
             [ -f "$a" ] || continue; d=$(dirname "$a"); f=$(basename "$d"); [ -f "$d/published.json" ] && continue
             w="work/$f"; mkdir -p "$w"; cp "$d/explainer.json" "$w/"
