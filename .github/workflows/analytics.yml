@@ -1,0 +1,37 @@
+# Снимок аналитики ViceFinder раз в день (исходник - 03_Vice_Explained/pipeline/cloud/analytics.yml в репозитории Claude;
+# здесь - .github/workflows/analytics.yml в ghumash/vicefinder-autopilot). Скрипт - vf_analytics.py, формат как у Live From Vice.
+name: analytics
+on:
+  schedule:
+    - cron: "23 4 * * *"          # 08:23 по Еревану - до ежедневного отчёта (09:15)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: analytics
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: collect
+        env:
+          VF_YT_TOKEN: ${{ secrets.VF_YT_TOKEN }}
+        run: |
+          mkdir -p ~/.config/vicefinder && printf '%s' "$VF_YT_TOKEN" > ~/.config/vicefinder/yt_token.json
+          python -X utf8 vf_analytics.py
+      - name: save
+        run: |
+          git config user.name "vf-bot"
+          git config user.email "vf-bot@users.noreply.github.com"
+          git add analytics
+          git diff --cached --quiet && exit 0
+          git commit -m "analytics $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

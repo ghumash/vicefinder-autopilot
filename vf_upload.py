@@ -1,0 +1,182 @@
+"""Загрузка роликов ViceFinder на YouTube через API (как yt_upload.py у Live From Vice, свой канал и свой токен).
+
+  python vf_upload.py auth                    # вход аккаунтом канала ViceFinder (OAuth-клиент LFV Uploader, проект lfv-uploader)
+  python vf_upload.py up <папка> [--at "YYYY-MM-DD HH:MM"] [--dry]   # без --at - ближайший свободный слот
+  python vf_upload.py queue                   # всё из upload_queue.json (список папок по порядку) - по слотам
+Ролик грузится private с publishAt: в это время YouTube сам открывает доступ. Обложка - cover_yt.jpg (у нового
+канала без подтверждения телефона свои обложки не ставятся - тогда обложкой остаётся последний кадр ролика).
+Название - "title" в explainer.json, описание - шаблон Документы/Настройки_канала.md + кредит авторов кадров
+(streamer/source_url из clip.json исходников Live From Vice или "credit" в explainer.json). Итог - Документы/Публикации.md.
+"""
+import argparse
+import glob
+import json
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from google.auth.transport.requests import Request
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+CHANNEL_ID = "UCx57HPsrdtz1URObrImkVGg"                       # Vice Finder (@ViceFinder), 2026-11-26
+SCOPES = ["https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/youtube.upload",
+          "https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"]
+ET = ZoneInfo("America/New_York")
+SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]
+TOKEN = Path(os.environ.get("VF_YT_TOKEN_FILE") or Path.home() / ".config" / "vicefinder" / "yt_token.json")
+QUEUE = HERE / "upload_queue.json"
+TAGS = ["GTA 6", "GTA VI", "GTA 6 guide", "GTA 6 tips", "GTA 6 how to", "GTA 6 secrets", "GTA 6 locations",
+        "Grand Theft Auto 6", "ViceFinder"]
+LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}"}
+
+
+def client_secret() -> str:
+    p = os.environ.get("VF_CLIENT_SECRET") or next(iter(sorted(glob.glob(
+        str(Path.home() / "Downloads" / "client_secret_*.json")), key=os.path.getmtime, reverse=True)), None)
+    if not p:
+        sys.exit("нет client_secret_*.json в «Загрузках»")
+    return p
+
+
+def service(interactive: bool = True):
+    creds = Credentials.from_authorized_user_file(str(TOKEN), SCOPES) if TOKEN.exists() else None
+    if creds and not creds.valid and creds.refresh_token:
+        creds.refresh(Request())
+    if not creds or not creds.valid:
+        if not interactive:
+            sys.exit("нет входа - python vf_upload.py auth")
+        from google_auth_oauthlib.flow import InstalledAppFlow
+        creds = InstalledAppFlow.from_client_secrets_file(client_secret(), SCOPES).run_local_server(
+            port=0, prompt="consent", open_browser=not os.environ.get("VF_NO_BROWSER"))
+        TOKEN.parent.mkdir(parents=True, exist_ok=True)
+        TOKEN.write_text(creds.to_json(), encoding="utf-8")
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    me = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
+    if not me or me[0]["id"] != CHANNEL_ID:
+        sys.exit(f"вошли не в тот канал: {me and me[0]['snippet']['title']} - нужен Vice Finder ({CHANNEL_ID})")
+    return yt
+
+
+def scheduled(yt) -> list:
+    up = yt.channels().list(part="contentDetails", id=CHANNEL_ID).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, token = [], None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=token).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        token = r.get("nextPageToken")
+        if not token:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        for v in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute()["items"]:
+            if v["status"].get("publishAt"):
+                out.append(datetime.fromisoformat(v["status"]["publishAt"].replace("Z", "+00:00")))
+    return out
+
+
+def free_slot(taken: list, after: datetime) -> datetime:
+    day = after.astimezone(ET).date()
+    for d in range(60):
+        for s in SLOTS_ET:
+            h, m = map(int, s.split(":"))
+            t = datetime(day.year, day.month, day.day, h, m, tzinfo=ET) + timedelta(days=d)
+            if t > after and not any(abs((t - x).total_seconds()) < 600 for x in taken):
+                return t
+    sys.exit("нет свободного слота на 60 дней")
+
+
+def credits(cfg: dict, folder: Path) -> list[str]:
+    """Кредит авторов кадров: "credit" из explainer.json + стример из clip.json каждого исходника Live From Vice."""
+    out = [cfg["credit"]] if cfg.get("credit") else []
+    for s in cfg.get("shots", []):
+        cj = (folder / s["src"]).parent / "clip.json" if "src" in s else None
+        if not cj or not cj.exists():
+            continue
+        c = json.loads(cj.read_text(encoding="utf-8"))
+        name, plat = c.get("streamer"), c.get("platform", "twitch")
+        link = c.get("source_url") if plat in ("youtube", "instagram") else LINKS.get(plat, "{}").format((name or "").lower().replace(" ", ""))
+        line = f"Gameplay: {name} - {link}"
+        if name and line not in out:
+            out.append(line)
+    return out
+
+
+def meta(folder: Path) -> dict:
+    cfg = json.loads((folder / "explainer.json").read_text(encoding="utf-8"))
+    first = cfg["script"].split(". ")[0].rstrip(".") + "."
+    desc = "\n".join([first, "", *credits(cfg, folder), "", "ViceFinder - GTA 6 guides in 30 seconds. New Shorts every day, subscribe!",
+                      "", "#GTA6 #GTAVI #GTA6Guide #GTA6Tips #Shorts"])
+    title = cfg.get("title") or cfg["hook"].replace("*", "")
+    return {"title": title[:100], "description": desc, "tags": TAGS}
+
+
+def upload(yt, folder: Path, at: datetime, dry: bool) -> str:
+    body = {"snippet": {**meta(folder), "categoryId": "20", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+            "status": {"privacyStatus": "private", "publishAt": at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False, "embeddable": True}}
+    print(json.dumps({"file": str(folder / "clip.mp4"), **body}, ensure_ascii=False, indent=1))
+    if dry:
+        return ""
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(folder / "clip.mp4"), chunksize=8 << 20, resumable=True))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    cover = folder / "cover_yt.jpg"
+    if cover.exists():
+        try:
+            yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
+        except Exception as e:  # noqa: BLE001 - канал без подтверждения телефона: обложка - последний кадр ролика
+            print(f"  обложка не поставлена: {str(e)[:160]}")
+    log(folder, resp["id"], at)
+    return resp["id"]
+
+
+def log(folder: Path, vid: str, at: datetime):
+    p = ROOT / "Документы" / "Публикации.md"
+    if not p.exists():
+        p.write_text("# Публикации ViceFinder\n\nПишет `pipeline/vf_upload.py`. Время - ET (Нью-Йорк).\n\n"
+                     "| Папка | Название | Выход (ET) | YouTube |\n|---|---|---|---|\n", encoding="utf-8")
+    title = meta(folder)["title"]
+    with p.open("a", encoding="utf-8") as f:
+        f.write(f"| {folder.name} | {title} | {at.astimezone(ET):%Y-%m-%d %H:%M} | youtube.com/shorts/{vid} |\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["auth", "up", "queue"])
+    ap.add_argument("folder", nargs="?")
+    ap.add_argument("--at")
+    ap.add_argument("--dry", action="store_true")
+    a = ap.parse_args()
+    yt = service(interactive=a.cmd == "auth")
+    if a.cmd == "auth":
+        print("ok: вход в Vice Finder")
+        return
+    taken = [] if a.dry else scheduled(yt)
+    after = datetime.now(timezone.utc) + timedelta(minutes=50)
+    folders = [Path(a.folder)] if a.cmd == "up" else [ROOT / "clips" / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
+    for f in folders:
+        at = datetime.strptime(a.at, "%Y-%m-%d %H:%M").replace(tzinfo=ET) if a.at else free_slot(taken, after)
+        try:
+            vid = upload(yt, f.resolve(), at, a.dry)
+        except Exception as e:  # noqa: BLE001
+            if "uploadLimitExceeded" in str(e):
+                print("лимит загрузок YouTube на сутки - остальное завтра")
+                break
+            raise
+        taken.append(at)
+        print(f"ok: {f.name} -> youtube.com/shorts/{vid} в {at.astimezone(ET):%Y-%m-%d %H:%M} ET")
+        if a.cmd == "queue" and not a.dry:
+            q = [x for x in json.loads(QUEUE.read_text(encoding="utf-8")) if x != f.name]
+            QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
