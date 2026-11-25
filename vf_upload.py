@@ -3,6 +3,7 @@
   python vf_upload.py auth                    # вход аккаунтом канала ViceFinder (OAuth-клиент LFV Uploader, проект lfv-uploader)
   python vf_upload.py up <папка> [--at "YYYY-MM-DD HH:MM"] [--dry]   # без --at - ближайший свободный слот
   python vf_upload.py queue                   # всё из upload_queue.json (список папок по порядку) - по слотам
+  python vf_upload.py thumbs                  # поставить cover_yt.jpg всем роликам из Публикации.md (после подтверждения телефона канала)
 Ролик грузится private с publishAt: в это время YouTube сам открывает доступ. Обложка - cover_yt.jpg (у нового
 канала без подтверждения телефона свои обложки не ставятся - тогда обложкой остаётся последний кадр ролика).
 Название - "title" в explainer.json, описание - шаблон Документы/Настройки_канала.md + кредит авторов кадров
@@ -148,9 +149,24 @@ def log(folder: Path, vid: str, at: datetime):
         f.write(f"| {folder.name} | {title} | {at.astimezone(ET):%Y-%m-%d %H:%M} | youtube.com/shorts/{vid} |\n")
 
 
+def thumbs(yt):
+    import re
+    rows = (ROOT / "Документы" / "Публикации.md").read_text(encoding="utf-8").splitlines()
+    for r in rows:
+        m = re.match(r"\| (\S+) \|.*youtube.com/shorts/([\w-]+)", r)
+        if not m or not (ROOT / "clips" / m[1] / "cover_yt.jpg").exists():
+            continue
+        try:
+            yt.thumbnails().set(videoId=m[2], media_body=MediaFileUpload(str(ROOT / "clips" / m[1] / "cover_yt.jpg"),
+                                                                         mimetype="image/jpeg")).execute()
+            print(f"ok: обложка {m[1]}")
+        except Exception as e:  # noqa: BLE001
+            print(f"нет: {m[1]} - {str(e)[:120]}")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["auth", "up", "queue"])
+    ap.add_argument("cmd", choices=["auth", "up", "queue", "thumbs"])
     ap.add_argument("folder", nargs="?")
     ap.add_argument("--at")
     ap.add_argument("--dry", action="store_true")
@@ -159,6 +175,8 @@ def main():
     if a.cmd == "auth":
         print("ok: вход в Vice Finder")
         return
+    if a.cmd == "thumbs":
+        return thumbs(yt)
     taken = [] if a.dry else scheduled(yt)
     after = datetime.now(timezone.utc) + timedelta(minutes=50)
     folders = [Path(a.folder)] if a.cmd == "up" else [ROOT / "clips" / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
