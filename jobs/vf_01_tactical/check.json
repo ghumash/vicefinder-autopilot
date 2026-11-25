@@ -1,6 +1,8 @@
 {
- "ok": true,
- "errors": [],
+ "ok": false,
+ "errors": [
+  "9. фон обложки тёмный или мыльный {'luma': 72, 'contrast': 37, 'sharp': 178} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+ ],
  "warnings": [],
  "info": {
   "duration": 13.8,
@@ -9,9 +11,9 @@
   "lufs": -14.1,
   "true_peak": -1.1,
   "cover": {
-   "luma": 66,
-   "contrast": 50,
-   "sharp": 1106
+   "luma": 72,
+   "contrast": 37,
+   "sharp": 178
   }
  }
 }
