@@ -1,0 +1,5 @@
+[0;93m2026-11-25 22:32:30.902358501 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_00_test/clip.mp4 (8.8 с, слов 42, -14.0 LUFS)
+check vf_00_test: ОШИБКИ {'duration': 8.8, 'wps': 4.76, 'voice_tempo': 0.942, 'lufs': -14.0, 'true_peak': -1.0, 'cover': {'luma': 94, 'contrast': 82, 'sharp': 150}}
+  ✗ 1. длина 8.8 с, нужно 12-35 с
+  ✗ 9. фон обложки тёмный или мыльный {'luma': 94, 'contrast': 82, 'sharp': 150} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче
