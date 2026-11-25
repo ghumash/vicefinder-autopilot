@@ -1,0 +1,99 @@
+{
+ "hook": "Where to buy *tactical* gear",
+ "title": "GTA 6 Tactical Outfit Location (Armor, Boots)",
+ "script": "Where to buy a tactical outfit in GTA 6. Go to Iron and Oak in Stockyard. Inside, you can buy tactical shirts, black body armor and black tactical boots. They sell glasses and bandanas too. Now you need pants. Drive to Phil's Ammu-Nation near the airport. Check the pants rack and grab the black camo cargo pants. Put everything on, and you look ready for any mission.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "lfv_asset": "ig_DgJCoSBio2Z.mp4",
+   "game": "0,510,720,770"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 7.5,
+   "end": 9.5,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "x": 960,
+   "until": "body"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "x": 960,
+   "until": "boots"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24.5,
+   "end": 26,
+   "x": 960,
+   "until": "They"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "Now"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 37,
+   "end": 39,
+   "x": 960,
+   "until": "Drive"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "Check"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59,
+   "end": 61,
+   "x": 960,
+   "until": "Put"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 66.5,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "game_db": -24,
+ "cover": {
+  "text": "*TACTICAL* LOOK",
+  "badge": "2 STORES"
+ },
+ "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgJCoSBio2Z/"
+}
