@@ -1,0 +1,57 @@
+{
+ "hook": "This *tunnel* is fake",
+ "title": "TEST - not for upload",
+ "script": "This tunnel in GTA 6 is fake. It is just a painting under a highway bridge. Players drive straight into it at full speed and crash, one car after another. So if you see a tunnel under a bridge, slow down first.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "lfv_asset": "ig_DgEH_TaP38Q.mp4",
+   "game": "0,530,720,750"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 3,
+   "x": 960,
+   "until": "It is"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 3,
+   "end": 6.5,
+   "x": 960,
+   "until": "Players"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 6.5,
+   "end": 9.5,
+   "x": 960,
+   "until": "So if"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9.5,
+   "end": 12.7,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "game_db": -24,
+ "cover": {
+  "text": "*FAKE* TUNNEL",
+  "badge": "DON'T FALL"
+ },
+ "credit": "Gameplay: akaformula - https://www.instagram.com/reel/DgEH_TaP38Q/"
+}
