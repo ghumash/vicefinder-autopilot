@@ -4,3 +4,4 @@
 
 | Папка | Название | Выход (ET) | YouTube |
 |---|---|---|---|
+| vf_01_tactical | GTA 6 Tactical Outfit Location (Armor, Boots) | 2026-11-25 20:00 | youtube.com/shorts/7ift5tLoanY |
