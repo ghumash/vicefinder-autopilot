@@ -1,0 +1,106 @@
+{
+ "hook": "Rob a store *clean*",
+ "title": "GTA 6 How to Rob Stores Without Getting Wanted",
+ "script": "How to rob a store in GTA 6 without getting wanted. Pick a store on the map and check its security. Put on a mask, hat and glasses. Go in, threaten everyone, and have Lucia watch the hostages. Disable the security camera in the office, and disable the alarm before bashing doors. Empty the safe, then leave fast. Switch outfits and split up from Lucia to lose the cops.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "lfv_asset": "ig_DgCSqhUiQwJ.mp4",
+   "game": "0,610,720,670"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0.5,
+   "end": 2.5,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12.5,
+   "x": 960,
+   "until": "security"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "glasses"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "Lucia"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 32,
+   "x": 960,
+   "until": "hostages"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33.5,
+   "x": 960,
+   "until": "office"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "x": 960,
+   "until": "doors"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "safe"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51,
+   "x": 960,
+   "until": "fast"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 58,
+   "x": 960,
+   "until": "outfits"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64.5,
+   "end": 67,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "game_db": -24,
+ "cover": {
+  "text": "NO *WANTED*",
+  "badge": "ROBBERY"
+ },
+ "credit": "Gameplay: nixstahh - https://www.instagram.com/reel/DgCSqhUiQwJ/"
+}
