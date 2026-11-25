@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "info": {
+  "duration": 13.8,
+  "wps": 4.89,
+  "voice_tempo": 0.945,
+  "lufs": -14.1,
+  "true_peak": -1.1,
+  "cover": {
+   "luma": 66,
+   "contrast": 50,
+   "sharp": 1106
+  }
+ }
+}

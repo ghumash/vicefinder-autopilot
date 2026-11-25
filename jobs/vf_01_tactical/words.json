@@ -1,0 +1,341 @@
+{
+ "key": "c6d07fa9e822",
+ "tempo": 0.945,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "word": "buy",
+   "start": 0.18,
+   "end": 0.24
+  },
+  {
+   "word": "a",
+   "start": 0.24,
+   "end": 0.38
+  },
+  {
+   "word": "tactical",
+   "start": 0.38,
+   "end": 0.58
+  },
+  {
+   "word": "outfit",
+   "start": 0.58,
+   "end": 0.84
+  },
+  {
+   "word": "in",
+   "start": 0.84,
+   "end": 1.02
+  },
+  {
+   "word": "GTA",
+   "start": 1.02,
+   "end": 1.3
+  },
+  {
+   "word": "6.",
+   "start": 1.3,
+   "end": 1.76
+  },
+  {
+   "word": "Go",
+   "start": 1.76,
+   "end": 1.86
+  },
+  {
+   "word": "to",
+   "start": 1.86,
+   "end": 1.98
+  },
+  {
+   "word": "Iron",
+   "start": 1.98,
+   "end": 2.22
+  },
+  {
+   "word": "and",
+   "start": 2.22,
+   "end": 2.36
+  },
+  {
+   "word": "Oak",
+   "start": 2.36,
+   "end": 2.5
+  },
+  {
+   "word": "in",
+   "start": 2.5,
+   "end": 2.62
+  },
+  {
+   "word": "Stockyard.",
+   "start": 2.62,
+   "end": 3.12
+  },
+  {
+   "word": "Inside,",
+   "start": 3.06,
+   "end": 3.6
+  },
+  {
+   "word": "you",
+   "start": 3.6,
+   "end": 3.64
+  },
+  {
+   "word": "can",
+   "start": 3.62,
+   "end": 3.74
+  },
+  {
+   "word": "buy",
+   "start": 3.74,
+   "end": 3.88
+  },
+  {
+   "word": "tactical",
+   "start": 3.88,
+   "end": 4.14
+  },
+  {
+   "word": "shirts,",
+   "start": 4.14,
+   "end": 4.56
+  },
+  {
+   "word": "black",
+   "start": 4.56,
+   "end": 4.68
+  },
+  {
+   "word": "body",
+   "start": 4.68,
+   "end": 4.9
+  },
+  {
+   "word": "armor",
+   "start": 4.9,
+   "end": 5.16
+  },
+  {
+   "word": "and",
+   "start": 5.16,
+   "end": 5.24
+  },
+  {
+   "word": "black",
+   "start": 5.24,
+   "end": 5.38
+  },
+  {
+   "word": "tactical",
+   "start": 5.38,
+   "end": 5.66
+  },
+  {
+   "word": "boots.",
+   "start": 5.66,
+   "end": 6.02
+  },
+  {
+   "word": "They",
+   "start": 5.96,
+   "end": 6.14
+  },
+  {
+   "word": "sell",
+   "start": 6.14,
+   "end": 6.28
+  },
+  {
+   "word": "glasses",
+   "start": 6.28,
+   "end": 6.54
+  },
+  {
+   "word": "and",
+   "start": 6.54,
+   "end": 6.72
+  },
+  {
+   "word": "bandanas",
+   "start": 6.72,
+   "end": 7.06
+  },
+  {
+   "word": "too.",
+   "start": 7.06,
+   "end": 7.38
+  },
+  {
+   "word": "Now",
+   "start": 7.38,
+   "end": 7.5
+  },
+  {
+   "word": "you",
+   "start": 7.5,
+   "end": 7.62
+  },
+  {
+   "word": "need",
+   "start": 7.62,
+   "end": 7.76
+  },
+  {
+   "word": "pants.",
+   "start": 7.76,
+   "end": 8.18
+  },
+  {
+   "word": "Drive",
+   "start": 7.78,
+   "end": 8.34
+  },
+  {
+   "word": "to",
+   "start": 8.34,
+   "end": 8.48
+  },
+  {
+   "word": "Phil's",
+   "start": 8.48,
+   "end": 8.72
+  },
+  {
+   "word": "Ammu-Nation",
+   "start": 8.72,
+   "end": 9.02
+  },
+  {
+   "word": "near",
+   "start": 9.02,
+   "end": 9.22
+  },
+  {
+   "word": "the",
+   "start": 9.22,
+   "end": 9.32
+  },
+  {
+   "word": "airport.",
+   "start": 9.32,
+   "end": 9.7
+  },
+  {
+   "word": "Check",
+   "start": 9.6,
+   "end": 9.8
+  },
+  {
+   "word": "the",
+   "start": 9.8,
+   "end": 9.92
+  },
+  {
+   "word": "pants",
+   "start": 9.92,
+   "end": 10.1
+  },
+  {
+   "word": "rack",
+   "start": 10.1,
+   "end": 10.28
+  },
+  {
+   "word": "and",
+   "start": 10.28,
+   "end": 10.46
+  },
+  {
+   "word": "grab",
+   "start": 10.46,
+   "end": 10.62
+  },
+  {
+   "word": "the",
+   "start": 10.62,
+   "end": 10.74
+  },
+  {
+   "word": "black",
+   "start": 10.74,
+   "end": 10.92
+  },
+  {
+   "word": "camo",
+   "start": 10.92,
+   "end": 11.1
+  },
+  {
+   "word": "cargo",
+   "start": 11.1,
+   "end": 11.3
+  },
+  {
+   "word": "pants.",
+   "start": 11.3,
+   "end": 11.7
+  },
+  {
+   "word": "Put",
+   "start": 11.42,
+   "end": 11.84
+  },
+  {
+   "word": "everything",
+   "start": 11.84,
+   "end": 12.08
+  },
+  {
+   "word": "on,",
+   "start": 12.08,
+   "end": 12.3
+  },
+  {
+   "word": "and",
+   "start": 12.3,
+   "end": 12.44
+  },
+  {
+   "word": "you",
+   "start": 12.44,
+   "end": 12.56
+  },
+  {
+   "word": "look",
+   "start": 12.56,
+   "end": 12.68
+  },
+  {
+   "word": "ready",
+   "start": 12.68,
+   "end": 12.82
+  },
+  {
+   "word": "for",
+   "start": 12.82,
+   "end": 12.96
+  },
+  {
+   "word": "any",
+   "start": 12.96,
+   "end": 13.14
+  },
+  {
+   "word": "mission.",
+   "start": 13.14,
+   "end": 13.7
+  }
+ ]
+}
