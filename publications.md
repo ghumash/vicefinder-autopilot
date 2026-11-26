@@ -5,3 +5,10 @@
 | Папка | Название | Выход (ET) | YouTube |
 |---|---|---|---|
 | vf_01_tactical | GTA 6 Tactical Outfit Location (Armor, Boots) | 2026-11-25 20:00 | youtube.com/shorts/7ift5tLoanY |
+| k01_supercar | Steal ANY Supercar in GTA 6 (Key Cloner) | (с компьютера, вышел) | youtube.com/shorts/Nt0uGOTgeQo |
+| h02_tank | How to Steal a Tank in GTA 6 | (с компьютера, вышел) | youtube.com/shorts/b1EJ9F2rFG8 |
+| h03_sixstars | How to Get 6 Stars in GTA 6 | 2026-11-26 14:00 | youtube.com/shorts/z11IiML1MHw |
+| h06_dexter | Dexter's Kill Room in GTA 6 | 2026-11-26 15:00 | youtube.com/shorts/MUKdGpzgCA4 |
+| h01_bigfoot | Where to Find Bigfoot in GTA 6 | 2026-11-26 16:00 | youtube.com/shorts/xsz0U2Fkc2s |
+| h05_gym | How to Get Stronger in GTA 6 | 2026-11-26 17:00 | youtube.com/shorts/GokbCWoe-Qg |
+| h04_ufo | Where to See a UFO in GTA 6 | 2026-11-26 18:00 | youtube.com/shorts/MlusLnxGmMA |
