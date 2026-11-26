@@ -12,3 +12,4 @@
 | h01_bigfoot | Where to Find Bigfoot in GTA 6 | 2026-11-26 16:00 | youtube.com/shorts/xsz0U2Fkc2s |
 | h05_gym | How to Get Stronger in GTA 6 | 2026-11-26 17:00 | youtube.com/shorts/GokbCWoe-Qg |
 | h04_ufo | Where to See a UFO in GTA 6 | 2026-11-26 18:00 | youtube.com/shorts/MlusLnxGmMA |
+| vf_02_robbery | GTA 6 How to Rob Stores Without Getting Wanted | 2026-11-26 20:00 | youtube.com/shorts/PIFgDm8m_OA |
