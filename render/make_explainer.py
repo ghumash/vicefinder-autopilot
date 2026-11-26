@@ -354,7 +354,7 @@ def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
     starts = [sum(b - a for _, a, b in parts[:k]) for k in range(len(parts))]
     for n, (s, a, b) in enumerate(parts):
         out = folder / f"seg{n}.mp4"
-        if "map" in s and "style" in s:                 # настоящая карта Rockstar + анимация (map_fx.py)
+        if "map" in s and ("style" in s or s["map"].endswith("leonida.jpg")):  # карта Rockstar + анимация (map_fx.py)
             boxes, pops = map_fx.render(s, asset(folder, s["map"]), b - a, out, W, H, FPS, FONT_FILE, TEAL, NIGHT,
                                         (SAFE_X0, SAFE_X1))
             overlays += [[starts[n] + t, *box] for t, *box in boxes]

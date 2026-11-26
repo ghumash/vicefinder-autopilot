@@ -183,6 +183,11 @@ def main(folder: str) -> int:
             warn.append(f"13. Demucs снял только {rep['removed_db']} дБ: в исходнике чужой монтаж (музыка, эффекты) "
                         f"- лучше кадры из стрима или клипа 1080p")
 
+    # 14. карта - только официальная карта Rockstar с анимацией (Тигран 2026-11-26: «реальная карта GTA 6»)
+    for s in tl["shots"]:
+        if s["kind"] == "map" and not str(s["src"]).endswith("leonida.jpg"):
+            err.append(f"14. карта {s['src']} - не официальная карта Rockstar (assets/map/leonida.jpg + map_fx)")
+
     # 8. картинка: нет чёрных кадров и зависаний
     bl = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", sh(
         ["ffmpeg", "-hide_banner", "-i", clip, "-vf", "blackdetect=d=0.3:pix_th=0.08", "-an", "-f", "null", "-"]))
