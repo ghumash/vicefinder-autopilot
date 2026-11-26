@@ -36,6 +36,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import map_fx
+
 HERE = Path(__file__).resolve().parent
 FONT_FILE = HERE / "fonts" / "LuckiestGuy-Regular.ttf"
 # интро канала (Тигран 2026-11-25): синяя волна-портал поверх начала ролика (чёрный фон вырезан, intro_portal.mov),
@@ -43,8 +45,10 @@ FONT_FILE = HERE / "fonts" / "LuckiestGuy-Regular.ttf"
 # + звук «Magic Whoosh» (Freesound, DustyWind, CC0 - assets/portal_sfx_credit.txt)
 FLASH, WHOOSH = HERE / "assets" / "intro_fast_A.mov", HERE / "assets" / "whoosh.wav"
 PORTAL_SFX = HERE / "assets" / "portal_sfx.wav"
+POP = HERE / "assets" / "pop.wav"
 VOICE_LUFS = -16          # голос в миксе до финальной громкости
 GAME_UNDER = 42           # игра под голосом на 42 LU тише - эталон k01 (Тигран 2026-11-26: звук как в первом ролике)
+CTA = r"*Subscribe*\Nfor daily GTA 6 guides"  # текст сверху последние 1,6 с; "cta": false в explainer.json - без него (A/B)
 W, H, FPS = 1080, 1920, 30
 TEAL, ORANGE, NIGHT = "00C4FC", "FF8A3D", "0B1026"   # акцент - голубой из интро (#00C4FC), основной синий интро - BLUE
 BLUE, NAVY = "0050FB", "06164A"                       # обводка субтитров - тёмно-синяя (в тон интро)
@@ -350,6 +354,13 @@ def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
     starts = [sum(b - a for _, a, b in parts[:k]) for k in range(len(parts))]
     for n, (s, a, b) in enumerate(parts):
         out = folder / f"seg{n}.mp4"
+        if "map" in s and "style" in s:                 # настоящая карта Rockstar + анимация (map_fx.py)
+            boxes, pops = map_fx.render(s, asset(folder, s["map"]), b - a, out, W, H, FPS, FONT_FILE, TEAL, NIGHT,
+                                        (SAFE_X0, SAFE_X1))
+            overlays += [[starts[n] + t, *box] for t, *box in boxes]
+            cfg.setdefault("_pops", []).extend(starts[n] + x for x in pops)
+            segs.append(out)
+            continue
         if "map" in s:
             overlays += [[starts[n] + t, *box] for t, *box in render_map(s, folder, b - a, out)]
             segs.append(out)
@@ -410,6 +421,13 @@ def subtitles(cfg: dict, words: list[dict], folder: Path, dur: float) -> Path:
                   cfg["hook"].upper())
     hook_end = min(2.6, dur)
     ev.append(f"Dialogue: 1,{ts(0.15)},{ts(hook_end)},Hook,,0,0,0,,{{\\fad(80,120)}}{hook}")
+    # призыв в конце - только текстом сверху, голос не трогаем (петля); решение по данным - Документы/План.md
+    cta = cfg.get("cta", CTA)
+    if cta:
+        cta = re.sub(r"\*(.+?)\*", lambda m: "{\\c" + ass_color(TEAL) + "}" + m.group(1) + "{\\c&H00FFFFFF&}",
+                     cta.upper())
+        ev.append(f"Dialogue: 1,{ts(max(hook_end, dur - 1.6))},{ts(dur - 0.1)},Hook,,0,0,0,,"
+                  "{\\fad(60,0)\\fscx60\\fscy60\\t(0,180,\\fscx108\\fscy108)\\t(180,300,\\fscx100\\fscy100)}" + cta)
     # группы по 2 слова (короткие - по 3), смена группы - по таймингу голоса; группа всегда в одну строку
     f_sub = font(104)
     fits = lambda g: f_sub.getlength(" ".join(x["word"].upper() for x in g)) + 18 <= SAFE_X1 - SAFE_X0
@@ -548,9 +566,18 @@ def mix_audio(cfg: dict, folder: Path, video: Path, wav: Path, dur: float) -> Pa
           + "".join(f"[2:a]volume=0.32,adelay={int(c * 1000)}|{int(c * 1000)}[w{i}];" for i, c in enumerate(cuts)))
     mix = "[vo][g][pt]" + "".join(f"[w{i}]" for i in range(len(cuts)))
     n = 3 + len(cuts)
+    pops = cfg.get("_pops", [])                          # щелчки карты: метка приземлилась, подпись появилась
+    if pops:
+        ins += ["-i", str(POP)]
+        fc += f"[4:a]asplit={len(pops)}" + "".join(f"[ps{i}]" for i in range(len(pops))) + ";"
+        fc += "".join(f"[ps{i}]volume=0.45,adelay={int(c * 1000)}|{int(c * 1000)},aresample=48000[p{i}];"
+                      for i, c in enumerate(pops))
+        mix += "".join(f"[p{i}]" for i in range(len(pops)))
+        n += len(pops)
+    mi = 5 if pops else 4
     if cfg.get("music"):
         ins += ["-stream_loop", "-1", "-i", str(asset(folder, cfg["music"]))]
-        fc += (f"[4:a]atrim=0:{dur:.3f},loudnorm=I={-16 - cfg.get('music_gap', 17)}:TP=-8,aresample=48000,"
+        fc += (f"[{mi}:a]atrim=0:{dur:.3f},loudnorm=I={-16 - cfg.get('music_gap', 17)}:TP=-8,aresample=48000,"
                f"afade=t=in:d=0.15[m];")
         mix += "[m]"
         n += 1
