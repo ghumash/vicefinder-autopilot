@@ -1,0 +1,121 @@
+{
+ "hook": "How to get *stronger* in GTA 6",
+ "script": "How to get stronger in GTA 6. You need a gym. The free one is at Jason's safehouse in Key Lento, and it's open from Chapter 1. Want the real thing? Walk into a gym and talk to the front desk. This player paid two hundred and fifty dollars for a membership. Good news, Jason and Lucia share it, so you only pay once. Then train. Cardio. Dumbbells. Curls. Forty-fives are light work. Two twenty-five? Not yet. Keep coming back.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "start": 25,
+   "end": 29,
+   "x": 960,
+   "until": "The free",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  },
+  {
+   "start": 6,
+   "end": 10,
+   "x": 960,
+   "until": "Want the",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ],
+   "whoosh": true
+  },
+  {
+   "start": 10,
+   "end": 14,
+   "x": 960,
+   "until": "This player",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  },
+  {
+   "start": 0,
+   "end": 6,
+   "x": 960,
+   "until": "Good news",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  },
+  {
+   "start": 14,
+   "end": 20,
+   "x": 960,
+   "until": "Then train",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  },
+  {
+   "start": 20,
+   "end": 24.5,
+   "x": 960,
+   "until": "are light",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  },
+  {
+   "start": 30,
+   "end": 33.5,
+   "x": 960,
+   "until": "Not yet",
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  },
+  {
+   "start": 34,
+   "end": 37.5,
+   "x": 960,
+   "box": [
+    516,
+    0,
+    886,
+    1080
+   ]
+  }
+ ],
+ "game_db": -24,
+ "cover": {
+  "text": "GET *HUGE*",
+  "badge": "GYM"
+ },
+ "out": "clip.mp4",
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "title": "How to Get Stronger in GTA 6",
+ "credit": "Gameplay: ZayT0Lit - https://youtu.be/LEFXc3oeuQQ",
+ "prebuilt": true
+}

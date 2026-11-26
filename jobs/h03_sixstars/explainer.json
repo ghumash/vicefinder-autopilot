@@ -1,0 +1,140 @@
+{
+ "hook": "How to get *6 stars* in GTA 6",
+ "script": "How to get six stars in GTA 6. Go here. Mile Zero Air Station. Steal a tank and start blowing up everything on the base. Tanks, trucks, anything. Five stars come fast. Then a helicopter starts shooting from above, and your tank can't aim that high. Keep going. The game even warns you that Jason is nearing irredeemable. Ignore it, and the sixth star lights up. At six stars, you can't escape the military. So enjoy it while it lasts.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "start": 96,
+   "end": 99.5,
+   "x": 960,
+   "until": "Go here",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "map": "@/assets/map/keylento_hamlet.png",
+   "from": [
+    150,
+    812,
+    1100
+   ],
+   "to": [
+    150,
+    812,
+    700
+   ],
+   "pin": [
+    150,
+    812
+   ],
+   "label": "MILE ZERO BASE",
+   "until": "Steal a"
+  },
+  {
+   "start": 29.6,
+   "end": 34,
+   "x": 960,
+   "until": "Five stars",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ],
+   "whoosh": true
+  },
+  {
+   "start": 36,
+   "end": 42,
+   "x": 960,
+   "until": "Then a",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "start": 62,
+   "end": 68,
+   "x": 960,
+   "until": "Keep going",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "start": 68,
+   "end": 74,
+   "x": 960,
+   "until": "Ignore",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "start": 99.5,
+   "end": 104,
+   "x": 960,
+   "until": "At six",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "start": 104,
+   "end": 112,
+   "x": 960,
+   "until": "So enjoy",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "start": 112,
+   "end": 119.8,
+   "x": 960,
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  }
+ ],
+ "game_db": -24,
+ "cover": {
+  "text": "*6 STARS*",
+  "badge": "MAX WANTED"
+ },
+ "out": "clip.mp4",
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "title": "How to Get 6 Stars in GTA 6",
+ "credit": "Gameplay: Stract - twitch.tv/stract",
+ "prebuilt": true
+}

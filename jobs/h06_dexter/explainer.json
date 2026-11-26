@@ -1,0 +1,67 @@
+{
+ "hook": "How to find *Dexter's* kill room",
+ "script": "How to find Dexter's kill room in GTA 6. Rockstar went all in. Plastic on every wall. A board full of tools. Hammer. Cleaver. Trash bags next to the freezer, with blood running down the side. Then the kill table, everything laid out. And it doesn't stop there. To find his apartment, go to Trinity Apartments on Washington Island. Second floor, the corner unit by the water. His boat, Slice of Life, is parked right there.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "start": 0,
+   "end": 3.6,
+   "x": 960,
+   "until": "A board"
+  },
+  {
+   "start": 4.0,
+   "end": 6.6,
+   "x": 960,
+   "until": "Trash bags"
+  },
+  {
+   "start": 6.6,
+   "end": 10.4,
+   "x": 960,
+   "until": "Then the"
+  },
+  {
+   "start": 10.6,
+   "end": 13.5,
+   "x": 960,
+   "until": "To find",
+   "whoosh": true
+  },
+  {
+   "start": 0.4,
+   "end": 3.6,
+   "x": 1060,
+   "until": "Second floor"
+  },
+  {
+   "start": 4.2,
+   "end": 6.6,
+   "x": 860,
+   "until": "His boat"
+  },
+  {
+   "start": 10.6,
+   "end": 13.5,
+   "x": 1060
+  }
+ ],
+ "game_db": -24,
+ "cover": {
+  "text": "*DEXTER* WAS HERE",
+  "badge": "EASTER EGG"
+ },
+ "out": "clip.mp4",
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "title": "Dexter's Kill Room in GTA 6",
+ "credit": "Gameplay: Formula - https://www.youtube.com/channel/UCvEJMJaCbuq4a6_I-Rixc0Q",
+ "prebuilt": true
+}

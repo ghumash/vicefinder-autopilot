@@ -2,6 +2,7 @@
 # здесь - .github/workflows/render.yml в ghumash/vicefinder-autopilot). Как render.yml у Live From Vice.
 # Задание = jobs/<папка>/explainer.json (формат - шапка render/make_explainer.py) + "sources": [{"file": "src/a.mp4",
 #   "lfv_asset": "<id>.mp4" (файл автопоиска Live From Vice, релиз «jobs» в ghumash/lfv-autopilot) | "url": "...",
+#   "prebuilt": true - ролик собран на компьютере (clip.mp4 уже в релизе clips), не собирать.
 #   "section": [s, e] (кусок записи стрима), "game": "x,y,w,h" (для вертикального Reels - только игра, без вебки и надписей)}].
 # Результат: релиз «clips» - <папка>.mp4, <папка>_cover.jpg, <папка>_cover_yt.jpg; в репозиторий - jobs/<папка>/
 # check.json, story.jpg, cover.jpg, cover_yt.jpg, rendered.txt (или failed.txt) - для проверки облачным редактором.
@@ -58,6 +59,7 @@ jobs:
         run: |
           for f in ${{ steps.list.outputs.folders }}; do
             echo "=== $f"; w="work/$f"; mkdir -p "$w/src"
+            grep -q '"prebuilt": true' "jobs/$f/explainer.json" && { echo "$f: собран на компьютере (prebuilt) - пропускаю"; continue; }
             cp jobs/$f/explainer.json "$w/"; rm -f "jobs/$f/failed.txt"
             python -X utf8 - "$w" <<'PY' > "$w/fetch.log" 2>&1 || { tail -20 "$w/fetch.log" > "jobs/$f/failed.txt"; echo "fetch failed: $f"; continue; }
           import json, os, subprocess, sys; from pathlib import Path

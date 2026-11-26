@@ -1,0 +1,426 @@
+{
+ "key": "dacb231326e4",
+ "tempo": 1.002,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "word": "find",
+   "start": 0.16,
+   "end": 0.36
+  },
+  {
+   "word": "Bigfoot",
+   "start": 0.36,
+   "end": 0.7
+  },
+  {
+   "word": "in",
+   "start": 0.7,
+   "end": 0.82
+  },
+  {
+   "word": "GTA",
+   "start": 0.82,
+   "end": 1.22
+  },
+  {
+   "word": "6.",
+   "start": 1.22,
+   "end": 1.78
+  },
+  {
+   "word": "Go",
+   "start": 1.72,
+   "end": 1.88
+  },
+  {
+   "word": "here.",
+   "start": 1.88,
+   "end": 2.14
+  },
+  {
+   "word": "Drive",
+   "start": 1.9,
+   "end": 2.4
+  },
+  {
+   "word": "to",
+   "start": 2.4,
+   "end": 2.54
+  },
+  {
+   "word": "Hamlet,",
+   "start": 2.54,
+   "end": 2.8
+  },
+  {
+   "word": "then",
+   "start": 2.8,
+   "end": 3
+  },
+  {
+   "word": "head",
+   "start": 3,
+   "end": 3.22
+  },
+  {
+   "word": "south",
+   "start": 3.22,
+   "end": 3.46
+  },
+  {
+   "word": "of",
+   "start": 3.46,
+   "end": 3.6
+  },
+  {
+   "word": "Cottonmouth",
+   "start": 3.6,
+   "end": 4
+  },
+  {
+   "word": "Lake,",
+   "start": 4,
+   "end": 4.2
+  },
+  {
+   "word": "deep",
+   "start": 4.2,
+   "end": 4.38
+  },
+  {
+   "word": "into",
+   "start": 4.38,
+   "end": 4.58
+  },
+  {
+   "word": "the",
+   "start": 4.58,
+   "end": 4.7
+  },
+  {
+   "word": "swamp.",
+   "start": 4.7,
+   "end": 5.1
+  },
+  {
+   "word": "Look",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "word": "for",
+   "start": 5.22,
+   "end": 5.36
+  },
+  {
+   "word": "a",
+   "start": 5.36,
+   "end": 5.48
+  },
+  {
+   "word": "dead",
+   "start": 5.48,
+   "end": 5.56
+  },
+  {
+   "word": "deer",
+   "start": 5.56,
+   "end": 5.76
+  },
+  {
+   "word": "by",
+   "start": 5.76,
+   "end": 5.9
+  },
+  {
+   "word": "the",
+   "start": 5.9,
+   "end": 6.04
+  },
+  {
+   "word": "road.",
+   "start": 6.04,
+   "end": 6.26
+  },
+  {
+   "word": "That's",
+   "start": 6.32,
+   "end": 6.58
+  },
+  {
+   "word": "his",
+   "start": 6.58,
+   "end": 6.66
+  },
+  {
+   "word": "dinner.",
+   "start": 6.66,
+   "end": 7.06
+  },
+  {
+   "word": "Wait",
+   "start": 7,
+   "end": 7.2
+  },
+  {
+   "word": "near",
+   "start": 7.2,
+   "end": 7.34
+  },
+  {
+   "word": "it,",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "word": "and",
+   "start": 7.46,
+   "end": 7.58
+  },
+  {
+   "word": "the",
+   "start": 7.58,
+   "end": 7.7
+  },
+  {
+   "word": "Skunk",
+   "start": 7.7,
+   "end": 7.94
+  },
+  {
+   "word": "Ape",
+   "start": 7.94,
+   "end": 8.1
+  },
+  {
+   "word": "comes",
+   "start": 8.1,
+   "end": 8.34
+  },
+  {
+   "word": "out",
+   "start": 8.34,
+   "end": 8.46
+  },
+  {
+   "word": "to",
+   "start": 8.46,
+   "end": 8.58
+  },
+  {
+   "word": "eat.",
+   "start": 8.58,
+   "end": 8.78
+  },
+  {
+   "word": "Now",
+   "start": 8.78,
+   "end": 8.96
+  },
+  {
+   "word": "here's",
+   "start": 8.96,
+   "end": 9.16
+  },
+  {
+   "word": "the",
+   "start": 9.16,
+   "end": 9.3
+  },
+  {
+   "word": "trap.",
+   "start": 9.3,
+   "end": 9.66
+  },
+  {
+   "word": "Walk",
+   "start": 9.54,
+   "end": 9.74
+  },
+  {
+   "word": "up",
+   "start": 9.74,
+   "end": 9.92
+  },
+  {
+   "word": "to",
+   "start": 9.92,
+   "end": 10.02
+  },
+  {
+   "word": "him,",
+   "start": 10.02,
+   "end": 10.12
+  },
+  {
+   "word": "and",
+   "start": 10.12,
+   "end": 10.26
+  },
+  {
+   "word": "Jason",
+   "start": 10.26,
+   "end": 10.52
+  },
+  {
+   "word": "starts",
+   "start": 10.52,
+   "end": 10.88
+  },
+  {
+   "word": "tripping.",
+   "start": 10.88,
+   "end": 11.26
+  },
+  {
+   "word": "He",
+   "start": 11.22,
+   "end": 11.38
+  },
+  {
+   "word": "passes",
+   "start": 11.38,
+   "end": 11.64
+  },
+  {
+   "word": "out.",
+   "start": 11.64,
+   "end": 11.94
+  },
+  {
+   "word": "Another",
+   "start": 11.96,
+   "end": 12.22
+  },
+  {
+   "word": "player",
+   "start": 12.22,
+   "end": 12.42
+  },
+  {
+   "word": "touched",
+   "start": 12.42,
+   "end": 12.7
+  },
+  {
+   "word": "his",
+   "start": 12.7,
+   "end": 12.86
+  },
+  {
+   "word": "body",
+   "start": 12.86,
+   "end": 13.08
+  },
+  {
+   "word": "and",
+   "start": 13.08,
+   "end": 13.26
+  },
+  {
+   "word": "woke",
+   "start": 13.26,
+   "end": 13.42
+  },
+  {
+   "word": "up",
+   "start": 13.42,
+   "end": 13.58
+  },
+  {
+   "word": "as",
+   "start": 13.58,
+   "end": 13.7
+  },
+  {
+   "word": "a",
+   "start": 13.7,
+   "end": 13.78
+  },
+  {
+   "word": "frog.",
+   "start": 13.78,
+   "end": 13.96
+  },
+  {
+   "word": "You",
+   "start": 14.12,
+   "end": 14.26
+  },
+  {
+   "word": "can",
+   "start": 14.26,
+   "end": 14.36
+  },
+  {
+   "word": "do",
+   "start": 14.36,
+   "end": 14.46
+  },
+  {
+   "word": "this",
+   "start": 14.46,
+   "end": 14.62
+  },
+  {
+   "word": "right",
+   "start": 14.62,
+   "end": 14.8
+  },
+  {
+   "word": "after",
+   "start": 14.8,
+   "end": 15
+  },
+  {
+   "word": "your",
+   "start": 15,
+   "end": 15.12
+  },
+  {
+   "word": "first",
+   "start": 15.12,
+   "end": 15.34
+  },
+  {
+   "word": "mission.",
+   "start": 15.34,
+   "end": 15.84
+  },
+  {
+   "word": "Just",
+   "start": 15.74,
+   "end": 15.96
+  },
+  {
+   "word": "don't",
+   "start": 15.96,
+   "end": 16.08
+  },
+  {
+   "word": "get",
+   "start": 16.08,
+   "end": 16.28
+  },
+  {
+   "word": "too",
+   "start": 16.28,
+   "end": 16.42
+  },
+  {
+   "word": "close.",
+   "start": 16.42,
+   "end": 17.24
+  }
+ ]
+}

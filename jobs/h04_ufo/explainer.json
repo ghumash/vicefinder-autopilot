@@ -1,0 +1,136 @@
+{
+ "hook": "How to see a *UFO* in GTA 6",
+ "script": "How to see a UFO in GTA 6. Go here. Kelly County, on the dirt road northwest of the Starlet Motel. Go after 2 AM, alone, once Chapter 2 is unlocked. Look for a parked car with flickering headlights. Walk into the woods, and a beam of light is pulling a woman into the sky. When it's gone, help her up and get her back to her car. Then it's your turn. You get taken too. And yes, that's a trophy. The Truth Is Out There.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "start": 0.5,
+   "end": 3,
+   "x": 960,
+   "until": "Go here"
+  },
+  {
+   "map": "@/assets/map/kelly.png",
+   "from": [
+    780,
+    752,
+    1100
+   ],
+   "to": [
+    780,
+    752,
+    560
+   ],
+   "pin": [
+    780,
+    752
+   ],
+   "label": "AFTER 2 AM",
+   "mask": [
+    [
+     0,
+     0,
+     1920,
+     118
+    ],
+    [
+     0,
+     0,
+     540,
+     315
+    ],
+    [
+     1640,
+     780,
+     1920,
+     1080
+    ],
+    [
+     1740,
+     110,
+     1920,
+     180
+    ],
+    [
+     620,
+     985,
+     1300,
+     1050
+    ],
+    [
+     860,
+     925,
+     1420,
+     1000
+    ]
+   ],
+   "until": "Go after"
+  },
+  {
+   "start": 0,
+   "end": 4.5,
+   "x": 960,
+   "until": "Look for",
+   "whoosh": true
+  },
+  {
+   "start": 5.0,
+   "end": 8.0,
+   "x": 960,
+   "until": "Walk into"
+  },
+  {
+   "start": 13,
+   "end": 17,
+   "x": 960,
+   "until": "pulling"
+  },
+  {
+   "start": 3,
+   "end": 6,
+   "x": 960,
+   "until": "When it's"
+  },
+  {
+   "start": 32,
+   "end": 37,
+   "x": 960,
+   "until": "Then it's"
+  },
+  {
+   "start": 56.5,
+   "end": 58.8,
+   "x": 960,
+   "until": "You get"
+  },
+  {
+   "start": 59,
+   "end": 64.5,
+   "x": 960,
+   "until": "And yes"
+  },
+  {
+   "start": 6,
+   "end": 11.2,
+   "x": 960
+  }
+ ],
+ "game_db": -24,
+ "cover": {
+  "text": "*ALIENS* EXIST",
+  "badge": "AFTER 2 AM"
+ },
+ "out": "clip.mp4",
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "title": "Where to See a UFO in GTA 6",
+ "credit": "Gameplay: Formula - https://www.youtube.com/channel/UCvEJMJaCbuq4a6_I-Rixc0Q\nGameplay: Nixstah - twitch.tv/nixstah",
+ "prebuilt": true
+}

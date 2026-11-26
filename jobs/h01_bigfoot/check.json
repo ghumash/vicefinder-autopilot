@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "13. Demucs снял только -2.8 дБ: в исходнике чужой монтаж (музыка, эффекты) - лучше кадры из стрима или клипа 1080p"
+ ],
+ "info": {
+  "duration": 17.2,
+  "wps": 4.87,
+  "voice_tempo": 1.002,
+  "lufs": -14.0,
+  "true_peak": -1.2,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 97,
+   "contrast": 77,
+   "sharp": 1014
+  }
+ }
+}
