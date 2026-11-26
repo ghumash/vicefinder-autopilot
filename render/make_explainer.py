@@ -12,7 +12,7 @@ explainer.json (пути - относительно папки файла):
      "pin": [780, 696], "label": "KELLY COUNTY", "until": "Starlet"},  # карта: окно 9:16 (центр x,y, высота)
     {"src": "../../01_GTA6_Shorts/clips/gta6_16_ufo/src.mp4", "start": 1, "end": 9, "x": 960,
      "box": [0, 0, 1920, 1080], "until": "help", "whoosh": true}],
-  "music": "@/assets/music/01_x.mp3", "music_gap": 17,  # музыка на столько дБ тише голоса
+  "music": "@/assets/music/hypnosis.mp3", "music_gap": 17,  # музыка на столько дБ тише голоса
   "game_under": 42,                                 # игра на столько LU тише голоса (как k01; не трогать без Тиграна)
   "cover": {"text": "NEVER *STEAL* THIS", "t": 3.0},  # обложка: текст до 3 слов и секунда ролика
   "out": "clip.mp4"
