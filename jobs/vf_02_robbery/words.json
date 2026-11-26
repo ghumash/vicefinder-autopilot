@@ -55,16 +55,16 @@
   {
    "word": "wanted.",
    "start": 1.68,
-   "end": 2.06
+   "end": 2.08
   },
   {
    "word": "Pick",
-   "start": 2,
-   "end": 2.14
+   "start": 2.02,
+   "end": 2.16
   },
   {
    "word": "a",
-   "start": 2.14,
+   "start": 2.16,
    "end": 2.28
   },
   {
@@ -80,16 +80,16 @@
   {
    "word": "the",
    "start": 2.52,
-   "end": 2.58
+   "end": 2.56
   },
   {
    "word": "map",
-   "start": 2.58,
-   "end": 2.68
+   "start": 2.56,
+   "end": 2.7
   },
   {
    "word": "and",
-   "start": 2.68,
+   "start": 2.7,
    "end": 2.82
   },
   {
@@ -109,62 +109,62 @@
   },
   {
    "word": "Put",
-   "start": 3.56,
+   "start": 3.54,
    "end": 3.74
   },
   {
    "word": "on",
    "start": 3.74,
-   "end": 3.82
+   "end": 3.84
   },
   {
    "word": "a",
-   "start": 3.82,
-   "end": 3.92
+   "start": 3.84,
+   "end": 3.9
   },
   {
    "word": "mask,",
-   "start": 3.92,
-   "end": 4.14
+   "start": 3.9,
+   "end": 4.22
   },
   {
    "word": "hat",
-   "start": 4.14,
+   "start": 4.22,
    "end": 4.34
   },
   {
    "word": "and",
    "start": 4.34,
-   "end": 4.46
+   "end": 4.42
   },
   {
    "word": "glasses.",
-   "start": 4.46,
-   "end": 4.96
+   "start": 4.42,
+   "end": 4.98
   },
   {
    "word": "Go",
-   "start": 4.94,
+   "start": 4.92,
    "end": 5.1
   },
   {
    "word": "in,",
    "start": 5.1,
-   "end": 5.24
+   "end": 5.3
   },
   {
    "word": "threaten",
-   "start": 5.24,
+   "start": 5.3,
    "end": 5.46
   },
   {
    "word": "everyone,",
    "start": 5.46,
-   "end": 5.9
+   "end": 5.78
   },
   {
    "word": "and",
-   "start": 5.9,
+   "start": 5.78,
    "end": 6
   },
   {
@@ -175,31 +175,31 @@
   {
    "word": "Lucia",
    "start": 6.16,
-   "end": 6.34
+   "end": 6.36
   },
   {
    "word": "watch",
-   "start": 6.34,
-   "end": 6.58
+   "start": 6.36,
+   "end": 6.6
   },
   {
    "word": "the",
-   "start": 6.58,
-   "end": 6.72
+   "start": 6.6,
+   "end": 6.7
   },
   {
    "word": "hostages.",
-   "start": 6.72,
-   "end": 7.22
+   "start": 6.7,
+   "end": 7.26
   },
   {
    "word": "Disable",
    "start": 7.18,
-   "end": 7.52
+   "end": 7.54
   },
   {
    "word": "the",
-   "start": 7.52,
+   "start": 7.54,
    "end": 7.66
   },
   {
@@ -210,11 +210,11 @@
   {
    "word": "camera",
    "start": 7.96,
-   "end": 8.24
+   "end": 8.26
   },
   {
    "word": "in",
-   "start": 8.24,
+   "start": 8.26,
    "end": 8.38
   },
   {
@@ -225,91 +225,91 @@
   {
    "word": "office,",
    "start": 8.42,
-   "end": 8.62
+   "end": 8.66
   },
   {
    "word": "and",
-   "start": 8.62,
+   "start": 8.66,
    "end": 8.8
   },
   {
    "word": "disable",
    "start": 8.8,
-   "end": 9.08
+   "end": 9.1
   },
   {
    "word": "the",
-   "start": 9.08,
+   "start": 9.1,
    "end": 9.26
   },
   {
    "word": "alarm",
    "start": 9.26,
-   "end": 9.46
+   "end": 9.48
   },
   {
    "word": "before",
-   "start": 9.46,
-   "end": 9.7
+   "start": 9.48,
+   "end": 9.68
   },
   {
    "word": "bashing",
-   "start": 9.7,
-   "end": 9.96
+   "start": 9.68,
+   "end": 10
   },
   {
    "word": "doors.",
-   "start": 9.96,
-   "end": 10.32
+   "start": 10,
+   "end": 10.36
   },
   {
    "word": "Empty",
-   "start": 10.36,
-   "end": 10.58
+   "start": 10.32,
+   "end": 10.6
   },
   {
    "word": "the",
-   "start": 10.58,
+   "start": 10.6,
    "end": 10.74
   },
   {
    "word": "safe,",
    "start": 10.74,
-   "end": 11.04
+   "end": 10.94
   },
   {
    "word": "then",
-   "start": 11.04,
-   "end": 11.1
+   "start": 10.94,
+   "end": 11.08
   },
   {
    "word": "leave",
-   "start": 11.1,
+   "start": 11.08,
    "end": 11.24
   },
   {
    "word": "fast.",
    "start": 11.24,
-   "end": 11.64
+   "end": 11.66
   },
   {
    "word": "Switch",
-   "start": 11.6,
+   "start": 11.58,
    "end": 11.8
   },
   {
    "word": "outfits",
    "start": 11.8,
-   "end": 12.12
+   "end": 12.14
   },
   {
    "word": "and",
-   "start": 12.12,
-   "end": 12.32
+   "start": 12.14,
+   "end": 12.34
   },
   {
    "word": "split",
-   "start": 12.32,
+   "start": 12.34,
    "end": 12.5
   },
   {
@@ -330,22 +330,22 @@
   {
    "word": "to",
    "start": 13,
-   "end": 13.16
+   "end": 13.18
   },
   {
    "word": "lose",
-   "start": 13.16,
+   "start": 13.18,
    "end": 13.32
   },
   {
    "word": "the",
    "start": 13.32,
-   "end": 13.48
+   "end": 13.5
   },
   {
    "word": "cops.",
-   "start": 13.48,
-   "end": 14.22
+   "start": 13.5,
+   "end": 14.28
   }
  ]
 }
