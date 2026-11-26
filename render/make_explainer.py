@@ -13,7 +13,7 @@ explainer.json (пути - относительно папки файла):
     {"src": "../../01_GTA6_Shorts/clips/gta6_16_ufo/src.mp4", "start": 1, "end": 9, "x": 960,
      "box": [0, 0, 1920, 1080], "until": "help", "whoosh": true}],
   "music": "@/assets/music/01_x.mp3", "music_gap": 17,  # музыка на столько дБ тише голоса
-  "game_db": -22,                                   # громкость игры под голосом
+  "game_under": 42,                                 # игра на столько LU тише голоса (как k01; не трогать без Тиграна)
   "cover": {"text": "NEVER *STEAL* THIS", "t": 3.0},  # обложка: текст до 3 слов и секунда ролика
   "out": "clip.mp4"
 }
@@ -27,6 +27,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.request
@@ -42,6 +43,8 @@ FONT_FILE = HERE / "fonts" / "LuckiestGuy-Regular.ttf"
 # + звук «Magic Whoosh» (Freesound, DustyWind, CC0 - assets/portal_sfx_credit.txt)
 FLASH, WHOOSH = HERE / "assets" / "intro_fast_A.mov", HERE / "assets" / "whoosh.wav"
 PORTAL_SFX = HERE / "assets" / "portal_sfx.wav"
+VOICE_LUFS = -16          # голос в миксе до финальной громкости
+GAME_UNDER = 42           # игра под голосом на 42 LU тише - эталон k01 (Тигран 2026-11-26: звук как в первом ролике)
 W, H, FPS = 1080, 1920, 30
 TEAL, ORANGE, NIGHT = "00C4FC", "FF8A3D", "0B1026"   # акцент - голубой из интро (#00C4FC), основной синий интро - BLUE
 BLUE, NAVY = "0050FB", "06164A"                       # обводка субтитров - тёмно-синяя (в тон интро)
@@ -507,27 +510,40 @@ def loudness(p: Path) -> float:
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
 
 
-DEMUCS_PY = Path(os.environ.get("VF_DEMUCS_PY") or Path(os.environ.get("LOCALAPPDATA", "")) / "claude-venvs" / "demucs" / "Scripts" / "python.exe")   # на сервере GitHub - VF_DEMUCS_PY=python
+DEMUCS_PY = Path(shutil.which(os.environ.get("VF_DEMUCS_PY", "")) or os.environ.get("VF_DEMUCS_PY") or
+                 Path(os.environ.get("LOCALAPPDATA", "")) / "claude-venvs" / "demucs" / "Scripts" / "python.exe")
+# на сервере GitHub VF_DEMUCS_PY=python - имя ищется в PATH (до 2026-11-26 не искалось, и Demucs в облаке не работал)
 
 
-def game_audio(cfg: dict, folder: Path, video: Path) -> Path:
-    """Звук игры без голоса стримера и музыки (game_audio.py, Demucs). "game_clean": false - как есть."""
+def game_audio(cfg: dict, folder: Path, video: Path) -> tuple[Path, float]:
+    """Звук игры без голоса стримера и музыки (game_audio.py, Demucs) и усиление, ставящее его ровно на
+    GAME_UNDER LU тише голоса. Не по одной цифре на все ролики: подложка из чужих Reels (музыка, эффекты, эхо голоса)
+    после Demucs в 15-25 раз громче, чем из чистого стрима, и при одинаковом усилении шумит под диктором.
+    Отчёт - game_audio.json (его читает тест 13). "game_clean": false - без Demucs."""
     src = folder / "game_src.wav"
     run("ffmpeg", "-v", "error", "-y", "-i", video, "-vn", "-ac", "2", "-ar", "44100", src)
-    if cfg.get("game_clean", True) is False or not DEMUCS_PY.exists():
-        return src
-    out = folder / "game_clean.wav"
-    run(DEMUCS_PY, "-X", "utf8", HERE / "game_audio.py", src, out, "--report", folder / "game_audio.json")
-    src.unlink()
-    return out
+    rep_path = folder / "game_audio.json"
+    out, rep = src, {"voice_removed": False}
+    if cfg.get("game_clean", True) is not False and DEMUCS_PY.exists():
+        out = folder / "game_clean.wav"
+        run(DEMUCS_PY, "-X", "utf8", HERE / "game_audio.py", src, out, "--report", rep_path)
+        rep = json.loads(rep_path.read_text(encoding="utf-8"))
+        rep["removed_db"] = round(loudness(src) - loudness(out), 1)    # сколько снял Demucs (чистый стрим ~15)
+        src.unlink()
+    raw = loudness(out)
+    target = VOICE_LUFS - cfg.get("game_under", GAME_UNDER)
+    gain = -60.0 if raw < -69 else target - raw                         # тишина - не поднимать шум
+    rep.update(raw_lufs=raw, gain_db=round(gain, 1), under_voice_lu=round(VOICE_LUFS - (raw + gain), 1))
+    rep_path.write_text(json.dumps(rep, ensure_ascii=False), encoding="utf-8")
+    return out, gain
 
 
 def mix_audio(cfg: dict, folder: Path, video: Path, wav: Path, dur: float) -> Path:
-    """Голос + игра (game_db) + whoosh + музыка (на music_gap дБ тише голоса) -> ровно -14 LUFS, пик -1,5 дБ."""
+    """Голос + игра (на GAME_UNDER LU тише голоса) + whoosh + музыка (на music_gap дБ тише голоса) -> ровно -14 LUFS, пик -1,5 дБ."""
     cuts = cfg.get("_cuts", [])
-    game = game_audio(cfg, folder, video)                # голос стримера и музыка игры убраны (как в Live From Vice)
+    game, game_gain = game_audio(cfg, folder, video)     # голос стримера и музыка убраны, уровень - как у k01
     ins = ["-i", str(game), "-i", str(wav), "-i", str(WHOOSH), "-i", str(PORTAL_SFX)]
-    fc = (f"[1:a]loudnorm=I=-16:TP=-2,aresample=48000[vo];[0:a]volume={cfg.get('game_db', -22)}dB[g];"
+    fc = (f"[1:a]loudnorm=I={VOICE_LUFS}:TP=-2,aresample=48000[vo];[0:a]volume={game_gain:.2f}dB[g];"
           f"[3:a]volume={cfg.get('portal_vol', 0.5)},aresample=48000[pt];"
           + "".join(f"[2:a]volume=0.32,adelay={int(c * 1000)}|{int(c * 1000)}[w{i}];" for i, c in enumerate(cuts)))
     mix = "[vo][g][pt]" + "".join(f"[w{i}]" for i in range(len(cuts)))

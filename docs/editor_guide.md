@@ -15,7 +15,7 @@
 4. **План ролика** `jobs/vf_NN_<слово>/explainer.json` (NN - следующий номер после самого большого в `jobs/`):
    - `hook` - 2 строки максимум, до ~5 слов («Where to find *Bigfoot* in GTA 6»); `title` - название YouTube до 60 знаков, ключ в начале, без повтора текста обложки;
    - `script` - 50-90 слов, первая фраза = хук голосом («How to find X in GTA 6. Go here. ...»), без воды, факты только проверенные, конец - резкий (зацикливание);
-   - `voice` - всегда `{"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08}`; `music` - `"@/assets/music/01_pizz_mystery.mp3"`, `"music_gap": 17`, `"game_db": -24`, `"layout": "full"`;
+   - `voice` - всегда `{"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08}`; `music` - `"@/assets/music/01_pizz_mystery.mp3"`, `"music_gap": 17`, `"layout": "full"`; громкость игры не задавай - сборка сама ставит её как в k01 (тест 13);
    - `sources` - `[{"file": "src/a.mp4", "lfv_asset": "<src_asset из info.json>", "game": "x,y,w,h"}]`: `game` - прямоугольник **только игры** в вертикальном Reels по `grid.jpg` (без вебки, без чужих надписей и плашек);
    - `shots` - по порядку, `{"src": "src/a.mp4", "start": s, "end": e, "x": 960, "until": "<1-3 слова сценария>"}`: первый кадр - объект (тест 5), смена плана каждые ~2 с, ни один кадр не дольше 4,5 с, куски исходника не повторяются; `start`/`end` - секунды Reels по `sheet.jpg`;
    - `cover` - `{"text": "ДО 3 СЛОВ, *акцент*", "badge": "КОРОТКИЙ БЕЙДЖ"}` - кликбейтно, но честно (`docs/Обложки.md`); кадр обложки программа выбирает сама (чёткий и светлый);

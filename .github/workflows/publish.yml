@@ -39,6 +39,7 @@ jobs:
           python -X utf8 -c "import vf_upload; vf_upload.service(interactive=False); print('ok: вход в Vice Finder')"
           for a in jobs/*/approved.txt; do
             [ -f "$a" ] || continue; d=$(dirname "$a"); f=$(basename "$d"); [ -f "$d/published.json" ] && continue
+            python -c "import json,sys; sys.exit(0 if json.load(open('$d/check.json'))['ok'] else 1)" 2>/dev/null || { echo "$f: тесты не пройдены (check.json) - не выкладываю"; continue; }
             w="work/$f"; mkdir -p "$w"; cp "$d/explainer.json" "$w/"
             gh release download clips -p "$f.mp4" -O "$w/clip.mp4"
             rc=0; out=$(python -X utf8 vf_upload.py up "$w" --fast 2>&1) || rc=$?

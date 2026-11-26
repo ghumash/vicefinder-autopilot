@@ -87,7 +87,7 @@ jobs:
             cp "$w/clip.mp4" "$w/$f.mp4"; cp "$w/cover.jpg" "$w/${f}_cover.jpg"; cp "$w/cover_yt.jpg" "$w/${f}_cover_yt.jpg"
             gh release view clips >/dev/null 2>&1 || gh release create clips -t clips -n "готовые ролики"
             gh release upload clips "$w/$f.mp4" "$w/${f}_cover.jpg" "$w/${f}_cover_yt.jpg" --clobber
-            for x in check.json story.jpg cover.jpg cover_yt.jpg words.json; do [ -f "$w/$x" ] && cp "$w/$x" "jobs/$f/"; done
+            for x in check.json game_audio.json story.jpg cover.jpg cover_yt.jpg words.json; do [ -f "$w/$x" ] && cp "$w/$x" "jobs/$f/"; done
             date -u +%FT%TZ > "jobs/$f/rendered.txt"
           done
       - name: save results

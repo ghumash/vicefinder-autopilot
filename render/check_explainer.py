@@ -47,6 +47,7 @@ def hits(a, b) -> bool:
 
 
 COVER_MIN = {"luma": 55, "contrast": 35, "sharp": 300}   # фон под текстом (Тигран 2026-11-26: видно, что происходит)
+GAME_UNDER_MIN = 40   # тест 13: игра под голосом не громче, чем на 40 LU тише (k01 - 42,6; Reels без поправки - 16-28)
 
 
 def cover_quality(path) -> dict:
@@ -165,6 +166,22 @@ def main(folder: str) -> int:
         err.append(f"7. нет файла музыки {cfg['music']}")
     if not cfg.get("music"):
         warn.append("7. без музыки (стандарт канала - тихая музыка под голосом)")
+
+    # 13. звук игры под голосом - как в k01 (Тигран 2026-11-26: в роликах из Reels под диктором шум и эхо)
+    ga = d / "game_audio.json"
+    rep = json.loads(ga.read_text(encoding="utf-8")) if ga.exists() else {}
+    if "under_voice_lu" not in rep:
+        err.append("13. нет отчёта о звуке игры (game_audio.json) - собрать заново make_explainer.py")
+    else:
+        info["game_under_voice"] = rep["under_voice_lu"]
+        if rep["under_voice_lu"] < GAME_UNDER_MIN:
+            err.append(f"13. звук игры на {rep['under_voice_lu']} LU тише голоса, нужно не меньше {GAME_UNDER_MIN} "
+                       f"(как в k01) - под диктором будет шум")
+        if not rep.get("voice_removed"):
+            err.append("13. голос стримера не убран из звука игры (нет Demucs)")
+        if rep.get("removed_db", 99) < 8:
+            warn.append(f"13. Demucs снял только {rep['removed_db']} дБ: в исходнике чужой монтаж (музыка, эффекты) "
+                        f"- лучше кадры из стрима или клипа 1080p")
 
     # 8. картинка: нет чёрных кадров и зависаний
     bl = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", sh(
