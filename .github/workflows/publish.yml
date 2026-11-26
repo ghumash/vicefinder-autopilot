@@ -1,10 +1,13 @@
 # Выход одобренного ролика ViceFinder на YouTube (исходник - 03_Vice_Explained/pipeline/cloud/publish.yml в репозитории
 # Claude; здесь - .github/workflows/publish.yml в ghumash/vicefinder-autopilot). Как publish.yml у Live From Vice.
 # jobs/<папка>/approved.txt (ставит облачный редактор) -> ролик и обложки из релиза «clips» -> vf_upload.py up --fast:
-# private с publishAt на ближайший свободный час 9-23 ET (свежее - в тот же день), обложка cover_yt.jpg ->
-# jobs/<папка>/published.json и строка в publications.md.
+# private с publishAt на ближайший свободный час 9-23 ET (свежее - в тот же день) -> jobs/<папка>/published.json и строка
+# в publications.md. Каждый час: одобренные, но не выложенные (лимит загрузок YouTube на сутки) - снова; обложка
+# cover_yt.jpg - через 20+ мин после загрузки (сразу YouTube её теряет) -> jobs/<папка>/thumb.txt; лимит обложек - повтор.
 name: publish
 on:
+  schedule:
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -29,6 +32,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           VF_PUBLICATIONS: publications.md
           VF_CLIPS: work
+          VF_THUMB_LATER: "1"
         run: |
           pip install -q google-api-python-client google-auth google-auth-oauthlib
           mkdir -p ~/.config/vicefinder && printf '%s' "$VF_YT_TOKEN" > ~/.config/vicefinder/yt_token.json
@@ -37,12 +41,20 @@ jobs:
             [ -f "$a" ] || continue; d=$(dirname "$a"); f=$(basename "$d"); [ -f "$d/published.json" ] && continue
             w="work/$f"; mkdir -p "$w"; cp "$d/explainer.json" "$w/"
             gh release download clips -p "$f.mp4" -O "$w/clip.mp4"
-            gh release download clips -p "${f}_cover_yt.jpg" -O "$w/cover_yt.jpg" || true
-            out=$(python -X utf8 vf_upload.py up "$w" --fast 2>&1) || { echo "$out"; echo "$out" | grep -q uploadLimitExceeded && break; continue; }
-            echo "$out"
+            rc=0; out=$(python -X utf8 vf_upload.py up "$w" --fast 2>&1) || rc=$?
+            echo "$out"; [ $rc = 3 ] && break; [ $rc = 0 ] || continue
             vid=$(echo "$out" | grep -o 'youtube.com/shorts/[A-Za-z0-9_-]*' | tail -1 | cut -d/ -f3)
             at=$(echo "$out" | grep -o 'в [0-9-]* [0-9:]* ET' | tail -1)
+            [ -n "$vid" ] || continue
             printf '{"youtube": "%s", "at": "%s", "uploaded": "%s"}\n' "$vid" "$at" "$(date -u +%FT%TZ)" > "$d/published.json"
+          done
+          for p in jobs/*/published.json; do
+            [ -f "$p" ] || continue; d=$(dirname "$p"); f=$(basename "$d"); [ -f "$d/thumb.txt" ] && continue
+            vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$p")
+            up=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['uploaded'])" "$p")
+            [ -n "$vid" ] || continue; [ $(( $(date +%s) - $(date -d "$up" +%s) )) -ge 1200 ] || continue
+            gh release download clips -p "${f}_cover_yt.jpg" -O "work/${f}_cover_yt.jpg" --clobber || continue
+            python -X utf8 vf_upload.py thumb "$vid" --file "work/${f}_cover_yt.jpg" && date -u +%FT%TZ > "$d/thumb.txt" || true
           done
       - name: save
         run: |

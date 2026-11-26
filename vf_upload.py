@@ -143,14 +143,19 @@ def upload(yt, folder: Path, at: datetime, dry: bool) -> str:
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
-    cover = folder / "cover_yt.jpg"
-    if cover.exists():
-        try:
-            yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
-        except Exception as e:  # noqa: BLE001 - канал без подтверждения телефона: обложка - последний кадр ролика
-            print(f"  обложка не поставлена: {str(e)[:160]}")
+    if not os.environ.get("VF_THUMB_LATER"):  # облако ставит обложку позже (`thumb`): сразу после загрузки YouTube её теряет
+        cover = folder / "cover_yt.jpg"
+        if cover.exists():
+            try:
+                set_thumb(yt, resp["id"], cover)
+            except Exception as e:  # noqa: BLE001
+                print(f"  обложка не поставлена: {str(e)[:160]}")
     log(folder, resp["id"], at)
     return resp["id"]
+
+
+def set_thumb(yt, vid: str, cover: Path):
+    yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
 
 
 def log(folder: Path, vid: str, at: datetime):
@@ -180,10 +185,11 @@ def thumbs(yt):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["auth", "up", "queue", "thumbs"])
+    ap.add_argument("cmd", choices=["auth", "up", "queue", "thumbs", "thumb"])
     ap.add_argument("folder", nargs="?")
     ap.add_argument("--at")
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--file", help="thumb: файл обложки (folder = id ролика)")
     ap.add_argument("--fast", action="store_true", help="ближайший свободный час 9-23 ET, а не сетка 5 слотов")
     a = ap.parse_args()
     yt = service(interactive=a.cmd == "auth")
@@ -192,6 +198,9 @@ def main():
         return
     if a.cmd == "thumbs":
         return thumbs(yt)
+    if a.cmd == "thumb":  # облако: обложка ролику через 20+ мин после загрузки; ошибка - код 1, повтор в следующий запуск
+        set_thumb(yt, a.folder, Path(a.file))
+        return print(f"ok: обложка {a.folder}")
     taken = [] if a.dry else scheduled(yt)
     after = datetime.now(timezone.utc) + timedelta(minutes=50)
     folders = [Path(a.folder)] if a.cmd == "up" else [CLIPS / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
@@ -203,7 +212,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             if "uploadLimitExceeded" in str(e):
                 print("лимит загрузок YouTube на сутки - остальное завтра")
-                break
+                sys.exit(3)
             raise
         taken.append(at)
         print(f"ok: {f.name} -> youtube.com/shorts/{vid} в {at.astimezone(ET):%Y-%m-%d %H:%M} ET")
