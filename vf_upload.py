@@ -66,7 +66,8 @@ def service(interactive: bool = True):
     return yt
 
 
-def scheduled(yt) -> list:
+def channel_videos(yt) -> list:
+    """Все ролики канала (snippet + status), любой статус."""
     up = yt.channels().list(part="contentDetails", id=CHANNEL_ID).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, token = [], None
     while True:
@@ -75,12 +76,18 @@ def scheduled(yt) -> list:
         token = r.get("nextPageToken")
         if not token:
             break
-    out = []
-    for i in range(0, len(ids), 50):
-        for v in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute()["items"]:
-            if v["status"].get("publishAt"):
-                out.append(datetime.fromisoformat(v["status"]["publishAt"].replace("Z", "+00:00")))
-    return out
+    return [v for i in range(0, len(ids), 50)
+            for v in yt.videos().list(part="snippet,status", id=",".join(ids[i:i + 50])).execute()["items"]]
+
+
+def scheduled(yt) -> list:
+    return [datetime.fromisoformat(v["status"]["publishAt"].replace("Z", "+00:00"))
+            for v in channel_videos(yt) if v["status"].get("publishAt")]
+
+
+def on_channel(yt, title: str) -> dict | None:
+    """Ролик с таким же названием уже есть на канале (любой статус) - второй раз не загружаем (Тигран 2026-11-26)."""
+    return next((v for v in channel_videos(yt) if v["snippet"]["title"].strip().lower() == title.strip().lower()), None)
 
 
 def free_slot(taken: list, after: datetime) -> datetime:
@@ -207,6 +214,13 @@ def main():
     for f in folders:
         at = (datetime.strptime(a.at, "%Y-%m-%d %H:%M").replace(tzinfo=ET) if a.at
               else fast_slot(taken) if a.fast else free_slot(taken, after))
+        dup = None if a.dry else on_channel(yt, meta(f.resolve())["title"])
+        if dup:
+            pa = dup["status"].get("publishAt")
+            when = datetime.fromisoformat(pa.replace("Z", "+00:00")).astimezone(ET).strftime("%Y-%m-%d %H:%M") if pa else "-"
+            print(f"ok: {f.name} -> youtube.com/shorts/{dup['id']} уже на канале ({dup['status']['privacyStatus']}), "
+                  f"повторно не загружаю, в {when} ET")
+            continue
         try:
             vid = upload(yt, f.resolve(), at, a.dry)
         except Exception as e:  # noqa: BLE001
