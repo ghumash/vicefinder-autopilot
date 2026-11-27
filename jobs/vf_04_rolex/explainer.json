@@ -1,24 +1,106 @@
 {
  "hook": "Free *Rainbow Rolex*",
  "title": "Where to Find the Free Rainbow Rolex in GTA 6",
- "script": "Where to find the free rainbow Rolex in GTA 6. Go here, to Casanova Island. Find the house with the backyard pool. Unlock the back door. Head upstairs to the bedroom, and take the watch from the table. Then open your wardrobe, go to watches, and equip it.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "script": "Where to find the free rainbow Rolex in GTA 6. Go here, to Casanova Island. Find the house with the backyard pool. Bust open the gate in the front yard, then walk around to the back. Unlock the back door. Head upstairs to the bedroom, and take the watch from the table. Then open your wardrobe, go to watches, and equip it. Now it's yours to keep.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
  "sources": [
-  {"file": "src/a.mp4", "lfv_asset": "ig_DgKs7qJovz6.mp4", "game": "0,150,720,1130"}
+  {
+   "file": "src/a.mp4",
+   "lfv_asset": "ig_DgKs7qJovz6.mp4",
+   "game": "0,150,720,1130"
+  }
  ],
  "shots": [
-  {"src": "src/a.mp4", "start": 31.5, "end": 33.5, "x": 960, "until": "GTA"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [4590, 3745], "until": "Island"},
-  {"src": "src/a.mp4", "start": 10.5, "end": 12.5, "x": 960, "until": "pool"},
-  {"src": "src/a.mp4", "start": 15, "end": 17, "x": 960, "until": "door"},
-  {"src": "src/a.mp4", "start": 20, "end": 22, "x": 960, "until": "bedroom"},
-  {"src": "src/a.mp4", "start": 23, "end": 25.5, "x": 960, "until": "table"},
-  {"src": "src/a.mp4", "start": 27, "end": 29, "x": 960, "until": "watches"},
-  {"src": "src/a.mp4", "start": 29.5, "end": 31.5, "x": 960}
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33.5,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4590,
+    3745
+   ],
+   "until": "Island"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8.8,
+   "end": 10.8,
+   "x": 960,
+   "until": "pool"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 960,
+   "until": "yard"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13.5,
+   "end": 15.5,
+   "x": 960,
+   "until": "back"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "x": 960,
+   "until": "door"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "x": 960,
+   "until": "bedroom"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25.5,
+   "x": 960,
+   "until": "table"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 28.5,
+   "x": 960,
+   "until": "watches"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 34,
+   "x": 960,
+   "until": "it"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33.5,
+   "x": 960
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "FREE *ROLEX*", "badge": "WHERE TO FIND"},
+ "cover": {
+  "text": "FREE *ROLEX*",
+  "badge": "WHERE TO FIND"
+ },
  "credit": "Gameplay: siidv2 - https://www.instagram.com/reel/DgKs7qJovz6/"
 }
