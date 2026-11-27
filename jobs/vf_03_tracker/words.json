@@ -20,11 +20,11 @@
   {
    "word": "any",
    "start": 0.26,
-   "end": 0.46
+   "end": 0.44
   },
   {
    "word": "car",
-   "start": 0.46,
+   "start": 0.44,
    "end": 0.62
   },
   {
@@ -35,16 +35,16 @@
   {
    "word": "an",
    "start": 0.8,
-   "end": 0.94
+   "end": 0.96
   },
   {
    "word": "Advanced",
-   "start": 0.94,
-   "end": 1.16
+   "start": 0.96,
+   "end": 1.18
   },
   {
    "word": "tracker",
-   "start": 1.16,
+   "start": 1.18,
    "end": 1.48
   },
   {
@@ -65,31 +65,31 @@
   {
    "word": "First,",
    "start": 2.52,
-   "end": 2.9
+   "end": 2.92
   },
   {
    "word": "work",
-   "start": 2.9,
-   "end": 3.02
+   "start": 2.92,
+   "end": 3.04
   },
   {
    "word": "for",
-   "start": 3.02,
-   "end": 3.18
+   "start": 3.04,
+   "end": 3.2
   },
   {
    "word": "Randy",
-   "start": 3.18,
+   "start": 3.2,
    "end": 3.48
   },
   {
    "word": "in",
    "start": 3.48,
-   "end": 3.66
+   "end": 3.68
   },
   {
    "word": "Vice",
-   "start": 3.66,
+   "start": 3.68,
    "end": 3.88
   },
   {
@@ -100,11 +100,11 @@
   {
    "word": "and",
    "start": 4,
-   "end": 4.12
+   "end": 4.14
   },
   {
    "word": "steal",
-   "start": 4.12,
+   "start": 4.14,
    "end": 4.34
   },
   {
@@ -120,17 +120,17 @@
   {
    "word": "his",
    "start": 4.84,
-   "end": 4.96
+   "end": 4.98
   },
   {
    "word": "wish",
-   "start": 4.96,
-   "end": 5.164
+   "start": 4.98,
+   "end": 5.193
   },
   {
    "word": "list.",
-   "start": 5.164,
-   "end": 5.42
+   "start": 5.193,
+   "end": 5.46
   },
   {
    "word": "Wait",
@@ -150,21 +150,21 @@
   {
    "word": "call",
    "start": 5.8,
-   "end": 6
+   "end": 6.02
   },
   {
    "word": "about",
-   "start": 6,
+   "start": 6.02,
    "end": 6.18
   },
   {
    "word": "a",
    "start": 6.18,
-   "end": 6.3
+   "end": 6.26
   },
   {
    "word": "Mamba",
-   "start": 6.3,
+   "start": 6.26,
    "end": 6.46
   },
   {
@@ -190,21 +190,21 @@
   {
    "word": "and",
    "start": 7.42,
-   "end": 7.54
+   "end": 7.56
   },
   {
    "word": "bring",
-   "start": 7.54,
+   "start": 7.56,
    "end": 7.68
   },
   {
    "word": "it",
    "start": 7.68,
-   "end": 7.78
+   "end": 7.8
   },
   {
    "word": "to",
-   "start": 7.78,
+   "start": 7.8,
    "end": 7.9
   },
   {
@@ -230,11 +230,11 @@
   {
    "word": "he",
    "start": 8.7,
-   "end": 8.8
+   "end": 8.82
   },
   {
    "word": "calls",
-   "start": 8.8,
+   "start": 8.82,
    "end": 9
   },
   {
@@ -285,11 +285,11 @@
   {
    "word": "or",
    "start": 10.74,
-   "end": 10.96
+   "end": 10.98
   },
   {
    "word": "sell",
-   "start": 10.96,
+   "start": 10.98,
    "end": 11.2
   },
   {
