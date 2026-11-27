@@ -30,6 +30,7 @@ SCOPES = ["https://www.googleapis.com/auth/youtube", "https://www.googleapis.com
           "https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"]
 ET = ZoneInfo("America/New_York")
 SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]
+LEAD = timedelta(hours=3)   # грузим минимум за 3 ч до выхода: YouTube успевает обработать HD (Тигран 2026-11-27)
 TOKEN = Path(os.environ.get("VF_YT_TOKEN_FILE") or Path.home() / ".config" / "vicefinder" / "yt_token.json")
 QUEUE = HERE / "upload_queue.json"
 PUBS = Path(os.environ.get("VF_PUBLICATIONS") or ROOT / "Документы" / "Публикации.md")   # в облаке - publications.md робота
@@ -102,15 +103,15 @@ def free_slot(taken: list, after: datetime) -> datetime:
 
 
 def fast_slot(taken: list) -> datetime:
-    """Свежая тема - в тот же день (правило Live From Vice 2026-11-25): ближайший целый час 9-23 ET через 50+ мин,
+    """Свежая тема - в тот же день (правило Live From Vice 2026-11-25): ближайший целый час 9-23 ET через LEAD+,
     в который не выходит другой ролик (±25 мин)."""
-    t = (datetime.now(timezone.utc) + timedelta(minutes=50)).astimezone(ET).replace(minute=0, second=0, microsecond=0)
+    t = (datetime.now(timezone.utc) + LEAD).astimezone(ET).replace(minute=0, second=0, microsecond=0)
     t += timedelta(hours=1)
     for _ in range(72):
         if 9 <= t.hour <= 23 and not any(abs((t - x).total_seconds()) < 1500 for x in taken):
             return t
         t += timedelta(hours=1)
-    return free_slot(taken, datetime.now(timezone.utc) + timedelta(hours=1))
+    return free_slot(taken, datetime.now(timezone.utc) + LEAD)
 
 
 def credits(cfg: dict, folder: Path) -> list[str]:
@@ -209,7 +210,7 @@ def main():
         set_thumb(yt, a.folder, Path(a.file))
         return print(f"ok: обложка {a.folder}")
     taken = [] if a.dry else scheduled(yt)
-    after = datetime.now(timezone.utc) + timedelta(minutes=50)
+    after = datetime.now(timezone.utc) + LEAD
     folders = [Path(a.folder)] if a.cmd == "up" else [CLIPS / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
     for f in folders:
         at = (datetime.strptime(a.at, "%Y-%m-%d %H:%M").replace(tzinfo=ET) if a.at
