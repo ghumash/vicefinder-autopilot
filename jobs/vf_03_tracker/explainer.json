@@ -1,0 +1,112 @@
+{
+ "hook": "Sell any *tracked* car",
+ "title": "Sell Any Advanced Tracker Car in GTA 6",
+ "script": "How to sell any car with an Advanced tracker in GTA 6. First, work for Randy in Vice City and steal cars from his wish list. Wait for his call about a Mamba GT, then steal it and bring it to him. Wait again until he calls you back. Now any Pay 'n' Spray will register or sell cars with Advanced trackers.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "lfv_asset": "ig_DgIdVt9Cy2L.mp4",
+   "game": "0,500,720,630"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "x": 960,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "x": 960,
+   "until": "Randy"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "x": 960,
+   "until": "City"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 31,
+   "x": 960,
+   "until": "wish"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "Mamba"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "steal"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 63,
+   "x": 960,
+   "until": "him"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 71,
+   "end": 73,
+   "x": 960,
+   "until": "back"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7,
+   "x": 960,
+   "until": "Spray"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10,
+   "x": 960,
+   "until": "register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76,
+   "end": 78,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "SELL *ANY* CAR",
+  "badge": "ADV. TRACKER"
+ },
+ "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgIdVt9Cy2L/"
+}
