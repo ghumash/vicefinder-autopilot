@@ -1,0 +1,23 @@
+{
+ "hook": "Free *Ferrari*",
+ "title": "Where to Get a Free Ferrari in GTA 6 (No Key Cloner)",
+ "script": "How to get a free Ferrari in GTA 6. Go here, to Gellhorn Raceway in Kelly County. A supercar sits on a recovery truck by the track. Climb in, and unhook it from inside. Then drive it off the trailer and take it out on the track. Heads up, it may carry a tracker.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [
+  {"file": "src/a.mp4", "lfv_asset": "ig_DgC6LQmCHBR.mp4", "game": "0,400,720,880"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 12.5, "end": 14.5, "x": 960, "until": "GTA"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [1740, 3440], "until": "County"},
+  {"src": "src/a.mp4", "start": 14.5, "end": 16.5, "x": 960, "until": "track"},
+  {"src": "src/a.mp4", "start": 16.5, "end": 18.5, "x": 960, "until": "inside"},
+  {"src": "src/a.mp4", "start": 18.5, "end": 20.5, "x": 960, "until": "trailer"},
+  {"src": "src/a.mp4", "start": 21, "end": 23, "x": 960, "until": "Heads"},
+  {"src": "src/a.mp4", "start": 23.5, "end": 26, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "FREE *FERRARI*", "badge": "WHERE TO FIND"},
+ "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgC6LQmCHBR/"
+}
