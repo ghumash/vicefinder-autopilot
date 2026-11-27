@@ -1,20 +1,20 @@
 {
- "ok": false,
- "errors": [
-  "1. длина 10.0 с, нужно 12-35 с"
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "5. кусок исходника показан второй раз: ['11.7 с', '12.3 с']"
  ],
- "warnings": [],
  "info": {
-  "duration": 10.0,
-  "wps": 4.76,
-  "voice_tempo": 0.967,
-  "lufs": -14.1,
-  "true_peak": -1.4,
+  "duration": 13.8,
+  "wps": 4.83,
+  "voice_tempo": 1.077,
+  "lufs": -14.0,
+  "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 151,
-   "contrast": 46,
-   "sharp": 3563
+   "luma": 150,
+   "contrast": 47,
+   "sharp": 3871
   }
  }
 }
