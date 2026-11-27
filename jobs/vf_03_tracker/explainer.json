@@ -106,7 +106,8 @@
  "music_gap": 17,
  "cover": {
   "text": "SELL *ANY* CAR",
-  "badge": "ADV. TRACKER"
+  "badge": "ADV. TRACKER",
+  "t": 1.0
  },
  "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgIdVt9Cy2L/"
 }
