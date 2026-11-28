@@ -1,0 +1,21 @@
+{
+ "ok": false,
+ "errors": [
+  "1. длина 10.0 с, нужно 12-35 с",
+  "9. фон обложки тёмный или мыльный {'luma': 82, 'contrast': 73, 'sharp': 252} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+ ],
+ "warnings": [],
+ "info": {
+  "duration": 10.0,
+  "wps": 4.79,
+  "voice_tempo": 0.974,
+  "lufs": -14.1,
+  "true_peak": -1.2,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 82,
+   "contrast": 73,
+   "sharp": 252
+  }
+ }
+}
