@@ -91,7 +91,8 @@
  "music_gap": 17,
  "cover": {
   "text": "ROB THE *TRUCK*",
-  "badge": "STICKY BOMB"
+  "badge": "STICKY BOMB",
+  "t": 4.2
  },
  "credit": "Gameplay: KaiCenat - https://www.twitch.tv/kaicenat/clip/UninterestedGracefulTroutBlargNaut-yiduC3LtXF0qxEmN"
 }
