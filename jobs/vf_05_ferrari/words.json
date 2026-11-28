@@ -1,276 +1,321 @@
 {
- "key": "fd037740fdd2",
- "tempo": 0.949,
+ "key": "28a63de800e0",
+ "tempo": 1.08,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.06
+   "end": 0.04
   },
   {
    "word": "to",
-   "start": 0.06,
-   "end": 0.18
+   "start": 0.02,
+   "end": 0.16
   },
   {
    "word": "get",
-   "start": 0.18,
-   "end": 0.22
+   "start": 0.16,
+   "end": 0.2
   },
   {
    "word": "a",
-   "start": 0.22,
-   "end": 0.34
+   "start": 0.2,
+   "end": 0.32
   },
   {
    "word": "free",
-   "start": 0.34,
-   "end": 0.44
+   "start": 0.32,
+   "end": 0.42
   },
   {
    "word": "Ferrari",
-   "start": 0.44,
-   "end": 0.76
+   "start": 0.42,
+   "end": 0.72
   },
   {
    "word": "in",
-   "start": 0.76,
-   "end": 1.074
+   "start": 0.72,
+   "end": 1.046
   },
   {
    "word": "GTA",
-   "start": 1.074,
-   "end": 1.546
+   "start": 1.046,
+   "end": 1.534
   },
   {
    "word": "6.",
-   "start": 1.546,
+   "start": 1.534,
    "end": 1.86
   },
   {
    "word": "Go",
    "start": 1.78,
-   "end": 2
+   "end": 1.98
   },
   {
    "word": "here,",
-   "start": 2,
-   "end": 2.2
+   "start": 1.98,
+   "end": 2.18
   },
   {
    "word": "to",
-   "start": 2.2,
-   "end": 2.4
+   "start": 2.18,
+   "end": 2.34
   },
   {
    "word": "Gellhorn",
-   "start": 2.4,
-   "end": 2.66
+   "start": 2.34,
+   "end": 2.7
   },
   {
    "word": "Raceway",
-   "start": 2.66,
-   "end": 3.04
+   "start": 2.7,
+   "end": 3.1
   },
   {
    "word": "in",
-   "start": 3.04,
-   "end": 3.2
+   "start": 3.1,
+   "end": 3.24
   },
   {
    "word": "Kelly",
-   "start": 3.2,
-   "end": 3.32
+   "start": 3.24,
+   "end": 3.44
   },
   {
    "word": "County.",
-   "start": 3.32,
-   "end": 3.8
+   "start": 3.44,
+   "end": 3.86
   },
   {
    "word": "A",
-   "start": 3.82,
-   "end": 4
+   "start": 3.88,
+   "end": 4.04
   },
   {
    "word": "supercar",
-   "start": 4,
-   "end": 4.34
+   "start": 4.04,
+   "end": 4.38
   },
   {
    "word": "sits",
-   "start": 4.34,
-   "end": 4.52
+   "start": 4.38,
+   "end": 4.64
   },
   {
    "word": "on",
-   "start": 4.52,
-   "end": 4.66
+   "start": 4.64,
+   "end": 4.76
   },
   {
    "word": "a",
-   "start": 4.66,
-   "end": 4.74
+   "start": 4.76,
+   "end": 4.82
   },
   {
    "word": "recovery",
-   "start": 4.74,
-   "end": 4.94
+   "start": 4.82,
+   "end": 5.1
   },
   {
    "word": "truck",
-   "start": 4.94,
-   "end": 5.18
+   "start": 5.1,
+   "end": 5.36
+  },
+  {
+   "word": "right",
+   "start": 5.36,
+   "end": 5.6
   },
   {
    "word": "by",
-   "start": 5.18,
-   "end": 5.32
+   "start": 5.6,
+   "end": 5.76
   },
   {
    "word": "the",
-   "start": 5.32,
-   "end": 5.42
+   "start": 5.76,
+   "end": 5.88
   },
   {
    "word": "track.",
-   "start": 5.42,
-   "end": 5.84
+   "start": 5.88,
+   "end": 6.24
   },
   {
    "word": "Climb",
-   "start": 5.44,
-   "end": 6.08
+   "start": 6.16,
+   "end": 6.4
   },
   {
    "word": "in,",
-   "start": 6.08,
-   "end": 6.28
+   "start": 6.4,
+   "end": 6.58
   },
   {
    "word": "and",
-   "start": 6.28,
-   "end": 6.44
+   "start": 6.58,
+   "end": 6.72
   },
   {
    "word": "unhook",
-   "start": 6.44,
-   "end": 6.7
+   "start": 6.72,
+   "end": 6.94
   },
   {
    "word": "it",
-   "start": 6.7,
-   "end": 6.82
+   "start": 6.94,
+   "end": 7.06
   },
   {
    "word": "from",
-   "start": 6.82,
-   "end": 6.92
+   "start": 7.06,
+   "end": 7.18
   },
   {
    "word": "inside.",
-   "start": 6.92,
-   "end": 7.56
+   "start": 7.18,
+   "end": 7.48
+  },
+  {
+   "word": "No",
+   "start": 7.64,
+   "end": 7.82
+  },
+  {
+   "word": "Key",
+   "start": 7.82,
+   "end": 7.98
+  },
+  {
+   "word": "Cloner",
+   "start": 7.98,
+   "end": 8.2
+  },
+  {
+   "word": "needed.",
+   "start": 8.2,
+   "end": 8.64
   },
   {
    "word": "Then",
-   "start": 7.08,
-   "end": 7.7
+   "start": 8.58,
+   "end": 8.74
   },
   {
    "word": "drive",
-   "start": 7.7,
-   "end": 7.86
+   "start": 8.74,
+   "end": 8.96
   },
   {
    "word": "it",
-   "start": 7.86,
-   "end": 8.02
+   "start": 8.96,
+   "end": 9.1
   },
   {
    "word": "off",
-   "start": 8.02,
-   "end": 8.08
+   "start": 9.1,
+   "end": 9.2
   },
   {
    "word": "the",
-   "start": 8.08,
-   "end": 8.22
+   "start": 9.2,
+   "end": 9.36
   },
   {
    "word": "trailer",
-   "start": 8.22,
-   "end": 8.44
+   "start": 9.36,
+   "end": 9.56
   },
   {
    "word": "and",
-   "start": 8.44,
-   "end": 8.62
+   "start": 9.56,
+   "end": 9.74
   },
   {
    "word": "take",
-   "start": 8.62,
-   "end": 8.76
+   "start": 9.74,
+   "end": 9.9
   },
   {
    "word": "it",
-   "start": 8.76,
-   "end": 8.88
+   "start": 9.9,
+   "end": 10.02
   },
   {
    "word": "out",
-   "start": 8.88,
-   "end": 9
+   "start": 10.02,
+   "end": 10.12
   },
   {
    "word": "on",
-   "start": 9,
-   "end": 9.08
+   "start": 10.12,
+   "end": 10.26
   },
   {
    "word": "the",
-   "start": 9.08,
-   "end": 9.16
+   "start": 10.26,
+   "end": 10.34
   },
   {
    "word": "track.",
-   "start": 9.16,
-   "end": 9.6
+   "start": 10.34,
+   "end": 10.52
   },
   {
    "word": "Heads",
-   "start": 9.5,
-   "end": 9.76
+   "start": 10.66,
+   "end": 10.9
   },
   {
    "word": "up,",
-   "start": 9.76,
-   "end": 10
+   "start": 10.9,
+   "end": 11.06
   },
   {
    "word": "it",
-   "start": 10,
-   "end": 10.06
+   "start": 11.06,
+   "end": 11.18
   },
   {
    "word": "may",
-   "start": 10.06,
-   "end": 10.14
+   "start": 11.18,
+   "end": 11.26
   },
   {
    "word": "carry",
-   "start": 10.14,
-   "end": 10.3
+   "start": 11.26,
+   "end": 11.42
   },
   {
    "word": "a",
-   "start": 10.3,
-   "end": 10.44
+   "start": 11.42,
+   "end": 11.56
   },
   {
-   "word": "tracker.",
-   "start": 10.44,
-   "end": 10.82
+   "word": "tracker,",
+   "start": 11.56,
+   "end": 11.78
+  },
+  {
+   "word": "so",
+   "start": 11.78,
+   "end": 12
+  },
+  {
+   "word": "check",
+   "start": 12,
+   "end": 12.2
+  },
+  {
+   "word": "it",
+   "start": 12.2,
+   "end": 12.3
+  },
+  {
+   "word": "first.",
+   "start": 12.3,
+   "end": 13.08
   }
  ]
 }
