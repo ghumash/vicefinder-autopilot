@@ -1,0 +1,24 @@
+{
+ "hook": "Hidden *GT-R R33*",
+ "title": "Where to Find the GT-R R33 in GTA 6 (Hidden Container)",
+ "script": "How to find the GT-R R33 in GTA 6. Go here, to the Capri construction yard, near the pier. Find the yellow container, blocked by debris. Drive the bulldozer to clear it. Then cut the door open with the cut-off tool. Inside, a custom GT-R waits, ready to drive away. It is unlocked, so just hop in.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [
+  {"file": "src/a.mp4", "lfv_asset": "ig_DgO7TcnoZVS.mp4", "game": "0,500,720,780"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 11.0, "end": 13.0, "x": 960, "until": "GTA"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [1600, 4150], "until": "pier"},
+  {"src": "src/a.mp4", "start": 23.5, "end": 25.5, "x": 960, "until": "container"},
+  {"src": "src/a.mp4", "start": 26.0, "end": 28.0, "x": 960, "until": "clear"},
+  {"src": "src/a.mp4", "start": 31.0, "end": 33.0, "x": 960, "until": "tool"},
+  {"src": "src/a.mp4", "start": 34.0, "end": 36.0, "x": 960, "until": "away"},
+  {"src": "src/a.mp4", "start": 14.0, "end": 16.0, "x": 960, "until": "unlocked"},
+  {"src": "src/a.mp4", "start": 38.0, "end": 40.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "HIDDEN *GT-R*", "badge": "WHERE TO FIND", "t": 12.0},
+ "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgO7TcnoZVS/"
+}
