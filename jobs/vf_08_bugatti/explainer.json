@@ -1,0 +1,24 @@
+{
+ "hook": "Free *Bugatti* Thrax",
+ "title": "Where to Get a Free Bugatti in GTA 6 (Thrax Garage)",
+ "script": "How to get a free Bugatti in GTA 6. Go here, to Starfish Island. Find the mansion garage with the blue Thrax inside. The door is shut, so park a truck beside it and climb the ladder over. Inside, the Thrax is waiting. Drive it to Pay and Spray and register it for seventy thousand dollars. Now the Bugatti is yours.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [
+  {"file": "src/a.mp4", "lfv_asset": "ig_DgMOvV1hbrh.mp4", "game": "0,520,720,760"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 0.0, "end": 2.0, "x": 960, "until": "GTA"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [4535, 4045], "until": "Island"},
+  {"src": "src/a.mp4", "start": 13.0, "end": 15.0, "x": 960, "until": "garage"},
+  {"src": "src/a.mp4", "start": 26.0, "end": 28.0, "x": 960, "until": "inside"},
+  {"src": "src/a.mp4", "start": 28.6, "end": 30.4, "x": 960, "until": "Thrax"},
+  {"src": "src/a.mp4", "start": 33.5, "end": 35.5, "x": 960, "until": "Spray"},
+  {"src": "src/a.mp4", "start": 46.0, "end": 48.0, "x": 960, "until": "dollars"},
+  {"src": "src/a.mp4", "start": 36.0, "end": 38.0, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "FREE *BUGATTI*", "badge": "STARFISH ISLAND"},
+ "credit": "Gameplay: nixstahh - https://www.instagram.com/reel/DgMOvV1hbrh/"
+}
