@@ -1,0 +1,15 @@
+{
+ "id": "yt_V3ASCJdnfq4",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "WarbyGaming",
+ "title": "GTA 6 - How to Unlock Snap Gun",
+ "views": 27275,
+ "duration_s": 122,
+ "url": "https://www.youtube.com/watch?v=V3ASCJdnfq4",
+ "query": "gta 6 snap gun location",
+ "topic": "snap gun",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_V3ASCJdnfq4_raw.mp4', 'https://www.youtube.com/watch?v=V3ASCJdnfq4']' returne",
+ "found": "2026-11-28T21:19:46+00:00"
+}
