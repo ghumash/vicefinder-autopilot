@@ -1,0 +1,6 @@
+[0;93m2026-11-28 02:54:38.728574059 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_06_bmwm2/game_clean.wav - голос стримера убран, музыка заглушена 9.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_06_bmwm2/clip.mp4 (12.4 с, слов 60, -14.0 LUFS)
+check vf_06_bmwm2: ОШИБКИ {'duration': 12.4, 'wps': 4.81, 'voice_tempo': 1.116, 'lufs': -14.0, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 99, 'contrast': 56, 'sharp': 178}}
+  ✗ 6. голос ускорен в 1.116 раза - тембр меняется, Kokoro должен читать сам (speed)
+  ✗ 9. фон обложки тёмный или мыльный {'luma': 99, 'contrast': 56, 'sharp': 178} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче

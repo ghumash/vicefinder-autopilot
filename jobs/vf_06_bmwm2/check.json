@@ -1,0 +1,21 @@
+{
+ "ok": false,
+ "errors": [
+  "6. голос ускорен в 1.116 раза - тембр меняется, Kokoro должен читать сам (speed)",
+  "9. фон обложки тёмный или мыльный {'luma': 99, 'contrast': 56, 'sharp': 178} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+ ],
+ "warnings": [],
+ "info": {
+  "duration": 12.4,
+  "wps": 4.81,
+  "voice_tempo": 1.116,
+  "lufs": -14.0,
+  "true_peak": -1.5,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 99,
+   "contrast": 56,
+   "sharp": 178
+  }
+ }
+}
