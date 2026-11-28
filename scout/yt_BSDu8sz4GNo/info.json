@@ -1,0 +1,15 @@
+{
+ "id": "yt_BSDu8sz4GNo",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GosuNoob",
+ "title": "GTA 6 How to Get Snap Gun & Use it to Unlock Door without Triggering Alarm",
+ "views": 17320,
+ "duration_s": 203,
+ "url": "https://www.youtube.com/watch?v=BSDu8sz4GNo",
+ "query": "gta 6 snap gun location",
+ "topic": "snap gun",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'b[height<=1080]/b', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_BSDu8sz4GNo_raw.mp4', 'https://www.youtube.com/watch?v=BSDu8sz4GNo']' returned non-zero exit status 1.",
+ "found": "2026-11-28T17:52:10+00:00"
+}

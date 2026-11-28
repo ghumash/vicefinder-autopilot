@@ -1,0 +1,15 @@
+{
+ "id": "yt_4J45PnYoujY",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": null,
+ "title": "How to Rob all Key Valuables at Sunrise RV Park (Safe Code & Location) ► GTA 6",
+ "views": 0,
+ "duration_s": 183,
+ "url": "https://www.youtube.com/watch?v=4J45PnYoujY",
+ "query": "gta 6 safe codes location",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'b[height<=1080]/b', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_4J45PnYoujY_raw.mp4', 'https://www.youtube.com/watch?v=4J45PnYoujY']' returned non-zero exit status 1.",
+ "found": "2026-11-28T17:52:10+00:00"
+}

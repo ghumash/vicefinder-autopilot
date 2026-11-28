@@ -1,0 +1,15 @@
+{
+ "id": "yt_dzVi7AGxnsw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "ConCon",
+ "title": "How to get Snap Gun for EASY Unlocking Doors | \"Yasmani's Jewelry Jobs\" Mission Guide ► GTA 6",
+ "views": 70766,
+ "duration_s": 391,
+ "url": "https://www.youtube.com/watch?v=dzVi7AGxnsw",
+ "query": "gta 6 snap gun location",
+ "topic": "snap gun",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'b[height<=1080]/b', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_dzVi7AGxnsw_raw.mp4', 'https://www.youtube.com/watch?v=dzVi7AGxnsw']' returned non-zero exit status 1.",
+ "found": "2026-11-28T17:52:10+00:00"
+}

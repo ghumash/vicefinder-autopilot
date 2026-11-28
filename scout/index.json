@@ -133,5 +133,80 @@
   "status": "new",
   "found": "2026-11-28T12:31:14+00:00",
   "url": "https://www.twitch.tv/videos/2934476444"
+ },
+ "yt_BSDu8sz4GNo": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=BSDu8sz4GNo"
+ },
+ "yt_dzVi7AGxnsw": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=dzVi7AGxnsw"
+ },
+ "yt_RyuiBGbJPPg": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=RyuiBGbJPPg"
+ },
+ "yt_Ew_tcjbaN_4": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=Ew_tcjbaN_4"
+ },
+ "yt_0ahuqi5Zehw": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=0ahuqi5Zehw"
+ },
+ "yt_4J45PnYoujY": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=4J45PnYoujY"
+ },
+ "yt_7vJqftMQDZ8": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8"
+ },
+ "yt_GN3y7scpMYw": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=GN3y7scpMYw"
+ },
+ "yt_c8rx2LD6AX0": {
+  "status": "error",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://www.youtube.com/watch?v=c8rx2LD6AX0"
+ },
+ "kc_14Q44FB6C42R": {
+  "status": "new",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://kick.com/pepy2701/clips/clip_01M8H2RB401HV214Q44FB6C42R"
+ },
+ "kc_N44VKYX04TX0": {
+  "status": "new",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://kick.com/itsnitsi/clips/clip_01M8EZW2XPMMX7N44VKYX04TX0"
+ },
+ "kc_59EQH8ZE5MRJ": {
+  "status": "new",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://kick.com/thenino/clips/clip_01M8DB8FA2FDKA59EQH8ZE5MRJ"
+ },
+ "kc_Q80TKQYKHM7D": {
+  "status": "new",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://kick.com/4head/clips/clip_01M8F83ERX6WZ2Q80TKQYKHM7D"
+ },
+ "kc_DWC5VYRBMWCX": {
+  "status": "new",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://kick.com/zetark/clips/clip_01M8DA9TY8PRTKDWC5VYRBMWCX"
+ },
+ "kc_DZ84PMEJQKQN": {
+  "status": "new",
+  "found": "2026-11-28T17:52:10+00:00",
+  "url": "https://kick.com/bokoen/clips/clip_01M8D8W5ZZY5QKDZ84PMEJQKQN"
  }
 }
