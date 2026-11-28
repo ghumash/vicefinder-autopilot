@@ -19,3 +19,4 @@
 | vf_07_gtr33 | Where to Find the GT-R R33 in GTA 6 (Hidden Container) | 2026-11-28 10:00 | youtube.com/shorts/Sym83AMEWlc |
 | vf_09_thrax | Where to Get a Free Bugatti in GTA 6 (Thrax Garage) | 2026-11-28 12:00 | youtube.com/shorts/I-Qs15emlrE |
 | vf_10_crab | Where to Find the Monster Crab in GTA 6 (Secret SMG) | 2026-11-28 13:00 | youtube.com/shorts/PiMzw5TvaEM |
+| vf_12_snapgun | How to Get the Snap Gun in GTA 6 (Yasmani's Shop) | 2026-11-28 22:00 | youtube.com/shorts/b81h7kYHwd4 |
