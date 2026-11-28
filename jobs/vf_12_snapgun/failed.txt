@@ -1,0 +1,6 @@
+[0;93m2026-11-28 23:02:42.518054114 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_12_snapgun/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_12_snapgun/clip.mp4 (11.8 с, слов 57, -14.0 LUFS)
+check vf_12_snapgun: ОШИБКИ {'duration': 11.8, 'wps': 4.8, 'voice_tempo': 0.932, 'lufs': -14.0, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 117, 'contrast': 88, 'sharp': 822}}
+  ✗ 1. длина 11.8 с, нужно 12-35 с
+  ! 5. кусок исходника показан второй раз: ['8.6 с']
