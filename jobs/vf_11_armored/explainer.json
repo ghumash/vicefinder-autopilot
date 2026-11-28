@@ -1,0 +1,24 @@
+{
+ "hook": "Rob an *Armored Truck*",
+ "title": "How to Rob an Armored Truck in GTA 6 (Sticky Bomb)",
+ "script": "How to rob an armored truck in GTA 6. Buy sticky bombs at Ammu-Nation. Find a truck on its route and force it to stop. Plant a sticky bomb on the back doors. Step back and detonate it. Then grab the cash and run, before the police arrive.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [
+  {"file": "src/a.mp4", "vf_asset": "tc_2371335336.mp4"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 5.0, "end": 7.4, "x": 960, "until": "GTA"},
+  {"src": "src/a.mp4", "start": 36.8, "end": 39.2, "x": 960, "until": "Ammu-Nation"},
+  {"src": "src/a.mp4", "start": 10.0, "end": 12.4, "x": 960, "until": "route"},
+  {"src": "src/a.mp4", "start": 14.0, "end": 16.2, "x": 960, "until": "stop"},
+  {"src": "src/a.mp4", "start": 40.0, "end": 42.4, "x": 960, "until": "doors"},
+  {"src": "src/a.mp4", "start": 43.4, "end": 45.8, "x": 960, "until": "it"},
+  {"src": "src/a.mp4", "start": 28.5, "end": 31.0, "x": 960, "until": "run"},
+  {"src": "src/a.mp4", "start": 46.5, "end": 49.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "ROB THE *TRUCK*", "badge": "STICKY BOMB", "t": 6.0},
+ "credit": "Gameplay: KaiCenat - https://www.twitch.tv/kaicenat/clip/UninterestedGracefulTroutBlargNaut-yiduC3LtXF0qxEmN"
+}
