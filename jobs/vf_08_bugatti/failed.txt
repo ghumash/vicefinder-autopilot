@@ -1,7 +1,0 @@
-HTTP 401: Bad credentials (https://api.github.com/repos/ghumash/lfv-autopilot/releases/tags/jobs)
-Try authenticating with:  gh auth login -h github.com
-Traceback (most recent call last):
-  File "<stdin>", line 6, in <module>
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'jobs', '-R', 'ghumash/lfv-autopilot', '-p', 'ig_DgMOvV1hbrh.mp4', '-O', 'work/vf_08_bugatti/src/a.raw.mp4']' returned non-zero exit status 1.
