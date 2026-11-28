@@ -1,0 +1,1 @@
+2026-11-28 rejected: cover sharpness fails test 9 (best 299 at t=4.0, need 300; t=3.9 264, 4.05 293, 4.2 252, auto 256). Everything else ok (13.4 s). Source is a 1080p Kai Cenat clip with soft motion. Topic (armored truck) still valid - redo from a sharper source.
