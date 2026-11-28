@@ -3,6 +3,8 @@ ViceFinder ни от одного другого проекта не завис�
 
 Источники - scout/sources.json в vicefinder-autopilot:
   клипы зрителей - лучшие клипы суток категории GTA VI на Kick и каналов из kick/twitch;
+  по теме (главное для how-to, с 2026-11-28) - scout/wanted.json от редактора: [{"q": "gta 6 bugatti location", "topic": "..."}]
+  -> поиск YouTube (до 3 видео до 20 мин на запрос), видео целиком в релиз «finds», кадры каждые 2 с и расшифровка;
   эфиры (VOD) Kick/Twitch с GTA - только новая часть (не больше 8 ч с конца; seen.json помнит, до какой секунды
   разобрано): громкие моменты (find_moments.py), их расшифровка и кадры.
 Для каждого нового кандидата - папка scout/<id>/: info.json, transcript.txt (слова с секундами), sheet.jpg (кадр
@@ -187,6 +189,34 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
     return sorted(out, key=lambda c: c["views"], reverse=True)
 
 
+# ---------- по теме (YouTube) ----------
+def wanted_candidates(seen: dict, known: set[str]) -> list[dict]:
+    out = []
+    for w in load(SCOUT / "wanted.json", []):
+        q = w.get("q", "").strip()
+        if not q or seen.get(f"q:{q}"):
+            continue
+        r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", f"ytsearch8:{q}"], capture_output=True, text=True, timeout=180)
+        if r.returncode:
+            print(f"youtube search «{q}»: {r.stderr[-300:]}")
+            continue
+        n = 0
+        for e in json.loads(r.stdout).get("entries", []):
+            url = f"https://www.youtube.com/watch?v={e['id']}"
+            cid = f"yt_{e['id']}"
+            dur = e.get("duration") or 0
+            if cid in seen or url in known or not 20 <= dur <= 1200 or (e.get("channel") or "").lower() in BLOCKED:
+                continue
+            out.append({"id": cid, "kind": "video", "platform": "youtube", "streamer": e.get("channel") or e.get("uploader"),
+                        "title": e.get("title"), "views": e.get("view_count") or 0, "duration_s": dur, "url": url,
+                        "dl": url, "query": q, "topic": w.get("topic")})
+            n += 1
+            if n >= 3:
+                break
+        seen[f"q:{q}"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    return out
+
+
 def prep_clip(c: dict) -> dict:
     """Клип -> 1920x1080, кадры, расшифровка, сетка; файл - в релиз «finds» (vf_asset)."""
     d = SCOUT / c["id"]
@@ -200,8 +230,8 @@ def prep_clip(c: dict) -> dict:
     raw.unlink(missing_ok=True)
     dur = duration(video)
     c.update(duration_s=round(dur, 1), size=[1920, 1080], vf_asset=f"{c['id']}.mp4")
-    transcript(video, d / "transcript.txt", t1=min(dur, 180))
-    step = max(1.0, dur / 48)
+    transcript(video, d / "transcript.txt", t1=min(dur, 600))   # Groq берёт файл до 25 МБ (~13 мин wav)
+    step = max(1.0, dur / 48) if c["kind"] == "clip" else 2.0     # видео по теме - кадр каждые 2 с (ищем само место)
     frames(video, d / "sheet.jpg", [i * step for i in range(int(dur / step))], cols=8, w=180)
     grid(video, d / "grid.jpg", min(dur / 3, dur - 0.5))
     run("gh", "release", "upload", RELEASE, video, "--clobber")
@@ -289,6 +319,7 @@ def prep_vod(c: dict) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--wanted", type=int, default=9, help="сколько видео по теме (scout/wanted.json) за запуск")
     ap.add_argument("--clips", type=int, default=6, help="сколько клипов подготовить за запуск")
     ap.add_argument("--vod", type=int, default=1, help="сколько эфиров (новых кусков) разобрать за запуск")
     a = ap.parse_args()
@@ -305,7 +336,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"{fn.__name__}: {e}")
             return []
-    todo = safe(clip_candidates, src, seen, known)[:a.clips] + safe(vod_candidates, src, seen, known)[:a.vod]
+    todo = (safe(wanted_candidates, seen, known)[:a.wanted] + safe(clip_candidates, src, seen, known)[:a.clips]
+            + safe(vod_candidates, src, seen, known)[:a.vod])
     print(f"новых кандидатов: {len(todo)}")
     started = datetime.now(timezone.utc)
     for c in todo:
