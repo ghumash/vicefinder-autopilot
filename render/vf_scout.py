@@ -205,7 +205,7 @@ def yt_cookies() -> list[str]:
 
 
 def wanted_candidates(seen: dict, known: set[str]) -> list[dict]:
-    if not yt_cookies():
+    if not yt_cookies() and os.environ.get("GITHUB_ACTIONS"):          # с компьютера качается и без входа
         print("YouTube: нет VF_YT_COOKIES - с серверов GitHub без входа не качается, поиск по теме пропущен")
         return []
     out = []
