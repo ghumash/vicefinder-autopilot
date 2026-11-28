@@ -16,3 +16,4 @@
 | vf_04_rolex | Where to Find the Free Rainbow Rolex in GTA 6 | 2026-11-27 20:00 | youtube.com/shorts/AK4QnRaMUj8 |
 | vf_05_ferrari | Where to Get a Free Ferrari in GTA 6 (No Key Cloner) | 2026-11-27 23:00 | youtube.com/shorts/jrZieP1vRhY |
 | vf_06_bmwm2 | Where to Find the BMW M2 in GTA 6 (Burning Cypher) | 2026-11-28 09:00 | youtube.com/shorts/Rvodd-PNhoY |
+| vf_07_gtr33 | Where to Find the GT-R R33 in GTA 6 (Hidden Container) | 2026-11-28 10:00 | youtube.com/shorts/Sym83AMEWlc |
