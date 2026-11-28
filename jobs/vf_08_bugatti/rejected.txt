@@ -1,0 +1,1 @@
+2026-11-28 rejected: render pipeline can no longer download footage from lfv-autopilot (401; repo became independent in a9c3244, guide forbids reading other repos); own scout/ has no finds yet; cover also failed test 9 (soft 720p Reel). Topic (free Bugatti Thrax, Starfish Island) still valid - redo from own scout footage; facts in facts.md.
