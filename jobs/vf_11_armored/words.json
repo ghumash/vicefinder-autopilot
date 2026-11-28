@@ -1,246 +1,331 @@
 {
- "key": "0d7ec3885cea",
- "tempo": 0.974,
+ "key": "973e95f65fea",
+ "tempo": 1.091,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.08
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.08,
-   "end": 0.2
+   "start": 0.1,
+   "end": 0.24
   },
   {
    "word": "rob",
-   "start": 0.2,
-   "end": 0.26
+   "start": 0.24,
+   "end": 0.28
   },
   {
    "word": "an",
-   "start": 0.26,
-   "end": 0.4
+   "start": 0.28,
+   "end": 0.44
   },
   {
    "word": "armored",
-   "start": 0.4,
-   "end": 0.64
+   "start": 0.44,
+   "end": 0.66
   },
   {
    "word": "truck",
-   "start": 0.64,
-   "end": 0.9
+   "start": 0.66,
+   "end": 0.92
   },
   {
    "word": "in",
-   "start": 0.9,
-   "end": 1.06
+   "start": 0.92,
+   "end": 1.1
   },
   {
    "word": "GTA",
-   "start": 1.06,
-   "end": 1.42
+   "start": 1.1,
+   "end": 1.5
   },
   {
    "word": "6.",
-   "start": 1.42,
-   "end": 1.94
+   "start": 1.5,
+   "end": 2
   },
   {
    "word": "Buy",
-   "start": 1.88,
-   "end": 2.08
+   "start": 1.96,
+   "end": 2.12
   },
   {
    "word": "sticky",
-   "start": 2.08,
-   "end": 2.2
+   "start": 2.12,
+   "end": 2.34
   },
   {
    "word": "bombs",
-   "start": 2.2,
-   "end": 2.48
+   "start": 2.34,
+   "end": 2.64
   },
   {
    "word": "at",
-   "start": 2.48,
-   "end": 2.7
+   "start": 2.64,
+   "end": 2.82
   },
   {
    "word": "Ammu-Nation.",
-   "start": 2.7,
-   "end": 3.28
+   "start": 2.82,
+   "end": 3.5
   },
   {
    "word": "Find",
-   "start": 3.28,
-   "end": 3.46
+   "start": 3.4,
+   "end": 3.62
   },
   {
    "word": "a",
-   "start": 3.46,
-   "end": 3.58
-  },
-  {
-   "word": "truck",
-   "start": 3.58,
+   "start": 3.62,
    "end": 3.72
   },
   {
-   "word": "on",
+   "word": "truck",
    "start": 3.72,
-   "end": 3.88
+   "end": 3.84
+  },
+  {
+   "word": "on",
+   "start": 3.84,
+   "end": 4.02
   },
   {
    "word": "its",
-   "start": 3.88,
-   "end": 3.98
+   "start": 4.02,
+   "end": 4.12
   },
   {
-   "word": "route",
-   "start": 3.98,
-   "end": 4.16
+   "word": "route,",
+   "start": 4.12,
+   "end": 4.42
   },
   {
-   "word": "and",
-   "start": 4.16,
-   "end": 4.32
+   "word": "then",
+   "start": 4.42,
+   "end": 4.48
   },
   {
    "word": "force",
-   "start": 4.32,
-   "end": 4.52
+   "start": 4.48,
+   "end": 4.7
   },
   {
    "word": "it",
-   "start": 4.52,
-   "end": 4.62
+   "start": 4.7,
+   "end": 4.8
   },
   {
    "word": "to",
-   "start": 4.62,
-   "end": 4.74
+   "start": 4.8,
+   "end": 4.94
   },
   {
    "word": "stop.",
-   "start": 4.74,
-   "end": 5.12
+   "start": 4.94,
+   "end": 5.14
   },
   {
-   "word": "Plant",
-   "start": 5.02,
-   "end": 5.36
+   "word": "Get",
+   "start": 5.22,
+   "end": 5.42
   },
   {
-   "word": "a",
-   "start": 5.36,
-   "end": 5.5
+   "word": "off",
+   "start": 5.42,
+   "end": 5.54
   },
   {
-   "word": "sticky",
-   "start": 5.5,
-   "end": 5.66
+   "word": "your",
+   "start": 5.54,
+   "end": 5.64
   },
   {
-   "word": "bomb",
-   "start": 5.66,
-   "end": 5.82
-  },
-  {
-   "word": "on",
-   "start": 5.82,
-   "end": 5.96
-  },
-  {
-   "word": "the",
-   "start": 5.96,
-   "end": 6.02
-  },
-  {
-   "word": "back",
-   "start": 6.02,
-   "end": 6.14
-  },
-  {
-   "word": "doors.",
-   "start": 6.14,
-   "end": 6.58
-  },
-  {
-   "word": "Step",
-   "start": 6.58,
-   "end": 6.76
-  },
-  {
-   "word": "back",
-   "start": 6.76,
-   "end": 6.96
+   "word": "bike",
+   "start": 5.64,
+   "end": 5.8
   },
   {
    "word": "and",
-   "start": 6.96,
-   "end": 7.08
+   "start": 5.8,
+   "end": 5.94
   },
   {
-   "word": "detonate",
-   "start": 7.08,
+   "word": "walk",
+   "start": 5.94,
+   "end": 6.12
+  },
+  {
+   "word": "to",
+   "start": 6.12,
+   "end": 6.24
+  },
+  {
+   "word": "the",
+   "start": 6.24,
+   "end": 6.36
+  },
+  {
+   "word": "back",
+   "start": 6.36,
+   "end": 6.48
+  },
+  {
+   "word": "doors.",
+   "start": 6.48,
+   "end": 6.9
+  },
+  {
+   "word": "Plant",
+   "start": 6.82,
+   "end": 7.02
+  },
+  {
+   "word": "a",
+   "start": 7.02,
+   "end": 7.16
+  },
+  {
+   "word": "sticky",
+   "start": 7.16,
    "end": 7.38
   },
   {
-   "word": "it.",
+   "word": "bomb",
    "start": 7.38,
    "end": 7.6
   },
   {
-   "word": "Then",
-   "start": 7.4,
-   "end": 7.8
+   "word": "right",
+   "start": 7.6,
+   "end": 7.82
   },
   {
-   "word": "grab",
-   "start": 7.8,
-   "end": 7.96
+   "word": "on",
+   "start": 7.82,
+   "end": 7.98
   },
   {
    "word": "the",
-   "start": 7.96,
-   "end": 8.1
+   "start": 7.98,
+   "end": 8.06
   },
   {
-   "word": "cash",
-   "start": 8.1,
-   "end": 8.3
+   "word": "doors.",
+   "start": 8.06,
+   "end": 8.28
+  },
+  {
+   "word": "Step",
+   "start": 8.36,
+   "end": 8.58
+  },
+  {
+   "word": "back",
+   "start": 8.58,
+   "end": 8.82
   },
   {
    "word": "and",
-   "start": 8.3,
-   "end": 8.46
+   "start": 8.82,
+   "end": 8.92
   },
   {
-   "word": "run,",
-   "start": 8.46,
-   "end": 8.7
+   "word": "detonate",
+   "start": 8.92,
+   "end": 9.28
   },
   {
-   "word": "before",
-   "start": 8.7,
-   "end": 8.94
+   "word": "it.",
+   "start": 9.28,
+   "end": 9.4
+  },
+  {
+   "word": "The",
+   "start": 9.4,
+   "end": 9.56
+  },
+  {
+   "word": "doors",
+   "start": 9.56,
+   "end": 9.74
+  },
+  {
+   "word": "blow",
+   "start": 9.74,
+   "end": 9.96
+  },
+  {
+   "word": "open,",
+   "start": 9.96,
+   "end": 10.26
+  },
+  {
+   "word": "and",
+   "start": 10.26,
+   "end": 10.44
   },
   {
    "word": "the",
-   "start": 8.94,
-   "end": 9.08
+   "start": 10.44,
+   "end": 10.54
+  },
+  {
+   "word": "cash",
+   "start": 10.54,
+   "end": 10.76
+  },
+  {
+   "word": "is",
+   "start": 10.76,
+   "end": 10.9
+  },
+  {
+   "word": "inside.",
+   "start": 10.9,
+   "end": 11.18
+  },
+  {
+   "word": "Grab",
+   "start": 11.34,
+   "end": 11.56
+  },
+  {
+   "word": "it",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "word": "and",
+   "start": 11.68,
+   "end": 11.78
+  },
+  {
+   "word": "run,",
+   "start": 11.78,
+   "end": 11.98
+  },
+  {
+   "word": "before",
+   "start": 11.98,
+   "end": 12.2
+  },
+  {
+   "word": "the",
+   "start": 12.2,
+   "end": 12.36
   },
   {
    "word": "police",
-   "start": 9.08,
-   "end": 9.3
+   "start": 12.36,
+   "end": 12.6
   },
   {
    "word": "arrive.",
-   "start": 9.3,
-   "end": 10.02
+   "start": 12.6,
+   "end": 13.46
   }
  ]
 }
