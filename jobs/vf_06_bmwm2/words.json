@@ -1,15 +1,15 @@
 {
- "key": "ba06254716f1",
- "tempo": 0.972,
+ "key": "3eeaa8fbacab",
+ "tempo": 0.954,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.08
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.08,
+   "start": 0.1,
    "end": 0.14
   },
   {
@@ -40,207 +40,232 @@
   {
    "word": "GTA",
    "start": 0.88,
-   "end": 1.18
+   "end": 1.2
   },
   {
    "word": "6,",
-   "start": 1.18,
-   "end": 1.42
+   "start": 1.2,
+   "end": 1.44
   },
   {
    "word": "the",
-   "start": 1.42,
-   "end": 1.64
+   "start": 1.44,
+   "end": 1.66
   },
   {
    "word": "BMW",
-   "start": 1.64,
-   "end": 1.92
+   "start": 1.66,
+   "end": 1.94
   },
   {
    "word": "M2",
-   "start": 1.92,
-   "end": 2.42
+   "start": 1.94,
+   "end": 2.44
   },
   {
    "word": "lookalike.",
-   "start": 2.42,
-   "end": 2.96
+   "start": 2.44,
+   "end": 2.94
   },
   {
    "word": "Go",
-   "start": 2.9,
-   "end": 3.08
+   "start": 2.88,
+   "end": 3
   },
   {
    "word": "here,",
-   "start": 3.08,
-   "end": 3.24
+   "start": 3,
+   "end": 3.18
   },
   {
    "word": "to",
-   "start": 3.24,
-   "end": 3.4
+   "start": 3.18,
+   "end": 3.34
   },
   {
    "word": "Port",
-   "start": 3.4,
-   "end": 3.58
+   "start": 3.34,
+   "end": 3.52
   },
   {
    "word": "Gellhorn",
-   "start": 3.58,
-   "end": 3.84
+   "start": 3.52,
+   "end": 3.78
   },
   {
    "word": "in",
-   "start": 3.84,
-   "end": 4
+   "start": 3.78,
+   "end": 3.94
   },
   {
    "word": "Kelly",
-   "start": 4,
-   "end": 4.08
+   "start": 3.94,
+   "end": 4.04
   },
   {
    "word": "County.",
-   "start": 4.08,
-   "end": 4.54
+   "start": 4.04,
+   "end": 4.44
   },
   {
    "word": "Find",
-   "start": 4.42,
-   "end": 4.72
+   "start": 4.44,
+   "end": 4.64
   },
   {
    "word": "an",
-   "start": 4.72,
-   "end": 4.86
+   "start": 4.64,
+   "end": 4.78
   },
   {
    "word": "orange",
-   "start": 4.86,
-   "end": 5.06
+   "start": 4.78,
+   "end": 5
   },
   {
    "word": "Scoop",
-   "start": 5.06,
-   "end": 5.2
+   "start": 5,
+   "end": 5.14
   },
   {
    "word": "container.",
-   "start": 5.2,
-   "end": 5.68
+   "start": 5.14,
+   "end": 5.66
   },
   {
    "word": "Cut",
-   "start": 5.6,
-   "end": 5.84
+   "start": 5.62,
+   "end": 5.78
   },
   {
    "word": "the",
-   "start": 5.84,
-   "end": 5.96
+   "start": 5.78,
+   "end": 5.92
   },
   {
    "word": "door",
-   "start": 5.96,
-   "end": 6.06
+   "start": 5.92,
+   "end": 6
   },
   {
    "word": "open",
-   "start": 6.06,
-   "end": 6.3
+   "start": 6,
+   "end": 6.2
   },
   {
    "word": "with",
-   "start": 6.3,
-   "end": 6.44
+   "start": 6.2,
+   "end": 6.38
   },
   {
    "word": "the",
-   "start": 6.44,
-   "end": 6.52
+   "start": 6.38,
+   "end": 6.48
   },
   {
    "word": "cut-off",
-   "start": 6.52,
-   "end": 6.7
+   "start": 6.48,
+   "end": 6.66
   },
   {
    "word": "tool.",
-   "start": 6.7,
-   "end": 7.06
+   "start": 6.66,
+   "end": 6.94
   },
   {
    "word": "Inside,",
-   "start": 6.78,
-   "end": 7.5
+   "start": 7.06,
+   "end": 7.48
   },
   {
    "word": "a",
-   "start": 7.5,
-   "end": 7.6
+   "start": 7.48,
+   "end": 7.58
   },
   {
    "word": "tuned",
-   "start": 7.6,
-   "end": 7.72
+   "start": 7.58,
+   "end": 7.68
   },
   {
    "word": "track",
-   "start": 7.72,
-   "end": 7.92
+   "start": 7.68,
+   "end": 7.9
   },
   {
    "word": "car",
-   "start": 7.92,
-   "end": 8.1
+   "start": 7.9,
+   "end": 8.04
   },
   {
    "word": "is",
-   "start": 8.1,
-   "end": 8.2
+   "start": 8.04,
+   "end": 8.18
   },
   {
    "word": "waiting.",
-   "start": 8.2,
-   "end": 8.62
+   "start": 8.18,
+   "end": 8.48
   },
   {
-   "word": "Heads",
-   "start": 8.22,
-   "end": 8.68
-  },
-  {
-   "word": "up,",
-   "start": 8.68,
-   "end": 8.94
+   "word": "Drive",
+   "start": 8.5,
+   "end": 8.72
   },
   {
    "word": "it",
-   "start": 8.94,
-   "end": 9
+   "start": 8.72,
+   "end": 8.84
   },
   {
-   "word": "may",
-   "start": 9,
-   "end": 9.12
+   "word": "out",
+   "start": 8.84,
+   "end": 8.96
   },
   {
-   "word": "carry",
-   "start": 9.12,
-   "end": 9.22
+   "word": "and",
+   "start": 8.96,
+   "end": 9.08
   },
   {
-   "word": "a",
-   "start": 9.22,
+   "word": "enjoy.",
+   "start": 9.08,
    "end": 9.34
   },
   {
+   "word": "Heads",
+   "start": 9.46,
+   "end": 9.64
+  },
+  {
+   "word": "up,",
+   "start": 9.64,
+   "end": 9.8
+  },
+  {
+   "word": "it",
+   "start": 9.8,
+   "end": 9.88
+  },
+  {
+   "word": "may",
+   "start": 9.88,
+   "end": 10.0
+  },
+  {
+   "word": "carry",
+   "start": 10.0,
+   "end": 10.2
+  },
+  {
+   "word": "a",
+   "start": 10.2,
+   "end": 10.24
+  },
+  {
    "word": "tracker.",
-   "start": 9.34,
-   "end": 10.08
+   "start": 10.24,
+   "end": 10.62
   }
  ]
 }

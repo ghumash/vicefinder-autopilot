@@ -1,21 +1,20 @@
 {
  "ok": false,
  "errors": [
-  "1. длина 10.0 с, нужно 12-35 с",
-  "9. фон обложки тёмный или мыльный {'luma': 101, 'contrast': 60, 'sharp': 274} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+  "1. длина 11.0 с, нужно 12-35 с"
  ],
  "warnings": [],
  "info": {
-  "duration": 10.0,
-  "wps": 4.76,
-  "voice_tempo": 0.972,
+  "duration": 11.0,
+  "wps": 4.99,
+  "voice_tempo": 0.954,
   "lufs": -14.0,
-  "true_peak": -1.5,
+  "true_peak": -1.7,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 101,
-   "contrast": 60,
-   "sharp": 274
+   "luma": 106,
+   "contrast": 62,
+   "sharp": 315
   }
  }
 }
