@@ -1,7 +1,7 @@
 {
  "hook": "Get the *Snap Gun*",
  "title": "How to Get the Snap Gun in GTA 6 (Yasmani's Shop)",
- "script": "How to get the Snap Gun in GTA 6. Go here, to Little Cuba. Do Yasmani's Jewelry Jobs. Rob the pawn shop, safe code one six eight zero, and take the skull chain. Sell it to Yasmani, in the back room of his vape shop. He hands you the Snap Gun. Now you open locked doors quietly.",
+ "script": "How to get the Snap Gun in GTA 6. Go here, to Little Cuba. Do Yasmani's Jewelry Jobs. Rob the pawn shop, safe code one six eight zero, and take the skull chain. Sell it to Yasmani, in the back room of his vape shop. He hands you the Snap Gun. Now you open locked doors quietly, with no noise at all.",
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
