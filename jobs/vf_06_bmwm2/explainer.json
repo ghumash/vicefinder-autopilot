@@ -1,24 +1,79 @@
 {
  "hook": "Hidden *BMW M2*",
  "title": "Where to Find the BMW M2 in GTA 6 (Burning Cypher)",
- "script": "How to get the Burning Cypher in GTA 6, the BMW M2 lookalike. Go here, to Port Gellhorn in Kelly County. Find an orange Scoop container. Cut the door open with the cut-off tool. Inside, a tuned track car is waiting. Drive it out and drift it. Heads up, players report it may carry a tracker, so check it first.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "script": "How to get the Burning Cypher in GTA 6, the BMW M2 lookalike. Go here, to Port Gellhorn in Kelly County. Find an orange Scoop container. Cut the door open with the cut-off tool. Inside, a tuned track car is waiting. Heads up, it may carry a tracker.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
  "sources": [
-  {"file": "src/a.mp4", "lfv_asset": "ig_DgQnG1KxrHp.mp4", "game": "0,480,720,800"}
+  {
+   "file": "src/a.mp4",
+   "lfv_asset": "ig_DgQnG1KxrHp.mp4",
+   "game": "0,480,720,800"
+  }
  ],
  "shots": [
-  {"src": "src/a.mp4", "start": 4.0, "end": 6.0, "x": 960, "until": "lookalike"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [1850, 2950], "until": "County"},
-  {"src": "src/a.mp4", "start": 22.0, "end": 24.0, "x": 960, "until": "container"},
-  {"src": "src/a.mp4", "start": 25.5, "end": 28.0, "x": 960, "until": "tool"},
-  {"src": "src/a.mp4", "start": 29.0, "end": 31.0, "x": 960, "until": "waiting"},
-  {"src": "src/a.mp4", "start": 31.5, "end": 33.5, "x": 960, "until": "drift"},
-  {"src": "src/a.mp4", "start": 34.0, "end": 36.0, "x": 960, "until": "Heads"},
-  {"src": "src/a.mp4", "start": 36.5, "end": 39.0, "x": 960}
+  {
+   "src": "src/a.mp4",
+   "start": 4.0,
+   "end": 6.0,
+   "x": 960,
+   "until": "lookalike"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1850,
+    2950
+   ],
+   "until": "County"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22.0,
+   "end": 24.0,
+   "x": 960,
+   "until": "container"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25.5,
+   "end": 28.0,
+   "x": 960,
+   "until": "tool"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29.0,
+   "end": 31.0,
+   "x": 960,
+   "until": "waiting"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33.5,
+   "x": 960,
+   "until": "Heads"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34.0,
+   "end": 36.5,
+   "x": 960
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "HIDDEN *M2*", "badge": "WHERE TO FIND", "t": 5.0},
+ "cover": {
+  "text": "HIDDEN *M2*",
+  "badge": "WHERE TO FIND",
+  "t": 1.7
+ },
  "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgQnG1KxrHp/"
 }
