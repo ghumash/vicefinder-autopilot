@@ -1,0 +1,95 @@
+{
+ "hook": "Find the *Monster Crab*",
+ "title": "Where to Find the Monster Crab in GTA 6 (Secret SMG)",
+ "script": "How to find the Monster Crab in GTA 6. Go here, to Pelican Valley in Gullet Marsh. Take a boat to the old research outpost. Turn on the breaker box outside the house. Log in to the computer with the password Cleaves and read the journal. Walk away, and the giant crab jumps you. Push it off. Then grab the secret Crabshack SMG lying next to a body.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "src": "src/prosfia.mp4",
+   "start": 115.0,
+   "end": 117.6,
+   "x": 980,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2990,
+    5700
+   ],
+   "until": "Marsh"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 6.0,
+   "end": 9.0,
+   "x": 960,
+   "until": "outpost"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 32.8,
+   "end": 35.6,
+   "x": 900,
+   "until": "house"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 66.0,
+   "end": 69.0,
+   "x": 900,
+   "until": "Cleaves"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 107.0,
+   "end": 109.0,
+   "x": 1000,
+   "until": "away"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 111.8,
+   "end": 114.6,
+   "x": 960,
+   "until": "you"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 118.6,
+   "end": 122.0,
+   "x": 960,
+   "until": "off"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 219.8,
+   "end": 223.6,
+   "x": 900,
+   "until": "body"
+  },
+  {
+   "src": "src/prosfia.mp4",
+   "start": 226.0,
+   "end": 228.5,
+   "x": 900
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "MONSTER *CRAB*",
+  "badge": "PELICAN VALLEY",
+  "t": 4.0
+ },
+ "credit": "Gameplay: Prosfia - https://www.youtube.com/watch?v=6jllSw2JlUM",
+ "out": "clip.mp4",
+ "prebuilt": true
+}
