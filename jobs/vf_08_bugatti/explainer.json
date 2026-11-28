@@ -5,7 +5,7 @@
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [
-  {"file": "src/a.mp4", "lfv_asset": "ig_DgMOvV1hbrh.mp4", "game": "0,520,720,760"}
+  {"file": "src/a.mp4", "lfv_asset": "ig_DgMOvV1hbrh.mp4", "game": "0,570,720,710"}
  ],
  "shots": [
   {"src": "src/a.mp4", "start": 0.0, "end": 2.0, "x": 960, "until": "GTA"},
@@ -19,6 +19,6 @@
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "FREE *BUGATTI*", "badge": "STARFISH ISLAND"},
+ "cover": {"text": "FREE *BUGATTI*", "badge": "STARFISH ISLAND", "t": 36.5},
  "credit": "Gameplay: nixstahh - https://www.instagram.com/reel/DgMOvV1hbrh/"
 }
