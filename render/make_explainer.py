@@ -222,7 +222,7 @@ def groq_words(audio: Path) -> list[dict]:
     body += (f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="a.wav"\r\n'
              "Content-Type: audio/wav\r\n\r\n").encode() + audio.read_bytes() + f"\r\n--{boundary}--\r\n".encode()
     req = urllib.request.Request("https://api.groq.com/openai/v1/audio/transcriptions", data=body, headers={
-        "Authorization": f"Bearer {os.environ['GROQ_API_KEY']}",
+        "Authorization": f"Bearer {os.environ.get('VF_GROQ_KEY') or os.environ['GROQ_API_KEY']}",
         "Content-Type": f"multipart/form-data; boundary={boundary}", "User-Agent": "vice-explained"})
     with urllib.request.urlopen(req, timeout=300) as r:
         return [{"word": w["word"].strip(), "start": w["start"], "end": w["end"]} for w in json.load(r)["words"]]
