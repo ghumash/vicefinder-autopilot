@@ -164,51 +164,6 @@
   "found": "2026-11-28T19:04:29+00:00",
   "url": "https://www.twitch.tv/caseoh_/clip/ScarySpunkyMarrowM4xHeh-VT9Huwu4TVhx6xDt"
  },
- "yt_tjp9WItqejs": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=tjp9WItqejs"
- },
- "yt_8LoN8KZyqw4": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=8LoN8KZyqw4"
- },
- "yt_-mzJSlSHK-A": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=-mzJSlSHK-A"
- },
- "yt_cq36QbA2OUE": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=cq36QbA2OUE"
- },
- "yt_tYJfsbOZVHE": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=tYJfsbOZVHE"
- },
- "yt_qTmAwZ3rUMs": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=qTmAwZ3rUMs"
- },
- "yt_BSDu8sz4GNo": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=BSDu8sz4GNo"
- },
- "yt_dzVi7AGxnsw": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=dzVi7AGxnsw"
- },
- "yt_V3ASCJdnfq4": {
-  "status": "error",
-  "found": "2026-11-28T21:19:46+00:00",
-  "url": "https://www.youtube.com/watch?v=V3ASCJdnfq4"
- },
  "tc_74450462": {
   "status": "new",
   "found": "2026-11-28T21:19:46+00:00",
@@ -238,5 +193,40 @@
   "status": "new",
   "found": "2026-11-28T21:19:46+00:00",
   "url": "https://www.twitch.tv/jasontheween/clip/HonorableToughNostrilPupper-WAmI5E_Z9AJv-teL"
+ },
+ "yt_tjp9WItqejs": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=tjp9WItqejs"
+ },
+ "yt_-mzJSlSHK-A": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=-mzJSlSHK-A"
+ },
+ "yt_8LoN8KZyqw4": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=8LoN8KZyqw4"
+ },
+ "yt_cq36QbA2OUE": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=cq36QbA2OUE"
+ },
+ "yt_9yBG8atjQs0": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=9yBG8atjQs0"
+ },
+ "yt_qTmAwZ3rUMs": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=qTmAwZ3rUMs"
+ },
+ "yt_dzVi7AGxnsw": {
+  "status": "new",
+  "found": "2026-11-28T21:28:19+00:00",
+  "url": "https://www.youtube.com/watch?v=dzVi7AGxnsw"
  }
 }

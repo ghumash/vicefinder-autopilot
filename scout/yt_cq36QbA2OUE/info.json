@@ -4,12 +4,16 @@
  "platform": "youtube",
  "streamer": "GosuNoob",
  "title": "How to Get Key Cloner in GTA 6",
- "views": 7740,
- "duration_s": 180,
+ "views": 8030,
+ "duration_s": 179.2,
  "url": "https://www.youtube.com/watch?v=cq36QbA2OUE",
  "query": "gta 6 key cloner location",
  "topic": "key cloner",
- "status": "error",
- "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cq36QbA2OUE_raw.mp4', 'https://www.youtube.com/watch?v=cq36QbA2OUE']' returne",
- "found": "2026-11-28T21:19:46+00:00"
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "yt_cq36QbA2OUE.mp4",
+ "status": "new",
+ "found": "2026-11-28T21:28:19+00:00"
 }

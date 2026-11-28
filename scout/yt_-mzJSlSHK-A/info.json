@@ -2,14 +2,18 @@
  "id": "yt_-mzJSlSHK-A",
  "kind": "video",
  "platform": "youtube",
- "streamer": null,
+ "streamer": "Caspahz",
  "title": "How to Get the MOST EXPENSIVE Car in GTA 6 for FREE – Thrax (Bugatti Divo), Any Chapter, No Tracker!",
- "views": 0,
- "duration_s": 109,
+ "views": 391575,
+ "duration_s": 108.7,
  "url": "https://www.youtube.com/watch?v=-mzJSlSHK-A",
  "query": "gta 6 free bugatti thrax location",
  "topic": "free Bugatti Thrax",
- "status": "error",
- "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_-mzJSlSHK-A_raw.mp4', 'https://www.youtube.com/watch?v=-mzJSlSHK-A']' returne",
- "found": "2026-11-28T21:19:46+00:00"
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "yt_-mzJSlSHK-A.mp4",
+ "status": "new",
+ "found": "2026-11-28T21:28:19+00:00"
 }
