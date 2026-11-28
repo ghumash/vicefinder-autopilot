@@ -1,7 +1,7 @@
 {
  "hook": "Unlock the *Key Cloner*",
  "title": "How to Unlock the Key Cloner in GTA 6 (Randy's Mission)",
- "script": "How to unlock the Key Cloner in GTA 6. Reach Chapter 3, and finish Crosstown Traffic. Clear your phone, read every text, and return every missed call. Then Randy calls with a new mission. Go here, to Ocean Beach. In the garage, install the app on your phone. Now you can clone the key of any supercar.",
+ "script": "How to unlock the Key Cloner in GTA 6. Reach Chapter 3, and finish Crosstown Traffic. Clear your phone, read every text, and return every missed call. Then Randy calls with a new mission. Go here, to Ocean Beach. In the garage, install the app on your phone. Now you can clone the key of any supercar you find, and you keep the cloner for good.",
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [{"file": "src/a.mp4", "vf_asset": "yt_9yBG8atjQs0.mp4"}],
@@ -13,7 +13,7 @@
   {"src": "src/a.mp4", "start": 55.0, "end": 57.5, "x": 960, "until": "mission"},
   {"map": "@/assets/map/leonida.jpg", "pin": [4980, 4150], "until": "Beach"},
   {"src": "src/a.mp4", "start": 67.5, "end": 70.0, "x": 960, "until": "phone"},
-  {"src": "src/a.mp4", "start": 71.0, "end": 75.0, "x": 960}
+  {"src": "src/a.mp4", "start": 71.0, "end": 75.4, "x": 960}
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
