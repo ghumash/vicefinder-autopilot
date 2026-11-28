@@ -5,8 +5,7 @@ ViceFinder ни от одного другого проекта не завис�
   клипы зрителей - лучшие клипы суток категории GTA VI на Kick и каналов из kick/twitch;
   по теме (главное для how-to, с 2026-11-28) - scout/wanted.json от редактора: [{"q": "gta 6 bugatti location", "topic": "..."}]
   -> поиск YouTube (до 3 видео до 20 мин на запрос), видео целиком в релиз «finds», кадры каждые 2 с и расшифровка.
-  Скачивать YouTube с серверов GitHub можно только со входом: секрет VF_YT_COOKIES (cookies отдельного Google-аккаунта
-  ViceFinder для скачивания). Нет секрета - поиск YouTube пропускается, работают Kick/Twitch;
+  Если YouTube попросит вход («not a bot») - секрет VF_YT_COOKIES (cookies Google-аккаунта для скачивания);
   эфиры (VOD) Kick/Twitch с GTA - только новая часть (не больше 8 ч с конца; seen.json помнит, до какой секунды
   разобрано): громкие моменты (find_moments.py), их расшифровка и кадры.
 Для каждого нового кандидата - папка scout/<id>/: info.json, transcript.txt (слова с секундами), sheet.jpg (кадр
@@ -205,9 +204,6 @@ def yt_cookies() -> list[str]:
 
 
 def wanted_candidates(seen: dict, known: set[str]) -> list[dict]:
-    if not yt_cookies() and os.environ.get("GITHUB_ACTIONS"):          # с компьютера качается и без входа
-        print("YouTube: нет VF_YT_COOKIES - с серверов GitHub без входа не качается, поиск по теме пропущен")
-        return []
     out = []
     for w in load(SCOUT / "wanted.json", []):
         q = w.get("q", "").strip()
@@ -241,7 +237,8 @@ def prep_clip(c: dict) -> dict:
     WORK.mkdir(parents=True, exist_ok=True)
     video, raw = WORK / f"{c['id']}.mp4", WORK / f"{c['id']}_raw.mp4"
     run("yt-dlp", "-q", "--no-warnings", *(yt_cookies() if c["platform"] == "youtube" else []),
-        "-f", "b[height<=1080]/b", "-o", raw, c.pop("dl"))
+        "-f", "bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
+        "-o", raw, c.pop("dl"))                     # YouTube отдаёт видео и звук отдельно - склеиваем
     run("ffmpeg", "-v", "error", "-y", "-i", raw, "-vf",
         "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30",
         "-c:v", "libx264", "-crf", "17", "-preset", "fast", "-c:a", "aac", "-ar", "48000", video)
