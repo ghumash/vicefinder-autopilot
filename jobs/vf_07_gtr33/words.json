@@ -1,291 +1,356 @@
 {
- "key": "bb297901e0a4",
- "tempo": 0.956,
+ "key": "34cf061f2a28",
+ "tempo": 1.085,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.08
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.08,
-   "end": 0.16
+   "start": 0.1,
+   "end": 0.14
   },
   {
    "word": "find",
-   "start": 0.16,
-   "end": 0.3
+   "start": 0.14,
+   "end": 0.26
   },
   {
    "word": "the",
-   "start": 0.3,
-   "end": 0.42
+   "start": 0.26,
+   "end": 0.4
   },
   {
    "word": "GT-R",
-   "start": 0.42,
-   "end": 0.82
+   "start": 0.4,
+   "end": 0.8
   },
   {
    "word": "R33",
-   "start": 0.82,
-   "end": 1.26
+   "start": 0.8,
+   "end": 1.32
   },
   {
    "word": "in",
-   "start": 1.26,
-   "end": 1.52
+   "start": 1.32,
+   "end": 1.606
   },
   {
    "word": "GTA",
-   "start": 1.52,
-   "end": 1.84
+   "start": 1.606,
+   "end": 2.034
   },
   {
    "word": "6.",
-   "start": 1.84,
-   "end": 2.28
+   "start": 2.034,
+   "end": 2.32
   },
   {
    "word": "Go",
-   "start": 2.22,
-   "end": 2.4
+   "start": 2.28,
+   "end": 2.44
   },
   {
    "word": "here,",
-   "start": 2.4,
-   "end": 2.58
+   "start": 2.44,
+   "end": 2.64
   },
   {
    "word": "to",
-   "start": 2.58,
-   "end": 2.72
+   "start": 2.64,
+   "end": 2.76
   },
   {
    "word": "the",
-   "start": 2.72,
-   "end": 2.84
+   "start": 2.76,
+   "end": 2.86
   },
   {
    "word": "Capri",
-   "start": 2.84,
-   "end": 2.98
+   "start": 2.86,
+   "end": 3.04
   },
   {
    "word": "construction",
-   "start": 2.98,
-   "end": 3.28
+   "start": 3.04,
+   "end": 3.34
   },
   {
    "word": "yard,",
-   "start": 3.28,
-   "end": 3.54
+   "start": 3.34,
+   "end": 3.64
   },
   {
    "word": "near",
-   "start": 3.54,
-   "end": 3.72
+   "start": 3.64,
+   "end": 3.8
   },
   {
    "word": "the",
-   "start": 3.72,
-   "end": 3.86
+   "start": 3.8,
+   "end": 3.96
   },
   {
    "word": "pier.",
-   "start": 3.86,
-   "end": 4.16
+   "start": 3.96,
+   "end": 4.24
   },
   {
    "word": "Find",
-   "start": 4.06,
+   "start": 4.16,
    "end": 4.36
   },
   {
    "word": "the",
    "start": 4.36,
-   "end": 4.48
+   "end": 4.5
   },
   {
    "word": "yellow",
-   "start": 4.48,
-   "end": 4.6
+   "start": 4.5,
+   "end": 4.64
   },
   {
    "word": "container,",
-   "start": 4.6,
-   "end": 4.9
+   "start": 4.64,
+   "end": 5.02
   },
   {
    "word": "blocked",
-   "start": 4.9,
-   "end": 5.14
-  },
-  {
-   "word": "by",
-   "start": 5.14,
+   "start": 5.02,
    "end": 5.32
   },
   {
-   "word": "debris.",
+   "word": "by",
    "start": 5.32,
-   "end": 5.68
+   "end": 5.48
+  },
+  {
+   "word": "debris.",
+   "start": 5.48,
+   "end": 5.82
   },
   {
    "word": "Drive",
-   "start": 5.6,
-   "end": 5.86
+   "start": 5.82,
+   "end": 5.96
   },
   {
    "word": "the",
-   "start": 5.86,
-   "end": 5.98
+   "start": 5.96,
+   "end": 6.06
   },
   {
    "word": "bulldozer",
-   "start": 5.98,
-   "end": 6.22
+   "start": 6.06,
+   "end": 6.42
   },
   {
    "word": "to",
-   "start": 6.22,
-   "end": 6.36
+   "start": 6.42,
+   "end": 6.56
   },
   {
    "word": "clear",
-   "start": 6.36,
-   "end": 6.46
+   "start": 6.56,
+   "end": 6.7
   },
   {
    "word": "it.",
-   "start": 6.46,
-   "end": 6.68
+   "start": 6.7,
+   "end": 6.94
   },
   {
    "word": "Then",
-   "start": 6.48,
-   "end": 6.74
+   "start": 6.72,
+   "end": 7
   },
   {
    "word": "cut",
-   "start": 6.74,
-   "end": 6.86
+   "start": 7,
+   "end": 7.12
   },
   {
    "word": "the",
-   "start": 6.86,
-   "end": 6.96
+   "start": 7.12,
+   "end": 7.26
   },
   {
    "word": "door",
-   "start": 6.96,
-   "end": 7.06
+   "start": 7.26,
+   "end": 7.36
   },
   {
    "word": "open",
-   "start": 7.06,
-   "end": 7.28
+   "start": 7.36,
+   "end": 7.56
   },
   {
    "word": "with",
-   "start": 7.28,
-   "end": 7.4
+   "start": 7.56,
+   "end": 7.7
   },
   {
    "word": "the",
-   "start": 7.4,
-   "end": 7.52
+   "start": 7.7,
+   "end": 7.76
   },
   {
    "word": "cut-off",
-   "start": 7.52,
-   "end": 7.72
+   "start": 7.76,
+   "end": 8.04
   },
   {
    "word": "tool.",
-   "start": 7.72,
-   "end": 8.02
+   "start": 8.04,
+   "end": 8.32
   },
   {
-   "word": "Inside,",
-   "start": 7.78,
-   "end": 8.52
+   "word": "You",
+   "start": 8.16,
+   "end": 8.42
   },
   {
-   "word": "a",
-   "start": 8.52,
-   "end": 8.6
+   "word": "unlock",
+   "start": 8.42,
+   "end": 8.66
   },
   {
-   "word": "custom",
-   "start": 8.6,
-   "end": 8.7
+   "word": "that",
+   "start": 8.66,
+   "end": 8.84
   },
   {
-   "word": "GT-R",
-   "start": 8.7,
+   "word": "tool",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "in",
+   "start": 8.98,
    "end": 9.12
   },
   {
-   "word": "waits,",
+   "word": "chapter",
    "start": 9.12,
    "end": 9.3
   },
   {
-   "word": "ready",
+   "word": "three.",
    "start": 9.3,
-   "end": 9.5
-  },
-  {
-   "word": "to",
-   "start": 9.5,
    "end": 9.62
   },
   {
-   "word": "drive",
+   "word": "Inside,",
    "start": 9.62,
-   "end": 9.8
-  },
-  {
-   "word": "away.",
-   "start": 9.8,
    "end": 10.06
   },
   {
+   "word": "a",
+   "start": 10.06,
+   "end": 10.16
+  },
+  {
+   "word": "custom",
+   "start": 10.16,
+   "end": 10.4
+  },
+  {
+   "word": "GT-R",
+   "start": 10.4,
+   "end": 10.86
+  },
+  {
+   "word": "waits,",
+   "start": 10.86,
+   "end": 11.14
+  },
+  {
+   "word": "ready",
+   "start": 11.14,
+   "end": 11.32
+  },
+  {
+   "word": "to",
+   "start": 11.32,
+   "end": 11.46
+  },
+  {
+   "word": "drive",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "away.",
+   "start": 11.64,
+   "end": 11.98
+  },
+  {
    "word": "It",
-   "start": 9.82,
-   "end": 10.24
+   "start": 11.66,
+   "end": 12.1
   },
   {
    "word": "is",
-   "start": 10.24,
-   "end": 10.32
+   "start": 12.1,
+   "end": 12.2
   },
   {
    "word": "unlocked,",
-   "start": 10.32,
-   "end": 10.78
+   "start": 12.2,
+   "end": 12.6
   },
   {
    "word": "so",
-   "start": 10.78,
-   "end": 10.88
+   "start": 12.6,
+   "end": 12.72
   },
   {
    "word": "just",
-   "start": 10.88,
-   "end": 11.06
+   "start": 12.72,
+   "end": 12.9
   },
   {
    "word": "hop",
-   "start": 11.06,
-   "end": 11.22
+   "start": 12.9,
+   "end": 13.04
   },
   {
-   "word": "in.",
-   "start": 11.22,
-   "end": 11.7
+   "word": "in",
+   "start": 13.04,
+   "end": 13.2
+  },
+  {
+   "word": "and",
+   "start": 13.2,
+   "end": 13.3
+  },
+  {
+   "word": "take",
+   "start": 13.3,
+   "end": 13.46
+  },
+  {
+   "word": "it",
+   "start": 13.46,
+   "end": 13.58
+  },
+  {
+   "word": "for",
+   "start": 13.58,
+   "end": 13.68
+  },
+  {
+   "word": "a",
+   "start": 13.68,
+   "end": 13.78
+  },
+  {
+   "word": "spin.",
+   "start": 13.78,
+   "end": 14.44
   }
  ]
 }

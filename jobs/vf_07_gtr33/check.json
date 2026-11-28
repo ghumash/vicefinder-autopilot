@@ -1,22 +1,18 @@
 {
- "ok": false,
- "errors": [
-  "1. длина 11.8 с, нужно 12-35 с"
- ],
- "warnings": [
-  "13. Demucs снял только 7.9 дБ: в исходнике чужой монтаж (музыка, эффекты) - лучше кадры из стрима или клипа 1080p"
- ],
+ "ok": true,
+ "errors": [],
+ "warnings": [],
  "info": {
-  "duration": 11.8,
-  "wps": 4.87,
-  "voice_tempo": 0.956,
+  "duration": 14.4,
+  "wps": 4.85,
+  "voice_tempo": 1.085,
   "lufs": -14.1,
-  "true_peak": -1.4,
+  "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 124,
-   "contrast": 80,
-   "sharp": 415
+   "luma": 152,
+   "contrast": 90,
+   "sharp": 420
   }
  }
 }
