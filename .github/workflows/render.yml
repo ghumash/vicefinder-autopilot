@@ -1,7 +1,7 @@
 # Монтаж ролика ViceFinder на сервере GitHub (исходник - 03_Vice_Explained/pipeline/cloud/render.yml в репозитории Claude;
-# здесь - .github/workflows/render.yml в ghumash/vicefinder-autopilot). Как render.yml у Live From Vice.
+# здесь - .github/workflows/render.yml в ghumash/vicefinder-autopilot). Ни от одного другого проекта не зависит.
 # Задание = jobs/<папка>/explainer.json (формат - шапка render/make_explainer.py) + "sources": [{"file": "src/a.mp4",
-#   "lfv_asset": "<id>.mp4" (файл автопоиска Live From Vice, релиз «jobs» в ghumash/lfv-autopilot) | "url": "...",
+#   "vf_asset": "<id>.mp4" (свой поиск кадров vf_scout.py, релиз «finds» этого репозитория) | "url": "...",
 #   "prebuilt": true - ролик собран на компьютере (clip.mp4 уже в релизе clips), не собирать.
 #   "section": [s, e] (кусок записи стрима), "game": "x,y,w,h" (для вертикального Reels - только игра, без вебки и надписей)}].
 # Результат: релиз «clips» - <папка>.mp4, <папка>_cover.jpg, <папка>_cover_yt.jpg; в репозиторий - jobs/<папка>/
@@ -53,7 +53,6 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.VF_GROQ_KEY }}
           GH_TOKEN: ${{ github.token }}
-          LFV_TOKEN: ${{ secrets.VF_LFV_TOKEN }}
           KOKORO_DIR: /home/runner/kokoro
           VF_DEMUCS_PY: python
         run: |
@@ -66,9 +65,8 @@ jobs:
           w = Path(sys.argv[1]); c = json.loads((w / "explainer.json").read_text(encoding="utf-8"))
           for s in c.get("sources", []):
               out = w / s["file"]; raw = out.with_suffix(".raw.mp4"); out.parent.mkdir(parents=True, exist_ok=True)
-              if s.get("lfv_asset"):
-                  subprocess.run(["gh", "release", "download", "jobs", "-R", "ghumash/lfv-autopilot", "-p", s["lfv_asset"],
-                                  "-O", str(raw)], check=True, env={**os.environ, "GH_TOKEN": os.environ["LFV_TOKEN"]})
+              if s.get("vf_asset"):
+                  subprocess.run(["gh", "release", "download", "finds", "-p", s["vf_asset"], "-O", str(raw)], check=True)
               else:
                   a, b = s["section"]
                   subprocess.run(["yt-dlp", "-q", "-f", "bv*[height<=1080]+ba/b[height<=1080]/b", "--download-sections",

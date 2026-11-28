@@ -1,0 +1,44 @@
+# Свой поиск кадров ViceFinder (исходник - 03_Vice_Explained/pipeline/cloud/scout.yml в репозитории Claude;
+# здесь - .github/workflows/scout.yml в ghumash/vicefinder-autopilot). Скрипт - render/vf_scout.py.
+# Клипы зрителей и эфиры Kick/Twitch с GTA 6 -> scout/<id>/ (кадры, расшифровка, сетка) + релиз «finds».
+# Запуск: каждые 3 часа (за 20 мин до облачного редактора) + в конце каждого запуска редактор пушит scout/tick.txt.
+# Ни от одного другого проекта не зависит (Тигран 2026-11-28): свои секреты VF_*, свой релиз.
+name: scout
+on:
+  schedule:
+    - cron: "30 2-23/3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scout/tick.txt", "scout/sources.json"]
+permissions:
+  contents: write
+concurrency:
+  group: scout
+  cancel-in-progress: false
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: scout
+        env:
+          GROQ_API_KEY: ${{ secrets.VF_GROQ_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy pillow yt-dlp
+          python -X utf8 render/vf_scout.py
+      - name: save
+        run: |
+          git config user.name "vf-scout"
+          git config user.email "vf-scout@users.noreply.github.com"
+          git add scout
+          git diff --cached --quiet && exit 0
+          git commit -m "scout: new finds"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

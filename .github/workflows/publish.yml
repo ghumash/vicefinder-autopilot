@@ -1,5 +1,5 @@
 # Выход одобренного ролика ViceFinder на YouTube (исходник - 03_Vice_Explained/pipeline/cloud/publish.yml в репозитории
-# Claude; здесь - .github/workflows/publish.yml в ghumash/vicefinder-autopilot). Как publish.yml у Live From Vice.
+# Claude; здесь - .github/workflows/publish.yml в ghumash/vicefinder-autopilot).
 # jobs/<папка>/approved.txt (ставит облачный редактор) -> ролик и обложки из релиза «clips» -> vf_upload.py up --fast:
 # private с publishAt на ближайший свободный час 9-23 ET (свежее - в тот же день) -> jobs/<папка>/published.json и строка
 # в publications.md. Каждый час: одобренные, но не выложенные (лимит загрузок YouTube на сутки) - снова; обложка

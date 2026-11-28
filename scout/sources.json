@@ -1,0 +1,12 @@
+{
+ "_": "Источники поиска кадров ViceFinder (render/vf_scout.py; в vicefinder-autopilot - scout/sources.json). Всегда - лучшие клипы суток категории GTA VI на Kick. Плюс каналы стримеров Kick/Twitch, которые много ходят по карте GTA 6 (места, предметы, миссии). Не добавлять: IShowSpeed, Adin Ross, xQc (страйки). Список ведёт редактор ViceFinder сам.",
+ "kick": [
+  "n3on"
+ ],
+ "twitch": [
+  "kaicenat",
+  "lacy",
+  "jasontheween",
+  "jynxzi"
+ ]
+}

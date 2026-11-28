@@ -1,5 +1,5 @@
 # Снимок аналитики ViceFinder раз в день (исходник - 03_Vice_Explained/pipeline/cloud/analytics.yml в репозитории Claude;
-# здесь - .github/workflows/analytics.yml в ghumash/vicefinder-autopilot). Скрипт - vf_analytics.py, формат как у Live From Vice.
+# здесь - .github/workflows/analytics.yml в ghumash/vicefinder-autopilot). Скрипт - vf_analytics.py.
 name: analytics
 on:
   schedule:
