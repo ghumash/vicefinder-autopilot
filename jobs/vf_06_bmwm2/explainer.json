@@ -1,7 +1,7 @@
 {
  "hook": "Hidden *BMW M2*",
  "title": "Where to Find the BMW M2 in GTA 6 (Burning Cypher)",
- "script": "How to get the Burning Cypher in GTA 6, the BMW M2 lookalike. Go here, to Port Gellhorn in Kelly County. Find an orange Scoop container. Cut the door open with the cut-off tool. Inside, a tuned track car is waiting. Heads up, it may carry a tracker.",
+ "script": "How to get the Burning Cypher in GTA 6, the BMW M2 lookalike. Go here, to Port Gellhorn in Kelly County. Find an orange Scoop container. Cut the door open with the cut-off tool. Inside, a tuned track car is waiting. Drive it out and enjoy. Heads up, it may carry a tracker.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -59,12 +59,19 @@
    "start": 31.5,
    "end": 33.5,
    "x": 960,
-   "until": "Heads"
+   "until": "enjoy"
   },
   {
    "src": "src/a.mp4",
    "start": 34.0,
-   "end": 36.5,
+   "end": 36.0,
+   "x": 960,
+   "until": "Heads"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36.5,
+   "end": 39.0,
    "x": 960
   }
  ],
@@ -73,7 +80,7 @@
  "cover": {
   "text": "HIDDEN *M2*",
   "badge": "WHERE TO FIND",
-  "t": 1.7
+  "t": 2.4
  },
  "credit": "Gameplay: 1chr1zz - https://www.instagram.com/reel/DgQnG1KxrHp/"
 }
