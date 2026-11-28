@@ -6,7 +6,7 @@
  "layout": "full",
  "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
  "shots": [
-  {"src": "src/concon.mp4", "start": 135.0, "end": 138.5, "x": 960, "until": "Go"},
+  {"src": "src/concon.mp4", "start": 135.0, "end": 137.5, "x": 960, "until": "Go"},
   {"map": "@/assets/map/leonida.jpg", "pin": [3810, 4200], "until": "Cuba"},
   {"src": "src/concon.mp4", "start": 70.0, "end": 72.6, "x": 960, "until": "Jobs"},
   {"src": "src/concon.mp4", "start": 86.6, "end": 89.0, "x": 960, "until": "shop"},
@@ -14,7 +14,7 @@
   {"src": "src/concon.mp4", "start": 122.0, "end": 125.5, "x": 960, "until": "chain"},
   {"src": "src/concon.mp4", "start": 128.0, "end": 131.5, "x": 960, "until": "Yasmani"},
   {"src": "src/concon.mp4", "start": 131.5, "end": 134.5, "x": 960, "until": "shop"},
-  {"src": "src/concon.mp4", "start": 135.0, "end": 138.5, "x": 960, "until": "Gun"},
+  {"src": "src/concon.mp4", "start": 137.5, "end": 140.5, "x": 960, "until": "Gun"},
   {"src": "src/concon.mp4", "start": 172.0, "end": 176.0, "x": 960}
  ],
  "music": "@/assets/music/hypnosis.mp3",
