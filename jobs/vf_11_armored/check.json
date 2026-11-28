@@ -1,7 +1,7 @@
 {
  "ok": false,
  "errors": [
-  "9. фон обложки тёмный или мыльный {'luma': 93, 'contrast': 67, 'sharp': 264} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+  "9. фон обложки тёмный или мыльный {'luma': 115, 'contrast': 66, 'sharp': 293} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
  ],
  "warnings": [],
  "info": {
@@ -12,9 +12,9 @@
   "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 93,
-   "contrast": 67,
-   "sharp": 264
+   "luma": 115,
+   "contrast": 66,
+   "sharp": 293
   }
  }
 }
