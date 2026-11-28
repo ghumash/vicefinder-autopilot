@@ -1,0 +1,311 @@
+{
+ "key": "d091fac51c4f",
+ "tempo": 0.935,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.04,
+   "end": 0.14
+  },
+  {
+   "word": "get",
+   "start": 0.14,
+   "end": 0.22
+  },
+  {
+   "word": "a",
+   "start": 0.22,
+   "end": 0.32
+  },
+  {
+   "word": "free",
+   "start": 0.32,
+   "end": 0.46
+  },
+  {
+   "word": "Bugatti",
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "word": "in",
+   "start": 0.72,
+   "end": 0.9
+  },
+  {
+   "word": "GTA",
+   "start": 0.9,
+   "end": 1.22
+  },
+  {
+   "word": "6.",
+   "start": 1.22,
+   "end": 1.7
+  },
+  {
+   "word": "Go",
+   "start": 1.36,
+   "end": 1.82
+  },
+  {
+   "word": "here,",
+   "start": 1.82,
+   "end": 2
+  },
+  {
+   "word": "to",
+   "start": 2,
+   "end": 2.16
+  },
+  {
+   "word": "Starfish",
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "word": "Island.",
+   "start": 2.48,
+   "end": 2.86
+  },
+  {
+   "word": "Find",
+   "start": 2.86,
+   "end": 3.1
+  },
+  {
+   "word": "the",
+   "start": 3.1,
+   "end": 3.2
+  },
+  {
+   "word": "mansion",
+   "start": 3.2,
+   "end": 3.42
+  },
+  {
+   "word": "garage",
+   "start": 3.42,
+   "end": 3.62
+  },
+  {
+   "word": "with",
+   "start": 3.62,
+   "end": 3.92
+  },
+  {
+   "word": "the",
+   "start": 3.92,
+   "end": 4
+  },
+  {
+   "word": "blue",
+   "start": 4,
+   "end": 4.14
+  },
+  {
+   "word": "Thrax",
+   "start": 4.14,
+   "end": 4.3
+  },
+  {
+   "word": "inside.",
+   "start": 4.3,
+   "end": 4.86
+  },
+  {
+   "word": "The",
+   "start": 4.4,
+   "end": 5
+  },
+  {
+   "word": "door",
+   "start": 5,
+   "end": 5.12
+  },
+  {
+   "word": "is",
+   "start": 5.12,
+   "end": 5.26
+  },
+  {
+   "word": "shut,",
+   "start": 5.26,
+   "end": 5.46
+  },
+  {
+   "word": "so",
+   "start": 5.46,
+   "end": 5.6
+  },
+  {
+   "word": "park",
+   "start": 5.6,
+   "end": 5.76
+  },
+  {
+   "word": "a",
+   "start": 5.76,
+   "end": 5.9
+  },
+  {
+   "word": "truck",
+   "start": 5.9,
+   "end": 6.02
+  },
+  {
+   "word": "beside",
+   "start": 6.02,
+   "end": 6.26
+  },
+  {
+   "word": "it",
+   "start": 6.26,
+   "end": 6.4
+  },
+  {
+   "word": "and",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "word": "climb",
+   "start": 6.48,
+   "end": 6.66
+  },
+  {
+   "word": "the",
+   "start": 6.66,
+   "end": 6.8
+  },
+  {
+   "word": "ladder",
+   "start": 6.8,
+   "end": 6.98
+  },
+  {
+   "word": "over.",
+   "start": 6.98,
+   "end": 7.32
+  },
+  {
+   "word": "Inside,",
+   "start": 7.0,
+   "end": 7.86
+  },
+  {
+   "word": "the",
+   "start": 7.86,
+   "end": 7.92
+  },
+  {
+   "word": "Thrax",
+   "start": 7.92,
+   "end": 8.14
+  },
+  {
+   "word": "is",
+   "start": 8.14,
+   "end": 8.24
+  },
+  {
+   "word": "waiting.",
+   "start": 8.24,
+   "end": 8.6
+  },
+  {
+   "word": "Drive",
+   "start": 8.26,
+   "end": 8.82
+  },
+  {
+   "word": "it",
+   "start": 8.82,
+   "end": 8.92
+  },
+  {
+   "word": "to",
+   "start": 8.92,
+   "end": 9
+  },
+  {
+   "word": "Pay",
+   "start": 9,
+   "end": 9.16
+  },
+  {
+   "word": "and",
+   "start": 9.16,
+   "end": 9.28
+  },
+  {
+   "word": "Spray",
+   "start": 9.28,
+   "end": 9.48
+  },
+  {
+   "word": "and",
+   "start": 9.48,
+   "end": 9.66
+  },
+  {
+   "word": "register",
+   "start": 9.66,
+   "end": 9.94
+  },
+  {
+   "word": "it",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "word": "for",
+   "start": 10.06,
+   "end": 10.175
+  },
+  {
+   "word": "seventy",
+   "start": 10.175,
+   "end": 10.445
+  },
+  {
+   "word": "thousand",
+   "start": 10.445,
+   "end": 10.752
+  },
+  {
+   "word": "dollars.",
+   "start": 10.752,
+   "end": 11.06
+  },
+  {
+   "word": "Now",
+   "start": 10.772,
+   "end": 11.3
+  },
+  {
+   "word": "the",
+   "start": 11.3,
+   "end": 11.4
+  },
+  {
+   "word": "Bugatti",
+   "start": 11.4,
+   "end": 11.66
+  },
+  {
+   "word": "is",
+   "start": 11.66,
+   "end": 11.82
+  },
+  {
+   "word": "yours.",
+   "start": 11.82,
+   "end": 12.24
+  }
+ ]
+}
