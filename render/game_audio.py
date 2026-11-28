@@ -1,6 +1,6 @@
 """Звук игры под диктором Vice Explained: только звуки игры - без голоса стримера и без музыки (радио, треки).
 
-Зачем (по опыту Live From Vice, pipeline/mute_music.py там): игровое радио и музыка стрима - Content ID; голос стримера
+Зачем: игровое радио и музыка стрима - Content ID; голос стримера
 под нашим диктором - каша и признак «чужого контента». Demucs (htdemucs, CPU) делит звук на голос / ударные / бас /
 прочее: голос выбрасываем целиком, а там, где бас и ударные звучат вместе и долго (музыка), глушим и остальное.
 Запуск - Python из venv demucs (%LOCALAPPDATA%/claude-venvs/demucs):
@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 
-FRAME, MUSIC_DB, HOLD, FADE = 0.5, -38.0, 6, 0.25     # как в Live From Vice: шаг 0,5 с, порог музыки, сглаживание 3 с
+FRAME, MUSIC_DB, HOLD, FADE = 0.5, -38.0, 6, 0.25     # шаг 0,5 с, порог музыки, сглаживание 3 с
 
 
 def rms_db(x, sr):

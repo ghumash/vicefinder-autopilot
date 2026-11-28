@@ -1,6 +1,6 @@
 """Снимок аналитики ViceFinder раз в день (сервер GitHub, analytics.yml в ghumash/vicefinder-autopilot).
 
-Формат - как у Live From Vice, чтобы ежедневный отчёт (04_Система/Отчёты/_Задание.md) читал оба канала одинаково:
+Формат - общий для ежедневного отчёта (04_Система/Отчёты/_Задание.md):
 analytics/данные/<ГГГГ-ММ-ДД>.json = {"date", "accounts": {"youtube": {subscriberCount, viewCount, videoCount}},
 "youtube": [{id, title, published, views_public, likes, comments}], "instagram": [] (позже)}.
 Токен - VF_YT_TOKEN_FILE (секрет VF_YT_TOKEN), канал - vf_upload.CHANNEL_ID. Запуск: python vf_analytics.py

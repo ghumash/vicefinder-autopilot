@@ -1,16 +1,15 @@
-"""Загрузка роликов ViceFinder на YouTube через API (как yt_upload.py у Live From Vice, свой канал и свой токен).
+"""Загрузка роликов ViceFinder на YouTube через API (свой канал, свой проект Google Cloud, свой токен).
 
-  python vf_upload.py auth                    # вход аккаунтом канала ViceFinder (OAuth-клиент LFV Uploader, проект lfv-uploader)
+  python vf_upload.py auth                    # вход аккаунтом канала ViceFinder (OAuth-клиент «ViceFinder robot», свой проект vicefinder-uploader; ключ ~/.config/vicefinder/client_secret.json)
   python vf_upload.py up <папка> [--at "YYYY-MM-DD HH:MM"] [--dry]   # без --at - ближайший свободный слот
   python vf_upload.py queue                   # всё из upload_queue.json (список папок по порядку) - по слотам
   python vf_upload.py thumbs                  # поставить cover_yt.jpg всем роликам из Публикации.md (после подтверждения телефона канала)
 Ролик грузится private с publishAt: в это время YouTube сам открывает доступ. Обложка - cover_yt.jpg (у нового
 канала без подтверждения телефона свои обложки не ставятся - тогда обложкой остаётся последний кадр ролика).
 Название - "title" в explainer.json, описание - шаблон Документы/Настройки_канала.md + кредит авторов кадров
-(streamer/source_url из clip.json исходников Live From Vice или "credit" в explainer.json). Итог - Документы/Публикации.md.
+("credit" в explainer.json + стример из clip.json рядом с исходником, если есть). Итог - Документы/Публикации.md.
 """
 import argparse
-import glob
 import json
 import os
 import sys
@@ -41,10 +40,9 @@ LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}"}
 
 
 def client_secret() -> str:
-    p = os.environ.get("VF_CLIENT_SECRET") or next(iter(sorted(glob.glob(
-        str(Path.home() / "Downloads" / "client_secret_*.json")), key=os.path.getmtime, reverse=True)), None)
-    if not p:
-        sys.exit("нет client_secret_*.json в «Загрузках»")
+    p = os.environ.get("VF_CLIENT_SECRET") or str(Path.home() / ".config" / "vicefinder" / "client_secret.json")
+    if not Path(p).exists():
+        sys.exit(f"нет ключа OAuth {p} (проект Google Cloud vicefinder-uploader)")
     return p
 
 
@@ -103,7 +101,7 @@ def free_slot(taken: list, after: datetime) -> datetime:
 
 
 def fast_slot(taken: list) -> datetime:
-    """Свежая тема - в тот же день (правило Live From Vice 2026-11-25): ближайший целый час 9-23 ET через LEAD+,
+    """Свежая тема - в тот же день (правило Тиграна 2026-11-25): ближайший целый час 9-23 ET через LEAD+,
     в который не выходит другой ролик (±25 мин)."""
     t = (datetime.now(timezone.utc) + LEAD).astimezone(ET).replace(minute=0, second=0, microsecond=0)
     t += timedelta(hours=1)
@@ -115,7 +113,7 @@ def fast_slot(taken: list) -> datetime:
 
 
 def credits(cfg: dict, folder: Path) -> list[str]:
-    """Кредит авторов кадров: "credit" из explainer.json + стример из clip.json каждого исходника Live From Vice."""
+    """Кредит авторов кадров: "credit" из explainer.json + стример из clip.json рядом с исходником (если есть)."""
     out = [cfg["credit"]] if cfg.get("credit") else []
     for s in cfg.get("shots", []):
         cj = (folder / s["src"]).parent / "clip.json" if "src" in s else None

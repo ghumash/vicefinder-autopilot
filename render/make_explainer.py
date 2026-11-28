@@ -10,7 +10,7 @@ explainer.json (пути - относительно папки файла):
   "shots": [                                        # по порядку; длина шота - до слова "until" в голосе
     {"map": "@/assets/map/kelly.png", "from": [960, 600, 1000], "to": [780, 700, 420],   # или end-start
      "pin": [780, 696], "label": "KELLY COUNTY", "until": "Starlet"},  # карта: окно 9:16 (центр x,y, высота)
-    {"src": "../../01_GTA6_Shorts/clips/gta6_16_ufo/src.mp4", "start": 1, "end": 9, "x": 960,
+    {"src": "src/a.mp4", "start": 1, "end": 9, "x": 960,
      "box": [0, 0, 1920, 1080], "until": "help", "whoosh": true}],
   "music": "@/assets/music/hypnosis.mp3", "music_gap": 17,  # музыка на столько дБ тише голоса
   "game_under": 42,                                 # игра на столько LU тише голоса (как k01; не трогать без Тиграна)
@@ -52,7 +52,7 @@ CTA = r"*Subscribe*\Nfor daily GTA 6 guides"  # текст сверху посл
 W, H, FPS = 1080, 1920, 30
 TEAL, ORANGE, NIGHT = "00C4FC", "FF8A3D", "0B1026"   # акцент - голубой из интро (#00C4FC), основной синий интро - BLUE
 BLUE, NAVY = "0050FB", "06164A"                       # обводка субтитров - тёмно-синяя (в тон интро)
-SAFE_X0, SAFE_X1 = 110, 970                     # телефоны срезают края (как в Live From Vice)
+SAFE_X0, SAFE_X1 = 110, 970                     # телефоны срезают края
 SUB_Y = {"full": 1380, "blur": 1530}
 
 
@@ -404,7 +404,7 @@ def ts(t: float) -> str:
 
 
 def subtitles(cfg: dict, words: list[dict], folder: Path, dur: float) -> Path:
-    """Субтитры как у Live From Vice: по 1-2 слова, Luckiest Guy, белый с чёрной обводкой, текущее слово - бирюза.
+    """Субтитры: по 1-2 слова, Luckiest Guy, белый с чёрной обводкой, текущее слово - бирюза.
     Хук сверху первые ~2,5 с (*слово* - бирюзой)."""
     y = SUB_Y[cfg.get("layout", "full")]
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
