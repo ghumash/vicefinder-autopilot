@@ -48,7 +48,7 @@ jobs:
         id: list
         run: |
           if [ -n "${{ github.event.inputs.folder }}" ]; then echo "folders=${{ github.event.inputs.folder }}" >> $GITHUB_OUTPUT
-          else echo "folders=$(git diff --name-only $(git cat-file -e ${{ github.event.before }} 2>/dev/null && echo ${{ github.event.before }} || echo HEAD~1) HEAD -- 'jobs/*/explainer.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+          else echo "folders=$(git diff --name-only --diff-filter=AM $(git cat-file -e ${{ github.event.before }} 2>/dev/null && echo ${{ github.event.before }} || echo HEAD~1) HEAD -- 'jobs/*/explainer.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
       - name: render
         env:
           GROQ_API_KEY: ${{ secrets.VF_GROQ_KEY }}
