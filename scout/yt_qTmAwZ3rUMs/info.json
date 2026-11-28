@@ -1,0 +1,15 @@
+{
+ "id": "yt_qTmAwZ3rUMs",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Gamers Heroes",
+ "title": "How To Unlock The Clone Key In GTA 6",
+ "views": 252204,
+ "duration_s": 68,
+ "url": "https://www.youtube.com/watch?v=qTmAwZ3rUMs",
+ "query": "gta 6 key cloner location",
+ "topic": "key cloner",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'b[height<=1080]/b', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_qTmAwZ3rUMs_raw.mp4', 'https://www.youtube.com/watch?v=qTmAwZ3rUMs']' returned non-zero exit status 1.",
+ "found": "2026-11-28T12:31:14+00:00"
+}

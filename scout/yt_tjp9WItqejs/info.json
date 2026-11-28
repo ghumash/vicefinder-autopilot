@@ -1,0 +1,15 @@
+{
+ "id": "yt_tjp9WItqejs",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Arekkz Gaming",
+ "title": "GTA 6 - How to Get the FASTEST & BEST Car EARLY! (Secret Quest & FREE Thrax Bugatti Divo)",
+ "views": 248163,
+ "duration_s": 664,
+ "url": "https://www.youtube.com/watch?v=tjp9WItqejs",
+ "query": "gta 6 free bugatti thrax location",
+ "topic": "free Bugatti Thrax",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'b[height<=1080]/b', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_tjp9WItqejs_raw.mp4', 'https://www.youtube.com/watch?v=tjp9WItqejs']' returned non-zero exit status 1.",
+ "found": "2026-11-28T12:31:14+00:00"
+}

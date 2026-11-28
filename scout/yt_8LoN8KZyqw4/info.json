@@ -1,0 +1,15 @@
+{
+ "id": "yt_8LoN8KZyqw4",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "MrDalekJD",
+ "title": "How To Get The FASTEST CAR In GTA 6 FOR FREE! (Secret Thrax Bugatti Guide)",
+ "views": 86180,
+ "duration_s": 718,
+ "url": "https://www.youtube.com/watch?v=8LoN8KZyqw4",
+ "query": "gta 6 free bugatti thrax location",
+ "topic": "free Bugatti Thrax",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'b[height<=1080]/b', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_8LoN8KZyqw4_raw.mp4', 'https://www.youtube.com/watch?v=8LoN8KZyqw4']' returned non-zero exit status 1.",
+ "found": "2026-11-28T12:31:14+00:00"
+}
