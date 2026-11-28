@@ -1,0 +1,24 @@
+{
+ "hook": "Get the *Snap Gun*",
+ "title": "How to Get the Snap Gun in GTA 6 (Yasmani's Shop)",
+ "script": "How to get the Snap Gun in GTA 6. Go here, to Little Cuba. Do Yasmani's Jewelry Jobs. Rob the pawn shop, safe code one six eight zero, and take the skull chain. Sell it to Yasmani, in the back room of his vape shop. He hands you the Snap Gun. Now you open locked doors quietly.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
+ "shots": [
+  {"src": "src/concon.mp4", "start": 135.0, "end": 138.5, "x": 960, "until": "Go"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [3810, 4200], "until": "Cuba"},
+  {"src": "src/concon.mp4", "start": 70.0, "end": 72.6, "x": 960, "until": "Jobs"},
+  {"src": "src/concon.mp4", "start": 86.6, "end": 89.0, "x": 960, "until": "shop"},
+  {"src": "src/concon.mp4", "start": 89.0, "end": 92.5, "x": 960, "until": "zero"},
+  {"src": "src/concon.mp4", "start": 122.0, "end": 125.5, "x": 960, "until": "chain"},
+  {"src": "src/concon.mp4", "start": 128.0, "end": 131.5, "x": 960, "until": "Yasmani"},
+  {"src": "src/concon.mp4", "start": 131.5, "end": 134.5, "x": 960, "until": "shop"},
+  {"src": "src/concon.mp4", "start": 135.0, "end": 138.5, "x": 960, "until": "Gun"},
+  {"src": "src/concon.mp4", "start": 172.0, "end": 176.0, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "FREE *SNAP GUN*", "badge": "LITTLE CUBA"},
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
