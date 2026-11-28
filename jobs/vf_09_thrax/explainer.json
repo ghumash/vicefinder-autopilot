@@ -1,0 +1,102 @@
+{
+ "hook": "Free *Bugatti* Thrax",
+ "title": "Where to Get a Free Bugatti in GTA 6 (Thrax Garage)",
+ "script": "How to get a free Bugatti in GTA 6. Go here, to Starfish Island. Find the mansion with the shut garage. Park your car tight against the garage door, crouch in the corner, and you slip inside. The blue Thrax is waiting. Open the door and drive it out. Take it to Pay and Spray and register it for seventy thousand dollars. Now the Bugatti is yours.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "src": "src/caspahz.mp4",
+   "start": 0.0,
+   "end": 3.0,
+   "x": 900,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4535,
+    4045
+   ],
+   "until": "Island"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 59.8,
+   "end": 62.0,
+   "x": 960,
+   "until": "garage"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 63.0,
+   "end": 65.4,
+   "x": 800,
+   "until": "door"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 66.0,
+   "end": 68.4,
+   "x": 860,
+   "until": "corner"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 78.0,
+   "end": 80.6,
+   "x": 900,
+   "until": "inside"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 82.6,
+   "end": 84.6,
+   "x": 820,
+   "until": "waiting"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 87.6,
+   "end": 90.6,
+   "x": 820,
+   "until": "out"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 92.6,
+   "end": 95.0,
+   "x": 960,
+   "until": "Spray"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 96.0,
+   "end": 98.6,
+   "x": 960,
+   "until": "dollars"
+  },
+  {
+   "src": "src/caspahz.mp4",
+   "start": 102.0,
+   "end": 106.0,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *BUGATTI*",
+  "badge": "STARFISH ISLAND",
+  "t": 10.4
+ },
+ "credit": "Gameplay: Caspahz - https://www.youtube.com/watch?v=-mzJSlSHK-A",
+ "out": "clip.mp4",
+ "prebuilt": true
+}

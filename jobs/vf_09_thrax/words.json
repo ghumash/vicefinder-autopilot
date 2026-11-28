@@ -1,0 +1,341 @@
+{
+ "key": "b462c4f2ebbe",
+ "tempo": 1.09,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.02,
+   "end": 0.14
+  },
+  {
+   "word": "get",
+   "start": 0.14,
+   "end": 0.18
+  },
+  {
+   "word": "a",
+   "start": 0.18,
+   "end": 0.3
+  },
+  {
+   "word": "free",
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "word": "Bugatti",
+   "start": 0.42,
+   "end": 0.74
+  },
+  {
+   "word": "in",
+   "start": 0.74,
+   "end": 0.9
+  },
+  {
+   "word": "GTA",
+   "start": 0.9,
+   "end": 1.28
+  },
+  {
+   "word": "6.",
+   "start": 1.28,
+   "end": 1.74
+  },
+  {
+   "word": "Go",
+   "start": 1.68,
+   "end": 1.84
+  },
+  {
+   "word": "here,",
+   "start": 1.84,
+   "end": 2.04
+  },
+  {
+   "word": "to",
+   "start": 2.04,
+   "end": 2.18
+  },
+  {
+   "word": "Starfish",
+   "start": 2.18,
+   "end": 2.54
+  },
+  {
+   "word": "Island.",
+   "start": 2.54,
+   "end": 2.98
+  },
+  {
+   "word": "Find",
+   "start": 2.88,
+   "end": 3.08
+  },
+  {
+   "word": "the",
+   "start": 3.08,
+   "end": 3.2
+  },
+  {
+   "word": "mansion",
+   "start": 3.2,
+   "end": 3.34
+  },
+  {
+   "word": "with",
+   "start": 3.34,
+   "end": 3.54
+  },
+  {
+   "word": "the",
+   "start": 3.54,
+   "end": 3.62
+  },
+  {
+   "word": "shut",
+   "start": 3.62,
+   "end": 3.76
+  },
+  {
+   "word": "garage.",
+   "start": 3.76,
+   "end": 4.28
+  },
+  {
+   "word": "Park",
+   "start": 4.22,
+   "end": 4.4
+  },
+  {
+   "word": "your",
+   "start": 4.4,
+   "end": 4.54
+  },
+  {
+   "word": "car",
+   "start": 4.54,
+   "end": 4.7
+  },
+  {
+   "word": "tight",
+   "start": 4.7,
+   "end": 4.94
+  },
+  {
+   "word": "against",
+   "start": 4.94,
+   "end": 5.18
+  },
+  {
+   "word": "the",
+   "start": 5.18,
+   "end": 5.34
+  },
+  {
+   "word": "garage",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "word": "door,",
+   "start": 5.52,
+   "end": 5.98
+  },
+  {
+   "word": "crouch",
+   "start": 5.98,
+   "end": 6.12
+  },
+  {
+   "word": "in",
+   "start": 6.12,
+   "end": 6.32
+  },
+  {
+   "word": "the",
+   "start": 6.32,
+   "end": 6.36
+  },
+  {
+   "word": "corner,",
+   "start": 6.36,
+   "end": 6.58
+  },
+  {
+   "word": "and",
+   "start": 6.58,
+   "end": 6.74
+  },
+  {
+   "word": "you",
+   "start": 6.74,
+   "end": 6.86
+  },
+  {
+   "word": "slip",
+   "start": 6.86,
+   "end": 7.02
+  },
+  {
+   "word": "inside.",
+   "start": 7.02,
+   "end": 7.5
+  },
+  {
+   "word": "The",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "word": "blue",
+   "start": 7.64,
+   "end": 7.818
+  },
+  {
+   "word": "Thrax",
+   "start": 7.818,
+   "end": 8.04
+  },
+  {
+   "word": "is",
+   "start": 8.04,
+   "end": 8.16
+  },
+  {
+   "word": "waiting.",
+   "start": 8.16,
+   "end": 8.5
+  },
+  {
+   "word": "Open",
+   "start": 8.48,
+   "end": 8.72
+  },
+  {
+   "word": "the",
+   "start": 8.72,
+   "end": 8.84
+  },
+  {
+   "word": "door",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "and",
+   "start": 8.98,
+   "end": 9.16
+  },
+  {
+   "word": "drive",
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "word": "it",
+   "start": 9.36,
+   "end": 9.52
+  },
+  {
+   "word": "out.",
+   "start": 9.52,
+   "end": 9.72
+  },
+  {
+   "word": "Take",
+   "start": 9.68,
+   "end": 9.86
+  },
+  {
+   "word": "it",
+   "start": 9.86,
+   "end": 9.98
+  },
+  {
+   "word": "to",
+   "start": 9.98,
+   "end": 10.04
+  },
+  {
+   "word": "Pay",
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "word": "and",
+   "start": 10.2,
+   "end": 10.32
+  },
+  {
+   "word": "Spray",
+   "start": 10.32,
+   "end": 10.52
+  },
+  {
+   "word": "and",
+   "start": 10.52,
+   "end": 10.72
+  },
+  {
+   "word": "register",
+   "start": 10.72,
+   "end": 11.04
+  },
+  {
+   "word": "it",
+   "start": 11.04,
+   "end": 11.18
+  },
+  {
+   "word": "for",
+   "start": 11.18,
+   "end": 11.291
+  },
+  {
+   "word": "seventy",
+   "start": 11.291,
+   "end": 11.549
+  },
+  {
+   "word": "thousand",
+   "start": 11.549,
+   "end": 11.845
+  },
+  {
+   "word": "dollars.",
+   "start": 11.845,
+   "end": 12.14
+  },
+  {
+   "word": "Now",
+   "start": 12.28,
+   "end": 12.44
+  },
+  {
+   "word": "the",
+   "start": 12.44,
+   "end": 12.54
+  },
+  {
+   "word": "Bugatti",
+   "start": 12.54,
+   "end": 12.86
+  },
+  {
+   "word": "is",
+   "start": 12.86,
+   "end": 13.06
+  },
+  {
+   "word": "yours.",
+   "start": 13.06,
+   "end": 13.68
+  }
+ ]
+}
