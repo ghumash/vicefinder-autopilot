@@ -1,6 +1,8 @@
 {
- "ok": true,
- "errors": [],
+ "ok": false,
+ "errors": [
+  "9. фон обложки тёмный или мыльный {'luma': 118, 'contrast': 60, 'sharp': 254} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+ ],
  "warnings": [],
  "info": {
   "duration": 13.4,
@@ -10,9 +12,9 @@
   "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 151,
-   "contrast": 58,
-   "sharp": 6375
+   "luma": 118,
+   "contrast": 60,
+   "sharp": 254
   }
  }
 }
