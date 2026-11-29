@@ -19,10 +19,9 @@
  "shots": [
   {
    "src": "src/arekkz.mp4",
-   "start": 470.0,
-   "end": 473.0,
-   "x": 960,
-   "until": "Thrax"
+   "start": 469.0,
+   "end": 471.5,
+   "x": 960
   },
   {
    "src": "src/arekkz.mp4",
