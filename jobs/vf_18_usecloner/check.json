@@ -1,0 +1,20 @@
+{
+ "ok": false,
+ "errors": [
+  "6. голос ускорен в 1.104 раза - тембр меняется, Kokoro должен читать сам (speed)"
+ ],
+ "warnings": [],
+ "info": {
+  "duration": 12.8,
+  "wps": 4.84,
+  "voice_tempo": 1.104,
+  "lufs": -14.1,
+  "true_peak": -1.6,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 75,
+   "contrast": 74,
+   "sharp": 986
+  }
+ }
+}

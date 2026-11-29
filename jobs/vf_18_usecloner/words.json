@@ -1,0 +1,316 @@
+{
+ "key": "ba162dae703b",
+ "tempo": 1.104,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.04,
+   "end": 0.16
+  },
+  {
+   "word": "use",
+   "start": 0.16,
+   "end": 0.26
+  },
+  {
+   "word": "the",
+   "start": 0.26,
+   "end": 0.4
+  },
+  {
+   "word": "Key",
+   "start": 0.4,
+   "end": 0.52
+  },
+  {
+   "word": "Cloner",
+   "start": 0.52,
+   "end": 0.82
+  },
+  {
+   "word": "in",
+   "start": 0.82,
+   "end": 0.98
+  },
+  {
+   "word": "GTA",
+   "start": 0.98,
+   "end": 1.4
+  },
+  {
+   "word": "6.",
+   "start": 1.4,
+   "end": 1.8
+  },
+  {
+   "word": "Walk",
+   "start": 1.78,
+   "end": 1.98
+  },
+  {
+   "word": "up",
+   "start": 1.98,
+   "end": 2.1
+  },
+  {
+   "word": "to",
+   "start": 2.1,
+   "end": 2.2
+  },
+  {
+   "word": "the",
+   "start": 2.2,
+   "end": 2.3
+  },
+  {
+   "word": "driver's",
+   "start": 2.3,
+   "end": 2.64
+  },
+  {
+   "word": "door",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "word": "of",
+   "start": 2.8,
+   "end": 2.94
+  },
+  {
+   "word": "a",
+   "start": 2.94,
+   "end": 3.04
+  },
+  {
+   "word": "supercar",
+   "start": 3.04,
+   "end": 3.36
+  },
+  {
+   "word": "and",
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "word": "press",
+   "start": 3.52,
+   "end": 3.74
+  },
+  {
+   "word": "triangle.",
+   "start": 3.74,
+   "end": 4.36
+  },
+  {
+   "word": "Turn",
+   "start": 4.26,
+   "end": 4.46
+  },
+  {
+   "word": "the",
+   "start": 4.46,
+   "end": 4.58
+  },
+  {
+   "word": "right",
+   "start": 4.58,
+   "end": 4.72
+  },
+  {
+   "word": "stick",
+   "start": 4.72,
+   "end": 4.94
+  },
+  {
+   "word": "around",
+   "start": 4.94,
+   "end": 5.14
+  },
+  {
+   "word": "the",
+   "start": 5.14,
+   "end": 5.28
+  },
+  {
+   "word": "circle.",
+   "start": 5.28,
+   "end": 5.68
+  },
+  {
+   "word": "When",
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "word": "it",
+   "start": 5.78,
+   "end": 5.86
+  },
+  {
+   "word": "turns",
+   "start": 5.86,
+   "end": 6.08
+  },
+  {
+   "word": "darker",
+   "start": 6.08,
+   "end": 6.38
+  },
+  {
+   "word": "pink,",
+   "start": 6.38,
+   "end": 6.64
+  },
+  {
+   "word": "hold",
+   "start": 6.64,
+   "end": 6.84
+  },
+  {
+   "word": "it",
+   "start": 6.84,
+   "end": 6.96
+  },
+  {
+   "word": "there.",
+   "start": 6.96,
+   "end": 7.26
+  },
+  {
+   "word": "That",
+   "start": 7.16,
+   "end": 7.4
+  },
+  {
+   "word": "speeds",
+   "start": 7.4,
+   "end": 7.6
+  },
+  {
+   "word": "up",
+   "start": 7.6,
+   "end": 7.74
+  },
+  {
+   "word": "the",
+   "start": 7.74,
+   "end": 7.86
+  },
+  {
+   "word": "clone,",
+   "start": 7.86,
+   "end": 8.02
+  },
+  {
+   "word": "and",
+   "start": 8.02,
+   "end": 8.22
+  },
+  {
+   "word": "the",
+   "start": 8.22,
+   "end": 8.32
+  },
+  {
+   "word": "door",
+   "start": 8.32,
+   "end": 8.44
+  },
+  {
+   "word": "unlocks.",
+   "start": 8.44,
+   "end": 9
+  },
+  {
+   "word": "Get",
+   "start": 8.94,
+   "end": 9.14
+  },
+  {
+   "word": "in",
+   "start": 9.14,
+   "end": 9.26
+  },
+  {
+   "word": "and",
+   "start": 9.26,
+   "end": 9.38
+  },
+  {
+   "word": "drive",
+   "start": 9.38,
+   "end": 9.56
+  },
+  {
+   "word": "it",
+   "start": 9.56,
+   "end": 9.7
+  },
+  {
+   "word": "to",
+   "start": 9.7,
+   "end": 9.82
+  },
+  {
+   "word": "Randy.",
+   "start": 9.82,
+   "end": 10.26
+  },
+  {
+   "word": "Careful,",
+   "start": 10.22,
+   "end": 10.42
+  },
+  {
+   "word": "he",
+   "start": 10.42,
+   "end": 10.6
+  },
+  {
+   "word": "only",
+   "start": 10.6,
+   "end": 10.76
+  },
+  {
+   "word": "takes",
+   "start": 10.76,
+   "end": 10.98
+  },
+  {
+   "word": "cars",
+   "start": 10.98,
+   "end": 11.26
+  },
+  {
+   "word": "with",
+   "start": 11.26,
+   "end": 11.42
+  },
+  {
+   "word": "standard",
+   "start": 11.42,
+   "end": 11.7
+  },
+  {
+   "word": "trackers",
+   "start": 11.7,
+   "end": 12.02
+  },
+  {
+   "word": "at",
+   "start": 12.02,
+   "end": 12.14
+  },
+  {
+   "word": "first.",
+   "start": 12.14,
+   "end": 12.8
+  }
+ ]
+}
