@@ -1,0 +1,15 @@
+{
+ "id": "yt_5UrDfVwc7xo",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "SpookyFairy",
+ "title": "GTA 6: Where to Find the Pegassi Toros | Location Guide (Randy's Wish List)",
+ "views": 16237,
+ "duration_s": 66,
+ "url": "https://www.youtube.com/watch?v=5UrDfVwc7xo",
+ "query": "gta 6 pegassi toros location",
+ "topic": "Pegassi Toros location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_5UrDfVwc7xo_raw.mp4', 'https://www.youtube.com/watch?v=5UrDfVwc7xo']' returne",
+ "found": "2026-11-29T19:30:01+00:00"
+}

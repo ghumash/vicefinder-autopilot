@@ -1,0 +1,15 @@
+{
+ "id": "yt_WIlZ7fSp5Uw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "SimDEX",
+ "title": "HOW TO FIND PEGASSI TOROS in GTA 6 (ALL SPAWN LOCATIONS)",
+ "views": 3028,
+ "duration_s": 104,
+ "url": "https://www.youtube.com/watch?v=WIlZ7fSp5Uw",
+ "query": "gta 6 pegassi toros location",
+ "topic": "Pegassi Toros location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_WIlZ7fSp5Uw_raw.mp4', 'https://www.youtube.com/watch?v=WIlZ7fSp5Uw']' returne",
+ "found": "2026-11-29T19:30:01+00:00"
+}

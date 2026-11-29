@@ -1,0 +1,15 @@
+{
+ "id": "yt_X8y0Bp24IsM",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GosuNoob",
+ "title": "GTA 6 How to get Free Scuba Gear for Treasure Hunt",
+ "views": 56957,
+ "duration_s": 211,
+ "url": "https://www.youtube.com/watch?v=X8y0Bp24IsM",
+ "query": "gta 6 scuba gear how to get",
+ "topic": "scuba gear",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_X8y0Bp24IsM_raw.mp4', 'https://www.youtube.com/watch?v=X8y0Bp24IsM']' returne",
+ "found": "2026-11-29T19:30:01+00:00"
+}

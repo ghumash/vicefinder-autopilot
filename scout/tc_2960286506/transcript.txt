@@ -1,0 +1,4 @@
+[0.0] I can drive.
+[3.5] Why am I lying to myself?
+[4.7] Yes, I can.
+[9.4] I am a good driver.

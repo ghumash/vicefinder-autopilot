@@ -1,0 +1,15 @@
+{
+ "id": "yt_AAROvF3o8jw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "SimDEX",
+ "title": "HOW TO GET VAPID '65 DOMINATOR in GTA 6 (SECRET CLASSIC MUSTANG LOCATION)",
+ "views": 10083,
+ "duration_s": 91,
+ "url": "https://www.youtube.com/watch?v=AAROvF3o8jw",
+ "query": "gta 6 dominator location",
+ "topic": "Dominator location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_AAROvF3o8jw_raw.mp4', 'https://www.youtube.com/watch?v=AAROvF3o8jw']' returne",
+ "found": "2026-11-29T19:30:01+00:00"
+}
