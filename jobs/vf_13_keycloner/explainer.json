@@ -2,21 +2,83 @@
  "hook": "Unlock the *Key Cloner*",
  "title": "How to Unlock the Key Cloner in GTA 6 (Randy's Mission)",
  "script": "How to unlock the Key Cloner in GTA 6. Reach Chapter 3, and finish Crosstown Traffic. Clear your phone, read every text, and return every missed call. Then Randy calls with a new mission. Go here, to Ocean Beach. In the garage, install the app on your phone. Now you can clone the key of any supercar you find, and you keep the cloner for good.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
- "sources": [{"file": "src/a.mp4", "vf_asset": "yt_9yBG8atjQs0.mp4"}],
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_9yBG8atjQs0.mp4"
+  }
+ ],
  "shots": [
-  {"src": "src/a.mp4", "start": 60.0, "end": 62.5, "x": 960, "until": "GTA"},
-  {"src": "src/a.mp4", "start": 42.0, "end": 44.5, "x": 960, "until": "Chapter"},
-  {"src": "src/a.mp4", "start": 46.0, "end": 48.5, "x": 960, "until": "Traffic"},
-  {"src": "src/a.mp4", "start": 64.0, "end": 66.5, "x": 960, "until": "call"},
-  {"src": "src/a.mp4", "start": 55.0, "end": 57.5, "x": 960, "until": "mission"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [4980, 4150], "until": "Beach"},
-  {"src": "src/a.mp4", "start": 67.5, "end": 70.0, "x": 960, "until": "phone"},
-  {"src": "src/a.mp4", "start": 71.0, "end": 75.4, "x": 960}
+  {
+   "src": "src/a.mp4",
+   "start": 60.0,
+   "end": 63.2,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 42.0,
+   "end": 45.2,
+   "x": 960,
+   "until": "Chapter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46.0,
+   "end": 49.2,
+   "x": 960,
+   "until": "Traffic"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64.0,
+   "end": 67.2,
+   "x": 960,
+   "until": "call"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55.0,
+   "end": 58.2,
+   "x": 960,
+   "until": "mission"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4980,
+    4150
+   ],
+   "until": "Beach"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 67.5,
+   "end": 70.7,
+   "x": 960,
+   "until": "phone"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 71.0,
+   "end": 75.4,
+   "x": 960
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "GET *KEY CLONER*", "badge": "RANDY'S MISSION"},
+ "cover": {
+  "text": "GET *KEY CLONER*",
+  "badge": "RANDY'S MISSION"
+ },
  "credit": "Gameplay: Perfect Score - https://www.youtube.com/watch?v=9yBG8atjQs0"
 }
