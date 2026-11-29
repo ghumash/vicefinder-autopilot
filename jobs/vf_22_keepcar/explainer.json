@@ -6,7 +6,7 @@
  "layout": "full",
  "sources": [{"file": "src/gosu.mp4", "vf_asset": "yt_cq36QbA2OUE.mp4"}],
  "shots": [
-  {"src": "src/gosu.mp4", "start": 136.0, "end": 139.0, "x": 960, "until": "stolen"},
+  {"src": "src/gosu.mp4", "start": 136.0, "end": 139.0, "x": 960, "until": "car in"},
   {"src": "src/gosu.mp4", "start": 140.0, "end": 143.0, "x": 960, "until": "tracker"},
   {"src": "src/gosu.mp4", "start": 144.0, "end": 147.0, "x": 960, "until": "Moses"},
   {"src": "src/gosu.mp4", "start": 150.0, "end": 153.0, "x": 960, "until": "Randy"},
