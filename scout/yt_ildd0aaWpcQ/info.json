@@ -1,0 +1,15 @@
+{
+ "id": "yt_ildd0aaWpcQ",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Unknown Player",
+ "title": "GTA 6: How To Make $100k From ATM Robberies! Easy Winch & Tow Hook ATM's Guide",
+ "views": 1096624,
+ "duration_s": 585,
+ "url": "https://www.youtube.com/watch?v=ildd0aaWpcQ",
+ "query": "gta 6 atm robbery winch tow hook 100k",
+ "topic": "ATM robbery $100k",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_ildd0aaWpcQ_raw.mp4', 'https://www.youtube.com/watch?v=ildd0aaWpcQ']' returne",
+ "found": "2026-11-29T04:50:17+00:00"
+}

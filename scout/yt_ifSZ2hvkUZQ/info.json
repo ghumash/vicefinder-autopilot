@@ -1,0 +1,15 @@
+{
+ "id": "yt_ifSZ2hvkUZQ",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Tony StrongStyle",
+ "title": "GTA 6 - Best Way To Get Money Early Guide - $17000 Cash in Chapter 1 Easy!",
+ "views": 80916,
+ "duration_s": 196,
+ "url": "https://www.youtube.com/watch?v=ifSZ2hvkUZQ",
+ "query": "gta 6 how to get back chapter 1 money",
+ "topic": "get back chapter 1 money",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_ifSZ2hvkUZQ_raw.mp4', 'https://www.youtube.com/watch?v=ifSZ2hvkUZQ']' returne",
+ "found": "2026-11-29T04:50:17+00:00"
+}

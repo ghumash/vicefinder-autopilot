@@ -1,0 +1,15 @@
+{
+ "id": "yt_9o4Ov-1OHaQ",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GuideZone",
+ "title": "How To Keep Your Money After Chapter 1 In GTA 6",
+ "views": 34305,
+ "duration_s": 79,
+ "url": "https://www.youtube.com/watch?v=9o4Ov-1OHaQ",
+ "query": "gta 6 how to get back chapter 1 money",
+ "topic": "get back chapter 1 money",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_9o4Ov-1OHaQ_raw.mp4', 'https://www.youtube.com/watch?v=9o4Ov-1OHaQ']' returne",
+ "found": "2026-11-29T04:50:17+00:00"
+}

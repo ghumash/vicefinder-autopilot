@@ -1,0 +1,15 @@
+{
+ "id": "yt_BgHEX8IpviA",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "CovertMF",
+ "title": "GTA 6 - Make Robberies MUCH Easier! (Chapter 2 Tips & Tricks)",
+ "views": 513684,
+ "duration_s": 510,
+ "url": "https://www.youtube.com/watch?v=BgHEX8IpviA",
+ "query": "gta 6 atm robbery winch tow hook 100k",
+ "topic": "ATM robbery $100k",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_BgHEX8IpviA_raw.mp4', 'https://www.youtube.com/watch?v=BgHEX8IpviA']' returne",
+ "found": "2026-11-29T04:50:17+00:00"
+}

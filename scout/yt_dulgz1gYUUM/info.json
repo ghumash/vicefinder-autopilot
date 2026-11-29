@@ -1,0 +1,15 @@
+{
+ "id": "yt_dulgz1gYUUM",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Fix369",
+ "title": "How to Save Your Cash Before Leaving Chapter 1 in GTA 6!",
+ "views": 9088,
+ "duration_s": 87,
+ "url": "https://www.youtube.com/watch?v=dulgz1gYUUM",
+ "query": "gta 6 how to get back chapter 1 money",
+ "topic": "get back chapter 1 money",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_dulgz1gYUUM_raw.mp4', 'https://www.youtube.com/watch?v=dulgz1gYUUM']' returne",
+ "found": "2026-11-29T04:50:17+00:00"
+}
