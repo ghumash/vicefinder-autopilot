@@ -1,6 +1,6 @@
 {
- "key": "d5b39d4135bd",
- "tempo": 0.934,
+ "key": "1a02cb31bdb7",
+ "tempo": 0.938,
  "words": [
   {
    "word": "How",
@@ -25,11 +25,11 @@
   {
    "word": "Key",
    "start": 0.42,
-   "end": 0.54
+   "end": 0.52
   },
   {
    "word": "Cloner",
-   "start": 0.54,
+   "start": 0.52,
    "end": 0.74
   },
   {
@@ -40,16 +40,16 @@
   {
    "word": "GTA",
    "start": 0.9,
-   "end": 1.24
+   "end": 1.22
   },
   {
    "word": "6.",
-   "start": 1.24,
-   "end": 1.72
+   "start": 1.22,
+   "end": 1.7
   },
   {
    "word": "Walk",
-   "start": 1.72,
+   "start": 1.7,
    "end": 1.88
   },
   {
@@ -60,41 +60,41 @@
   {
    "word": "to",
    "start": 2,
-   "end": 2.12
+   "end": 2.1
   },
   {
    "word": "the",
-   "start": 2.12,
-   "end": 2.2
+   "start": 2.1,
+   "end": 2.18
   },
   {
    "word": "driver's",
-   "start": 2.2,
+   "start": 2.18,
    "end": 2.5
   },
   {
    "word": "door",
    "start": 2.5,
-   "end": 2.66
+   "end": 2.64
   },
   {
    "word": "of",
-   "start": 2.66,
+   "start": 2.64,
    "end": 2.78
   },
   {
    "word": "a",
    "start": 2.78,
-   "end": 2.92
+   "end": 2.88
   },
   {
    "word": "supercar",
-   "start": 2.92,
-   "end": 3.22
+   "start": 2.88,
+   "end": 3.2
   },
   {
    "word": "and",
-   "start": 3.22,
+   "start": 3.2,
    "end": 3.38
   },
   {
@@ -105,31 +105,31 @@
   {
    "word": "triangle.",
    "start": 3.54,
-   "end": 4.12
+   "end": 4.1
   },
   {
    "word": "Turn",
-   "start": 4.04,
-   "end": 4.22
+   "start": 4.06,
+   "end": 4.24
   },
   {
    "word": "the",
-   "start": 4.22,
-   "end": 4.34
+   "start": 4.24,
+   "end": 4.36
   },
   {
    "word": "right",
-   "start": 4.34,
-   "end": 4.46
+   "start": 4.36,
+   "end": 4.48
   },
   {
    "word": "stick",
-   "start": 4.46,
-   "end": 4.7
+   "start": 4.48,
+   "end": 4.68
   },
   {
    "word": "around",
-   "start": 4.7,
+   "start": 4.68,
    "end": 4.86
   },
   {
@@ -155,142 +155,147 @@
   {
    "word": "turns",
    "start": 5.64,
-   "end": 5.82
+   "end": 5.84
   },
   {
    "word": "darker",
-   "start": 5.82,
-   "end": 6.08
+   "start": 5.84,
+   "end": 6.12
   },
   {
    "word": "pink,",
-   "start": 6.08,
-   "end": 6.28
+   "start": 6.12,
+   "end": 6.34
   },
   {
    "word": "hold",
-   "start": 6.28,
-   "end": 6.5
+   "start": 6.34,
+   "end": 6.58
   },
   {
    "word": "it",
-   "start": 6.5,
-   "end": 6.62
+   "start": 6.58,
+   "end": 6.68
   },
   {
    "word": "right",
-   "start": 6.62,
-   "end": 6.76
+   "start": 6.68,
+   "end": 6.82
   },
   {
    "word": "there.",
-   "start": 6.76,
-   "end": 7.02
+   "start": 6.82,
+   "end": 7.16
   },
   {
    "word": "That",
-   "start": 7.08,
-   "end": 7.28
+   "start": 7.2,
+   "end": 7.36
   },
   {
    "word": "speeds",
-   "start": 7.28,
-   "end": 7.44
+   "start": 7.36,
+   "end": 7.5
   },
   {
    "word": "up",
-   "start": 7.44,
-   "end": 7.6
+   "start": 7.5,
+   "end": 7.66
   },
   {
    "word": "the",
-   "start": 7.6,
-   "end": 7.76
+   "start": 7.66,
+   "end": 7.8
   },
   {
    "word": "clone,",
-   "start": 7.76,
+   "start": 7.8,
    "end": 7.98
   },
   {
    "word": "and",
    "start": 7.98,
-   "end": 8.16
+   "end": 8.2
   },
   {
    "word": "the",
-   "start": 8.16,
-   "end": 8.28
+   "start": 8.2,
+   "end": 8.32
   },
   {
    "word": "door",
-   "start": 8.28,
-   "end": 8.4
+   "start": 8.32,
+   "end": 8.44
   },
   {
    "word": "unlocks.",
-   "start": 8.4,
-   "end": 8.86
+   "start": 8.44,
+   "end": 9.06
   },
   {
-   "word": "Drive",
-   "start": 8.94,
+   "word": "Then",
+   "start": 8.98,
    "end": 9.18
   },
   {
-   "word": "it",
+   "word": "drive",
    "start": 9.18,
    "end": 9.34
   },
   {
-   "word": "straight",
+   "word": "it",
    "start": 9.34,
-   "end": 9.46
+   "end": 9.5
+  },
+  {
+   "word": "straight",
+   "start": 9.5,
+   "end": 9.68
   },
   {
    "word": "to",
-   "start": 9.46,
-   "end": 9.62
+   "start": 9.68,
+   "end": 9.82
   },
   {
    "word": "Randy.",
-   "start": 9.62,
-   "end": 9.96
+   "start": 9.82,
+   "end": 10.16
   },
   {
    "word": "Randy",
-   "start": 9.98,
-   "end": 10.2
+   "start": 10.2,
+   "end": 10.4
   },
   {
    "word": "takes",
-   "start": 10.2,
-   "end": 10.38
+   "start": 10.4,
+   "end": 10.58
   },
   {
    "word": "only",
-   "start": 10.38,
-   "end": 10.56
+   "start": 10.58,
+   "end": 10.76
   },
   {
    "word": "standard",
-   "start": 10.56,
-   "end": 10.84
+   "start": 10.76,
+   "end": 11.04
   },
   {
    "word": "trackers",
-   "start": 10.84,
-   "end": 11.16
+   "start": 11.04,
+   "end": 11.36
   },
   {
    "word": "at",
-   "start": 11.16,
-   "end": 11.28
+   "start": 11.36,
+   "end": 11.48
   },
   {
    "word": "first.",
-   "start": 11.28,
-   "end": 12.02
+   "start": 11.48,
+   "end": 12.28
   }
  ]
 }
