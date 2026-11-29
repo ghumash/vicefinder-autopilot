@@ -1,0 +1,15 @@
+{
+ "id": "yt_5lsonashxW0",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "AdamHartGaming",
+ "title": "GTA 6 How To Make Money Fast (GET RICH Early in Chapter 1)",
+ "views": 56435,
+ "duration_s": 1132,
+ "url": "https://www.youtube.com/watch?v=5lsonashxW0",
+ "query": "gta 6 how to get back chapter 1 money guide",
+ "topic": "get back chapter 1 money",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_5lsonashxW0_raw.mp4', 'https://www.youtube.com/watch?v=5lsonashxW0']' returne",
+ "found": "2026-11-29T12:02:52+00:00"
+}

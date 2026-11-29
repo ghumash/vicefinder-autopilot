@@ -488,5 +488,45 @@
   "status": "new",
   "found": "2026-11-29T10:51:04+00:00",
   "url": "https://www.twitch.tv/kaicenat/clip/HumbleAbstemiousPuppyAMPEnergyCherry-yiccKMGP8UN0edc-"
+ },
+ "yt_SQPu9zX4JW8": {
+  "status": "error",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.youtube.com/watch?v=SQPu9zX4JW8"
+ },
+ "yt_5lsonashxW0": {
+  "status": "error",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.youtube.com/watch?v=5lsonashxW0"
+ },
+ "yt_Lwep1R_oufQ": {
+  "status": "error",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.youtube.com/watch?v=Lwep1R_oufQ"
+ },
+ "tc_3745337675": {
+  "status": "new",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/AntediluvianFamousWrenchPipeHype-oCKMfciNbwYX17ID"
+ },
+ "tc_1148126909": {
+  "status": "new",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/EnjoyableWimpyBaconPRChase-F4peVLDfSh4-j-rA"
+ },
+ "tc_2182044910": {
+  "status": "new",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.twitch.tv/caseoh_/clip/GlamorousShyGarlicPermaSmug-NIE1MU0DOwrING5o"
+ },
+ "tc_644132230": {
+  "status": "new",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.twitch.tv/caseoh_/clip/NimbleResoluteAntAsianGlow-fKLE8k_N6ZX7Luws"
+ },
+ "tc_1652517715": {
+  "status": "new",
+  "found": "2026-11-29T12:02:52+00:00",
+  "url": "https://www.twitch.tv/caseoh_/clip/TriumphantCuriousNikudonKippa-eAmWh6mgV6IslqAx"
  }
 }
