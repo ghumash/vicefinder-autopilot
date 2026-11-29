@@ -1,6 +1,5 @@
-[0;93m2026-11-29 21:07:44.640546341 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-11-29 21:23:00.690200179 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_21_noflushertags/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_21_noflushertags/clip.mp4 (9.8 с, слов 47, -14.0 LUFS)
-check vf_21_noflushertags: ОШИБКИ {'duration': 9.9, 'wps': 4.74, 'voice_tempo': 1.004, 'lufs': -14.0, 'true_peak': 0.2, 'game_under_voice': 42.0, 'cover': {'luma': 152, 'contrast': 58, 'sharp': 6201}}
-  ✗ 1. длина 9.9 с, нужно 12-35 с
-  ✗ 7. пик 0.2 дБ, нужно не выше -1
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_21_noflushertags/clip.mp4 (12.6 с, слов 61, -14.1 LUFS)
+check vf_21_noflushertags: ОШИБКИ {'duration': 12.6, 'wps': 4.81, 'voice_tempo': 0.934, 'lufs': -14.1, 'true_peak': -1.3, 'game_under_voice': 42.0, 'cover': {'luma': 151, 'contrast': 65, 'sharp': 155}}
+  ✗ 9. фон обложки тёмный или мыльный {'luma': 151, 'contrast': 65, 'sharp': 155} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче

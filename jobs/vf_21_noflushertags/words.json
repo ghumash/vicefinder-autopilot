@@ -1,241 +1,311 @@
 {
- "key": "ac79c7d2d2c3",
- "tempo": 1.004,
+ "key": "bf0e73d9b567",
+ "tempo": 0.934,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.08
+   "end": 0.146
   },
   {
    "word": "to",
-   "start": 0.08,
-   "end": 0.16
+   "start": 0.146,
+   "end": 0.205
   },
   {
    "word": "find",
-   "start": 0.16,
-   "end": 0.28
+   "start": 0.205,
+   "end": 0.322
   },
   {
    "word": "No",
-   "start": 0.28,
-   "end": 0.46
+   "start": 0.322,
+   "end": 0.38
   },
   {
    "word": "Flusher",
-   "start": 0.46,
-   "end": 0.68
+   "start": 0.38,
+   "end": 0.66
   },
   {
    "word": "tags",
-   "start": 0.68,
-   "end": 0.94
+   "start": 0.66,
+   "end": 0.92
   },
   {
    "word": "in",
-   "start": 0.94,
-   "end": 1.1
+   "start": 0.92,
+   "end": 1.06
   },
   {
    "word": "GTA",
-   "start": 1.1,
-   "end": 1.4
+   "start": 1.06,
+   "end": 1.38
   },
   {
    "word": "6.",
-   "start": 1.4,
-   "end": 1.9
+   "start": 1.38,
+   "end": 1.86
   },
   {
    "word": "Go",
    "start": 1.86,
-   "end": 2
+   "end": 1.98
   },
   {
    "word": "here,",
-   "start": 2,
-   "end": 2.2
+   "start": 1.98,
+   "end": 2.12
   },
   {
    "word": "to",
-   "start": 2.2,
-   "end": 2.34
+   "start": 2.12,
+   "end": 2.26
   },
   {
    "word": "Ocean",
-   "start": 2.34,
-   "end": 2.56
+   "start": 2.26,
+   "end": 2.52
   },
   {
    "word": "Beach.",
-   "start": 2.56,
+   "start": 2.52,
    "end": 2.92
   },
   {
    "word": "Look",
-   "start": 2.9,
-   "end": 3.08
+   "start": 2.86,
+   "end": 3.02
   },
   {
-   "word": "on",
-   "start": 3.08,
-   "end": 3.2
+   "word": "at",
+   "start": 3.02,
+   "end": 3.14
   },
   {
    "word": "the",
-   "start": 3.2,
-   "end": 3.26
+   "start": 3.14,
+   "end": 3.24
   },
   {
    "word": "reddish",
-   "start": 3.26,
-   "end": 3.44
+   "start": 3.24,
+   "end": 3.4
   },
   {
    "word": "pavement",
-   "start": 3.44,
-   "end": 3.66
+   "start": 3.4,
+   "end": 3.6
   },
   {
    "word": "for",
-   "start": 3.66,
-   "end": 3.86
+   "start": 3.6,
+   "end": 3.8
   },
   {
    "word": "blue",
-   "start": 3.86,
-   "end": 4.04
+   "start": 3.8,
+   "end": 3.98
   },
   {
    "word": "toilet",
-   "start": 4.04,
-   "end": 4.24
+   "start": 3.98,
+   "end": 4.18
   },
   {
-   "word": "graffiti,",
-   "start": 4.24,
-   "end": 4.78
+   "word": "graffiti.",
+   "start": 4.18,
+   "end": 4.74
+  },
+  {
+   "word": "Check",
+   "start": 4.76,
+   "end": 4.96
   },
   {
    "word": "near",
-   "start": 4.78,
-   "end": 4.88
-  },
-  {
-   "word": "bike",
-   "start": 4.88,
+   "start": 4.96,
    "end": 5.06
   },
   {
-   "word": "stands",
+   "word": "bike",
    "start": 5.06,
-   "end": 5.36
+   "end": 5.16
+  },
+  {
+   "word": "stands",
+   "start": 5.16,
+   "end": 5.44
   },
   {
    "word": "and",
-   "start": 5.36,
-   "end": 5.46
+   "start": 5.44,
+   "end": 5.64
   },
   {
-   "word": "scooters.",
-   "start": 5.46,
-   "end": 5.9
+   "word": "scooters,",
+   "start": 5.64,
+   "end": 5.96
   },
   {
-   "word": "Pull",
-   "start": 5.84,
-   "end": 6.06
+   "word": "and",
+   "start": 5.96,
+   "end": 6.12
   },
   {
-   "word": "out",
-   "start": 6.06,
-   "end": 6.14
-  },
-  {
-   "word": "your",
-   "start": 6.14,
+   "word": "keep",
+   "start": 6.12,
    "end": 6.28
   },
   {
-   "word": "phone",
+   "word": "your",
    "start": 6.28,
-   "end": 6.46
+   "end": 6.42
+  },
+  {
+   "word": "eyes",
+   "start": 6.42,
+   "end": 6.58
+  },
+  {
+   "word": "down.",
+   "start": 6.58,
+   "end": 6.94
+  },
+  {
+   "word": "Pull",
+   "start": 6.86,
+   "end": 7.06
+  },
+  {
+   "word": "out",
+   "start": 7.06,
+   "end": 7.16
+  },
+  {
+   "word": "your",
+   "start": 7.16,
+   "end": 7.3
+  },
+  {
+   "word": "phone",
+   "start": 7.3,
+   "end": 7.5
   },
   {
    "word": "and",
-   "start": 6.46,
-   "end": 6.62
+   "start": 7.5,
+   "end": 7.66
   },
   {
    "word": "scan",
-   "start": 6.62,
-   "end": 6.82
+   "start": 7.66,
+   "end": 7.84
   },
   {
-   "word": "it.",
-   "start": 6.82,
-   "end": 7.02
+   "word": "the",
+   "start": 7.84,
+   "end": 7.98
+  },
+  {
+   "word": "tag.",
+   "start": 7.98,
+   "end": 8.36
   },
   {
    "word": "Answer",
-   "start": 6.96,
-   "end": 7.26
-  },
-  {
-   "word": "yes",
-   "start": 7.26,
-   "end": 7.36
-  },
-  {
-   "word": "to",
-   "start": 7.36,
-   "end": 7.52
-  },
-  {
-   "word": "the",
-   "start": 7.52,
-   "end": 7.58
-  },
-  {
-   "word": "text.",
-   "start": 7.58,
-   "end": 7.9
-  },
-  {
-   "word": "Scan",
-   "start": 8.1,
-   "end": 8.32
-  },
-  {
-   "word": "ten,",
-   "start": 8.32,
+   "start": 8.26,
    "end": 8.52
   },
   {
-   "word": "and",
+   "word": "yes",
    "start": 8.52,
-   "end": 8.76
+   "end": 8.64
+  },
+  {
+   "word": "to",
+   "start": 8.64,
+   "end": 8.78
   },
   {
    "word": "the",
-   "start": 8.76,
+   "start": 8.78,
    "end": 8.88
   },
   {
-   "word": "quest",
+   "word": "first",
    "start": 8.88,
-   "end": 8.98
+   "end": 9
+  },
+  {
+   "word": "text.",
+   "start": 9,
+   "end": 9.36
+  },
+  {
+   "word": "Keep",
+   "start": 9.3,
+   "end": 9.5
+  },
+  {
+   "word": "opening",
+   "start": 9.5,
+   "end": 9.72
+  },
+  {
+   "word": "every",
+   "start": 9.72,
+   "end": 9.92
+  },
+  {
+   "word": "message.",
+   "start": 9.92,
+   "end": 10.76
+  },
+  {
+   "word": "Scan",
+   "start": 10.4,
+   "end": 10.6
+  },
+  {
+   "word": "ten",
+   "start": 10.6,
+   "end": 10.74
+  },
+  {
+   "word": "tags,",
+   "start": 10.74,
+   "end": 11.08
+  },
+  {
+   "word": "and",
+   "start": 11.08,
+   "end": 11.26
+  },
+  {
+   "word": "the",
+   "start": 11.26,
+   "end": 11.38
+  },
+  {
+   "word": "Thrax",
+   "start": 11.38,
+   "end": 11.54
+  },
+  {
+   "word": "quest",
+   "start": 11.54,
+   "end": 11.7
   },
   {
    "word": "moves",
-   "start": 8.98,
-   "end": 9.16
+   "start": 11.7,
+   "end": 11.92
   },
   {
    "word": "on.",
-   "start": 9.16,
-   "end": 9.92
+   "start": 11.92,
+   "end": 12.68
   }
  ]
 }
