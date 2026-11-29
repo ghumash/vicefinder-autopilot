@@ -106,7 +106,8 @@
  "music_gap": 17,
  "cover": {
   "text": "SCAN THESE *TAGS*",
-  "badge": "THRAX QUEST"
+  "badge": "THRAX QUEST",
+  "t": 8.4
  },
  "credit": "Gameplay: MrDalekJD - https://www.youtube.com/watch?v=8LoN8KZyqw4"
 }
