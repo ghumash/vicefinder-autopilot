@@ -1,15 +1,15 @@
 {
- "key": "c18b8ec87acb",
- "tempo": 0.995,
+ "key": "2787c1b38137",
+ "tempo": 0.941,
  "words": [
   {
    "word": "Don't",
-   "start": 0,
-   "end": 0.08
+   "start": 0.0,
+   "end": 0.04
   },
   {
    "word": "pay",
-   "start": 0.08,
+   "start": 0.02,
    "end": 0.16
   },
   {
@@ -35,26 +35,26 @@
   {
    "word": "Thrax",
    "start": 0.78,
-   "end": 0.98
+   "end": 0.96
   },
   {
    "word": "in",
-   "start": 0.98,
-   "end": 1.14
+   "start": 0.96,
+   "end": 1.189
   },
   {
    "word": "GTA",
-   "start": 1.14,
-   "end": 1.4
+   "start": 1.189,
+   "end": 1.531
   },
   {
    "word": "6.",
-   "start": 1.4,
-   "end": 1.84
+   "start": 1.531,
+   "end": 1.76
   },
   {
    "word": "Andrew",
-   "start": 1.82,
+   "start": 1.76,
    "end": 2.06
   },
   {
@@ -65,207 +65,247 @@
   {
    "word": "Thrax",
    "start": 2.24,
-   "end": 2.38
+   "end": 2.42
   },
   {
    "word": "already",
-   "start": 2.38,
-   "end": 2.64
+   "start": 2.42,
+   "end": 2.7
   },
   {
    "word": "has",
-   "start": 2.64,
-   "end": 2.8
+   "start": 2.7,
+   "end": 2.84
   },
   {
    "word": "the",
-   "start": 2.8,
-   "end": 2.9
+   "start": 2.84,
+   "end": 2.94
   },
   {
    "word": "engine",
-   "start": 2.9,
-   "end": 3.04
+   "start": 2.94,
+   "end": 3.08
   },
   {
    "word": "and",
-   "start": 3.04,
-   "end": 3.16
+   "start": 3.08,
+   "end": 3.22
   },
   {
    "word": "performance",
-   "start": 3.16,
-   "end": 3.48
+   "start": 3.22,
+   "end": 3.52
   },
   {
    "word": "parts",
-   "start": 3.48,
-   "end": 3.68
+   "start": 3.52,
+   "end": 3.78
   },
   {
    "word": "maxed.",
-   "start": 3.68,
-   "end": 4.02
+   "start": 3.78,
+   "end": 4.14
+  },
+  {
+   "word": "It's",
+   "start": 3.8,
+   "end": 4.24
+  },
+  {
+   "word": "already",
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "word": "the",
+   "start": 4.4,
+   "end": 4.54
+  },
+  {
+   "word": "fastest",
+   "start": 4.54,
+   "end": 4.78
+  },
+  {
+   "word": "car",
+   "start": 4.78,
+   "end": 4.96
+  },
+  {
+   "word": "in",
+   "start": 4.96,
+   "end": 5.1
+  },
+  {
+   "word": "the",
+   "start": 5.1,
+   "end": 5.16
+  },
+  {
+   "word": "game.",
+   "start": 5.16,
+   "end": 5.44
   },
   {
    "word": "Take",
-   "start": 3.7,
-   "end": 4.16
+   "start": 5.36,
+   "end": 5.6
   },
   {
    "word": "it",
-   "start": 4.16,
-   "end": 4.28
-  },
-  {
-   "word": "to",
-   "start": 4.28,
-   "end": 4.36
-  },
-  {
-   "word": "Euroform",
-   "start": 4.36,
-   "end": 4.66
-  },
-  {
-   "word": "Automotive",
-   "start": 4.66,
-   "end": 5.06
-  },
-  {
-   "word": "only",
-   "start": 5.06,
-   "end": 5.22
-  },
-  {
-   "word": "for",
-   "start": 5.22,
-   "end": 5.36
-  },
-  {
-   "word": "looks.",
-   "start": 5.36,
+   "start": 5.6,
    "end": 5.72
   },
   {
+   "word": "to",
+   "start": 5.72,
+   "end": 5.84
+  },
+  {
+   "word": "Euroform",
+   "start": 5.84,
+   "end": 6.14
+  },
+  {
+   "word": "Automotive",
+   "start": 6.14,
+   "end": 6.54
+  },
+  {
+   "word": "only",
+   "start": 6.54,
+   "end": 6.7
+  },
+  {
+   "word": "for",
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "word": "looks.",
+   "start": 6.86,
+   "end": 7.22
+  },
+  {
    "word": "Body",
-   "start": 5.66,
-   "end": 5.92
+   "start": 7.14,
+   "end": 7.42
   },
   {
    "word": "kits,",
-   "start": 5.92,
-   "end": 6.16
+   "start": 7.42,
+   "end": 7.62
   },
   {
    "word": "wheels,",
-   "start": 6.16,
-   "end": 6.48
+   "start": 7.62,
+   "end": 7.94
   },
   {
    "word": "and",
-   "start": 6.48,
-   "end": 6.58
+   "start": 7.94,
+   "end": 8.04
   },
   {
    "word": "paint,",
-   "start": 6.58,
-   "end": 6.76
+   "start": 8.04,
+   "end": 8.22
   },
   {
    "word": "even",
-   "start": 6.76,
-   "end": 6.96
+   "start": 8.22,
+   "end": 8.44
   },
   {
    "word": "purple.",
-   "start": 6.96,
-   "end": 7.3
+   "start": 8.44,
+   "end": 8.76
   },
   {
    "word": "Skip",
-   "start": 7.26,
-   "end": 7.48
+   "start": 8.46,
+   "end": 8.94
   },
   {
    "word": "the",
-   "start": 7.48,
-   "end": 7.64
+   "start": 8.94,
+   "end": 9.08
   },
   {
    "word": "engine",
-   "start": 7.64,
-   "end": 7.74
+   "start": 9.08,
+   "end": 9.18
   },
   {
    "word": "upgrades.",
-   "start": 7.74,
-   "end": 8.16
+   "start": 9.18,
+   "end": 9.72
   },
   {
    "word": "Spend",
-   "start": 8.1,
-   "end": 8.3
+   "start": 9.2,
+   "end": 9.8
   },
   {
    "word": "that",
-   "start": 8.3,
-   "end": 8.46
-  },
-  {
-   "word": "money",
-   "start": 8.46,
-   "end": 8.6
-  },
-  {
-   "word": "on",
-   "start": 8.6,
-   "end": 8.72
-  },
-  {
-   "word": "the",
-   "start": 8.72,
-   "end": 8.785
-  },
-  {
-   "word": "seventy",
-   "start": 8.785,
-   "end": 8.937
-  },
-  {
-   "word": "thousand",
-   "start": 8.937,
-   "end": 9.11
-  },
-  {
-   "word": "dollar",
-   "start": 9.11,
-   "end": 9.24
-  },
-  {
-   "word": "registration",
-   "start": 9.24,
-   "end": 9.74
-  },
-  {
-   "word": "at",
-   "start": 9.74,
+   "start": 9.8,
    "end": 9.98
   },
   {
-   "word": "Pay",
+   "word": "money",
    "start": 9.98,
-   "end": 10.14
+   "end": 10.12
+  },
+  {
+   "word": "on",
+   "start": 10.12,
+   "end": 10.26
+  },
+  {
+   "word": "the",
+   "start": 10.26,
+   "end": 10.33
+  },
+  {
+   "word": "seventy",
+   "start": 10.33,
+   "end": 10.493
+  },
+  {
+   "word": "thousand",
+   "start": 10.493,
+   "end": 10.68
+  },
+  {
+   "word": "dollar",
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "word": "registration",
+   "start": 10.82,
+   "end": 11.42
+  },
+  {
+   "word": "at",
+   "start": 11.42,
+   "end": 11.64
+  },
+  {
+   "word": "Pay",
+   "start": 11.64,
+   "end": 11.82
   },
   {
    "word": "and",
-   "start": 10.14,
-   "end": 10.28
+   "start": 11.82,
+   "end": 11.94
   },
   {
    "word": "Spray.",
-   "start": 10.28,
-   "end": 10.58
+   "start": 11.94,
+   "end": 12.52
   }
  ]
 }
