@@ -1,22 +1,113 @@
 {
  "hook": "Find *No Flusher* Tags",
  "title": "Where to Find No Flusher Tags in GTA 6 (Ocean Beach)",
- "script": "Where to find No Flusher tags in GTA 6. Go here, to Ocean Beach. Look on the reddish pavement for blue toilet graffiti, near bike stands and scooters. Pull out your phone and scan it. Answer yes to the text. Scan ten, and the quest moves on.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "script": "Where to find No Flusher tags in GTA 6. Go here, to Ocean Beach. Look at the reddish pavement for blue toilet graffiti. Check near bike stands and scooters, and keep your eyes down. Pull out your phone and scan the tag. Answer yes to the first text. Keep opening every message. Scan ten tags, and the Thrax quest moves on.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
- "sources": [{"file": "src/dalek.mp4", "vf_asset": "yt_8LoN8KZyqw4.mp4"}],
+ "sources": [
+  {
+   "file": "src/dalek.mp4",
+   "vf_asset": "yt_8LoN8KZyqw4.mp4"
+  }
+ ],
  "shots": [
-  {"src": "src/dalek.mp4", "start": 152, "end": 155, "x": 960, "until": "tags"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [4950, 4110], "until": "Beach"},
-  {"src": "src/dalek.mp4", "start": 144, "end": 147, "x": 960, "until": "pavement"},
-  {"src": "src/dalek.mp4", "start": 182, "end": 185, "x": 960, "until": "graffiti"},
-  {"src": "src/dalek.mp4", "start": 108, "end": 111, "x": 960, "until": "scooters"},
-  {"src": "src/dalek.mp4", "start": 122, "end": 125, "x": 960, "until": "it"},
-  {"src": "src/dalek.mp4", "start": 118, "end": 121, "x": 960, "until": "text"},
-  {"src": "src/dalek.mp4", "start": 170, "end": 173, "x": 960}
+  {
+   "src": "src/dalek.mp4",
+   "start": 152,
+   "end": 155,
+   "x": 960,
+   "until": "tags"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4950,
+    4110
+   ],
+   "until": "Beach"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 160,
+   "end": 163,
+   "x": 960,
+   "until": "pavement"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 182,
+   "end": 185,
+   "x": 960,
+   "until": "graffiti"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 108,
+   "end": 111,
+   "x": 960,
+   "until": "bike"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 168,
+   "end": 171,
+   "x": 960,
+   "until": "scooters"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 114,
+   "end": 117,
+   "x": 960,
+   "until": "down"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 122,
+   "end": 125,
+   "x": 960,
+   "until": "tag"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 118,
+   "end": 121,
+   "x": 960,
+   "until": "text"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 142,
+   "end": 145,
+   "x": 960,
+   "until": "message"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 170,
+   "end": 173,
+   "x": 960,
+   "until": "ten"
+  },
+  {
+   "src": "src/dalek.mp4",
+   "start": 100,
+   "end": 103,
+   "x": 960
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "SCAN THESE *TAGS*", "badge": "THRAX QUEST"},
+ "cover": {
+  "text": "SCAN THESE *TAGS*",
+  "badge": "THRAX QUEST",
+  "t": 4.6
+ },
  "credit": "Gameplay: MrDalekJD - https://www.youtube.com/watch?v=8LoN8KZyqw4"
 }
