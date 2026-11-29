@@ -1,0 +1,23 @@
+{
+ "hook": "Use the *Key Cloner*",
+ "title": "How to Use the Key Cloner in GTA 6 (Pink Circle Trick)",
+ "script": "How to use the Key Cloner in GTA 6. Walk up to the driver's door of a supercar and press triangle. Turn the right stick around the circle. When it turns darker pink, hold it there. That speeds up the clone, and the door unlocks. Get in and drive it to Randy. Careful, he only takes cars with standard trackers at first.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/gosu.mp4", "vf_asset": "yt_cq36QbA2OUE.mp4"}],
+ "shots": [
+  {"src": "src/gosu.mp4", "start": 108.0, "end": 111.0, "x": 960, "until": "Cloner"},
+  {"src": "src/gosu.mp4", "start": 112.0, "end": 115.0, "x": 960, "until": "supercar"},
+  {"src": "src/gosu.mp4", "start": 116.0, "end": 119.0, "x": 960, "until": "triangle"},
+  {"src": "src/gosu.mp4", "start": 120.0, "end": 123.0, "x": 960, "until": "circle"},
+  {"src": "src/gosu.mp4", "start": 124.0, "end": 127.0, "x": 960, "until": "pink"},
+  {"src": "src/gosu.mp4", "start": 128.0, "end": 131.0, "x": 960, "until": "clone"},
+  {"src": "src/gosu.mp4", "start": 132.0, "end": 135.0, "x": 960, "until": "unlocks"},
+  {"src": "src/gosu.mp4", "start": 136.0, "end": 139.0, "x": 960, "until": "Randy"},
+  {"src": "src/gosu.mp4", "start": 143.0, "end": 146.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "*KEY CLONER* TRICK", "badge": "SUPERCAR"},
+ "credit": "Gameplay: GosuNoob - https://www.youtube.com/watch?v=cq36QbA2OUE"
+}

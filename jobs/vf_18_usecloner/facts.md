@@ -1,0 +1,4 @@
+# vf_18_usecloner facts
+- Key cloner prompt at the driver's door (triangle / Y), minigame: right stick, darker pink = sweet spot, speeds up cloning - GosuNoob video yt_cq36QbA2OUE (111-135 s, visible and heard). Second source (WebSearch summary of a walkthrough): "select the Clone Key prompt at the driver's door; move the right stick when the marker turns pink". theclick.gg / pcgamer fetch blocked in cloud (domain not allowed), so wording kept to what both agree on.
+- Drive the car to Randy to register or sell it; Randy at first accepts only standard-tracker cars, advanced trackers come later - GosuNoob video (135-147 s); search results (games.gg/gtabase/timesaver) confirm advanced trackers on many supercars and that opening the car does not make it yours.
+- Not a duplicate: vf_13 covers UNLOCKING the cloner; this is USING it.
