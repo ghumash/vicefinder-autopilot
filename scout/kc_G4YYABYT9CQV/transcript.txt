@@ -1,0 +1,22 @@
+[0.0] We have no snow here.
+[3.0] It's just cold.
+[7.7] It's so cold.
+[10.6] I don't know where.
+[23.6] I think I should go with something.
+[30.0] Mmmmm.
+[41.5] Yeah, we're not really cold.
+[49.0] Mmmmmmm.
+[58.9] I don't know what to say.
+[81.1] She's Mm-hmm.
+[91.6] Mm-hmm.
+[96.5] Shit.
+[101.8] Very good.
+[101.8] Mm-mm.
+[116.7] uh I have to do it.
+[156.7] Why are you doing this?
+[158.2] Why are you doing this so long?
+[163.2] Topping.
+[164.7] But, you know, it's complicated.
+[172.7] But, you know...
+[177.5] How are you doing this?
+[180.7] How are you doing this?
