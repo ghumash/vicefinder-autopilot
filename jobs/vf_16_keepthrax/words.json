@@ -1,0 +1,316 @@
+{
+ "key": "19fa6067f833",
+ "tempo": 1.095,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "word": "keep",
+   "start": 0.14,
+   "end": 0.24
+  },
+  {
+   "word": "the",
+   "start": 0.24,
+   "end": 0.36
+  },
+  {
+   "word": "Thrax",
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "word": "in",
+   "start": 0.54,
+   "end": 0.68
+  },
+  {
+   "word": "GTA",
+   "start": 0.68,
+   "end": 1.02
+  },
+  {
+   "word": "6",
+   "start": 1.02,
+   "end": 1.28
+  },
+  {
+   "word": "without",
+   "start": 1.28,
+   "end": 1.574
+  },
+  {
+   "word": "seventy",
+   "start": 1.574,
+   "end": 1.868
+  },
+  {
+   "word": "thousand",
+   "start": 1.868,
+   "end": 2.204
+  },
+  {
+   "word": "dollars.",
+   "start": 2.204,
+   "end": 2.54
+  },
+  {
+   "word": "Registering",
+   "start": 2.58,
+   "end": 2.94
+  },
+  {
+   "word": "it",
+   "start": 2.94,
+   "end": 3.04
+  },
+  {
+   "word": "at",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "word": "Pay",
+   "start": 3.12,
+   "end": 3.26
+  },
+  {
+   "word": "and",
+   "start": 3.26,
+   "end": 3.4
+  },
+  {
+   "word": "Spray",
+   "start": 3.4,
+   "end": 3.6
+  },
+  {
+   "word": "costs",
+   "start": 3.6,
+   "end": 3.848
+  },
+  {
+   "word": "seventy",
+   "start": 3.848,
+   "end": 4.194
+  },
+  {
+   "word": "thousand.",
+   "start": 4.194,
+   "end": 4.64
+  },
+  {
+   "word": "No",
+   "start": 4.58,
+   "end": 4.76
+  },
+  {
+   "word": "cash",
+   "start": 4.76,
+   "end": 4.98
+  },
+  {
+   "word": "yet?",
+   "start": 4.98,
+   "end": 5.26
+  },
+  {
+   "word": "Drive",
+   "start": 5.26,
+   "end": 5.4
+  },
+  {
+   "word": "it",
+   "start": 5.4,
+   "end": 5.54
+  },
+  {
+   "word": "to",
+   "start": 5.54,
+   "end": 5.64
+  },
+  {
+   "word": "your",
+   "start": 5.64,
+   "end": 5.7
+  },
+  {
+   "word": "safe",
+   "start": 5.7,
+   "end": 5.92
+  },
+  {
+   "word": "house.",
+   "start": 5.92,
+   "end": 6.14
+  },
+  {
+   "word": "Park",
+   "start": 6.22,
+   "end": 6.42
+  },
+  {
+   "word": "it",
+   "start": 6.42,
+   "end": 6.52
+  },
+  {
+   "word": "in",
+   "start": 6.52,
+   "end": 6.62
+  },
+  {
+   "word": "the",
+   "start": 6.62,
+   "end": 6.66
+  },
+  {
+   "word": "temporary",
+   "start": 6.66,
+   "end": 6.94
+  },
+  {
+   "word": "spot",
+   "start": 6.94,
+   "end": 7.22
+  },
+  {
+   "word": "outside,",
+   "start": 7.22,
+   "end": 7.5
+  },
+  {
+   "word": "until",
+   "start": 7.5,
+   "end": 7.78
+  },
+  {
+   "word": "the",
+   "start": 7.78,
+   "end": 7.92
+  },
+  {
+   "word": "prompt",
+   "start": 7.92,
+   "end": 8.12
+  },
+  {
+   "word": "pops",
+   "start": 8.12,
+   "end": 8.36
+  },
+  {
+   "word": "up",
+   "start": 8.36,
+   "end": 8.54
+  },
+  {
+   "word": "on",
+   "start": 8.54,
+   "end": 8.66
+  },
+  {
+   "word": "screen.",
+   "start": 8.66,
+   "end": 9.06
+  },
+  {
+   "word": "Never",
+   "start": 9.06,
+   "end": 9.26
+  },
+  {
+   "word": "leave",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "word": "it",
+   "start": 9.46,
+   "end": 9.58
+  },
+  {
+   "word": "on",
+   "start": 9.58,
+   "end": 9.68
+  },
+  {
+   "word": "the",
+   "start": 9.68,
+   "end": 9.76
+  },
+  {
+   "word": "street.",
+   "start": 9.76,
+   "end": 10.12
+  },
+  {
+   "word": "Earn",
+   "start": 10.04,
+   "end": 10.18
+  },
+  {
+   "word": "the",
+   "start": 10.18,
+   "end": 10.28
+  },
+  {
+   "word": "money,",
+   "start": 10.28,
+   "end": 10.58
+  },
+  {
+   "word": "come",
+   "start": 10.58,
+   "end": 10.68
+  },
+  {
+   "word": "back,",
+   "start": 10.68,
+   "end": 10.9
+  },
+  {
+   "word": "and",
+   "start": 10.9,
+   "end": 11.04
+  },
+  {
+   "word": "register",
+   "start": 11.04,
+   "end": 11.34
+  },
+  {
+   "word": "it.",
+   "start": 11.34,
+   "end": 11.58
+  },
+  {
+   "word": "The",
+   "start": 11.58,
+   "end": 11.72
+  },
+  {
+   "word": "Thrax",
+   "start": 11.72,
+   "end": 11.92
+  },
+  {
+   "word": "is",
+   "start": 11.92,
+   "end": 12.08
+  },
+  {
+   "word": "yours.",
+   "start": 12.08,
+   "end": 12.78
+  }
+ ]
+}

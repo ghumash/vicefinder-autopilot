@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "info": {
+  "duration": 12.8,
+  "wps": 4.85,
+  "voice_tempo": 1.095,
+  "lufs": -14.0,
+  "true_peak": -1.6,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 82,
+   "contrast": 55,
+   "sharp": 326
+  }
+ }
+}
