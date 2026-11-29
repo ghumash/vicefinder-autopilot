@@ -1,6 +1,6 @@
 {
- "key": "9c06abf0f843",
- "tempo": 0.954,
+ "key": "1c82f5608406",
+ "tempo": 1.081,
  "words": [
   {
    "word": "How",
@@ -10,287 +10,312 @@
   {
    "word": "to",
    "start": 0.04,
-   "end": 0.14
+   "end": 0.12
   },
   {
    "word": "get",
-   "start": 0.14,
+   "start": 0.12,
    "end": 0.24
   },
   {
    "word": "past",
    "start": 0.24,
-   "end": 0.44
+   "end": 0.42
   },
   {
    "word": "the",
-   "start": 0.44,
+   "start": 0.42,
    "end": 0.58
   },
   {
    "word": "Thrax",
    "start": 0.58,
-   "end": 0.72
+   "end": 0.76
   },
   {
    "word": "mansion",
-   "start": 0.72,
-   "end": 0.98
+   "start": 0.76,
+   "end": 1.02
   },
   {
    "word": "guards",
-   "start": 0.98,
-   "end": 1.26
+   "start": 1.02,
+   "end": 1.34
   },
   {
    "word": "in",
-   "start": 1.26,
-   "end": 1.42
+   "start": 1.34,
+   "end": 1.5
   },
   {
    "word": "GTA",
-   "start": 1.42,
-   "end": 1.76
+   "start": 1.5,
+   "end": 1.86
   },
   {
    "word": "6.",
-   "start": 1.76,
-   "end": 2.26
+   "start": 1.86,
+   "end": 2.36
   },
   {
    "word": "Go",
-   "start": 2.18,
-   "end": 2.38
+   "start": 2.26,
+   "end": 2.44
   },
   {
    "word": "here,",
-   "start": 2.38,
-   "end": 2.58
+   "start": 2.44,
+   "end": 2.66
   },
   {
    "word": "to",
-   "start": 2.58,
-   "end": 2.72
+   "start": 2.66,
+   "end": 2.8
   },
   {
    "word": "Starfish",
-   "start": 2.72,
-   "end": 3.06
+   "start": 2.8,
+   "end": 3.14
   },
   {
    "word": "Island.",
-   "start": 3.06,
-   "end": 3.46
+   "start": 3.14,
+   "end": 3.6
   },
   {
    "word": "Skip",
-   "start": 3.44,
-   "end": 3.76
+   "start": 3.52,
+   "end": 3.74
   },
   {
    "word": "the",
-   "start": 3.76,
-   "end": 3.88
+   "start": 3.74,
+   "end": 3.9
   },
   {
    "word": "bridge,",
-   "start": 3.88,
-   "end": 4.18
+   "start": 3.9,
+   "end": 4.14
   },
   {
    "word": "guards",
-   "start": 4.18,
-   "end": 4.4
+   "start": 4.14,
+   "end": 4.36
   },
   {
    "word": "cover",
-   "start": 4.4,
+   "start": 4.36,
    "end": 4.6
   },
   {
    "word": "it.",
    "start": 4.6,
-   "end": 4.82
+   "end": 4.78
   },
   {
    "word": "Take",
-   "start": 4.62,
-   "end": 4.94
+   "start": 4.78,
+   "end": 4.9
   },
   {
    "word": "a",
-   "start": 4.94,
-   "end": 5.04
+   "start": 4.9,
+   "end": 4.98
   },
   {
    "word": "boat,",
-   "start": 5.04,
-   "end": 5.22
+   "start": 4.98,
+   "end": 5.14
   },
   {
    "word": "or",
-   "start": 5.22,
-   "end": 5.38
+   "start": 5.14,
+   "end": 5.28
   },
   {
    "word": "call",
-   "start": 5.38,
-   "end": 5.52
+   "start": 5.28,
+   "end": 5.44
   },
   {
    "word": "a",
-   "start": 5.52,
-   "end": 5.64
+   "start": 5.44,
+   "end": 5.54
   },
   {
    "word": "taxi",
-   "start": 5.64,
-   "end": 5.86
+   "start": 5.54,
+   "end": 5.76
   },
   {
    "word": "to",
-   "start": 5.86,
-   "end": 6.02
+   "start": 5.76,
+   "end": 5.92
   },
   {
    "word": "the",
-   "start": 6.02,
-   "end": 6.08
+   "start": 5.92,
+   "end": 5.98
   },
   {
    "word": "mansion.",
-   "start": 6.08,
-   "end": 6.44
+   "start": 5.98,
+   "end": 6.36
   },
   {
    "word": "Drop",
-   "start": 6.5,
-   "end": 6.72
+   "start": 6.28,
+   "end": 6.5
   },
   {
    "word": "the",
-   "start": 6.72,
-   "end": 6.86
+   "start": 6.5,
+   "end": 6.62
   },
   {
    "word": "guard",
-   "start": 6.86,
-   "end": 6.98
+   "start": 6.62,
+   "end": 6.74
   },
   {
    "word": "outside",
-   "start": 6.98,
-   "end": 7.28
+   "start": 6.74,
+   "end": 7.04
   },
   {
    "word": "with",
-   "start": 7.28,
-   "end": 7.46
+   "start": 7.04,
+   "end": 7.22
   },
   {
    "word": "a",
-   "start": 7.46,
-   "end": 7.54
+   "start": 7.22,
+   "end": 7.32
   },
   {
    "word": "silenced",
-   "start": 7.54,
-   "end": 7.8
+   "start": 7.32,
+   "end": 7.66
   },
   {
    "word": "weapon.",
-   "start": 7.8,
+   "start": 7.66,
+   "end": 8.08
+  },
+  {
+   "word": "Stay",
+   "start": 8.08,
    "end": 8.24
   },
   {
-   "word": "Hop",
-   "start": 8,
-   "end": 8.38
-  },
-  {
-   "word": "the",
-   "start": 8.38,
-   "end": 8.54
-  },
-  {
-   "word": "gate,",
-   "start": 8.54,
-   "end": 8.66
+   "word": "quiet",
+   "start": 8.24,
+   "end": 8.56
   },
   {
    "word": "and",
-   "start": 8.66,
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "word": "move",
+   "start": 8.72,
    "end": 8.84
   },
   {
-   "word": "knock",
+   "word": "fast.",
    "start": 8.84,
-   "end": 9.02
+   "end": 9.32
   },
   {
-   "word": "out",
-   "start": 9.02,
-   "end": 9.14
+   "word": "Hop",
+   "start": 8.86,
+   "end": 9.4
   },
   {
    "word": "the",
-   "start": 9.14,
-   "end": 9.24
+   "start": 9.4,
+   "end": 9.54
   },
   {
-   "word": "guards",
-   "start": 9.24,
-   "end": 9.48
+   "word": "gate,",
+   "start": 9.54,
+   "end": 9.7
   },
   {
-   "word": "inside.",
-   "start": 9.48,
+   "word": "and",
+   "start": 9.7,
+   "end": 9.84
+  },
+  {
+   "word": "knock",
+   "start": 9.84,
    "end": 10.02
   },
   {
-   "word": "Then",
-   "start": 9.5,
-   "end": 10.08
-  },
-  {
-   "word": "walk",
-   "start": 10.08,
-   "end": 10.22
-  },
-  {
-   "word": "to",
-   "start": 10.22,
-   "end": 10.34
+   "word": "out",
+   "start": 10.02,
+   "end": 10.14
   },
   {
    "word": "the",
-   "start": 10.34,
-   "end": 10.42
+   "start": 10.14,
+   "end": 10.22
   },
   {
-   "word": "garage.",
-   "start": 10.42,
-   "end": 10.9
+   "word": "guards",
+   "start": 10.22,
+   "end": 10.46
   },
   {
-   "word": "The",
-   "start": 10.8,
+   "word": "inside.",
+   "start": 10.46,
+   "end": 10.96
+  },
+  {
+   "word": "Then",
+   "start": 10.96,
    "end": 11
   },
   {
-   "word": "Thrax",
+   "word": "walk",
    "start": 11,
-   "end": 11.2
+   "end": 11.18
+  },
+  {
+   "word": "to",
+   "start": 11.18,
+   "end": 11.28
+  },
+  {
+   "word": "the",
+   "start": 11.28,
+   "end": 11.36
+  },
+  {
+   "word": "garage.",
+   "start": 11.36,
+   "end": 11.8
+  },
+  {
+   "word": "The",
+   "start": 11.76,
+   "end": 11.94
+  },
+  {
+   "word": "Thrax",
+   "start": 11.94,
+   "end": 12.14
   },
   {
    "word": "is",
-   "start": 11.2,
-   "end": 11.32
+   "start": 12.14,
+   "end": 12.28
   },
   {
    "word": "waiting.",
-   "start": 11.32,
-   "end": 11.64
+   "start": 12.28,
+   "end": 13.08
   }
  ]
 }

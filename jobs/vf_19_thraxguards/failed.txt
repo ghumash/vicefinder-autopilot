@@ -1,6 +1,0 @@
-HTTP 500 (https://api.github.com/repos/ghumash/vicefinder-autopilot/releases/assets/806184076)
-Traceback (most recent call last):
-  File "<stdin>", line 6, in <module>
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'finds', '-p', 'yt_8LoN8KZyqw4.mp4', '-O', 'work/vf_19_thraxguards/src/dalek.raw.mp4']' returned non-zero exit status 1.
