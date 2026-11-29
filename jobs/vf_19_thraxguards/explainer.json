@@ -1,91 +1,91 @@
 {
- "hook": "Thrax Mansion *Guards*",
- "title": "How to Beat the Thrax Mansion Guards in GTA 6",
- "script": "How to get past the Thrax mansion guards in GTA 6. Go here, to Starfish Island. Skip the bridge, guards cover it. Take a boat, or call a taxi to the mansion. Drop the guard outside with a silenced weapon. Stay quiet and move fast. Hop the gate, and knock out the guards inside. Then walk to the garage. The Thrax is waiting.",
- "voice": {
-  "engine": "kokoro",
-  "id": "am_puck",
-  "wps": 5.0,
-  "bass": 7,
-  "max_pause": 0.08
- },
- "layout": "full",
- "sources": [
-  {
-   "file": "src/dalek.mp4",
-   "vf_asset": "yt_8LoN8KZyqw4.mp4"
-  }
- ],
- "shots": [
-  {
-   "src": "src/dalek.mp4",
-   "start": 346,
-   "end": 349,
-   "x": 960,
-   "until": "Thrax"
+  "hook": "Thrax Mansion *Guards*",
+  "title": "How to Beat the Thrax Mansion Guards in GTA 6",
+  "script": "How to get past the Thrax mansion guards in GTA 6. Go here, to Starfish Island. Skip the bridge, guards cover it. Take a boat, or call a taxi to the mansion. Drop the guard outside with a silenced weapon. Stay quiet and move fast. Hop the gate, and knock out the guards inside. Then walk to the garage. The Thrax is waiting.",
+  "voice": {
+    "engine": "kokoro",
+    "id": "am_puck",
+    "wps": 5.0,
+    "bass": 7,
+    "max_pause": 0.08
   },
-  {
-   "map": "@/assets/map/leonida.jpg",
-   "pin": [
-    4535,
-    4045
-   ],
-   "until": "Island"
+  "layout": "full",
+  "sources": [
+    {
+      "file": "src/dalek.mp4",
+      "vf_asset": "yt_8LoN8KZyqw4.mp4"
+    }
+  ],
+  "shots": [
+    {
+      "src": "src/dalek.mp4",
+      "start": 346,
+      "end": 349,
+      "x": 960,
+      "until": "Thrax"
+    },
+    {
+      "map": "@/assets/map/leonida.jpg",
+      "pin": [
+        4535,
+        4045
+      ],
+      "until": "Island"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 322,
+      "end": 325,
+      "x": 960,
+      "until": "bridge"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 326,
+      "end": 329,
+      "x": 960,
+      "until": "taxi"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 413,
+      "end": 416,
+      "x": 960,
+      "until": "silenced"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 466,
+      "end": 469,
+      "x": 960,
+      "until": "gate"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 505,
+      "end": 508,
+      "x": 960,
+      "until": "inside"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 340,
+      "end": 343,
+      "x": 960,
+      "until": "garage"
+    },
+    {
+      "src": "src/dalek.mp4",
+      "start": 344.5,
+      "end": 348,
+      "x": 960
+    }
+  ],
+  "music": "@/assets/music/hypnosis.mp3",
+  "music_gap": 17,
+  "cover": {
+    "text": "THRAX *GUARDS*",
+    "badge": "EASY WAY"
   },
-  {
-   "src": "src/dalek.mp4",
-   "start": 322,
-   "end": 325,
-   "x": 960,
-   "until": "bridge"
-  },
-  {
-   "src": "src/dalek.mp4",
-   "start": 326,
-   "end": 329,
-   "x": 960,
-   "until": "taxi"
-  },
-  {
-   "src": "src/dalek.mp4",
-   "start": 413,
-   "end": 416,
-   "x": 960,
-   "until": "silenced"
-  },
-  {
-   "src": "src/dalek.mp4",
-   "start": 466,
-   "end": 469,
-   "x": 960,
-   "until": "gate"
-  },
-  {
-   "src": "src/dalek.mp4",
-   "start": 505,
-   "end": 508,
-   "x": 960,
-   "until": "inside"
-  },
-  {
-   "src": "src/dalek.mp4",
-   "start": 340,
-   "end": 343,
-   "x": 960,
-   "until": "garage"
-  },
-  {
-   "src": "src/dalek.mp4",
-   "start": 344.5,
-   "end": 348,
-   "x": 960
-  }
- ],
- "music": "@/assets/music/hypnosis.mp3",
- "music_gap": 17,
- "cover": {
-  "text": "THRAX *GUARDS*",
-  "badge": "EASY WAY"
- },
- "credit": "Gameplay: MrDalekJD - https://www.youtube.com/watch?v=8LoN8KZyqw4"
+  "credit": "Gameplay: MrDalekJD - https://www.youtube.com/watch?v=8LoN8KZyqw4"
 }
