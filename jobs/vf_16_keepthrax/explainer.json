@@ -1,0 +1,97 @@
+{
+ "hook": "Keep the *Thrax* Free",
+ "title": "How to Keep the Thrax in GTA 6 Without $70,000",
+ "script": "How to keep the Thrax in GTA 6 without seventy thousand dollars. Registering it at Pay and Spray costs seventy thousand. No cash yet? Drive it to your safe house. Park it in the temporary spot outside, until the prompt pops up on screen. Never leave it on the street. Earn the money, come back, and register it. The Thrax is yours.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/arekkz.mp4",
+   "vf_asset": "yt_tjp9WItqejs.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/arekkz.mp4",
+   "start": 470.0,
+   "end": 473.0,
+   "x": 960,
+   "until": "Thrax"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 460.0,
+   "end": 463.0,
+   "x": 960,
+   "until": "Spray"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 476.0,
+   "end": 479.0,
+   "x": 960,
+   "until": "cash"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 504.0,
+   "end": 507.0,
+   "x": 960,
+   "until": "house"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 508.0,
+   "end": 511.0,
+   "x": 960,
+   "until": "outside"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 512.0,
+   "end": 515.0,
+   "x": 960,
+   "until": "pops"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 516.0,
+   "end": 519.0,
+   "x": 960,
+   "until": "street"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 524.0,
+   "end": 527.0,
+   "x": 960,
+   "until": "money"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 530.0,
+   "end": 533.0,
+   "x": 960,
+   "until": "register"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 548.0,
+   "end": 551.0,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "KEEP THE *THRAX*",
+  "badge": "NO CASH NEEDED"
+ },
+ "credit": "Gameplay: Arekkz Gaming - https://www.youtube.com/watch?v=tjp9WItqejs"
+}
