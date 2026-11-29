@@ -1,14 +1,12 @@
 {
- "ok": false,
- "errors": [
-  "1. длина 11.6 с, нужно 12-35 с"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [],
  "info": {
-  "duration": 11.6,
-  "wps": 4.83,
-  "voice_tempo": 0.951,
-  "lufs": -14.0,
+  "duration": 13.2,
+  "wps": 4.89,
+  "voice_tempo": 0.979,
+  "lufs": -14.1,
   "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
