@@ -1,15 +1,15 @@
 {
- "key": "e57b4a48cb88",
- "tempo": 1.101,
+ "key": "c2a61a67cb5d",
+ "tempo": 0.926,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.06
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.06,
    "end": 0.14
   },
   {
@@ -25,312 +25,277 @@
   {
    "word": "Key",
    "start": 0.56,
-   "end": 0.7
+   "end": 0.66
   },
   {
    "word": "Cloner",
-   "start": 0.7,
-   "end": 0.94
+   "start": 0.66,
+   "end": 0.88
   },
   {
    "word": "in",
-   "start": 0.94,
-   "end": 1.1
+   "start": 0.88,
+   "end": 1.04
   },
   {
    "word": "GTA",
-   "start": 1.1,
-   "end": 1.46
+   "start": 1.04,
+   "end": 1.4
   },
   {
    "word": "6.",
-   "start": 1.46,
-   "end": 1.96
+   "start": 1.4,
+   "end": 1.84
   },
   {
    "word": "Reach",
    "start": 1.88,
-   "end": 2.06
+   "end": 2.1
   },
   {
    "word": "Chapter",
-   "start": 2.06,
-   "end": 2.28
+   "start": 2.1,
+   "end": 2.24
   },
   {
-   "word": "3,",
-   "start": 2.28,
-   "end": 2.5
+   "word": "3",
+   "start": 2.24,
+   "end": 2.48
   },
   {
    "word": "and",
-   "start": 2.5,
+   "start": 2.48,
    "end": 2.7
   },
   {
    "word": "finish",
    "start": 2.7,
-   "end": 2.94
+   "end": 2.9
   },
   {
    "word": "Crosstown",
-   "start": 2.94,
-   "end": 3.3
+   "start": 2.9,
+   "end": 3.24
   },
   {
    "word": "Traffic.",
-   "start": 3.3,
-   "end": 3.78
+   "start": 3.24,
+   "end": 3.7
   },
   {
    "word": "Clear",
-   "start": 3.7,
-   "end": 3.86
+   "start": 3.76,
+   "end": 3.94
   },
   {
    "word": "your",
-   "start": 3.86,
-   "end": 4.04
+   "start": 3.94,
+   "end": 4.1
   },
   {
-   "word": "phone,",
-   "start": 4.04,
-   "end": 4.32
-  },
-  {
-   "word": "read",
-   "start": 4.32,
+   "word": "phone:",
+   "start": 4.1,
    "end": 4.42
   },
   {
-   "word": "every",
+   "word": "read",
    "start": 4.42,
-   "end": 4.64
+   "end": 4.52
   },
   {
-   "word": "text,",
-   "start": 4.64,
-   "end": 5.02
+   "word": "every",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "word": "text",
+   "start": 4.7,
+   "end": 4.9
   },
   {
    "word": "and",
-   "start": 5.02,
-   "end": 5.1
+   "start": 4.9,
+   "end": 5.04
   },
   {
    "word": "return",
-   "start": 5.1,
-   "end": 5.3
+   "start": 5.04,
+   "end": 5.26
   },
   {
    "word": "every",
-   "start": 5.3,
-   "end": 5.56
+   "start": 5.26,
+   "end": 5.46
   },
   {
    "word": "missed",
-   "start": 5.56,
-   "end": 5.8
+   "start": 5.46,
+   "end": 5.66
   },
   {
    "word": "call.",
-   "start": 5.8,
-   "end": 6.16
+   "start": 5.66,
+   "end": 6
   },
   {
    "word": "Then",
-   "start": 6.14,
-   "end": 6.28
+   "start": 5.96,
+   "end": 6.12
   },
   {
    "word": "Randy",
-   "start": 6.28,
-   "end": 6.46
+   "start": 6.12,
+   "end": 6.32
   },
   {
    "word": "calls",
-   "start": 6.46,
-   "end": 6.7
+   "start": 6.32,
+   "end": 6.52
   },
   {
    "word": "with",
-   "start": 6.7,
-   "end": 6.88
+   "start": 6.52,
+   "end": 6.66
   },
   {
    "word": "a",
-   "start": 6.88,
-   "end": 6.96
+   "start": 6.66,
+   "end": 6.74
   },
   {
    "word": "new",
-   "start": 6.96,
-   "end": 7.04
+   "start": 6.74,
+   "end": 6.82
   },
   {
    "word": "mission.",
-   "start": 7.04,
-   "end": 7.3
+   "start": 6.82,
+   "end": 7.1
   },
   {
    "word": "Go",
-   "start": 7.32,
-   "end": 7.5
+   "start": 7.14,
+   "end": 7.3
   },
   {
    "word": "here,",
-   "start": 7.5,
-   "end": 7.68
+   "start": 7.3,
+   "end": 7.48
   },
   {
    "word": "to",
-   "start": 7.68,
-   "end": 7.84
+   "start": 7.48,
+   "end": 7.64
   },
   {
    "word": "Ocean",
-   "start": 7.84,
-   "end": 8.12
+   "start": 7.64,
+   "end": 7.88
   },
   {
    "word": "Beach.",
-   "start": 8.12,
-   "end": 8.44
+   "start": 7.88,
+   "end": 8.14
   },
   {
    "word": "In",
-   "start": 8.48,
-   "end": 8.64
+   "start": 8.26,
+   "end": 8.34
   },
   {
    "word": "the",
-   "start": 8.64,
-   "end": 8.7
+   "start": 8.34,
+   "end": 8.42
   },
   {
-   "word": "garage,",
-   "start": 8.7,
-   "end": 9.24
+   "word": "garage",
+   "start": 8.42,
+   "end": 8.82
   },
   {
    "word": "install",
-   "start": 9.24,
-   "end": 9.38
+   "start": 8.82,
+   "end": 8.96
   },
   {
    "word": "the",
-   "start": 9.38,
-   "end": 9.56
+   "start": 8.96,
+   "end": 9.18
   },
   {
    "word": "app",
-   "start": 9.56,
-   "end": 9.68
+   "start": 9.18,
+   "end": 9.26
   },
   {
    "word": "on",
-   "start": 9.68,
-   "end": 9.82
+   "start": 9.26,
+   "end": 9.4
   },
   {
    "word": "your",
-   "start": 9.82,
-   "end": 9.92
+   "start": 9.4,
+   "end": 9.5
   },
   {
    "word": "phone.",
-   "start": 9.92,
-   "end": 10.16
+   "start": 9.5,
+   "end": 9.86
   },
   {
    "word": "Now",
-   "start": 10.18,
-   "end": 10.38
+   "start": 9.96,
+   "end": 10.08
   },
   {
    "word": "you",
-   "start": 10.38,
-   "end": 10.5
+   "start": 10.08,
+   "end": 10.22
   },
   {
    "word": "can",
-   "start": 10.5,
-   "end": 10.6
+   "start": 10.22,
+   "end": 10.34
   },
   {
    "word": "clone",
-   "start": 10.6,
-   "end": 10.78
+   "start": 10.34,
+   "end": 10.48
   },
   {
    "word": "the",
-   "start": 10.78,
-   "end": 10.96
+   "start": 10.48,
+   "end": 10.64
   },
   {
    "word": "key",
-   "start": 10.96,
-   "end": 11.08
+   "start": 10.64,
+   "end": 10.76
   },
   {
    "word": "of",
-   "start": 11.08,
-   "end": 11.2
+   "start": 10.76,
+   "end": 10.88
   },
   {
    "word": "any",
-   "start": 11.2,
-   "end": 11.32
+   "start": 10.88,
+   "end": 11
   },
   {
    "word": "supercar",
-   "start": 11.32,
-   "end": 11.7
+   "start": 11,
+   "end": 11.34
   },
   {
    "word": "you",
-   "start": 11.7,
-   "end": 11.86
+   "start": 11.34,
+   "end": 11.48
   },
   {
-   "word": "find,",
-   "start": 11.86,
-   "end": 12.1
-  },
-  {
-   "word": "and",
-   "start": 12.1,
-   "end": 12.26
-  },
-  {
-   "word": "you",
-   "start": 12.26,
-   "end": 12.38
-  },
-  {
-   "word": "keep",
-   "start": 12.38,
-   "end": 12.5
-  },
-  {
-   "word": "the",
-   "start": 12.5,
-   "end": 12.62
-  },
-  {
-   "word": "cloner",
-   "start": 12.62,
-   "end": 12.8
-  },
-  {
-   "word": "for",
-   "start": 12.8,
-   "end": 13
-  },
-  {
-   "word": "good.",
-   "start": 13,
-   "end": 13.58
+   "word": "find.",
+   "start": 11.48,
+   "end": 12.28
   }
  ]
 }
