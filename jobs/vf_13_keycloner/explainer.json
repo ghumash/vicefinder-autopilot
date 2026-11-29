@@ -62,15 +62,15 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 67.5,
-   "end": 70.7,
+   "start": 70.0,
+   "end": 73.0,
    "x": 960,
    "until": "phone"
   },
   {
    "src": "src/a.mp4",
-   "start": 71.0,
-   "end": 75.4,
+   "start": 73.2,
+   "end": 76.0,
    "x": 960
   }
  ],
