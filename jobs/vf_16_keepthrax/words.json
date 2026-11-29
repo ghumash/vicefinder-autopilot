@@ -5,11 +5,11 @@
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.08
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.08,
    "end": 0.14
   },
   {
@@ -130,11 +130,11 @@
   {
    "word": "it",
    "start": 5.4,
-   "end": 5.54
+   "end": 5.52
   },
   {
    "word": "to",
-   "start": 5.54,
+   "start": 5.52,
    "end": 5.64
   },
   {
@@ -145,11 +145,11 @@
   {
    "word": "safe",
    "start": 5.7,
-   "end": 5.92
+   "end": 5.94
   },
   {
    "word": "house.",
-   "start": 5.92,
+   "start": 5.94,
    "end": 6.14
   },
   {
@@ -205,11 +205,11 @@
   {
    "word": "pops",
    "start": 8.12,
-   "end": 8.36
+   "end": 8.38
   },
   {
    "word": "up",
-   "start": 8.36,
+   "start": 8.38,
    "end": 8.54
   },
   {
@@ -220,7 +220,7 @@
   {
    "word": "screen.",
    "start": 8.66,
-   "end": 9.06
+   "end": 9.08
   },
   {
    "word": "Never",
@@ -230,11 +230,11 @@
   {
    "word": "leave",
    "start": 9.26,
-   "end": 9.46
+   "end": 9.48
   },
   {
    "word": "it",
-   "start": 9.46,
+   "start": 9.48,
    "end": 9.58
   },
   {
