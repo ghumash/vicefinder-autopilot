@@ -1,0 +1,22 @@
+{
+ "hook": "Free Thrax: *Skip* Upgrades",
+ "title": "Free Thrax Is Already Maxed in GTA 6 (Skip the Engine)",
+ "script": "Don't pay to upgrade the free Thrax in GTA 6. Andrew Node's Thrax already has the engine and performance parts maxed. Take it to Euroform Automotive only for looks. Body kits, wheels, and paint, even purple. Skip the engine upgrades. Save your money.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/arekkz.mp4", "vf_asset": "yt_tjp9WItqejs.mp4"}],
+ "shots": [
+  {"src": "src/arekkz.mp4", "start": 530.0, "end": 533.0, "x": 960, "until": "Thrax"},
+  {"src": "src/arekkz.mp4", "start": 548.0, "end": 551.0, "x": 960, "until": "maxed"},
+  {"src": "src/arekkz.mp4", "start": 552.0, "end": 555.0, "x": 960, "until": "Euroform"},
+  {"src": "src/arekkz.mp4", "start": 556.0, "end": 559.0, "x": 960, "until": "looks"},
+  {"src": "src/arekkz.mp4", "start": 562.0, "end": 565.0, "x": 960, "until": "wheels"},
+  {"src": "src/arekkz.mp4", "start": 570.0, "end": 573.0, "x": 960, "until": "purple"},
+  {"src": "src/arekkz.mp4", "start": 574.0, "end": 577.0, "x": 960, "until": "engine"},
+  {"src": "src/arekkz.mp4", "start": 477.0, "end": 480.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "DON'T *UPGRADE* IT", "badge": "FREE THRAX"},
+ "credit": "Gameplay: Arekkz Gaming - https://www.youtube.com/watch?v=tjp9WItqejs"
+}
