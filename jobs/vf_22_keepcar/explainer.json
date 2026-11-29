@@ -1,0 +1,20 @@
+{
+ "hook": "Keep *Any* Car",
+ "title": "How to Keep Any Stolen Car in GTA 6 (Register It)",
+ "script": "How to keep any stolen car in GTA 6. First, check its tracker on your phone. Moses registers only cars with no tracker. In Chapter 3, Randy takes standard trackers too. Drive the car into his garage and choose register, not sell. Registering is what keeps it yours. Advanced trackers unlock later.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/gosu.mp4", "vf_asset": "yt_cq36QbA2OUE.mp4"}],
+ "shots": [
+  {"src": "src/gosu.mp4", "start": 136.0, "end": 139.0, "x": 960, "until": "stolen"},
+  {"src": "src/gosu.mp4", "start": 140.0, "end": 143.0, "x": 960, "until": "tracker"},
+  {"src": "src/gosu.mp4", "start": 144.0, "end": 147.0, "x": 960, "until": "Moses"},
+  {"src": "src/gosu.mp4", "start": 150.0, "end": 153.0, "x": 960, "until": "Randy"},
+  {"src": "src/gosu.mp4", "start": 154.0, "end": 157.0, "x": 960, "until": "garage"},
+  {"src": "src/gosu.mp4", "start": 157.0, "end": 159.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "KEEP *ANY* CAR", "badge": "REGISTER IT"},
+ "credit": "Gameplay: GosuNoob - https://www.youtube.com/watch?v=cq36QbA2OUE"
+}
