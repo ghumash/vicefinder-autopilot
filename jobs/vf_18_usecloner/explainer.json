@@ -1,7 +1,7 @@
 {
  "hook": "Use the *Key Cloner*",
  "title": "How to Use the Key Cloner in GTA 6 (Pink Circle Trick)",
- "script": "How to use the Key Cloner in GTA 6. Walk up to the driver's door of a supercar and press triangle. Turn the right stick around the circle. When it turns darker pink, hold it there. That speeds up the clone, and the door unlocks. Get in and drive it to Randy. Careful, he only takes cars with standard trackers at first.",
+ "script": "How to use the Key Cloner in GTA 6. Walk up to the driver's door of a supercar and press triangle. Turn the right stick around the circle. When it turns darker pink, hold it there. That speeds up the clone, and the door unlocks. Drive it to Randy. He takes only standard trackers.",
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [{"file": "src/gosu.mp4", "vf_asset": "yt_cq36QbA2OUE.mp4"}],
