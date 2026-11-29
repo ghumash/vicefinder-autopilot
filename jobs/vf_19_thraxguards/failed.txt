@@ -1,5 +1,5 @@
-[0;93m2026-11-29 18:07:04.142275446 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-11-29 18:36:16.636785158 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_19_thraxguards/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_19_thraxguards/clip.mp4 (13.6 с, слов 66, -14.0 LUFS)
-check vf_19_thraxguards: ОШИБКИ {'duration': 13.6, 'wps': 4.86, 'voice_tempo': 1.104, 'lufs': -14.0, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 150, 'contrast': 55, 'sharp': 3822}}
-  ✗ 6. голос ускорен в 1.104 раза - тембр меняется, Kokoro должен читать сам (speed)
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_19_thraxguards/clip.mp4 (12.0 с, слов 58, -14.0 LUFS)
+check vf_19_thraxguards: ОШИБКИ {'duration': 12.0, 'wps': 4.98, 'voice_tempo': 0.954, 'lufs': -14.0, 'true_peak': -1.3, 'game_under_voice': 42.0, 'cover': {'luma': 150, 'contrast': 54, 'sharp': 3425}}
+  ✗ 1. длина 12.0 с, нужно 12-35 с
