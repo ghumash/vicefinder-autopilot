@@ -1,0 +1,24 @@
+{
+ "hook": "*Sneak Thief* Trophy",
+ "title": "GTA 6 Sneak Thief Trophy (Jewelry Store, Safe Code)",
+ "script": "How to get the Sneak Thief trophy in GTA 6. Finish Yasmani's Jewelry Jobs first, then hit Richardson Jewelry. Park behind the store and open the back door with the Snap Gun. Disable the alarm, so nobody notices. The safe code is six eight one five. Wipe the camera footage, walk out, and the trophy pops.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
+ "shots": [
+  {"src": "src/concon.mp4", "start": 172.0, "end": 175.0, "x": 960, "until": "trophy"},
+  {"src": "src/concon.mp4", "start": 126.0, "end": 128.5, "x": 960, "until": "first"},
+  {"src": "src/concon.mp4", "start": 143.0, "end": 146.0, "x": 960, "until": "Jewelry"},
+  {"src": "src/concon.mp4", "start": 164.0, "end": 167.0, "x": 960, "until": "store"},
+  {"src": "src/concon.mp4", "start": 176.0, "end": 179.0, "x": 960, "until": "Gun"},
+  {"src": "src/concon.mp4", "start": 188.0, "end": 191.0, "x": 960, "until": "alarm"},
+  {"src": "src/concon.mp4", "start": 206.0, "end": 209.0, "x": 960, "until": "five"},
+  {"src": "src/concon.mp4", "start": 210.0, "end": 213.0, "x": 960, "until": "footage"},
+  {"src": "src/concon.mp4", "start": 224.0, "end": 227.0, "x": 960, "until": "out"},
+  {"src": "src/concon.mp4", "start": 227.0, "end": 230.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "*SNEAK THIEF*", "badge": "EASY TROPHY"},
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
