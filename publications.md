@@ -24,3 +24,4 @@
 | vf_14_noflusher | GTA 6 Thrax Garage Code (No Flusher Tags Quest) | 2026-11-29 09:00 | youtube.com/shorts/IBdckbi42MY |
 | vf_15_sneakthief | GTA 6 Sneak Thief Trophy (Jewelry Store, Safe Code) | 2026-11-29 10:00 | youtube.com/shorts/fil-JiRfLL0 |
 | vf_16_keepthrax | How to Keep the Thrax in GTA 6 Without $70,000 | 2026-11-29 11:00 | youtube.com/shorts/v0TKGiNYj7s |
+| vf_17_donovan | GTA 6 Donovan Banks Safe Code (Jewelry Job, Clean Getaway) | 2026-11-29 12:00 | youtube.com/shorts/7Vk6QBwXRRA |
