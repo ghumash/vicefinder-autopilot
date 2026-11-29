@@ -41,8 +41,8 @@
   },
   {
    "src": "src/arekkz.mp4",
-   "start": 330.0,
-   "end": 333.0,
+   "start": 142.0,
+   "end": 144.5,
    "x": 960,
    "until": "phone"
   },
@@ -92,7 +92,8 @@
  "music_gap": 17,
  "cover": {
   "text": "THRAX *CODE*",
-  "badge": "VICE BEACH"
+  "badge": "VICE BEACH",
+  "t": 11.8
  },
  "credit": "Gameplay: Arekkz Gaming - https://www.youtube.com/watch?v=tjp9WItqejs"
 }
