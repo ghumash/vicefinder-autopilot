@@ -1,0 +1,15 @@
+{
+ "id": "yt_e2FT03MGNxI",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "RaidAway",
+ "title": "GTA 6 Easy Money Guide – Hidden Cash & Loot Locations",
+ "views": 151045,
+ "duration_s": 790,
+ "url": "https://www.youtube.com/watch?v=e2FT03MGNxI",
+ "query": "gta 6 hidden money locations",
+ "topic": "hidden money locations",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_e2FT03MGNxI_raw.mp4', 'https://www.youtube.com/watch?v=e2FT03MGNxI']' returne",
+ "found": "2026-11-29T09:41:36+00:00"
+}

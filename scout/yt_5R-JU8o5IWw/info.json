@@ -1,0 +1,15 @@
+{
+ "id": "yt_5R-JU8o5IWw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "HarryNinetyFour",
+ "title": "GTA 6 - All Randy's Wish List Vehicle Locations Guide (Best Cars)",
+ "views": 163444,
+ "duration_s": 537,
+ "url": "https://www.youtube.com/watch?v=5R-JU8o5IWw",
+ "query": "gta 6 randy's wish list car locations",
+ "topic": "Randy's cars",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_5R-JU8o5IWw_raw.mp4', 'https://www.youtube.com/watch?v=5R-JU8o5IWw']' returne",
+ "found": "2026-11-29T09:41:36+00:00"
+}

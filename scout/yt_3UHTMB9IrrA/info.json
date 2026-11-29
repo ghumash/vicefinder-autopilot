@@ -1,0 +1,15 @@
+{
+ "id": "yt_3UHTMB9IrrA",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "NoobBlox",
+ "title": "How To Sell & Register STOLEN CARS In GTA 6! (STEAL ANY CAR & KEEP IT)",
+ "views": 5513,
+ "duration_s": 183,
+ "url": "https://www.youtube.com/watch?v=3UHTMB9IrrA",
+ "query": "gta 6 how to keep any car register",
+ "topic": "how to keep any car",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_3UHTMB9IrrA_raw.mp4', 'https://www.youtube.com/watch?v=3UHTMB9IrrA']' returne",
+ "found": "2026-11-29T09:41:36+00:00"
+}

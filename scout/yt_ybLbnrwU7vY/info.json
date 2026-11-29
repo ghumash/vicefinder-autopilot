@@ -1,0 +1,15 @@
+{
+ "id": "yt_ybLbnrwU7vY",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "dkdynamite",
+ "title": "Unlock ALL GTA 6 Secret Reward Rooms… (Cash, Cars, Weapons)",
+ "views": 140065,
+ "duration_s": 989,
+ "url": "https://www.youtube.com/watch?v=ybLbnrwU7vY",
+ "query": "gta 6 hidden money locations",
+ "topic": "hidden money locations",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_ybLbnrwU7vY_raw.mp4', 'https://www.youtube.com/watch?v=ybLbnrwU7vY']' returne",
+ "found": "2026-11-29T09:41:36+00:00"
+}
