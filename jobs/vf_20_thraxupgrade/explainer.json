@@ -1,22 +1,104 @@
 {
  "hook": "Free Thrax: *Skip* Upgrades",
  "title": "Free Thrax Is Already Maxed in GTA 6 (Skip the Engine)",
- "script": "Don't pay to upgrade the free Thrax in GTA 6. Andrew Node's Thrax already has the engine and performance parts maxed. Take it to Euroform Automotive only for looks. Body kits, wheels, and paint, even purple. Skip the engine upgrades. Save your money.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "script": "Don't pay to upgrade the free Thrax in GTA 6. Andrew Node's Thrax already has the engine and performance parts maxed. Take it to Euroform Automotive only for looks. Body kits, wheels, and paint, even purple. Skip the engine upgrades. Spend that money on the seventy thousand dollar registration at Pay and Spray.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
- "sources": [{"file": "src/arekkz.mp4", "vf_asset": "yt_tjp9WItqejs.mp4"}],
+ "sources": [
+  {
+   "file": "src/arekkz.mp4",
+   "vf_asset": "yt_tjp9WItqejs.mp4"
+  }
+ ],
  "shots": [
-  {"src": "src/arekkz.mp4", "start": 530.0, "end": 533.0, "x": 960, "until": "Thrax"},
-  {"src": "src/arekkz.mp4", "start": 548.0, "end": 551.0, "x": 960, "until": "maxed"},
-  {"src": "src/arekkz.mp4", "start": 552.0, "end": 555.0, "x": 960, "until": "Euroform"},
-  {"src": "src/arekkz.mp4", "start": 556.0, "end": 559.0, "x": 960, "until": "looks"},
-  {"src": "src/arekkz.mp4", "start": 562.0, "end": 565.0, "x": 960, "until": "wheels"},
-  {"src": "src/arekkz.mp4", "start": 570.0, "end": 573.0, "x": 960, "until": "purple"},
-  {"src": "src/arekkz.mp4", "start": 574.0, "end": 577.0, "x": 960, "until": "engine"},
-  {"src": "src/arekkz.mp4", "start": 477.0, "end": 480.5, "x": 960}
+  {
+   "src": "src/arekkz.mp4",
+   "start": 468,
+   "end": 471,
+   "x": 960,
+   "until": "Thrax"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 520,
+   "end": 523,
+   "x": 960,
+   "until": "already"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 525,
+   "end": 528,
+   "x": 960,
+   "until": "maxed"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 540,
+   "end": 543,
+   "x": 960,
+   "until": "Euroform"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 546,
+   "end": 549,
+   "x": 960,
+   "until": "looks"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 556,
+   "end": 559,
+   "x": 960,
+   "until": "wheels"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 564,
+   "end": 567,
+   "x": 960,
+   "until": "paint"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 570,
+   "end": 573,
+   "x": 960,
+   "until": "purple"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 574,
+   "end": 577,
+   "x": 960,
+   "until": "upgrades"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 510,
+   "end": 513,
+   "x": 960,
+   "until": "money"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 514.0,
+   "end": 517.5,
+   "x": 960
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "DON'T *UPGRADE* IT", "badge": "FREE THRAX"},
+ "cover": {
+  "text": "DON'T *UPGRADE* IT",
+  "badge": "FREE THRAX"
+ },
  "credit": "Gameplay: Arekkz Gaming - https://www.youtube.com/watch?v=tjp9WItqejs"
 }
