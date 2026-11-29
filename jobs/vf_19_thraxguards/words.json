@@ -1,0 +1,336 @@
+{
+ "key": "0ef1add6ec2e",
+ "tempo": 1.104,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.04,
+   "end": 0.14
+  },
+  {
+   "word": "get",
+   "start": 0.14,
+   "end": 0.26
+  },
+  {
+   "word": "past",
+   "start": 0.26,
+   "end": 0.48
+  },
+  {
+   "word": "the",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "word": "Thrax",
+   "start": 0.64,
+   "end": 0.82
+  },
+  {
+   "word": "mansion",
+   "start": 0.82,
+   "end": 1.1
+  },
+  {
+   "word": "guards",
+   "start": 1.1,
+   "end": 1.4
+  },
+  {
+   "word": "in",
+   "start": 1.4,
+   "end": 1.56
+  },
+  {
+   "word": "GTA",
+   "start": 1.56,
+   "end": 1.94
+  },
+  {
+   "word": "6.",
+   "start": 1.94,
+   "end": 2.42
+  },
+  {
+   "word": "Go",
+   "start": 2.1,
+   "end": 2.52
+  },
+  {
+   "word": "here,",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "word": "to",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "word": "Starfish",
+   "start": 2.88,
+   "end": 3.2
+  },
+  {
+   "word": "Island.",
+   "start": 3.2,
+   "end": 3.64
+  },
+  {
+   "word": "Don't",
+   "start": 3.56,
+   "end": 3.74
+  },
+  {
+   "word": "drive",
+   "start": 3.74,
+   "end": 4
+  },
+  {
+   "word": "over",
+   "start": 4,
+   "end": 4.12
+  },
+  {
+   "word": "the",
+   "start": 4.12,
+   "end": 4.24
+  },
+  {
+   "word": "bridge,",
+   "start": 4.24,
+   "end": 4.52
+  },
+  {
+   "word": "guards",
+   "start": 4.52,
+   "end": 4.74
+  },
+  {
+   "word": "cover",
+   "start": 4.74,
+   "end": 4.92
+  },
+  {
+   "word": "the",
+   "start": 4.92,
+   "end": 5.04
+  },
+  {
+   "word": "whole",
+   "start": 5.04,
+   "end": 5.16
+  },
+  {
+   "word": "road.",
+   "start": 5.16,
+   "end": 5.58
+  },
+  {
+   "word": "Take",
+   "start": 5.18,
+   "end": 5.7
+  },
+  {
+   "word": "a",
+   "start": 5.7,
+   "end": 5.8
+  },
+  {
+   "word": "boat",
+   "start": 5.8,
+   "end": 5.94
+  },
+  {
+   "word": "from",
+   "start": 5.94,
+   "end": 6.08
+  },
+  {
+   "word": "the",
+   "start": 6.08,
+   "end": 6.2
+  },
+  {
+   "word": "pier,",
+   "start": 6.2,
+   "end": 6.36
+  },
+  {
+   "word": "or",
+   "start": 6.36,
+   "end": 6.54
+  },
+  {
+   "word": "call",
+   "start": 6.54,
+   "end": 6.68
+  },
+  {
+   "word": "a",
+   "start": 6.68,
+   "end": 6.8
+  },
+  {
+   "word": "taxi",
+   "start": 6.8,
+   "end": 7.02
+  },
+  {
+   "word": "to",
+   "start": 7.02,
+   "end": 7.2
+  },
+  {
+   "word": "the",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "word": "mansion.",
+   "start": 7.28,
+   "end": 7.66
+  },
+  {
+   "word": "Drop",
+   "start": 7.56,
+   "end": 7.8
+  },
+  {
+   "word": "the",
+   "start": 7.8,
+   "end": 7.94
+  },
+  {
+   "word": "guard",
+   "start": 7.94,
+   "end": 8.08
+  },
+  {
+   "word": "outside",
+   "start": 8.08,
+   "end": 8.38
+  },
+  {
+   "word": "with",
+   "start": 8.38,
+   "end": 8.56
+  },
+  {
+   "word": "a",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "word": "silenced",
+   "start": 8.64,
+   "end": 8.98
+  },
+  {
+   "word": "weapon.",
+   "start": 8.98,
+   "end": 9.42
+  },
+  {
+   "word": "Hop",
+   "start": 9.18,
+   "end": 9.52
+  },
+  {
+   "word": "the",
+   "start": 9.52,
+   "end": 9.66
+  },
+  {
+   "word": "gate,",
+   "start": 9.66,
+   "end": 9.8
+  },
+  {
+   "word": "and",
+   "start": 9.8,
+   "end": 9.98
+  },
+  {
+   "word": "knock",
+   "start": 9.98,
+   "end": 10.16
+  },
+  {
+   "word": "out",
+   "start": 10.16,
+   "end": 10.3
+  },
+  {
+   "word": "the",
+   "start": 10.3,
+   "end": 10.4
+  },
+  {
+   "word": "guards",
+   "start": 10.4,
+   "end": 10.64
+  },
+  {
+   "word": "inside.",
+   "start": 10.64,
+   "end": 11.2
+  },
+  {
+   "word": "Then",
+   "start": 10.66,
+   "end": 11.26
+  },
+  {
+   "word": "walk",
+   "start": 11.26,
+   "end": 11.46
+  },
+  {
+   "word": "straight",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "to",
+   "start": 11.64,
+   "end": 11.82
+  },
+  {
+   "word": "the",
+   "start": 11.82,
+   "end": 11.9
+  },
+  {
+   "word": "garage.",
+   "start": 11.9,
+   "end": 12.36
+  },
+  {
+   "word": "The",
+   "start": 12.28,
+   "end": 12.46
+  },
+  {
+   "word": "Thrax",
+   "start": 12.46,
+   "end": 12.7
+  },
+  {
+   "word": "is",
+   "start": 12.7,
+   "end": 12.88
+  },
+  {
+   "word": "waiting.",
+   "start": 12.88,
+   "end": 13.58
+  }
+ ]
+}
