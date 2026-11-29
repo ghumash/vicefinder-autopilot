@@ -1,0 +1,24 @@
+{
+ "hook": "Rob *Donovan Banks*",
+ "title": "GTA 6 Donovan Banks Safe Code (Jewelry Job, Clean Getaway)",
+ "script": "How to rob Donovan Banks and Company in GTA 6. It is Yasmani's last jewelry job. Go around to the back door and open it with the Snap Gun. Knock out the woman, then sneak past the guy. The safe code is zero one zero four. Grab the amethyst necklace, wipe the camera footage, and leave before a cop enters the blue circle.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
+ "shots": [
+  {"src": "src/concon.mp4", "start": 276.0, "end": 279.0, "x": 960, "until": "Company"},
+  {"src": "src/concon.mp4", "start": 248.0, "end": 251.0, "x": 960, "until": "job"},
+  {"src": "src/concon.mp4", "start": 280.0, "end": 283.0, "x": 960, "until": "back"},
+  {"src": "src/concon.mp4", "start": 284.0, "end": 287.0, "x": 960, "until": "Gun"},
+  {"src": "src/concon.mp4", "start": 288.0, "end": 291.0, "x": 960, "until": "woman"},
+  {"src": "src/concon.mp4", "start": 296.0, "end": 299.0, "x": 960, "until": "guy"},
+  {"src": "src/concon.mp4", "start": 305.0, "end": 308.5, "x": 960, "until": "four"},
+  {"src": "src/concon.mp4", "start": 309.0, "end": 312.0, "x": 960, "until": "necklace"},
+  {"src": "src/concon.mp4", "start": 318.0, "end": 321.0, "x": 960, "until": "footage"},
+  {"src": "src/concon.mp4", "start": 346.0, "end": 349.5, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "*DONOVAN BANKS* CODE", "badge": "JEWELRY JOB"},
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
