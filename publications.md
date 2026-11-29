@@ -27,3 +27,4 @@
 | vf_17_donovan | GTA 6 Donovan Banks Safe Code (Jewelry Job, Clean Getaway) | 2026-11-29 12:00 | youtube.com/shorts/7Vk6QBwXRRA |
 | vf_18_usecloner | How to Use the Key Cloner in GTA 6 (Pink Circle Trick) | 2026-11-29 14:00 | youtube.com/shorts/nJ7_9-EPl8I |
 | vf_20_thraxupgrade | Free Thrax Is Already Maxed in GTA 6 (Skip the Engine) | 2026-11-29 18:00 | youtube.com/shorts/8vth6gJmrg4 |
+| vf_19_thraxguards | How to Beat the Thrax Mansion Guards in GTA 6 | 2026-11-29 19:00 | youtube.com/shorts/UhYCuwY1uZ4 |
