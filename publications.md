@@ -22,3 +22,4 @@
 | vf_12_snapgun | How to Get the Snap Gun in GTA 6 (Yasmani's Shop) | 2026-11-28 22:00 | youtube.com/shorts/b81h7kYHwd4 |
 | vf_13_keycloner | How to Unlock the Key Cloner in GTA 6 (Randy's Mission) | 2026-11-28 23:00 | youtube.com/shorts/uTdEPDs3Z4U |
 | vf_14_noflusher | GTA 6 Thrax Garage Code (No Flusher Tags Quest) | 2026-11-29 09:00 | youtube.com/shorts/IBdckbi42MY |
+| vf_15_sneakthief | GTA 6 Sneak Thief Trophy (Jewelry Store, Safe Code) | 2026-11-29 10:00 | youtube.com/shorts/fil-JiRfLL0 |
