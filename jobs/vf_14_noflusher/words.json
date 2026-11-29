@@ -1,0 +1,331 @@
+{
+ "key": "d605684d375e",
+ "tempo": 1.068,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "word": "unlock",
+   "start": 0.12,
+   "end": 0.38
+  },
+  {
+   "word": "the",
+   "start": 0.38,
+   "end": 0.52
+  },
+  {
+   "word": "free",
+   "start": 0.52,
+   "end": 0.68
+  },
+  {
+   "word": "Thrax",
+   "start": 0.68,
+   "end": 0.84
+  },
+  {
+   "word": "early",
+   "start": 0.84,
+   "end": 1.18
+  },
+  {
+   "word": "in",
+   "start": 1.18,
+   "end": 1.32
+  },
+  {
+   "word": "GTA",
+   "start": 1.32,
+   "end": 1.68
+  },
+  {
+   "word": "6.",
+   "start": 1.68,
+   "end": 2.14
+  },
+  {
+   "word": "Go",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": "here,",
+   "start": 2.26,
+   "end": 2.56
+  },
+  {
+   "word": "Vice",
+   "start": 2.56,
+   "end": 2.76
+  },
+  {
+   "word": "Beach.",
+   "start": 2.76,
+   "end": 3.06
+  },
+  {
+   "word": "Scan",
+   "start": 3.06,
+   "end": 3.34
+  },
+  {
+   "word": "ten",
+   "start": 3.34,
+   "end": 3.49
+  },
+  {
+   "word": "No",
+   "start": 3.49,
+   "end": 3.59
+  },
+  {
+   "word": "Flusher",
+   "start": 3.59,
+   "end": 3.94
+  },
+  {
+   "word": "tags",
+   "start": 3.94,
+   "end": 4.18
+  },
+  {
+   "word": "on",
+   "start": 4.18,
+   "end": 4.34
+  },
+  {
+   "word": "the",
+   "start": 4.34,
+   "end": 4.4
+  },
+  {
+   "word": "pavement",
+   "start": 4.4,
+   "end": 4.66
+  },
+  {
+   "word": "with",
+   "start": 4.66,
+   "end": 4.82
+  },
+  {
+   "word": "your",
+   "start": 4.82,
+   "end": 4.96
+  },
+  {
+   "word": "phone,",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "word": "and",
+   "start": 5.12,
+   "end": 5.28
+  },
+  {
+   "word": "answer",
+   "start": 5.28,
+   "end": 5.5
+  },
+  {
+   "word": "yes",
+   "start": 5.5,
+   "end": 5.64
+  },
+  {
+   "word": "to",
+   "start": 5.64,
+   "end": 5.82
+  },
+  {
+   "word": "every",
+   "start": 5.82,
+   "end": 6.02
+  },
+  {
+   "word": "text.",
+   "start": 6.02,
+   "end": 6.42
+  },
+  {
+   "word": "The",
+   "start": 6.38,
+   "end": 6.58
+  },
+  {
+   "word": "last",
+   "start": 6.58,
+   "end": 6.66
+  },
+  {
+   "word": "one",
+   "start": 6.66,
+   "end": 6.78
+  },
+  {
+   "word": "leads",
+   "start": 6.78,
+   "end": 6.92
+  },
+  {
+   "word": "you",
+   "start": 6.92,
+   "end": 7.04
+  },
+  {
+   "word": "to",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "word": "a",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "word": "garage.",
+   "start": 7.2,
+   "end": 7.64
+  },
+  {
+   "word": "Flip",
+   "start": 7.58,
+   "end": 7.78
+  },
+  {
+   "word": "the",
+   "start": 7.78,
+   "end": 7.92
+  },
+  {
+   "word": "note",
+   "start": 7.92,
+   "end": 8.04
+  },
+  {
+   "word": "by",
+   "start": 8.04,
+   "end": 8.2
+  },
+  {
+   "word": "the",
+   "start": 8.2,
+   "end": 8.34
+  },
+  {
+   "word": "keypad.",
+   "start": 8.34,
+   "end": 8.72
+  },
+  {
+   "word": "The",
+   "start": 8.68,
+   "end": 8.84
+  },
+  {
+   "word": "code",
+   "start": 8.84,
+   "end": 9.02
+  },
+  {
+   "word": "is",
+   "start": 9.02,
+   "end": 9.14
+  },
+  {
+   "word": "eight",
+   "start": 9.14,
+   "end": 9.39
+  },
+  {
+   "word": "five",
+   "start": 9.39,
+   "end": 9.59
+  },
+  {
+   "word": "five",
+   "start": 9.59,
+   "end": 9.79
+  },
+  {
+   "word": "four",
+   "start": 9.79,
+   "end": 9.99
+  },
+  {
+   "word": "zero",
+   "start": 9.99,
+   "end": 10.19
+  },
+  {
+   "word": "one",
+   "start": 10.19,
+   "end": 10.34
+  },
+  {
+   "word": "three.",
+   "start": 10.34,
+   "end": 10.64
+  },
+  {
+   "word": "Inside,",
+   "start": 10.7,
+   "end": 11.12
+  },
+  {
+   "word": "a",
+   "start": 11.12,
+   "end": 11.22
+  },
+  {
+   "word": "map",
+   "start": 11.22,
+   "end": 11.34
+  },
+  {
+   "word": "marks",
+   "start": 11.34,
+   "end": 11.54
+  },
+  {
+   "word": "the",
+   "start": 11.54,
+   "end": 11.68
+  },
+  {
+   "word": "Thrax",
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "word": "mansion",
+   "start": 11.88,
+   "end": 12.1
+  },
+  {
+   "word": "on",
+   "start": 12.1,
+   "end": 12.32
+  },
+  {
+   "word": "Starfish",
+   "start": 12.32,
+   "end": 12.68
+  },
+  {
+   "word": "Island.",
+   "start": 12.68,
+   "end": 13.48
+  }
+ ]
+}
