@@ -1,6 +1,6 @@
 {
- "key": "c86bf52ae37a",
- "tempo": 0.998,
+ "key": "bf1a8961a313",
+ "tempo": 0.922,
  "words": [
   {
    "word": "How",
@@ -25,242 +25,302 @@
   {
    "word": "stolen",
    "start": 0.36,
-   "end": 0.52
+   "end": 0.6
   },
   {
    "word": "car",
-   "start": 0.52,
-   "end": 0.72
+   "start": 0.6,
+   "end": 0.78
   },
   {
    "word": "in",
-   "start": 0.72,
-   "end": 0.86
+   "start": 0.78,
+   "end": 0.92
   },
   {
    "word": "GTA",
-   "start": 0.86,
-   "end": 1.12
+   "start": 0.92,
+   "end": 1.2
   },
   {
    "word": "6.",
-   "start": 1.12,
-   "end": 1.58
+   "start": 1.2,
+   "end": 1.68
   },
   {
    "word": "First,",
-   "start": 1.48,
-   "end": 1.8
+   "start": 1.64,
+   "end": 1.92
   },
   {
    "word": "check",
-   "start": 1.8,
-   "end": 1.94
+   "start": 1.92,
+   "end": 2.06
   },
   {
    "word": "its",
-   "start": 1.94,
-   "end": 2.04
+   "start": 2.06,
+   "end": 2.18
   },
   {
    "word": "tracker",
-   "start": 2.04,
-   "end": 2.2
-  },
-  {
-   "word": "on",
-   "start": 2.2,
+   "start": 2.18,
    "end": 2.34
   },
   {
-   "word": "your",
+   "word": "on",
    "start": 2.34,
-   "end": 2.46
+   "end": 2.54
+  },
+  {
+   "word": "your",
+   "start": 2.54,
+   "end": 2.64
   },
   {
    "word": "phone.",
-   "start": 2.46,
-   "end": 2.8
-  },
-  {
-   "word": "Moses",
-   "start": 2.7,
-   "end": 3
-  },
-  {
-   "word": "registers",
-   "start": 3,
-   "end": 3.32
-  },
-  {
-   "word": "only",
-   "start": 3.32,
-   "end": 3.5
-  },
-  {
-   "word": "cars",
-   "start": 3.5,
-   "end": 3.76
-  },
-  {
-   "word": "with",
-   "start": 3.76,
-   "end": 3.92
-  },
-  {
-   "word": "no",
-   "start": 3.92,
-   "end": 4.04
-  },
-  {
-   "word": "tracker.",
-   "start": 4.04,
-   "end": 4.42
+   "start": 2.64,
+   "end": 2.94
   },
   {
    "word": "In",
-   "start": 4.38,
-   "end": 4.6
+   "start": 3,
+   "end": 3.14
   },
   {
    "word": "Chapter",
-   "start": 4.6,
-   "end": 4.68
+   "start": 3.14,
+   "end": 3.3
   },
   {
-   "word": "3,",
-   "start": 4.68,
-   "end": 4.96
+   "word": "2,",
+   "start": 3.3,
+   "end": 3.56
   },
   {
-   "word": "Randy",
-   "start": 4.96,
+   "word": "Moses",
+   "start": 3.56,
+   "end": 3.76
+  },
+  {
+   "word": "registers",
+   "start": 3.76,
+   "end": 4.06
+  },
+  {
+   "word": "only",
+   "start": 4.06,
+   "end": 4.3
+  },
+  {
+   "word": "cars",
+   "start": 4.3,
+   "end": 4.52
+  },
+  {
+   "word": "with",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "word": "no",
+   "start": 4.7,
+   "end": 4.82
+  },
+  {
+   "word": "tracker.",
+   "start": 4.82,
    "end": 5.14
   },
   {
+   "word": "In",
+   "start": 5.18,
+   "end": 5.34
+  },
+  {
+   "word": "Chapter",
+   "start": 5.34,
+   "end": 5.48
+  },
+  {
+   "word": "3,",
+   "start": 5.48,
+   "end": 5.72
+  },
+  {
+   "word": "Randy",
+   "start": 5.72,
+   "end": 5.92
+  },
+  {
    "word": "takes",
-   "start": 5.14,
-   "end": 5.3
+   "start": 5.92,
+   "end": 6.08
   },
   {
    "word": "standard",
-   "start": 5.3,
-   "end": 5.56
+   "start": 6.08,
+   "end": 6.36
   },
   {
    "word": "trackers",
-   "start": 5.56,
-   "end": 5.86
-  },
-  {
-   "word": "too.",
-   "start": 5.86,
-   "end": 6.16
-  },
-  {
-   "word": "Drive",
-   "start": 5.88,
-   "end": 6.28
-  },
-  {
-   "word": "the",
-   "start": 6.28,
-   "end": 6.42
-  },
-  {
-   "word": "car",
-   "start": 6.42,
-   "end": 6.52
-  },
-  {
-   "word": "into",
-   "start": 6.52,
+   "start": 6.36,
    "end": 6.7
   },
   {
-   "word": "his",
+   "word": "too.",
    "start": 6.7,
-   "end": 6.82
+   "end": 6.98
   },
   {
-   "word": "garage",
-   "start": 6.82,
-   "end": 7.06
+   "word": "Drive",
+   "start": 6.88,
+   "end": 7.12
   },
   {
-   "word": "and",
-   "start": 7.06,
+   "word": "the",
+   "start": 7.12,
    "end": 7.26
   },
   {
-   "word": "choose",
+   "word": "car",
    "start": 7.26,
-   "end": 7.4
+   "end": 7.36
+  },
+  {
+   "word": "into",
+   "start": 7.36,
+   "end": 7.54
+  },
+  {
+   "word": "his",
+   "start": 7.54,
+   "end": 7.68
+  },
+  {
+   "word": "garage",
+   "start": 7.68,
+   "end": 7.88
+  },
+  {
+   "word": "and",
+   "start": 7.88,
+   "end": 8.12
+  },
+  {
+   "word": "choose",
+   "start": 8.12,
+   "end": 8.3
   },
   {
    "word": "register,",
-   "start": 7.4,
-   "end": 7.64
-  },
-  {
-   "word": "not",
-   "start": 7.64,
-   "end": 7.84
-  },
-  {
-   "word": "sell.",
-   "start": 7.84,
-   "end": 8.2
-  },
-  {
-   "word": "Registering",
-   "start": 7.86,
-   "end": 8.56
-  },
-  {
-   "word": "is",
-   "start": 8.56,
+   "start": 8.3,
    "end": 8.66
   },
   {
-   "word": "what",
+   "word": "not",
    "start": 8.66,
-   "end": 8.72
+   "end": 8.76
   },
   {
-   "word": "keeps",
-   "start": 8.72,
-   "end": 8.86
+   "word": "sell.",
+   "start": 8.76,
+   "end": 9.1
+  },
+  {
+   "word": "Sell",
+   "start": 9.04,
+   "end": 9.22
   },
   {
    "word": "it",
-   "start": 8.86,
-   "end": 8.98
+   "start": 9.22,
+   "end": 9.38
+  },
+  {
+   "word": "and",
+   "start": 9.38,
+   "end": 9.42
+  },
+  {
+   "word": "it",
+   "start": 9.42,
+   "end": 9.52
+  },
+  {
+   "word": "is",
+   "start": 9.52,
+   "end": 9.64
+  },
+  {
+   "word": "gone.",
+   "start": 9.64,
+   "end": 9.92
+  },
+  {
+   "word": "Register",
+   "start": 9.96,
+   "end": 10.2
+  },
+  {
+   "word": "it",
+   "start": 10.2,
+   "end": 10.4
+  },
+  {
+   "word": "and",
+   "start": 10.4,
+   "end": 10.52
+  },
+  {
+   "word": "it",
+   "start": 10.52,
+   "end": 10.62
+  },
+  {
+   "word": "is",
+   "start": 10.62,
+   "end": 10.72
   },
   {
    "word": "yours.",
-   "start": 8.98,
-   "end": 9.34
+   "start": 10.72,
+   "end": 11.08
   },
   {
    "word": "Advanced",
-   "start": 9.24,
-   "end": 9.58
+   "start": 11.1,
+   "end": 11.36
   },
   {
    "word": "trackers",
-   "start": 9.58,
-   "end": 9.9
+   "start": 11.36,
+   "end": 11.72
   },
   {
    "word": "unlock",
-   "start": 9.9,
-   "end": 10.1
+   "start": 11.72,
+   "end": 11.94
   },
   {
-   "word": "later.",
-   "start": 10.1,
-   "end": 10.66
+   "word": "later",
+   "start": 11.94,
+   "end": 12.18
+  },
+  {
+   "word": "in",
+   "start": 12.18,
+   "end": 12.32
+  },
+  {
+   "word": "Chapter",
+   "start": 12.32,
+   "end": 12.56
+  },
+  {
+   "word": "3.",
+   "start": 12.56,
+   "end": 13.26
   }
  ]
 }
