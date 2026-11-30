@@ -1,7 +1,7 @@
 {
  "hook": "Rob a *Bank* Quietly",
  "title": "How to Rob a Bank Quietly in GTA 6 (Back Door Trick)",
- "script": "How to rob a bank quietly in GTA 6. Skip the front doors. Walk around to the back of the building. Most banks have a back door. Open it with the Snap Gun, silently. Inside, find the alarm panel in the back room first. Then take the cameras out, and grab the cash.",
+ "script": "How to rob a bank quietly in GTA 6. Skip the front doors. Walk around to the back of the building. Most banks have a back door. Open it with the Snap Gun, silently. You get it from Yasmani's jewelry jobs. Inside, find the alarm panel in the back room first. Then take the cameras out, and grab the cash.",
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [{"file": "src/bokoen.mp4", "vf_asset": "kc_C15ZSWK062NT.mp4"}],
@@ -11,6 +11,7 @@
   {"src": "src/bokoen.mp4", "start": 17.5, "end": 20.0, "x": 960, "until": "back"},
   {"src": "src/bokoen.mp4", "start": 20.0, "end": 22.0, "x": 960, "until": "door"},
   {"src": "src/bokoen.mp4", "start": 25.0, "end": 28.0, "x": 960, "until": "silently"},
+  {"src": "src/bokoen.mp4", "start": 5.0, "end": 8.0, "x": 960, "until": "jobs"},
   {"src": "src/bokoen.mp4", "start": 28.5, "end": 31.0, "x": 960, "until": "first"},
   {"src": "src/bokoen.mp4", "start": 31.0, "end": 33.0, "x": 960}
  ],
