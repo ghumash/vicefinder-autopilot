@@ -35,3 +35,4 @@
 | vf_25_garagetrick | Thrax Garage Trick in GTA 6 (Skip the Quest) | 2026-11-30 11:00 | youtube.com/shorts/C-2nCnjfu00 |
 | vf_26_bankbackdoor | How to Rob a Bank Quietly in GTA 6 (Back Door Trick) | 2026-11-30 14:00 | youtube.com/shorts/y2QaVuct5JA |
 | vf_27_wipecctv | How to Wipe CCTV Footage in GTA 6 (Robbery Evidence) | 2026-11-30 17:00 | youtube.com/shorts/h3dqSOwnCi0 |
+| vf_28_cleangetaway | How to Escape Cops After a Robbery in GTA 6 | 2026-11-30 20:00 | youtube.com/shorts/3bXvWlNXWkI |
