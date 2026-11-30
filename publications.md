@@ -33,3 +33,4 @@
 | vf_23_thraxgate | How to Open the Thrax Mansion Gate in GTA 6 (Whistle) | 2026-11-30 09:00 | youtube.com/shorts/dWCEv-x1K_k |
 | vf_24_pawnsafe | GTA 6 Casa de Empeno Safe Code (Pawn Shop Job) | 2026-11-30 10:00 | youtube.com/shorts/66TweDUoHno |
 | vf_25_garagetrick | Thrax Garage Trick in GTA 6 (Skip the Quest) | 2026-11-30 11:00 | youtube.com/shorts/C-2nCnjfu00 |
+| vf_26_bankbackdoor | How to Rob a Bank Quietly in GTA 6 (Back Door Trick) | 2026-11-30 14:00 | youtube.com/shorts/y2QaVuct5JA |
