@@ -1,0 +1,15 @@
+{
+ "id": "yt_bs6VF8ZnKb4",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Caspahz",
+ "title": "GTA 6: 16 FREE Gold Weapons You Get to Keep (All Locations)",
+ "views": 252886,
+ "duration_s": 482,
+ "url": "https://www.youtube.com/watch?v=bs6VF8ZnKb4",
+ "query": "gta 6 black eagle rifle location guide",
+ "topic": "Black Eagle Rifle location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_bs6VF8ZnKb4_raw.mp4', 'https://www.youtube.com/watch?v=bs6VF8ZnKb4']' returne",
+ "found": "2026-11-30T00:12:56+00:00"
+}

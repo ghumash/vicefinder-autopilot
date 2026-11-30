@@ -1,0 +1,15 @@
+{
+ "id": "yt_bRkcMuXasZg",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Trophy Tom",
+ "title": "GTA 6 - Karin Futo Location - Steal Car for Moses",
+ "views": 111741,
+ "duration_s": 129,
+ "url": "https://www.youtube.com/watch?v=bRkcMuXasZg",
+ "query": "gta 6 slim jim moses location",
+ "topic": "Slim Jim (Moses, Chapter 2)",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_bRkcMuXasZg_raw.mp4', 'https://www.youtube.com/watch?v=bRkcMuXasZg']' returne",
+ "found": "2026-11-30T00:12:56+00:00"
+}

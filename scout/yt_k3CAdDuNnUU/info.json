@@ -1,0 +1,15 @@
+{
+ "id": "yt_k3CAdDuNnUU",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GCROCK XTRA",
+ "title": "GTA 6 – Legendary Black Eagle Import M306 TMR Rifle Location Guide",
+ "views": 6276,
+ "duration_s": 182,
+ "url": "https://www.youtube.com/watch?v=k3CAdDuNnUU",
+ "query": "gta 6 black eagle rifle location guide",
+ "topic": "Black Eagle Rifle location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_k3CAdDuNnUU_raw.mp4', 'https://www.youtube.com/watch?v=k3CAdDuNnUU']' returne",
+ "found": "2026-11-30T00:12:56+00:00"
+}
