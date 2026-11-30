@@ -1,20 +1,20 @@
 {
- "key": "3a3e09638e69",
+ "key": "9141df71c918",
  "tempo": 1.104,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.12
   },
   {
    "word": "to",
-   "start": 0.1,
-   "end": 0.14
+   "start": 0.12,
+   "end": 0.16
   },
   {
    "word": "wipe",
-   "start": 0.12,
+   "start": 0.14,
    "end": 0.32
   },
   {
@@ -40,7 +40,7 @@
   {
    "word": "6.",
    "start": 1.66,
-   "end": 2.1
+   "end": 2.12
   },
   {
    "word": "Rob",
@@ -60,31 +60,31 @@
   {
    "word": "then",
    "start": 2.56,
-   "end": 2.72
+   "end": 2.74
   },
   {
    "word": "find",
-   "start": 2.72,
+   "start": 2.74,
    "end": 2.94
   },
   {
    "word": "the",
    "start": 2.94,
-   "end": 3.06
+   "end": 3.08
   },
   {
    "word": "back",
-   "start": 3.06,
+   "start": 3.08,
    "end": 3.2
   },
   {
    "word": "office.",
    "start": 3.2,
-   "end": 3.56
+   "end": 3.52
   },
   {
    "word": "Interact",
-   "start": 3.6,
+   "start": 3.58,
    "end": 3.88
   },
   {
@@ -100,11 +100,11 @@
   {
    "word": "recording",
    "start": 4.1,
-   "end": 4.34
+   "end": 4.3
   },
   {
    "word": "computer",
-   "start": 4.34,
+   "start": 4.3,
    "end": 4.58
   },
   {
@@ -115,26 +115,26 @@
   {
    "word": "destroy",
    "start": 4.78,
-   "end": 5.02
+   "end": 5.04
   },
   {
    "word": "the",
-   "start": 5.02,
+   "start": 5.04,
    "end": 5.22
   },
   {
    "word": "footage.",
    "start": 5.22,
-   "end": 5.56
+   "end": 5.52
   },
   {
    "word": "Skip",
-   "start": 5.54,
-   "end": 5.74
+   "start": 5.6,
+   "end": 5.76
   },
   {
    "word": "it,",
-   "start": 5.74,
+   "start": 5.76,
    "end": 5.9
   },
   {
@@ -145,182 +145,172 @@
   {
    "word": "police",
    "start": 6.02,
-   "end": 6.22
+   "end": 6.2
   },
   {
    "word": "can",
-   "start": 6.22,
+   "start": 6.2,
    "end": 6.38
   },
   {
    "word": "identify",
    "start": 6.38,
-   "end": 6.68
+   "end": 6.64
   },
   {
    "word": "you",
-   "start": 6.68,
-   "end": 6.88
+   "start": 6.64,
+   "end": 6.84
   },
   {
    "word": "from",
-   "start": 6.88,
-   "end": 7.02
+   "start": 6.84,
+   "end": 6.98
   },
   {
    "word": "the",
-   "start": 7.02,
-   "end": 7.12
+   "start": 6.98,
+   "end": 7.08
   },
   {
    "word": "video.",
-   "start": 7.12,
-   "end": 7.38
+   "start": 7.08,
+   "end": 7.34
   },
   {
    "word": "Cloud",
-   "start": 7.42,
-   "end": 7.64
+   "start": 7.4,
+   "end": 7.6
   },
   {
    "word": "recordings",
-   "start": 7.64,
-   "end": 8.02
+   "start": 7.6,
+   "end": 7.96
   },
   {
    "word": "can't",
-   "start": 8.02,
-   "end": 8.28
+   "start": 7.96,
+   "end": 8.26
   },
   {
    "word": "be",
-   "start": 8.28,
-   "end": 8.38
+   "start": 8.26,
+   "end": 8.34
   },
   {
    "word": "wiped,",
-   "start": 8.38,
-   "end": 8.56
+   "start": 8.34,
+   "end": 8.54
   },
   {
    "word": "so",
-   "start": 8.56,
-   "end": 8.76
+   "start": 8.54,
+   "end": 8.72
   },
   {
    "word": "shoot",
-   "start": 8.76,
-   "end": 8.94
+   "start": 8.72,
+   "end": 8.88
   },
   {
    "word": "those",
-   "start": 8.94,
-   "end": 9.1
+   "start": 8.88,
+   "end": 9.04
   },
   {
    "word": "cameras",
-   "start": 9.1,
-   "end": 9.42
+   "start": 9.04,
+   "end": 9.34
   },
   {
    "word": "first.",
-   "start": 9.42,
-   "end": 9.86
+   "start": 9.34,
+   "end": 9.8
   },
   {
    "word": "Do",
-   "start": 9.76,
-   "end": 9.92
+   "start": 9.7,
+   "end": 9.86
   },
   {
    "word": "it",
-   "start": 9.92,
-   "end": 10
+   "start": 9.86,
+   "end": 9.96
   },
   {
    "word": "before",
-   "start": 10,
-   "end": 10.16
+   "start": 9.96,
+   "end": 10.1
   },
   {
    "word": "you",
-   "start": 10.16,
-   "end": 10.3
+   "start": 10.1,
+   "end": 10.24
   },
   {
    "word": "walk",
-   "start": 10.3,
-   "end": 10.48
+   "start": 10.24,
+   "end": 10.44
   },
   {
-   "word": "out",
-   "start": 10.48,
-   "end": 10.58
-  },
-  {
-   "word": "the",
-   "start": 10.58,
-   "end": 10.7
-  },
-  {
-   "word": "door.",
-   "start": 10.7,
-   "end": 11.04
+   "word": "out.",
+   "start": 10.44,
+   "end": 10.56
   },
   {
    "word": "Then",
-   "start": 10.96,
-   "end": 11.12
+   "start": 10.56,
+   "end": 10.74
   },
   {
    "word": "leave,",
-   "start": 11.12,
-   "end": 11.3
+   "start": 10.74,
+   "end": 10.92
   },
   {
    "word": "and",
-   "start": 11.3,
-   "end": 11.44
+   "start": 10.92,
+   "end": 11.06
   },
   {
    "word": "get",
-   "start": 11.44,
-   "end": 11.56
+   "start": 11.06,
+   "end": 11.18
   },
   {
    "word": "out",
-   "start": 11.56,
-   "end": 11.7
+   "start": 11.18,
+   "end": 11.32
   },
   {
    "word": "of",
-   "start": 11.7,
-   "end": 11.78
+   "start": 11.32,
+   "end": 11.4
   },
   {
    "word": "sight",
-   "start": 11.78,
-   "end": 11.9
+   "start": 11.4,
+   "end": 11.52
   },
   {
    "word": "before",
-   "start": 11.9,
-   "end": 12.1
+   "start": 11.52,
+   "end": 11.72
   },
   {
    "word": "the",
-   "start": 12.1,
-   "end": 12.26
+   "start": 11.72,
+   "end": 11.86
   },
   {
    "word": "cops",
-   "start": 12.26,
-   "end": 12.46
+   "start": 11.86,
+   "end": 12.08
   },
   {
    "word": "arrive.",
-   "start": 12.46,
-   "end": 13.26
+   "start": 12.08,
+   "end": 12.8
   }
  ]
 }
