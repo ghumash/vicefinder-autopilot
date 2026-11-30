@@ -1,7 +1,7 @@
 {
  "hook": "Wipe the *CCTV* Footage",
  "title": "How to Wipe CCTV Footage in GTA 6 (Robbery Evidence)",
- "script": "How to wipe CCTV footage in GTA 6. Rob the store, then find the back office. Interact with the recording computer and destroy the footage. Skip it, and police can identify you from the video. Cloud recordings can't be wiped, so shoot those cameras first. Do it before you walk out the door. Then leave, and get out of sight before the cops arrive.",
+ "script": "How to wipe CCTV footage in GTA 6. Rob the store, then find the back office. Interact with the recording computer and destroy the footage. Skip it, and police can identify you from the video. Cloud recordings can't be wiped, so shoot those cameras first. Do it before you walk out. Then leave, and get out of sight before the cops arrive.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
