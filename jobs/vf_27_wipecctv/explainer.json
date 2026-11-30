@@ -6,7 +6,7 @@
  "layout": "full",
  "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
  "shots": [
-  {"src": "src/concon.mp4", "start": 218.0, "end": 220.5, "x": 960, "until": "CCTV"},
+  {"src": "src/concon.mp4", "start": 218.0, "end": 220.5, "x": 960, "until": "GTA"},
   {"src": "src/concon.mp4", "start": 174.0, "end": 176.5, "x": 960, "until": "store"},
   {"src": "src/concon.mp4", "start": 212.0, "end": 215.0, "x": 960, "until": "office"},
   {"src": "src/concon.mp4", "start": 321.5, "end": 324.0, "x": 960, "until": "computer"},
