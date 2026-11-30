@@ -1,0 +1,21 @@
+{
+ "ok": false,
+ "errors": [
+  "1. длина 10.6 с, нужно 12-35 с",
+  "3. хук в 3 строки - сократить до 2"
+ ],
+ "warnings": [],
+ "info": {
+  "duration": 10.6,
+  "wps": 4.78,
+  "voice_tempo": 1.072,
+  "lufs": -14.1,
+  "true_peak": -1.4,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 125,
+   "contrast": 65,
+   "sharp": 1036
+  }
+ }
+}
