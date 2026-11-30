@@ -1,0 +1,24 @@
+{
+ "hook": "Wipe the *CCTV* Footage",
+ "title": "How to Wipe CCTV Footage in GTA 6 (Robbery Evidence)",
+ "script": "How to wipe CCTV footage in GTA 6. Rob the store, then find the back office. Interact with the recording computer and destroy the footage. Skip it, and police can identify you from the video. Cloud recordings can't be wiped, so shoot those cameras first. Then leave, and get out of sight before the cops arrive.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/concon.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
+ "shots": [
+  {"src": "src/concon.mp4", "start": 218.0, "end": 220.5, "x": 960, "until": "CCTV"},
+  {"src": "src/concon.mp4", "start": 186.0, "end": 188.5, "x": 960, "until": "store"},
+  {"src": "src/concon.mp4", "start": 212.0, "end": 215.0, "x": 960, "until": "office"},
+  {"src": "src/concon.mp4", "start": 321.5, "end": 324.0, "x": 960, "until": "computer"},
+  {"src": "src/concon.mp4", "start": 220.5, "end": 223.5, "x": 960, "until": "footage"},
+  {"src": "src/concon.mp4", "start": 332.0, "end": 335.0, "x": 960, "until": "video"},
+  {"src": "src/concon.mp4", "start": 200.0, "end": 203.0, "x": 960, "until": "cameras"},
+  {"src": "src/concon.mp4", "start": 224.0, "end": 226.5, "x": 960, "until": "leave"},
+  {"src": "src/concon.mp4", "start": 350.0, "end": 353.0, "x": 960, "until": "sight"},
+  {"src": "src/concon.mp4", "start": 354.0, "end": 357.0, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "WIPE THE *FOOTAGE*", "badge": "AFTER A ROBBERY"},
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
