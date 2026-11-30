@@ -1,246 +1,306 @@
 {
- "key": "94dabb8c430f",
- "tempo": 0.97,
+ "key": "c00f57414990",
+ "tempo": 0.926,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.06
+   "end": 0.04
   },
   {
    "word": "to",
-   "start": 0.06,
-   "end": 0.18
+   "start": 0.04,
+   "end": 0.16
   },
   {
    "word": "open",
-   "start": 0.18,
+   "start": 0.16,
    "end": 0.32
   },
   {
    "word": "the",
    "start": 0.32,
-   "end": 0.48
+   "end": 0.46
   },
   {
    "word": "pawn",
-   "start": 0.48,
-   "end": 0.62
+   "start": 0.46,
+   "end": 0.6
   },
   {
    "word": "shop",
-   "start": 0.62,
-   "end": 0.78
+   "start": 0.6,
+   "end": 0.76
   },
   {
    "word": "safe",
-   "start": 0.78,
-   "end": 1.04
+   "start": 0.76,
+   "end": 1.02
   },
   {
    "word": "in",
-   "start": 1.04,
-   "end": 1.16
+   "start": 1.02,
+   "end": 1.14
   },
   {
    "word": "GTA",
-   "start": 1.16,
-   "end": 1.5
+   "start": 1.14,
+   "end": 1.44
   },
   {
    "word": "6.",
-   "start": 1.5,
-   "end": 2
+   "start": 1.44,
+   "end": 1.72
   },
   {
    "word": "It",
-   "start": 1.94,
-   "end": 2.14
+   "start": 1.86,
+   "end": 2.08
   },
   {
    "word": "is",
-   "start": 2.14,
-   "end": 2.24
+   "start": 2.08,
+   "end": 2.16
   },
   {
    "word": "Yasmani's",
-   "start": 2.24,
-   "end": 2.6
+   "start": 2.16,
+   "end": 2.58
   },
   {
    "word": "first",
-   "start": 2.6,
-   "end": 2.84
+   "start": 2.58,
+   "end": 2.8
   },
   {
    "word": "jewelry",
-   "start": 2.84,
-   "end": 3.08
+   "start": 2.8,
+   "end": 3.02
   },
   {
    "word": "job,",
-   "start": 3.08,
-   "end": 3.6
+   "start": 3.02,
+   "end": 3.3
   },
   {
    "word": "Casa",
-   "start": 3.6,
-   "end": 3.78
+   "start": 3.3,
+   "end": 3.64
   },
   {
    "word": "de",
-   "start": 3.78,
-   "end": 3.896
+   "start": 3.64,
+   "end": 3.724
   },
   {
    "word": "Empeno.",
-   "start": 3.896,
-   "end": 4.3
+   "start": 3.724,
+   "end": 4.02
   },
   {
-   "word": "Break",
-   "start": 4.28,
-   "end": 4.52
+   "word": "Park",
+   "start": 4.1,
+   "end": 4.36
   },
   {
-   "word": "the",
-   "start": 4.52,
-   "end": 4.62
-  },
-  {
-   "word": "back",
-   "start": 4.62,
-   "end": 4.8
-  },
-  {
-   "word": "door",
-   "start": 4.8,
-   "end": 4.94
+   "word": "nearby",
+   "start": 4.36,
+   "end": 4.64
   },
   {
    "word": "and",
-   "start": 4.94,
-   "end": 5.1
+   "start": 4.64,
+   "end": 4.84
   },
   {
-   "word": "knock",
-   "start": 5.1,
-   "end": 5.3
-  },
-  {
-   "word": "out",
-   "start": 5.3,
-   "end": 5.42
+   "word": "keep",
+   "start": 4.84,
+   "end": 4.98
   },
   {
    "word": "the",
-   "start": 5.42,
-   "end": 5.52
+   "start": 4.98,
+   "end": 5.12
   },
   {
-   "word": "guy.",
-   "start": 5.52,
-   "end": 5.86
+   "word": "engine",
+   "start": 5.12,
+   "end": 5.26
   },
   {
-   "word": "The",
-   "start": 5.8,
-   "end": 6
+   "word": "running.",
+   "start": 5.26,
+   "end": 5.46
   },
   {
-   "word": "safe",
-   "start": 6,
-   "end": 6.16
+   "word": "Break",
+   "start": 5.54,
+   "end": 5.76
   },
   {
-   "word": "code",
-   "start": 6.16,
+   "word": "the",
+   "start": 5.76,
+   "end": 5.88
+  },
+  {
+   "word": "back",
+   "start": 5.88,
+   "end": 6.04
+  },
+  {
+   "word": "door",
+   "start": 6.04,
+   "end": 6.18
+  },
+  {
+   "word": "and",
+   "start": 6.18,
    "end": 6.32
   },
   {
-   "word": "is",
+   "word": "knock",
    "start": 6.32,
-   "end": 6.42
+   "end": 6.52
+  },
+  {
+   "word": "out",
+   "start": 6.52,
+   "end": 6.64
+  },
+  {
+   "word": "the",
+   "start": 6.64,
+   "end": 6.76
+  },
+  {
+   "word": "guy.",
+   "start": 6.76,
+   "end": 6.94
+  },
+  {
+   "word": "The",
+   "start": 7.02,
+   "end": 7.24
+  },
+  {
+   "word": "safe",
+   "start": 7.24,
+   "end": 7.38
+  },
+  {
+   "word": "code",
+   "start": 7.38,
+   "end": 7.52
+  },
+  {
+   "word": "is",
+   "start": 7.52,
+   "end": 7.64
   },
   {
    "word": "one",
-   "start": 6.42,
-   "end": 6.581
+   "start": 7.64,
+   "end": 7.749
   },
   {
    "word": "six",
-   "start": 6.581,
-   "end": 6.742
+   "start": 7.749,
+   "end": 7.858
   },
   {
    "word": "eight",
-   "start": 6.742,
-   "end": 7.011
+   "start": 7.858,
+   "end": 8.039
   },
   {
    "word": "zero.",
-   "start": 7.011,
-   "end": 7.28
+   "start": 8.039,
+   "end": 8.22
   },
   {
    "word": "Grab",
-   "start": 7.26,
-   "end": 7.54
+   "start": 8.4,
+   "end": 8.62
   },
   {
    "word": "the",
-   "start": 7.54,
-   "end": 7.68
+   "start": 8.62,
+   "end": 8.76
   },
   {
    "word": "buffalo",
-   "start": 7.68,
-   "end": 7.84
+   "start": 8.76,
+   "end": 8.92
   },
   {
    "word": "skull",
-   "start": 7.84,
-   "end": 8.08
+   "start": 8.92,
+   "end": 9.16
   },
   {
    "word": "chain,",
-   "start": 8.08,
-   "end": 8.34
+   "start": 9.16,
+   "end": 9.42
   },
   {
    "word": "then",
-   "start": 8.34,
-   "end": 8.5
+   "start": 9.42,
+   "end": 9.6
   },
   {
    "word": "leave",
-   "start": 8.5,
-   "end": 8.66
+   "start": 9.6,
+   "end": 9.78
   },
   {
    "word": "before",
-   "start": 8.66,
-   "end": 8.86
+   "start": 9.78,
+   "end": 9.96
   },
   {
    "word": "the",
-   "start": 8.86,
-   "end": 9
+   "start": 9.96,
+   "end": 10.08
   },
   {
    "word": "cops",
-   "start": 9,
-   "end": 9.18
+   "start": 10.08,
+   "end": 10.28
   },
   {
    "word": "close",
-   "start": 9.18,
-   "end": 9.36
+   "start": 10.28,
+   "end": 10.46
   },
   {
    "word": "in.",
-   "start": 9.36,
-   "end": 9.64
+   "start": 10.46,
+   "end": 10.66
+  },
+  {
+   "word": "Sell",
+   "start": 10.68,
+   "end": 10.96
+  },
+  {
+   "word": "it",
+   "start": 10.96,
+   "end": 11.06
+  },
+  {
+   "word": "to",
+   "start": 11.06,
+   "end": 11.16
+  },
+  {
+   "word": "Yasmani",
+   "start": 11.16,
+   "end": 11.48
+  },
+  {
+   "word": "afterwards.",
+   "start": 11.48,
+   "end": 11.8
   }
  ]
 }
