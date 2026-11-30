@@ -1,21 +1,84 @@
 {
   "hook": "Thrax *Gate* Trick",
   "title": "How to Open the Thrax Mansion Gate in GTA 6 (Whistle)",
-  "script": "How to open the Thrax mansion gate in GTA 6. Go here, to Starfish Island. Find the guard by the gate. Aim at him, and whistle. He walks over and opens it for you. Knock him out. The garage is right behind.",
-  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+  "script": "How to open the Thrax mansion gate in GTA 6. Go here, to Starfish Island. Find the guard by the gate. Aim at him, and whistle. He walks over and opens it for you. Knock him out, quietly. Another guard stands by the garage. Take him out too, so nobody alerts the cops. The garage is right behind.",
+  "voice": {
+    "engine": "kokoro",
+    "id": "am_puck",
+    "wps": 5.0,
+    "bass": 7,
+    "max_pause": 0.08
+  },
   "layout": "full",
-  "sources": [{"file": "src/caspahz.mp4", "vf_asset": "yt_-mzJSlSHK-A.mp4"}],
+  "sources": [
+    {
+      "file": "src/caspahz.mp4",
+      "vf_asset": "yt_-mzJSlSHK-A.mp4"
+    }
+  ],
   "shots": [
-    {"src": "src/caspahz.mp4", "start": 28, "end": 31, "x": 960, "until": "gate"},
-    {"map": "@/assets/map/leonida.jpg", "pin": [4535, 4045], "until": "Island"},
-    {"src": "src/caspahz.mp4", "start": 22, "end": 25, "x": 960, "until": "guard"},
-    {"src": "src/caspahz.mp4", "start": 30, "end": 33, "x": 960, "until": "whistle"},
-    {"src": "src/caspahz.mp4", "start": 33.5, "end": 36.5, "x": 960, "until": "you"},
-    {"src": "src/caspahz.mp4", "start": 37, "end": 40, "x": 960, "until": "out"},
-    {"src": "src/caspahz.mp4", "start": 50, "end": 53, "x": 960}
+    {
+      "src": "src/caspahz.mp4",
+      "start": 28,
+      "end": 31,
+      "x": 960,
+      "until": "gate"
+    },
+    {
+      "map": "@/assets/map/leonida.jpg",
+      "pin": [
+        4535,
+        4045
+      ],
+      "until": "Island"
+    },
+    {
+      "src": "src/caspahz.mp4",
+      "start": 22,
+      "end": 25,
+      "x": 960,
+      "until": "guard"
+    },
+    {
+      "src": "src/caspahz.mp4",
+      "start": 30,
+      "end": 33,
+      "x": 960,
+      "until": "whistle"
+    },
+    {
+      "src": "src/caspahz.mp4",
+      "start": 33.5,
+      "end": 36.5,
+      "x": 960,
+      "until": "you"
+    },
+    {
+      "src": "src/caspahz.mp4",
+      "start": 37,
+      "end": 40,
+      "x": 960,
+      "until": "quietly"
+    },
+    {
+      "src": "src/caspahz.mp4",
+      "start": 40,
+      "end": 43,
+      "x": 960,
+      "until": "cops"
+    },
+    {
+      "src": "src/caspahz.mp4",
+      "start": 51,
+      "end": 54,
+      "x": 960
+    }
   ],
   "music": "@/assets/music/hypnosis.mp3",
   "music_gap": 17,
-  "cover": {"text": "THRAX *GATE*", "badge": "ONE WHISTLE"},
+  "cover": {
+    "text": "THRAX *GATE*",
+    "badge": "ONE WHISTLE"
+  },
   "credit": "Gameplay: Caspahz - https://www.youtube.com/watch?v=-mzJSlSHK-A"
 }
