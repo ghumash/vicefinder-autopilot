@@ -1,0 +1,9 @@
+[0.0] What is this?
+[2.9] This is such a thing, that you have a Ferrari.
+[7.2] You always have a Ferrari.
+[8.8] You are running.
+[10.5] You are running.
+[12.7] You are running.
+[14.6] You are running.
+[17.0] You are running.
+[18.9] You are running.
