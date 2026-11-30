@@ -1,0 +1,97 @@
+{
+ "hook": "Clean *Getaway* After a Robbery",
+ "title": "How to Escape Cops After a Robbery in GTA 6",
+ "script": "How to get a clean getaway in GTA 6. Grab the loot and run. Jump in the car and drive out of the search circle on your map. Break line of sight with every cop. Stay outside until the heat fades. Don't drive back into that area. Then sell the loot.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/concon.mp4",
+   "vf_asset": "yt_dzVi7AGxnsw.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/concon.mp4",
+   "start": 348,
+   "end": 350.5,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 336,
+   "end": 338.5,
+   "x": 960,
+   "until": "loot"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 350.5,
+   "end": 353,
+   "x": 960,
+   "until": "car"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 106,
+   "end": 108.5,
+   "x": 960,
+   "until": "circle"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 354,
+   "end": 357,
+   "x": 960,
+   "until": "map"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 358,
+   "end": 361,
+   "x": 960,
+   "until": "cop"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 362,
+   "end": 365,
+   "x": 960,
+   "until": "outside"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 110,
+   "end": 113,
+   "x": 960,
+   "until": "fades"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 366,
+   "end": 368.5,
+   "x": 960,
+   "until": "area"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 113,
+   "end": 116,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "CLEAN *GETAWAY*",
+  "badge": "AFTER A ROBBERY"
+ },
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
