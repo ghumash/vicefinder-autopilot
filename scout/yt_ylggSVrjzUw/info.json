@@ -1,0 +1,15 @@
+{
+ "id": "yt_ylggSVrjzUw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "HarmNone and HarmNoneLIVE",
+ "title": "GTA 6: The ULTIMATE GUIDE To ROBBING BANKS",
+ "views": 294461,
+ "duration_s": 898,
+ "url": "https://www.youtube.com/watch?v=ylggSVrjzUw",
+ "query": "gta 6 how to rob banks without cops vault guide",
+ "topic": "easiest banks to rob",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_ylggSVrjzUw_raw.mp4', 'https://www.youtube.com/watch?v=ylggSVrjzUw']' returne",
+ "found": "2026-11-30T02:52:26+00:00"
+}

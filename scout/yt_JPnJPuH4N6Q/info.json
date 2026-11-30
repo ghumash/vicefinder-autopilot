@@ -1,0 +1,15 @@
+{
+ "id": "yt_JPnJPuH4N6Q",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "IGN",
+ "title": "GTA 6 - Fast and Furious Car Location (Paul Walker's Eclipse) Location Guide",
+ "views": 250815,
+ "duration_s": 192,
+ "url": "https://www.youtube.com/watch?v=JPnJPuH4N6Q",
+ "query": "gta 6 paul walker car location",
+ "topic": "Paul Walker's car (find and keep)",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_JPnJPuH4N6Q_raw.mp4', 'https://www.youtube.com/watch?v=JPnJPuH4N6Q']' returne",
+ "found": "2026-11-30T02:52:26+00:00"
+}

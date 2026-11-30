@@ -1,0 +1,15 @@
+{
+ "id": "yt_5IAL9lWCN-A",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "LunarGaming",
+ "title": "GTA 6 Bank Robbery Guide – How to Steal EVERYTHING (Vault, Safe, Drawers & Armored Truck)",
+ "views": 101343,
+ "duration_s": 375,
+ "url": "https://www.youtube.com/watch?v=5IAL9lWCN-A",
+ "query": "gta 6 how to rob banks without cops vault guide",
+ "topic": "easiest banks to rob",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_5IAL9lWCN-A_raw.mp4', 'https://www.youtube.com/watch?v=5IAL9lWCN-A']' returne",
+ "found": "2026-11-30T02:52:26+00:00"
+}

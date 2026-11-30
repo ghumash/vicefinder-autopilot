@@ -1,0 +1,15 @@
+{
+ "id": "yt_g6pNfpij-JE",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Maka91Productions",
+ "title": "GTA 6 - Fast & Furious Secret Car (Paul Walker's Mitsubishi Eclipse) Location Guide",
+ "views": 529785,
+ "duration_s": 91,
+ "url": "https://www.youtube.com/watch?v=g6pNfpij-JE",
+ "query": "gta 6 paul walker car location",
+ "topic": "Paul Walker's car (find and keep)",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_g6pNfpij-JE_raw.mp4', 'https://www.youtube.com/watch?v=g6pNfpij-JE']' returne",
+ "found": "2026-11-30T02:52:26+00:00"
+}
