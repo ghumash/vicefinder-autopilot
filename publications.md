@@ -30,3 +30,4 @@
 | vf_19_thraxguards | How to Beat the Thrax Mansion Guards in GTA 6 | 2026-11-29 19:00 | youtube.com/shorts/UhYCuwY1uZ4 |
 | vf_21_noflushertags | Where to Find No Flusher Tags in GTA 6 (Ocean Beach) | 2026-11-29 20:00 | youtube.com/shorts/5V7Ikd4nyq0 |
 | vf_22_keepcar | How to Keep Any Stolen Car in GTA 6 (Register It) | 2026-11-29 23:00 | youtube.com/shorts/5n1x8qRXCVM |
+| vf_23_thraxgate | How to Open the Thrax Mansion Gate in GTA 6 (Whistle) | 2026-11-30 09:00 | youtube.com/shorts/dWCEv-x1K_k |
