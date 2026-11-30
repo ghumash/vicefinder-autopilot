@@ -1,7 +1,7 @@
 {
- "hook": "Clean *Getaway* After a Robbery",
+ "hook": "Escape the *Cops*",
  "title": "How to Escape Cops After a Robbery in GTA 6",
- "script": "How to get a clean getaway in GTA 6. Grab the loot and run. Jump in the car and drive out of the search circle on your map. Break line of sight with every cop. Stay outside until the heat fades. Don't drive back into that area. Then sell the loot.",
+ "script": "How to get a clean getaway in GTA 6. Don't be greedy. Grab the loot and run. Jump in the car and drive out of the search circle on your map. Break line of sight with every cop. Stay outside until the heat fades. Never drive back into that area while they still have your description. Then go sell the loot.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
