@@ -1,6 +1,0 @@
-[0;93m2026-11-30 00:02:49.284484179 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_22_keepcar/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_22_keepcar/clip.mp4 (10.8 с, слов 52, -14.1 LUFS)
-check vf_22_keepcar: ОШИБКИ {'duration': 10.8, 'wps': 4.88, 'voice_tempo': 0.998, 'lufs': -14.1, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 117, 'contrast': 65, 'sharp': 397}}
-  ✗ 1. длина 10.8 с, нужно 12-35 с
-  ! 5. кусок исходника показан второй раз: ['9.3 с']
