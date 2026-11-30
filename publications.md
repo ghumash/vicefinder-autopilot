@@ -31,3 +31,4 @@
 | vf_21_noflushertags | Where to Find No Flusher Tags in GTA 6 (Ocean Beach) | 2026-11-29 20:00 | youtube.com/shorts/5V7Ikd4nyq0 |
 | vf_22_keepcar | How to Keep Any Stolen Car in GTA 6 (Register It) | 2026-11-29 23:00 | youtube.com/shorts/5n1x8qRXCVM |
 | vf_23_thraxgate | How to Open the Thrax Mansion Gate in GTA 6 (Whistle) | 2026-11-30 09:00 | youtube.com/shorts/dWCEv-x1K_k |
+| vf_24_pawnsafe | GTA 6 Casa de Empeno Safe Code (Pawn Shop Job) | 2026-11-30 10:00 | youtube.com/shorts/66TweDUoHno |
