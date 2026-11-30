@@ -1,0 +1,271 @@
+{
+ "key": "933850d680e0",
+ "tempo": 0.95,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "word": "rob",
+   "start": 0.18,
+   "end": 0.28
+  },
+  {
+   "word": "a",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "word": "bank",
+   "start": 0.4,
+   "end": 0.54
+  },
+  {
+   "word": "quietly",
+   "start": 0.54,
+   "end": 0.88
+  },
+  {
+   "word": "in",
+   "start": 0.88,
+   "end": 1.06
+  },
+  {
+   "word": "GTA",
+   "start": 1.06,
+   "end": 1.44
+  },
+  {
+   "word": "6.",
+   "start": 1.44,
+   "end": 1.84
+  },
+  {
+   "word": "Skip",
+   "start": 1.88,
+   "end": 2.14
+  },
+  {
+   "word": "the",
+   "start": 2.14,
+   "end": 2.28
+  },
+  {
+   "word": "front",
+   "start": 2.28,
+   "end": 2.42
+  },
+  {
+   "word": "doors.",
+   "start": 2.42,
+   "end": 2.88
+  },
+  {
+   "word": "Walk",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "word": "around",
+   "start": 3.04,
+   "end": 3.26
+  },
+  {
+   "word": "to",
+   "start": 3.26,
+   "end": 3.36
+  },
+  {
+   "word": "the",
+   "start": 3.36,
+   "end": 3.46
+  },
+  {
+   "word": "back",
+   "start": 3.46,
+   "end": 3.56
+  },
+  {
+   "word": "of",
+   "start": 3.56,
+   "end": 3.7
+  },
+  {
+   "word": "the",
+   "start": 3.7,
+   "end": 3.76
+  },
+  {
+   "word": "building.",
+   "start": 3.76,
+   "end": 4.08
+  },
+  {
+   "word": "Most",
+   "start": 4.02,
+   "end": 4.34
+  },
+  {
+   "word": "banks",
+   "start": 4.34,
+   "end": 4.54
+  },
+  {
+   "word": "have",
+   "start": 4.54,
+   "end": 4.68
+  },
+  {
+   "word": "a",
+   "start": 4.68,
+   "end": 4.76
+  },
+  {
+   "word": "back",
+   "start": 4.76,
+   "end": 4.92
+  },
+  {
+   "word": "door.",
+   "start": 4.92,
+   "end": 5.28
+  },
+  {
+   "word": "Open",
+   "start": 5.28,
+   "end": 5.56
+  },
+  {
+   "word": "it",
+   "start": 5.56,
+   "end": 5.66
+  },
+  {
+   "word": "with",
+   "start": 5.66,
+   "end": 5.78
+  },
+  {
+   "word": "the",
+   "start": 5.78,
+   "end": 5.88
+  },
+  {
+   "word": "Snap",
+   "start": 5.88,
+   "end": 6.02
+  },
+  {
+   "word": "Gun,",
+   "start": 6.02,
+   "end": 6.22
+  },
+  {
+   "word": "silently.",
+   "start": 6.22,
+   "end": 6.84
+  },
+  {
+   "word": "Inside,",
+   "start": 6.38,
+   "end": 7.42
+  },
+  {
+   "word": "find",
+   "start": 7.42,
+   "end": 7.56
+  },
+  {
+   "word": "the",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "alarm",
+   "start": 7.68,
+   "end": 7.9
+  },
+  {
+   "word": "panel",
+   "start": 7.9,
+   "end": 8.12
+  },
+  {
+   "word": "in",
+   "start": 8.12,
+   "end": 8.24
+  },
+  {
+   "word": "the",
+   "start": 8.24,
+   "end": 8.3
+  },
+  {
+   "word": "back",
+   "start": 8.3,
+   "end": 8.46
+  },
+  {
+   "word": "room",
+   "start": 8.46,
+   "end": 8.56
+  },
+  {
+   "word": "first.",
+   "start": 8.56,
+   "end": 9.08
+  },
+  {
+   "word": "Then",
+   "start": 8.64,
+   "end": 9.18
+  },
+  {
+   "word": "take",
+   "start": 9.18,
+   "end": 9.3
+  },
+  {
+   "word": "the",
+   "start": 9.3,
+   "end": 9.4
+  },
+  {
+   "word": "cameras",
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "word": "out,",
+   "start": 9.58,
+   "end": 9.78
+  },
+  {
+   "word": "and",
+   "start": 9.78,
+   "end": 9.92
+  },
+  {
+   "word": "grab",
+   "start": 9.92,
+   "end": 10.1
+  },
+  {
+   "word": "the",
+   "start": 10.1,
+   "end": 10.26
+  },
+  {
+   "word": "cash.",
+   "start": 10.26,
+   "end": 11
+  }
+ ]
+}
