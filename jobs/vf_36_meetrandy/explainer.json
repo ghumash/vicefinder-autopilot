@@ -6,7 +6,7 @@
  "layout": "full",
  "sources": [{"file": "src/a.mp4", "vf_asset": "yt_9yBG8atjQs0.mp4"}],
  "shots": [
-  {"src": "src/a.mp4", "start": 0, "end": 3, "x": 960, "until": "Randy"},
+  {"src": "src/a.mp4", "start": 0, "end": 3, "x": 960, "until": "GTA"},
   {"src": "src/a.mp4", "start": 42, "end": 45, "x": 960, "until": "Chapter"},
   {"src": "src/a.mp4", "start": 60, "end": 63, "x": 960, "until": "mission"},
   {"map": "@/assets/map/leonida.jpg", "pin": [3590, 4270], "until": "shop"},
