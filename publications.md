@@ -37,3 +37,4 @@
 | vf_27_wipecctv | How to Wipe CCTV Footage in GTA 6 (Robbery Evidence) | 2026-11-30 17:00 | youtube.com/shorts/h3dqSOwnCi0 |
 | vf_28_cleangetaway | How to Escape Cops After a Robbery in GTA 6 | 2026-11-30 20:00 | youtube.com/shorts/3bXvWlNXWkI |
 | vf_29_engineon | How to Keep the Engine Running in GTA 6 (Getaway) | 2026-11-30 23:00 | youtube.com/shorts/HwjK5ZafFMs |
+| vf_31_focusdoors | How to See Which Doors You Can Enter in GTA 6 (Focus) | 2026-12-01 09:00 | youtube.com/shorts/J6TT5TBgHtE |
