@@ -1,0 +1,23 @@
+{
+ "hook": "Meet *Randy* in GTA 6",
+ "title": "How to Meet Randy in GTA 6 (Car Service, Chapter 3)",
+ "script": "How to meet Randy in GTA 6. Reach Chapter 3. Raul sends you the Car Service mission. Go here, to the Salton chop shop. Steal the Schafter V12 and lose the cops. Drive it to Randy's lot, Leonida Auto World. That is your first meeting with Randy. He becomes your fence.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/a.mp4", "vf_asset": "yt_9yBG8atjQs0.mp4"}],
+ "shots": [
+  {"src": "src/a.mp4", "start": 0, "end": 3, "x": 960, "until": "Randy"},
+  {"src": "src/a.mp4", "start": 42, "end": 45, "x": 960, "until": "Chapter"},
+  {"src": "src/a.mp4", "start": 60, "end": 63, "x": 960, "until": "mission"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [3590, 4270], "until": "shop"},
+  {"src": "src/a.mp4", "start": 10, "end": 13, "x": 960, "until": "V12"},
+  {"src": "src/a.mp4", "start": 18, "end": 21, "x": 960, "until": "cops"},
+  {"src": "src/a.mp4", "start": 28, "end": 31, "x": 960, "until": "World"},
+  {"src": "src/a.mp4", "start": 34, "end": 37, "x": 960, "until": "Randy"},
+  {"src": "src/a.mp4", "start": 22, "end": 25, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "MEET *RANDY*", "badge": "CHAPTER 3"},
+ "credit": "Gameplay: Perfect Score - https://www.youtube.com/watch?v=9yBG8atjQs0"
+}
