@@ -1,0 +1,22 @@
+{
+ "hook": "Rob *Safely*",
+ "title": "GTA 6 Robbery Prep: Disguise and Body Armor (Do This First)",
+ "script": "How to prepare for a robbery in GTA 6. Put on a disguise first. A bandana from Ammu-Nation covers your face. Wear body armor, in case the shooting starts. Park close and leave the engine on. Then walk in, pull your gun and take the cash. Rob in your normal clothes, and witnesses will remember you.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/con.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
+ "shots": [
+  {"src": "src/con.mp4", "start": 62.0, "end": 65.0, "x": 960, "until": "robbery"},
+  {"src": "src/con.mp4", "start": 66.0, "end": 69.0, "x": 960, "until": "disguise"},
+  {"src": "src/con.mp4", "start": 78.0, "end": 81.0, "x": 960, "until": "face"},
+  {"src": "src/con.mp4", "start": 82.0, "end": 85.0, "x": 960, "until": "starts"},
+  {"src": "src/con.mp4", "start": 56.0, "end": 59.0, "x": 960, "until": "engine"},
+  {"src": "src/con.mp4", "start": 71.0, "end": 74.0, "x": 960, "until": "gun"},
+  {"src": "src/con.mp4", "start": 86.0, "end": 89.0, "x": 960, "until": "cash"},
+  {"src": "src/con.mp4", "start": 98.0, "end": 101.0, "x": 960, "until": "remember"}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "ROB *SAFELY*", "badge": "DO THIS FIRST"},
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
