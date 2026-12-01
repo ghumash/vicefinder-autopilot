@@ -1,6 +1,0 @@
-[0;93m2026-12-01 17:59:14.054524994 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_37_robprep/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_37_robprep/clip.mp4 (11.6 с, слов 56, -14.1 LUFS)
-check vf_37_robprep: ОШИБКИ {'duration': 11.6, 'wps': 4.83, 'voice_tempo': 0.953, 'lufs': -14.1, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 111, 'contrast': 52, 'sharp': 916}}
-  ✗ 1. длина 11.6 с, нужно 12-35 с
-  ! 5. кусок исходника показан второй раз: ['10.8 с']

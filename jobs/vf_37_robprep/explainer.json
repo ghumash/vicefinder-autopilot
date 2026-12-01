@@ -1,7 +1,7 @@
 {
  "hook": "Rob *Safely*",
  "title": "GTA 6 Robbery Prep: Disguise and Body Armor (Do This First)",
- "script": "How to prepare for a robbery in GTA 6. Put on a disguise first. A bandana from Ammu-Nation covers your face. Wear body armor, in case the shooting starts. Park close and leave the engine on. Then walk in, pull your gun and take the cash. Rob in your normal clothes, and witnesses will remember you.",
+ "script": "How to prepare for a robbery in GTA 6. Put on a disguise first, before you step inside. A bandana from Ammu-Nation covers your face. Wear body armor, in case the shooting starts. Park close and leave the engine on. Then walk in, pull your gun and take the cash. Don't wait for the alarm to gear up. Rob in your normal clothes, and witnesses will remember you.",
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [{"file": "src/con.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
