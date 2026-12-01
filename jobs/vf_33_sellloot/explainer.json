@@ -18,12 +18,12 @@
  "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw",
  "hook": "Where to *sell jewelry*",
  "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
- "script": "Where to sell stolen jewelry in GTA 6. Go here, Little Cuba. Yasmani's vape shop pays the best rate. Walk through the door into the back room. Hand over your loot to him. A skull chain paid six thousand three hundred. He unlocks in Chapter 3. Before that, other fences pay less, so keep your loot.",
+ "script": "Where to sell stolen jewelry in GTA 6. Go here, Little Cuba. Yasmani's vape shop pays the best rate. Walk through the door into the back room. Hand over your loot to him. A skull chain paid six thousand three hundred. He unlocks in Chapter 3. Before that, other fences pay less, so keep your loot until then.",
  "shots": [
   {
    "src": "src/concon.mp4",
-   "start": 134,
-   "end": 137,
+   "start": 130,
+   "end": 133,
    "x": 960,
    "until": "GTA"
   },

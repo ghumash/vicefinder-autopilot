@@ -50,8 +50,8 @@
   },
   {
    "src": "src/concon.mp4",
-   "start": 286,
-   "end": 289,
+   "start": 76,
+   "end": 79,
    "x": 960,
    "until": "R2"
   },
@@ -65,42 +65,42 @@
   {
    "src": "src/concon.mp4",
    "start": 83,
-   "end": 86,
+   "end": 85.5,
    "x": 960,
    "until": "Square"
   },
   {
    "src": "src/concon.mp4",
-   "start": 76,
-   "end": 79,
+   "start": 96,
+   "end": 99,
    "x": 960,
    "until": "fast"
   },
   {
    "src": "src/concon.mp4",
-   "start": 302,
-   "end": 305,
+   "start": 99,
+   "end": 102,
    "x": 960,
    "until": "sound"
   },
   {
    "src": "src/concon.mp4",
-   "start": 122,
-   "end": 125,
+   "start": 74,
+   "end": 76.5,
    "x": 960,
    "until": "body"
   },
   {
    "src": "src/concon.mp4",
-   "start": 205,
-   "end": 208,
+   "start": 100,
+   "end": 103,
    "x": 960,
    "until": "notice"
   },
   {
    "src": "src/concon.mp4",
-   "start": 305,
-   "end": 308,
+   "start": 70,
+   "end": 73,
    "x": 960
   }
  ],
