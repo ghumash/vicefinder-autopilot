@@ -1,0 +1,5 @@
+[0;93m2026-12-01 11:53:54.623837198 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_35_slimjim/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_35_slimjim/clip.mp4 (12.0 с, слов 58, -14.0 LUFS)
+check vf_35_slimjim: ОШИБКИ {'duration': 12.0, 'wps': 4.83, 'voice_tempo': 0.95, 'lufs': -14.0, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 153, 'contrast': 58, 'sharp': 6430}}
+  ✗ 1. длина 12.0 с, нужно 12-35 с
