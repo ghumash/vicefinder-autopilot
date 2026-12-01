@@ -1,0 +1,351 @@
+{
+ "key": "e7cb75bf3237",
+ "tempo": 1.081,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.12
+  },
+  {
+   "word": "bring",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "word": "your",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "word": "partner",
+   "start": 0.34,
+   "end": 0.54
+  },
+  {
+   "word": "on",
+   "start": 0.54,
+   "end": 0.68
+  },
+  {
+   "word": "a",
+   "start": 0.68,
+   "end": 0.78
+  },
+  {
+   "word": "robbery",
+   "start": 0.78,
+   "end": 1.04
+  },
+  {
+   "word": "in",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "word": "GTA",
+   "start": 1.22,
+   "end": 1.56
+  },
+  {
+   "word": "6.",
+   "start": 1.56,
+   "end": 2.02
+  },
+  {
+   "word": "Open",
+   "start": 1.96,
+   "end": 2.2
+  },
+  {
+   "word": "the",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "map",
+   "start": 2.32,
+   "end": 2.44
+  },
+  {
+   "word": "and",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "word": "pick",
+   "start": 2.6,
+   "end": 2.66
+  },
+  {
+   "word": "a",
+   "start": 2.66,
+   "end": 2.76
+  },
+  {
+   "word": "robbery",
+   "start": 2.76,
+   "end": 3.02
+  },
+  {
+   "word": "spot.",
+   "start": 3.02,
+   "end": 3.4
+  },
+  {
+   "word": "On",
+   "start": 3.16,
+   "end": 3.52
+  },
+  {
+   "word": "its",
+   "start": 3.52,
+   "end": 3.62
+  },
+  {
+   "word": "card,",
+   "start": 3.62,
+   "end": 3.92
+  },
+  {
+   "word": "press",
+   "start": 3.92,
+   "end": 4.04
+  },
+  {
+   "word": "Triangle",
+   "start": 4.04,
+   "end": 4.3
+  },
+  {
+   "word": "on",
+   "start": 4.3,
+   "end": 4.52
+  },
+  {
+   "word": "PlayStation,",
+   "start": 4.52,
+   "end": 4.78
+  },
+  {
+   "word": "Y",
+   "start": 4.78,
+   "end": 5.16
+  },
+  {
+   "word": "on",
+   "start": 5.16,
+   "end": 5.32
+  },
+  {
+   "word": "Xbox,",
+   "start": 5.32,
+   "end": 5.64
+  },
+  {
+   "word": "to",
+   "start": 5.64,
+   "end": 5.9
+  },
+  {
+   "word": "invite",
+   "start": 5.9,
+   "end": 6.06
+  },
+  {
+   "word": "your",
+   "start": 6.06,
+   "end": 6.2
+  },
+  {
+   "word": "partner.",
+   "start": 6.2,
+   "end": 6.66
+  },
+  {
+   "word": "Then",
+   "start": 6.58,
+   "end": 6.78
+  },
+  {
+   "word": "set",
+   "start": 6.78,
+   "end": 6.92
+  },
+  {
+   "word": "the",
+   "start": 6.92,
+   "end": 7.02
+  },
+  {
+   "word": "destination",
+   "start": 7.02,
+   "end": 7.4
+  },
+  {
+   "word": "and",
+   "start": 7.4,
+   "end": 7.62
+  },
+  {
+   "word": "drive",
+   "start": 7.62,
+   "end": 7.78
+  },
+  {
+   "word": "there.",
+   "start": 7.78,
+   "end": 8.1
+  },
+  {
+   "word": "Park",
+   "start": 7.8,
+   "end": 8.26
+  },
+  {
+   "word": "close",
+   "start": 8.26,
+   "end": 8.48
+  },
+  {
+   "word": "and",
+   "start": 8.48,
+   "end": 8.62
+  },
+  {
+   "word": "keep",
+   "start": 8.62,
+   "end": 8.74
+  },
+  {
+   "word": "the",
+   "start": 8.74,
+   "end": 8.9
+  },
+  {
+   "word": "engine",
+   "start": 8.9,
+   "end": 9.06
+  },
+  {
+   "word": "running.",
+   "start": 9.06,
+   "end": 9.36
+  },
+  {
+   "word": "Your",
+   "start": 9.38,
+   "end": 9.58
+  },
+  {
+   "word": "partner",
+   "start": 9.58,
+   "end": 9.76
+  },
+  {
+   "word": "shows",
+   "start": 9.76,
+   "end": 9.98
+  },
+  {
+   "word": "up",
+   "start": 9.98,
+   "end": 10.16
+  },
+  {
+   "word": "at",
+   "start": 10.16,
+   "end": 10.26
+  },
+  {
+   "word": "the",
+   "start": 10.26,
+   "end": 10.34
+  },
+  {
+   "word": "spot.",
+   "start": 10.34,
+   "end": 10.64
+  },
+  {
+   "word": "You",
+   "start": 10.36,
+   "end": 10.74
+  },
+  {
+   "word": "can",
+   "start": 10.74,
+   "end": 10.84
+  },
+  {
+   "word": "also",
+   "start": 10.84,
+   "end": 11
+  },
+  {
+   "word": "call",
+   "start": 11,
+   "end": 11.2
+  },
+  {
+   "word": "them",
+   "start": 11.2,
+   "end": 11.32
+  },
+  {
+   "word": "from",
+   "start": 11.32,
+   "end": 11.44
+  },
+  {
+   "word": "your",
+   "start": 11.44,
+   "end": 11.58
+  },
+  {
+   "word": "phone",
+   "start": 11.58,
+   "end": 11.76
+  },
+  {
+   "word": "mid-job.",
+   "start": 11.76,
+   "end": 12.24
+  },
+  {
+   "word": "A",
+   "start": 12.22,
+   "end": 12.38
+  },
+  {
+   "word": "partner",
+   "start": 12.38,
+   "end": 12.58
+  },
+  {
+   "word": "makes",
+   "start": 12.58,
+   "end": 12.82
+  },
+  {
+   "word": "every",
+   "start": 12.82,
+   "end": 13.08
+  },
+  {
+   "word": "robbery",
+   "start": 13.08,
+   "end": 13.4
+  },
+  {
+   "word": "easier.",
+   "start": 13.4,
+   "end": 14.1
+  }
+ ]
+}
