@@ -18,7 +18,7 @@
  "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw",
  "hook": "Knock out *guards silently*",
  "title": "How to Knock Out Guards Silently in GTA 6 (Takedown)",
- "script": "How to knock out guards silently in GTA 6. Crouch and sneak up behind him. Don't let him turn around. Hold R2 to grab him, then tap Square fast. He drops without a sound. Hide the body, or the cops send a patrol.",
+ "script": "How to knock out guards silently in GTA 6. Crouch and sneak up behind the guard. Never let him turn around. Hold R2 on PlayStation, or RT on Xbox, to grab him. Then tap Square, or X, fast. He drops without a sound. Drag the body out of sight, or the others notice. Guards can wake up, so move on quickly.",
  "shots": [
   {
    "src": "src/concon.mp4",
@@ -39,7 +39,7 @@
    "start": 293,
    "end": 296,
    "x": 960,
-   "until": "sneak"
+   "until": "guard"
   },
   {
    "src": "src/concon.mp4",
@@ -50,10 +50,17 @@
   },
   {
    "src": "src/concon.mp4",
+   "start": 286,
+   "end": 289,
+   "x": 960,
+   "until": "R2"
+  },
+  {
+   "src": "src/concon.mp4",
    "start": 80,
    "end": 83,
    "x": 960,
-   "until": "R2"
+   "until": "Xbox"
   },
   {
    "src": "src/concon.mp4",
@@ -67,12 +74,33 @@
    "start": 76,
    "end": 79,
    "x": 960,
-   "until": "sound"
+   "until": "fast"
   },
   {
    "src": "src/concon.mp4",
    "start": 302,
    "end": 305,
+   "x": 960,
+   "until": "sound"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 122,
+   "end": 125,
+   "x": 960,
+   "until": "body"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 205,
+   "end": 208,
+   "x": 960,
+   "until": "notice"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 305,
+   "end": 308,
    "x": 960
   }
  ],
