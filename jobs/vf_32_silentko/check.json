@@ -4,7 +4,7 @@
  "warnings": [],
  "info": {
   "duration": 12.6,
-  "wps": 4.83,
+  "wps": 4.81,
   "voice_tempo": 0.947,
   "lufs": -14.1,
   "true_peak": -1.4,
@@ -12,7 +12,7 @@
   "cover": {
    "luma": 66,
    "contrast": 51,
-   "sharp": 840
+   "sharp": 838
   }
  }
 }

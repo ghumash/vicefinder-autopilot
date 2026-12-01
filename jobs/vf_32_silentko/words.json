@@ -5,11 +5,11 @@
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.04
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.04,
    "end": 0.16
   },
   {
@@ -40,21 +40,21 @@
   {
    "word": "GTA",
    "start": 1.14,
-   "end": 1.42
+   "end": 1.4
   },
   {
    "word": "6.",
-   "start": 1.42,
-   "end": 1.84
+   "start": 1.4,
+   "end": 1.82
   },
   {
    "word": "Crouch",
    "start": 1.82,
-   "end": 2.06
+   "end": 2.08
   },
   {
    "word": "and",
-   "start": 2.06,
+   "start": 2.08,
    "end": 2.2
   },
   {
@@ -70,16 +70,16 @@
   {
    "word": "behind",
    "start": 2.54,
-   "end": 2.74
+   "end": 2.76
   },
   {
    "word": "the",
-   "start": 2.74,
-   "end": 2.9
+   "start": 2.76,
+   "end": 2.88
   },
   {
    "word": "guard.",
-   "start": 2.9,
+   "start": 2.88,
    "end": 3.26
   },
   {
@@ -115,41 +115,41 @@
   {
    "word": "R2",
    "start": 4.34,
-   "end": 4.62
+   "end": 4.6
   },
   {
    "word": "on",
-   "start": 4.62,
+   "start": 4.6,
    "end": 4.78
   },
   {
    "word": "PlayStation,",
    "start": 4.78,
-   "end": 4.98
+   "end": 4.96
   },
   {
    "word": "or",
-   "start": 4.98,
+   "start": 4.96,
    "end": 5.34
   },
   {
    "word": "RT",
    "start": 5.34,
-   "end": 5.6
+   "end": 5.58
   },
   {
    "word": "on",
-   "start": 5.6,
-   "end": 5.82
+   "start": 5.58,
+   "end": 5.8
   },
   {
    "word": "Xbox,",
-   "start": 5.82,
-   "end": 5.96
+   "start": 5.8,
+   "end": 5.98
   },
   {
    "word": "to",
-   "start": 5.96,
+   "start": 5.98,
    "end": 6.34
   },
   {
@@ -164,22 +164,22 @@
   },
   {
    "word": "Then",
-   "start": 6.72,
-   "end": 6.92
+   "start": 6.74,
+   "end": 6.9
   },
   {
    "word": "tap",
-   "start": 6.92,
+   "start": 6.9,
    "end": 7.12
   },
   {
    "word": "Square,",
    "start": 7.12,
-   "end": 7.32
+   "end": 7.3
   },
   {
    "word": "or",
-   "start": 7.32,
+   "start": 7.3,
    "end": 7.52
   },
   {
@@ -200,11 +200,11 @@
   {
    "word": "drops",
    "start": 8.26,
-   "end": 8.46
+   "end": 8.44
   },
   {
    "word": "without",
-   "start": 8.46,
+   "start": 8.44,
    "end": 8.66
   },
   {
@@ -219,7 +219,7 @@
   },
   {
    "word": "Drag",
-   "start": 9.08,
+   "start": 9.06,
    "end": 9.28
   },
   {
@@ -240,11 +240,11 @@
   {
    "word": "of",
    "start": 9.74,
-   "end": 9.84
+   "end": 9.82
   },
   {
    "word": "sight,",
-   "start": 9.84,
+   "start": 9.82,
    "end": 10
   },
   {
@@ -265,7 +265,7 @@
   {
    "word": "notice.",
    "start": 10.44,
-   "end": 11.18
+   "end": 11.14
   },
   {
    "word": "Guards",
@@ -285,27 +285,27 @@
   {
    "word": "up,",
    "start": 11.3,
-   "end": 11.5
+   "end": 11.52
   },
   {
    "word": "so",
-   "start": 11.5,
+   "start": 11.52,
    "end": 11.62
   },
   {
    "word": "move",
    "start": 11.62,
-   "end": 11.8
+   "end": 11.82
   },
   {
    "word": "on",
-   "start": 11.8,
+   "start": 11.82,
    "end": 11.92
   },
   {
    "word": "quickly.",
    "start": 11.92,
-   "end": 12.62
+   "end": 12.68
   }
  ]
 }

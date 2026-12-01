@@ -1,25 +1,25 @@
 {
- "key": "ab06c1fa462e",
- "tempo": 0.944,
+ "key": "26a12f22542a",
+ "tempo": 0.965,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.1
+   "end": 0.06
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.06,
    "end": 0.16
   },
   {
    "word": "sell",
    "start": 0.16,
-   "end": 0.28
+   "end": 0.26
   },
   {
    "word": "stolen",
-   "start": 0.28,
+   "start": 0.26,
    "end": 0.54
   },
   {
@@ -30,257 +30,267 @@
   {
    "word": "in",
    "start": 0.8,
-   "end": 1
+   "end": 0.98
   },
   {
    "word": "GTA",
-   "start": 1,
-   "end": 1.36
+   "start": 0.98,
+   "end": 1.32
   },
   {
    "word": "6.",
-   "start": 1.36,
-   "end": 1.86
+   "start": 1.32,
+   "end": 1.84
   },
   {
    "word": "Go",
    "start": 1.8,
-   "end": 1.98
+   "end": 1.96
   },
   {
    "word": "here,",
-   "start": 1.98,
-   "end": 2.24
+   "start": 1.96,
+   "end": 2.14
   },
   {
    "word": "Little",
-   "start": 2.24,
-   "end": 2.36
+   "start": 2.14,
+   "end": 2.34
   },
   {
    "word": "Cuba.",
-   "start": 2.36,
-   "end": 2.74
+   "start": 2.34,
+   "end": 2.7
   },
   {
    "word": "Yasmani's",
-   "start": 2.76,
-   "end": 3.32
+   "start": 2.82,
+   "end": 3.28
   },
   {
    "word": "vape",
-   "start": 3.32,
-   "end": 3.46
+   "start": 3.28,
+   "end": 3.4
   },
   {
    "word": "shop",
-   "start": 3.46,
-   "end": 3.64
+   "start": 3.4,
+   "end": 3.58
   },
   {
    "word": "pays",
-   "start": 3.64,
-   "end": 3.82
+   "start": 3.58,
+   "end": 3.76
   },
   {
    "word": "the",
-   "start": 3.82,
-   "end": 3.96
+   "start": 3.76,
+   "end": 3.9
   },
   {
    "word": "best",
-   "start": 3.96,
-   "end": 4.08
+   "start": 3.9,
+   "end": 4.04
   },
   {
    "word": "rate.",
-   "start": 4.08,
-   "end": 4.44
+   "start": 4.04,
+   "end": 4.42
   },
   {
    "word": "Walk",
-   "start": 4.1,
-   "end": 4.56
+   "start": 4.34,
+   "end": 4.52
   },
   {
    "word": "through",
-   "start": 4.56,
-   "end": 4.7
+   "start": 4.52,
+   "end": 4.66
   },
   {
    "word": "the",
-   "start": 4.7,
-   "end": 4.8
+   "start": 4.66,
+   "end": 4.78
   },
   {
    "word": "door",
-   "start": 4.8,
-   "end": 4.94
+   "start": 4.78,
+   "end": 4.9
   },
   {
    "word": "into",
-   "start": 4.94,
-   "end": 5.1
+   "start": 4.9,
+   "end": 5.06
   },
   {
    "word": "the",
-   "start": 5.1,
-   "end": 5.22
+   "start": 5.06,
+   "end": 5.2
   },
   {
    "word": "back",
-   "start": 5.22,
-   "end": 5.42
+   "start": 5.2,
+   "end": 5.36
   },
   {
    "word": "room.",
-   "start": 5.42,
-   "end": 5.68
+   "start": 5.36,
+   "end": 5.7
   },
   {
    "word": "Hand",
-   "start": 5.56,
-   "end": 5.92
+   "start": 5.6,
+   "end": 5.86
   },
   {
    "word": "over",
-   "start": 5.92,
-   "end": 6.06
+   "start": 5.86,
+   "end": 6
   },
   {
    "word": "your",
-   "start": 6.06,
-   "end": 6.22
+   "start": 6,
+   "end": 6.18
   },
   {
    "word": "loot",
-   "start": 6.22,
-   "end": 6.28
+   "start": 6.18,
+   "end": 6.22
   },
   {
    "word": "to",
-   "start": 6.28,
-   "end": 6.46
+   "start": 6.22,
+   "end": 6.38
   },
   {
    "word": "him.",
-   "start": 6.46,
-   "end": 6.7
+   "start": 6.38,
+   "end": 6.52
   },
   {
    "word": "A",
-   "start": 6.64,
-   "end": 6.88
+   "start": 6.62,
+   "end": 6.78
   },
   {
    "word": "skull",
-   "start": 6.88,
-   "end": 6.96
+   "start": 6.78,
+   "end": 6.9
   },
   {
    "word": "chain",
-   "start": 6.96,
-   "end": 7.2
+   "start": 6.9,
+   "end": 7.14
   },
   {
    "word": "paid",
-   "start": 7.2,
-   "end": 7.357
+   "start": 7.14,
+   "end": 7.311
   },
   {
    "word": "six",
-   "start": 7.357,
-   "end": 7.475
+   "start": 7.311,
+   "end": 7.44
   },
   {
    "word": "thousand",
-   "start": 7.475,
-   "end": 7.789
+   "start": 7.44,
+   "end": 7.783
   },
   {
    "word": "three",
-   "start": 7.789,
-   "end": 7.986
+   "start": 7.783,
+   "end": 7.997
   },
   {
    "word": "hundred.",
-   "start": 7.986,
-   "end": 8.3
+   "start": 7.997,
+   "end": 8.34
   },
   {
    "word": "He",
-   "start": 8.006,
-   "end": 8.42
+   "start": 8.26,
+   "end": 8.4
   },
   {
    "word": "unlocks",
-   "start": 8.42,
+   "start": 8.4,
    "end": 8.66
   },
   {
    "word": "in",
    "start": 8.66,
-   "end": 8.8
+   "end": 8.78
   },
   {
    "word": "Chapter",
-   "start": 8.8,
-   "end": 8.96
+   "start": 8.78,
+   "end": 8.98
   },
   {
    "word": "3.",
-   "start": 8.96,
-   "end": 9.42
+   "start": 8.98,
+   "end": 9.44
   },
   {
    "word": "Before",
-   "start": 9.08,
-   "end": 9.64
+   "start": 9.36,
+   "end": 9.58
   },
   {
    "word": "that,",
-   "start": 9.64,
-   "end": 9.86
+   "start": 9.58,
+   "end": 9.8
   },
   {
    "word": "other",
-   "start": 9.86,
-   "end": 10
+   "start": 9.8,
+   "end": 9.96
   },
   {
    "word": "fences",
-   "start": 10,
-   "end": 10.2
+   "start": 9.96,
+   "end": 10.16
   },
   {
    "word": "pay",
-   "start": 10.2,
-   "end": 10.4
+   "start": 10.16,
+   "end": 10.36
   },
   {
    "word": "less,",
-   "start": 10.4,
-   "end": 10.68
+   "start": 10.36,
+   "end": 10.62
   },
   {
    "word": "so",
-   "start": 10.68,
-   "end": 10.76
+   "start": 10.62,
+   "end": 10.74
   },
   {
    "word": "keep",
-   "start": 10.76,
-   "end": 10.92
+   "start": 10.74,
+   "end": 10.9
   },
   {
    "word": "your",
-   "start": 10.92,
-   "end": 11.04
+   "start": 10.9,
+   "end": 11.02
   },
   {
-   "word": "loot.",
-   "start": 11.04,
-   "end": 11.52
+   "word": "loot",
+   "start": 11.02,
+   "end": 11.16
+  },
+  {
+   "word": "until",
+   "start": 11.16,
+   "end": 11.34
+  },
+  {
+   "word": "then.",
+   "start": 11.34,
+   "end": 12.02
   }
  ]
 }
