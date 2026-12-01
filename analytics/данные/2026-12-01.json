@@ -4,10 +4,19 @@
   "youtube": {
    "subscriberCount": 3,
    "viewCount": 34182,
-   "videoCount": 39
+   "videoCount": 40
   }
  },
  "youtube": [
+  {
+   "id": "pzxyUZDZ-l4",
+   "title": "GTA 6 Robbery Prep: Disguise and Body Armor (Do This First)",
+   "published": "2026-12-01T22:00:26Z",
+   "privacy": "public",
+   "views_public": 495,
+   "likes": 5,
+   "comments": 0
+  },
   {
    "id": "Utq_JHdIij4",
    "title": "How to Invite Your Partner to a Robbery in GTA 6",
@@ -22,17 +31,8 @@
    "title": "How to Meet Randy in GTA 6 (Car Service, Chapter 3)",
    "published": "2026-12-01T19:00:25Z",
    "privacy": "public",
-   "views_public": 277,
-   "likes": 3,
-   "comments": 0
-  },
-  {
-   "id": "pzxyUZDZ-l4",
-   "title": "GTA 6 Robbery Prep: Disguise and Body Armor (Do This First)",
-   "published": "2026-12-01T22:00:00Z",
-   "privacy": "private",
-   "views_public": 0,
-   "likes": 0,
+   "views_public": 381,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -40,8 +40,8 @@
    "title": "How to Get the Slim Jim in GTA 6 (Moses, Chapter 2)",
    "published": "2026-12-01T18:00:14Z",
    "privacy": "public",
-   "views_public": 755,
-   "likes": 10,
+   "views_public": 1019,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -49,8 +49,8 @@
    "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
    "published": "2026-12-01T17:00:00Z",
    "privacy": "public",
-   "views_public": 1238,
-   "likes": 11,
+   "views_public": 1399,
+   "likes": 12,
    "comments": 0
   },
   {
@@ -58,7 +58,7 @@
    "title": "How to Knock Out Guards Silently in GTA 6 (Takedown)",
    "published": "2026-12-01T16:00:10Z",
    "privacy": "public",
-   "views_public": 392,
+   "views_public": 464,
    "likes": 0,
    "comments": 0
   },
@@ -85,8 +85,8 @@
    "title": "How to Keep the Engine Running in GTA 6 (Getaway)",
    "published": "2026-12-01T04:00:07Z",
    "privacy": "public",
-   "views_public": 441,
-   "likes": 3,
+   "views_public": 508,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -94,7 +94,7 @@
    "title": "How to Escape Cops After a Robbery in GTA 6",
    "published": "2026-12-01T01:00:11Z",
    "privacy": "public",
-   "views_public": 167,
+   "views_public": 206,
    "likes": 1,
    "comments": 0
   },
@@ -103,7 +103,7 @@
    "title": "How to Wipe CCTV Footage in GTA 6 (Robbery Evidence)",
    "published": "2026-11-30T22:00:14Z",
    "privacy": "public",
-   "views_public": 58,
+   "views_public": 92,
    "likes": 0,
    "comments": 0
   },
@@ -121,7 +121,7 @@
    "title": "Thrax Garage Trick in GTA 6 (Skip the Quest)",
    "published": "2026-11-30T16:00:16Z",
    "privacy": "public",
-   "views_public": 546,
+   "views_public": 545,
    "likes": 3,
    "comments": 0
   },
@@ -256,7 +256,7 @@
    "title": "Where to Get a Free Bugatti in GTA 6 (Thrax Garage)",
    "published": "2026-11-28T17:00:37Z",
    "privacy": "public",
-   "views_public": 2974,
+   "views_public": 2987,
    "likes": 31,
    "comments": 2
   },
@@ -265,7 +265,7 @@
    "title": "Where to Find the GT-R R33 in GTA 6 (Hidden Container)",
    "published": "2026-11-28T15:00:32Z",
    "privacy": "public",
-   "views_public": 1207,
+   "views_public": 1206,
    "likes": 18,
    "comments": 0
   },
