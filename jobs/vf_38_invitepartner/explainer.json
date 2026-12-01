@@ -1,0 +1,23 @@
+{
+ "hook": "Bring your *partner*",
+ "title": "How to Invite Your Partner to a Robbery in GTA 6",
+ "script": "How to bring your partner on a robbery in GTA 6. Open the map and pick a robbery spot. On its card, press Triangle on PlayStation, Y on Xbox, to invite your partner. Then set the destination and drive there. Park close and keep the engine running. Your partner shows up at the spot. You can also call them from your phone mid-job. A partner makes every robbery easier.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/con.mp4", "vf_asset": "yt_dzVi7AGxnsw.mp4"}],
+ "shots": [
+  {"src": "src/con.mp4", "start": 40.0, "end": 43.0, "x": 960, "until": "GTA 6"},
+  {"src": "src/con.mp4", "start": 16.0, "end": 19.0, "x": 960, "until": "spot"},
+  {"src": "src/con.mp4", "start": 26.0, "end": 29.0, "x": 960, "until": "PlayStation"},
+  {"src": "src/con.mp4", "start": 32.0, "end": 35.0, "x": 960, "until": "invite"},
+  {"src": "src/con.mp4", "start": 44.0, "end": 47.0, "x": 960, "until": "drive"},
+  {"src": "src/con.mp4", "start": 56.0, "end": 59.0, "x": 960, "until": "engine"},
+  {"src": "src/con.mp4", "start": 60.0, "end": 63.0, "x": 960, "until": "shows up"},
+  {"src": "src/con.mp4", "start": 64.0, "end": 67.0, "x": 960, "until": "phone"},
+  {"src": "src/con.mp4", "start": 74.0, "end": 77.0, "x": 960, "until": "easier"}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "BRING *PARTNER*", "badge": "ROBBERY TIP"},
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
