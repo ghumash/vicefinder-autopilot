@@ -1,0 +1,85 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/concon.mp4",
+   "vf_asset": "yt_dzVi7AGxnsw.mp4"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw",
+ "hook": "Where to *sell jewelry*",
+ "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
+ "script": "Where to sell stolen jewelry in GTA 6. Go here, Little Cuba. Yasmani's vape shop pays the best rate. Walk into the back room and hand over the loot. A skull chain paid six thousand three hundred. He unlocks in Chapter 3. Other fences pay less.",
+ "shots": [
+  {
+   "src": "src/concon.mp4",
+   "start": 134,
+   "end": 137,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3810,
+    4200
+   ],
+   "until": "Cuba"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 122,
+   "end": 125,
+   "x": 960,
+   "until": "vape"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 125,
+   "end": 128,
+   "x": 960,
+   "until": "pays"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 128,
+   "end": 131,
+   "x": 960,
+   "until": "back"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 136,
+   "end": 139,
+   "x": 960,
+   "until": "loot"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 131,
+   "end": 134,
+   "x": 960,
+   "until": "chain"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 138,
+   "end": 141,
+   "x": 960,
+   "until": "Chapter"
+  }
+ ],
+ "cover": {
+  "text": "SELL LOOT *HERE*",
+  "badge": "LITTLE CUBA"
+ }
+}
