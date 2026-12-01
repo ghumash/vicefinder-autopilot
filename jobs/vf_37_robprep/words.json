@@ -1,286 +1,346 @@
 {
- "key": "c08623f28829",
- "tempo": 0.953,
+ "key": "ef0efe81f633",
+ "tempo": 1.069,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.04
+   "end": 0.08
   },
   {
    "word": "to",
-   "start": 0.02,
-   "end": 0.16
+   "start": 0.08,
+   "end": 0.12
   },
   {
    "word": "prepare",
-   "start": 0.16,
-   "end": 0.32
+   "start": 0.12,
+   "end": 0.3
   },
   {
    "word": "for",
-   "start": 0.32,
+   "start": 0.3,
    "end": 0.52
   },
   {
    "word": "a",
    "start": 0.52,
-   "end": 0.56
+   "end": 0.62
   },
   {
    "word": "robbery",
-   "start": 0.54,
-   "end": 0.76
+   "start": 0.62,
+   "end": 0.84
   },
   {
    "word": "in",
-   "start": 0.76,
-   "end": 0.96
+   "start": 0.84,
+   "end": 1.04
   },
   {
    "word": "GTA",
-   "start": 0.96,
-   "end": 1.3
+   "start": 1.04,
+   "end": 1.4
   },
   {
    "word": "6.",
-   "start": 1.3,
-   "end": 1.78
+   "start": 1.4,
+   "end": 1.86
   },
   {
    "word": "Put",
-   "start": 1.68,
-   "end": 1.9
+   "start": 1.82,
+   "end": 2
   },
   {
    "word": "on",
-   "start": 1.9,
-   "end": 1.98
-  },
-  {
-   "word": "a",
-   "start": 1.98,
+   "start": 2,
    "end": 2.08
   },
   {
-   "word": "disguise",
+   "word": "a",
    "start": 2.08,
-   "end": 2.34
+   "end": 2.14
   },
   {
-   "word": "first.",
-   "start": 2.34,
-   "end": 2.8
+   "word": "disguise",
+   "start": 2.14,
+   "end": 2.42
+  },
+  {
+   "word": "first,",
+   "start": 2.42,
+   "end": 2.72
+  },
+  {
+   "word": "before",
+   "start": 2.72,
+   "end": 2.96
+  },
+  {
+   "word": "you",
+   "start": 2.96,
+   "end": 3.14
+  },
+  {
+   "word": "step",
+   "start": 3.14,
+   "end": 3.28
+  },
+  {
+   "word": "inside.",
+   "start": 3.28,
+   "end": 3.82
   },
   {
    "word": "A",
-   "start": 2.36,
-   "end": 2.94
+   "start": 3.76,
+   "end": 3.92
   },
   {
    "word": "bandana",
-   "start": 2.94,
-   "end": 3.18
-  },
-  {
-   "word": "from",
-   "start": 3.18,
-   "end": 3.34
-  },
-  {
-   "word": "Ammu-Nation",
-   "start": 3.34,
-   "end": 3.74
-  },
-  {
-   "word": "covers",
-   "start": 3.74,
-   "end": 4.02
-  },
-  {
-   "word": "your",
-   "start": 4.02,
+   "start": 3.92,
    "end": 4.18
   },
   {
-   "word": "face.",
+   "word": "from",
    "start": 4.18,
-   "end": 4.64
+   "end": 4.38
+  },
+  {
+   "word": "Ammu-Nation",
+   "start": 4.38,
+   "end": 4.8
+  },
+  {
+   "word": "covers",
+   "start": 4.8,
+   "end": 5.08
+  },
+  {
+   "word": "your",
+   "start": 5.08,
+   "end": 5.24
+  },
+  {
+   "word": "face.",
+   "start": 5.24,
+   "end": 6.02
   },
   {
    "word": "Wear",
-   "start": 4.42,
-   "end": 4.68
+   "start": 5.64,
+   "end": 5.74
   },
   {
    "word": "body",
-   "start": 4.68,
-   "end": 4.94
+   "start": 5.74,
+   "end": 6
   },
   {
    "word": "armor,",
-   "start": 4.94,
-   "end": 5.16
+   "start": 6,
+   "end": 6.24
   },
   {
    "word": "in",
-   "start": 5.16,
-   "end": 5.3
+   "start": 6.24,
+   "end": 6.42
   },
   {
    "word": "case",
-   "start": 5.3,
-   "end": 5.42
+   "start": 6.42,
+   "end": 6.52
   },
   {
    "word": "the",
-   "start": 5.42,
-   "end": 5.56
-  },
-  {
-   "word": "shooting",
-   "start": 5.56,
-   "end": 5.72
-  },
-  {
-   "word": "starts.",
-   "start": 5.72,
-   "end": 6.2
-  },
-  {
-   "word": "Park",
-   "start": 6.1,
-   "end": 6.36
-  },
-  {
-   "word": "close",
-   "start": 6.36,
-   "end": 6.54
-  },
-  {
-   "word": "and",
-   "start": 6.54,
+   "start": 6.52,
    "end": 6.68
   },
   {
-   "word": "leave",
+   "word": "shooting",
    "start": 6.68,
-   "end": 6.8
+   "end": 6.86
+  },
+  {
+   "word": "starts.",
+   "start": 6.86,
+   "end": 7.36
+  },
+  {
+   "word": "Park",
+   "start": 7.28,
+   "end": 7.48
+  },
+  {
+   "word": "close",
+   "start": 7.48,
+   "end": 7.74
+  },
+  {
+   "word": "and",
+   "start": 7.74,
+   "end": 7.9
+  },
+  {
+   "word": "leave",
+   "start": 7.9,
+   "end": 8.02
   },
   {
    "word": "the",
-   "start": 6.8,
-   "end": 6.94
+   "start": 8.02,
+   "end": 8.14
   },
   {
    "word": "engine",
-   "start": 6.94,
-   "end": 7.08
+   "start": 8.14,
+   "end": 8.32
   },
   {
    "word": "on.",
-   "start": 7.08,
-   "end": 7.46
+   "start": 8.32,
+   "end": 8.72
   },
   {
    "word": "Then",
-   "start": 7.2,
-   "end": 7.6
+   "start": 8.66,
+   "end": 8.84
   },
   {
    "word": "walk",
-   "start": 7.6,
-   "end": 7.76
+   "start": 8.84,
+   "end": 9
   },
   {
    "word": "in,",
-   "start": 7.76,
-   "end": 8
+   "start": 9,
+   "end": 9.24
   },
   {
    "word": "pull",
-   "start": 8,
-   "end": 8.1
+   "start": 9.24,
+   "end": 9.32
   },
   {
    "word": "your",
-   "start": 8.1,
-   "end": 8.22
+   "start": 9.32,
+   "end": 9.44
   },
   {
    "word": "gun",
-   "start": 8.22,
-   "end": 8.34
-  },
-  {
-   "word": "and",
-   "start": 8.34,
-   "end": 8.48
-  },
-  {
-   "word": "take",
-   "start": 8.48,
-   "end": 8.6
-  },
-  {
-   "word": "the",
-   "start": 8.6,
-   "end": 8.74
-  },
-  {
-   "word": "cash.",
-   "start": 8.74,
-   "end": 9.18
-  },
-  {
-   "word": "Rob",
-   "start": 9.1,
-   "end": 9.34
-  },
-  {
-   "word": "in",
-   "start": 9.34,
-   "end": 9.42
-  },
-  {
-   "word": "your",
-   "start": 9.42,
+   "start": 9.44,
    "end": 9.56
   },
   {
-   "word": "normal",
+   "word": "and",
    "start": 9.56,
-   "end": 9.72
+   "end": 9.7
+  },
+  {
+   "word": "take",
+   "start": 9.7,
+   "end": 9.86
+  },
+  {
+   "word": "the",
+   "start": 9.86,
+   "end": 9.98
+  },
+  {
+   "word": "cash.",
+   "start": 9.98,
+   "end": 10.26
+  },
+  {
+   "word": "Don't",
+   "start": 10.28,
+   "end": 10.48
+  },
+  {
+   "word": "wait",
+   "start": 10.48,
+   "end": 10.62
+  },
+  {
+   "word": "for",
+   "start": 10.62,
+   "end": 10.76
+  },
+  {
+   "word": "the",
+   "start": 10.76,
+   "end": 10.88
+  },
+  {
+   "word": "alarm",
+   "start": 10.88,
+   "end": 11.1
+  },
+  {
+   "word": "to",
+   "start": 11.1,
+   "end": 11.24
+  },
+  {
+   "word": "gear",
+   "start": 11.24,
+   "end": 11.36
+  },
+  {
+   "word": "up.",
+   "start": 11.36,
+   "end": 11.56
+  },
+  {
+   "word": "Rob",
+   "start": 11.54,
+   "end": 11.684
+  },
+  {
+   "word": "in",
+   "start": 11.684,
+   "end": 11.78
+  },
+  {
+   "word": "your",
+   "start": 11.78,
+   "end": 11.9
+  },
+  {
+   "word": "normal",
+   "start": 11.9,
+   "end": 12.1
   },
   {
    "word": "clothes,",
-   "start": 9.72,
-   "end": 10.12
+   "start": 12.1,
+   "end": 12.44
   },
   {
    "word": "and",
-   "start": 10.12,
-   "end": 10.3
+   "start": 12.44,
+   "end": 12.62
   },
   {
    "word": "witnesses",
-   "start": 10.3,
-   "end": 10.58
+   "start": 12.62,
+   "end": 12.92
   },
   {
    "word": "will",
-   "start": 10.58,
-   "end": 10.78
+   "start": 12.92,
+   "end": 13.16
   },
   {
    "word": "remember",
-   "start": 10.78,
-   "end": 11
+   "start": 13.16,
+   "end": 13.36
   },
   {
    "word": "you.",
-   "start": 11,
-   "end": 11.6
+   "start": 13.36,
+   "end": 13.98
   }
  ]
 }
