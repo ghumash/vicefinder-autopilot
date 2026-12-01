@@ -1,0 +1,112 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/concon.mp4",
+   "vf_asset": "yt_dzVi7AGxnsw.mp4"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw",
+ "hook": "Where to *sell jewelry*",
+ "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
+ "script": "Where to sell stolen jewelry in GTA 6. Go here, Little Cuba. Yasmani's vape and smoke shop pays the best rate for jewelry. Walk inside and head to the back room. Hand over your loot right there. Yasmani is the top jewelry fence once Chapter 3 begins. Before that, Dunk in Port Gellhorn pays the best of the early fences. Skip the cheap buyers and keep your loot for the best price.",
+ "shots": [
+  {
+   "src": "src/concon.mp4",
+   "start": 122,
+   "end": 125,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3810,
+    4200
+   ],
+   "until": "Cuba"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 125,
+   "end": 128,
+   "x": 960,
+   "until": "vape"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 128,
+   "end": 131,
+   "x": 960,
+   "until": "rate"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 131,
+   "end": 134,
+   "x": 960,
+   "until": "room"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 374,
+   "end": 377,
+   "x": 960,
+   "until": "loot"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 134,
+   "end": 137,
+   "x": 960,
+   "until": "Chapter"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 137,
+   "end": 140,
+   "x": 960,
+   "until": "begins"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 112,
+   "end": 115,
+   "x": 960,
+   "until": "Dunk"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 115,
+   "end": 118,
+   "x": 960,
+   "until": "Gellhorn"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 377,
+   "end": 380,
+   "x": 960,
+   "until": "early"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 109,
+   "end": 112,
+   "x": 960
+  }
+ ],
+ "cover": {
+  "text": "SELL LOOT *HERE*",
+  "badge": "LITTLE CUBA"
+ }
+}
