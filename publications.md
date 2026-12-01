@@ -41,3 +41,4 @@
 | vf_30_snapuse | How to Use the Snap Gun in GTA 6 (Lockpick Doors) | 2026-12-01 10:00 | youtube.com/shorts/tsE5LNF2jAs |
 | vf_32_silentko | How to Knock Out Guards Silently in GTA 6 (Takedown) | 2026-12-01 11:00 | youtube.com/shorts/MZd4WMhdYoE |
 | vf_34_sellfence | Where to Sell Stolen Jewelry in GTA 6 (Best Fence) | 2026-12-01 12:00 | youtube.com/shorts/rWYXN4rwgOg |
+| vf_35_slimjim | How to Get the Slim Jim in GTA 6 (Moses, Chapter 2) | 2026-12-01 13:00 | youtube.com/shorts/wJeqCbrZqBE |
