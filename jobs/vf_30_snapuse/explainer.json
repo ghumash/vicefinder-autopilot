@@ -1,0 +1,90 @@
+{
+ "hook": "Use the *Snap Gun*",
+ "title": "How to Use the Snap Gun in GTA 6 (Lockpick Doors)",
+ "script": "How to use the Snap Gun in GTA 6. Walk up to a locked door. You don't equip it. A prompt appears, Triangle on PlayStation, Y on Xbox. Pick the lock instead of breaking the door. Move the left stick to find the sweet spot. Hold R2 until the meter fills. It opens doors quietly, but it won't switch off cameras or open keypad safes.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/concon.mp4",
+   "vf_asset": "yt_dzVi7AGxnsw.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/concon.mp4",
+   "start": 179,
+   "end": 182,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 168,
+   "end": 171,
+   "x": 960,
+   "until": "locked"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 182,
+   "end": 185,
+   "x": 960,
+   "until": "equip"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 185,
+   "end": 188,
+   "x": 960,
+   "until": "Xbox"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 190,
+   "end": 193,
+   "x": 960,
+   "until": "breaking"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 160,
+   "end": 163,
+   "x": 960,
+   "until": "stick"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 156,
+   "end": 159,
+   "x": 960,
+   "until": "spot"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 193,
+   "end": 196,
+   "x": 960,
+   "until": "R2"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 196,
+   "end": 199,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "SNAP GUN *TRICK*",
+  "badge": "LOCKPICK DOORS"
+ },
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}

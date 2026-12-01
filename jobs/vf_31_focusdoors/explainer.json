@@ -1,0 +1,90 @@
+{
+ "hook": "Which *Doors* Open?",
+ "title": "How to See Which Doors You Can Enter in GTA 6 (Focus)",
+ "script": "How to spot doors you can enter in GTA 6. Press Focus before you rob a place. It highlights the doors around you. White means you can get in. Red means it's alarmed. Don't kick it in. Find another way, or pick it with the Snap Gun. Check the back of the building. Most safes sit in a locked back room.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/concon.mp4",
+   "vf_asset": "yt_dzVi7AGxnsw.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/concon.mp4",
+   "start": 262,
+   "end": 265,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 256,
+   "end": 259,
+   "x": 960,
+   "until": "Focus"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 265,
+   "end": 268,
+   "x": 960,
+   "until": "doors"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 259,
+   "end": 262,
+   "x": 960,
+   "until": "White"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 292,
+   "end": 295,
+   "x": 960,
+   "until": "alarmed"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 300,
+   "end": 303,
+   "x": 960,
+   "until": "another"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 310,
+   "end": 313,
+   "x": 960,
+   "until": "Snap"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 313,
+   "end": 316,
+   "x": 960,
+   "until": "building"
+  },
+  {
+   "src": "src/concon.mp4",
+   "start": 326,
+   "end": 329,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "DOORS *HIDDEN*",
+  "badge": "USE FOCUS"
+ },
+ "credit": "Gameplay: ConCon - https://www.youtube.com/watch?v=dzVi7AGxnsw"
+}
