@@ -1,0 +1,306 @@
+{
+ "key": "b8342244a70e",
+ "tempo": 1.007,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.02,
+   "end": 0.12
+  },
+  {
+   "word": "keep",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": "the",
+   "start": 0.24,
+   "end": 0.36
+  },
+  {
+   "word": "engine",
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "word": "running",
+   "start": 0.54,
+   "end": 0.76
+  },
+  {
+   "word": "in",
+   "start": 0.76,
+   "end": 0.96
+  },
+  {
+   "word": "GTA",
+   "start": 0.96,
+   "end": 1.24
+  },
+  {
+   "word": "6.",
+   "start": 1.24,
+   "end": 1.76
+  },
+  {
+   "word": "Park",
+   "start": 1.36,
+   "end": 1.86
+  },
+  {
+   "word": "near",
+   "start": 1.86,
+   "end": 1.98
+  },
+  {
+   "word": "the",
+   "start": 1.98,
+   "end": 2.14
+  },
+  {
+   "word": "store.",
+   "start": 2.14,
+   "end": 2.68
+  },
+  {
+   "word": "Double",
+   "start": 2.36,
+   "end": 2.66
+  },
+  {
+   "word": "tap",
+   "start": 2.66,
+   "end": 2.8
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 2.94
+  },
+  {
+   "word": "exit",
+   "start": 2.94,
+   "end": 3.1
+  },
+  {
+   "word": "button,",
+   "start": 3.1,
+   "end": 3.46
+  },
+  {
+   "word": "Triangle",
+   "start": 3.36,
+   "end": 3.78
+  },
+  {
+   "word": "on",
+   "start": 3.78,
+   "end": 3.88
+  },
+  {
+   "word": "PlayStation,",
+   "start": 3.88,
+   "end": 4.12
+  },
+  {
+   "word": "Y",
+   "start": 4.12,
+   "end": 4.52
+  },
+  {
+   "word": "on",
+   "start": 4.52,
+   "end": 4.68
+  },
+  {
+   "word": "Xbox.",
+   "start": 4.68,
+   "end": 5.28
+  },
+  {
+   "word": "You",
+   "start": 4.84,
+   "end": 5.4
+  },
+  {
+   "word": "step",
+   "start": 5.4,
+   "end": 5.54
+  },
+  {
+   "word": "out,",
+   "start": 5.54,
+   "end": 5.74
+  },
+  {
+   "word": "the",
+   "start": 5.74,
+   "end": 5.82
+  },
+  {
+   "word": "car",
+   "start": 5.82,
+   "end": 5.98
+  },
+  {
+   "word": "stays",
+   "start": 5.98,
+   "end": 6.22
+  },
+  {
+   "word": "on.",
+   "start": 6.22,
+   "end": 6.6
+  },
+  {
+   "word": "Rob",
+   "start": 6.24,
+   "end": 6.72
+  },
+  {
+   "word": "the",
+   "start": 6.72,
+   "end": 6.86
+  },
+  {
+   "word": "place,",
+   "start": 6.86,
+   "end": 7.22
+  },
+  {
+   "word": "jump",
+   "start": 7.22,
+   "end": 7.34
+  },
+  {
+   "word": "back",
+   "start": 7.34,
+   "end": 7.5
+  },
+  {
+   "word": "in,",
+   "start": 7.5,
+   "end": 7.66
+  },
+  {
+   "word": "and",
+   "start": 7.66,
+   "end": 7.78
+  },
+  {
+   "word": "drive",
+   "start": 7.78,
+   "end": 7.96
+  },
+  {
+   "word": "off",
+   "start": 7.96,
+   "end": 8.12
+  },
+  {
+   "word": "instantly.",
+   "start": 8.12,
+   "end": 8.64
+  },
+  {
+   "word": "Don't",
+   "start": 8.32,
+   "end": 8.84
+  },
+  {
+   "word": "double",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "tap",
+   "start": 8.98,
+   "end": 9.22
+  },
+  {
+   "word": "while",
+   "start": 9.22,
+   "end": 9.38
+  },
+  {
+   "word": "moving,",
+   "start": 9.38,
+   "end": 9.74
+  },
+  {
+   "word": "you",
+   "start": 9.74,
+   "end": 9.84
+  },
+  {
+   "word": "will",
+   "start": 9.84,
+   "end": 9.94
+  },
+  {
+   "word": "jump",
+   "start": 9.94,
+   "end": 10.1
+  },
+  {
+   "word": "out.",
+   "start": 10.1,
+   "end": 10.44
+  },
+  {
+   "word": "Don't",
+   "start": 10.12,
+   "end": 10.58
+  },
+  {
+   "word": "leave",
+   "start": 10.58,
+   "end": 10.66
+  },
+  {
+   "word": "it",
+   "start": 10.66,
+   "end": 10.78
+  },
+  {
+   "word": "running",
+   "start": 10.78,
+   "end": 10.9
+  },
+  {
+   "word": "too",
+   "start": 10.9,
+   "end": 11.12
+  },
+  {
+   "word": "long,",
+   "start": 11.12,
+   "end": 11.46
+  },
+  {
+   "word": "thieves",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "will",
+   "start": 11.64,
+   "end": 11.8
+  },
+  {
+   "word": "take",
+   "start": 11.8,
+   "end": 11.96
+  },
+  {
+   "word": "it.",
+   "start": 11.96,
+   "end": 12.56
+  }
+ ]
+}
