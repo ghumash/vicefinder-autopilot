@@ -20,21 +20,21 @@
   {
    "src": "src/a.mp4",
    "start": 0,
-   "end": 3,
+   "end": 4.2,
    "x": 960,
-   "until": "GTA"
+   "until": "Chapter"
   },
   {
    "src": "src/a.mp4",
    "start": 42,
    "end": 45,
    "x": 960,
-   "until": "Chapter"
+   "until": "halfway"
   },
   {
    "src": "src/a.mp4",
-   "start": 60,
-   "end": 63,
+   "start": 38,
+   "end": 41,
    "x": 960,
    "until": "mission"
   },
@@ -78,6 +78,20 @@
    "src": "src/a.mp4",
    "start": 22,
    "end": 25,
+   "x": 960,
+   "until": "fence"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25.2,
+   "end": 28,
+   "x": 960,
+   "until": "standard"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 49,
    "x": 960
   }
  ],
