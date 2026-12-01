@@ -42,3 +42,4 @@
 | vf_32_silentko | How to Knock Out Guards Silently in GTA 6 (Takedown) | 2026-12-01 11:00 | youtube.com/shorts/MZd4WMhdYoE |
 | vf_34_sellfence | Where to Sell Stolen Jewelry in GTA 6 (Best Fence) | 2026-12-01 12:00 | youtube.com/shorts/rWYXN4rwgOg |
 | vf_35_slimjim | How to Get the Slim Jim in GTA 6 (Moses, Chapter 2) | 2026-12-01 13:00 | youtube.com/shorts/wJeqCbrZqBE |
+| vf_36_meetrandy | How to Meet Randy in GTA 6 (Car Service, Chapter 3) | 2026-12-01 14:00 | youtube.com/shorts/PPcGhglWDwA |
