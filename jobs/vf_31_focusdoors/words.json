@@ -1,0 +1,311 @@
+{
+ "key": "f9cc29d32037",
+ "tempo": 1.084,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.04,
+   "end": 0.18
+  },
+  {
+   "word": "spot",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": "doors",
+   "start": 0.34,
+   "end": 0.62
+  },
+  {
+   "word": "you",
+   "start": 0.62,
+   "end": 0.76
+  },
+  {
+   "word": "can",
+   "start": 0.76,
+   "end": 0.86
+  },
+  {
+   "word": "enter",
+   "start": 0.86,
+   "end": 1.06
+  },
+  {
+   "word": "in",
+   "start": 1.06,
+   "end": 1.22
+  },
+  {
+   "word": "GTA",
+   "start": 1.22,
+   "end": 1.64
+  },
+  {
+   "word": "6.",
+   "start": 1.64,
+   "end": 2.1
+  },
+  {
+   "word": "Press",
+   "start": 2.08,
+   "end": 2.34
+  },
+  {
+   "word": "Focus",
+   "start": 2.34,
+   "end": 2.62
+  },
+  {
+   "word": "before",
+   "start": 2.62,
+   "end": 2.9
+  },
+  {
+   "word": "you",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "word": "rob",
+   "start": 3.1,
+   "end": 3.26
+  },
+  {
+   "word": "a",
+   "start": 3.26,
+   "end": 3.38
+  },
+  {
+   "word": "place.",
+   "start": 3.38,
+   "end": 3.66
+  },
+  {
+   "word": "It",
+   "start": 3.5,
+   "end": 3.82
+  },
+  {
+   "word": "highlights",
+   "start": 3.82,
+   "end": 4.16
+  },
+  {
+   "word": "the",
+   "start": 4.16,
+   "end": 4.34
+  },
+  {
+   "word": "doors",
+   "start": 4.34,
+   "end": 4.52
+  },
+  {
+   "word": "around",
+   "start": 4.52,
+   "end": 4.76
+  },
+  {
+   "word": "you.",
+   "start": 4.76,
+   "end": 5.04
+  },
+  {
+   "word": "White",
+   "start": 4.78,
+   "end": 5.3
+  },
+  {
+   "word": "means",
+   "start": 5.3,
+   "end": 5.52
+  },
+  {
+   "word": "you",
+   "start": 5.52,
+   "end": 5.66
+  },
+  {
+   "word": "can",
+   "start": 5.66,
+   "end": 5.78
+  },
+  {
+   "word": "get",
+   "start": 5.78,
+   "end": 5.9
+  },
+  {
+   "word": "in.",
+   "start": 5.9,
+   "end": 6.2
+  },
+  {
+   "word": "Red",
+   "start": 5.92,
+   "end": 6.38
+  },
+  {
+   "word": "means",
+   "start": 6.38,
+   "end": 6.62
+  },
+  {
+   "word": "it's",
+   "start": 6.62,
+   "end": 6.78
+  },
+  {
+   "word": "alarmed.",
+   "start": 6.78,
+   "end": 7.18
+  },
+  {
+   "word": "Don't",
+   "start": 7.18,
+   "end": 7.44
+  },
+  {
+   "word": "kick",
+   "start": 7.44,
+   "end": 7.56
+  },
+  {
+   "word": "it",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "in.",
+   "start": 7.68,
+   "end": 7.9
+  },
+  {
+   "word": "Find",
+   "start": 7.7,
+   "end": 8.08
+  },
+  {
+   "word": "another",
+   "start": 8.08,
+   "end": 8.3
+  },
+  {
+   "word": "way,",
+   "start": 8.3,
+   "end": 8.52
+  },
+  {
+   "word": "or",
+   "start": 8.52,
+   "end": 8.68
+  },
+  {
+   "word": "pick",
+   "start": 8.68,
+   "end": 8.82
+  },
+  {
+   "word": "it",
+   "start": 8.82,
+   "end": 8.92
+  },
+  {
+   "word": "with",
+   "start": 8.92,
+   "end": 9.02
+  },
+  {
+   "word": "the",
+   "start": 9.02,
+   "end": 9.12
+  },
+  {
+   "word": "Snap",
+   "start": 9.12,
+   "end": 9.3
+  },
+  {
+   "word": "Gun.",
+   "start": 9.3,
+   "end": 9.66
+  },
+  {
+   "word": "Check",
+   "start": 9.58,
+   "end": 9.8
+  },
+  {
+   "word": "the",
+   "start": 9.8,
+   "end": 9.94
+  },
+  {
+   "word": "back",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "word": "of",
+   "start": 10.06,
+   "end": 10.16
+  },
+  {
+   "word": "the",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "word": "building.",
+   "start": 10.24,
+   "end": 10.58
+  },
+  {
+   "word": "Most",
+   "start": 10.58,
+   "end": 10.84
+  },
+  {
+   "word": "safes",
+   "start": 10.84,
+   "end": 11.06
+  },
+  {
+   "word": "sit",
+   "start": 11.06,
+   "end": 11.24
+  },
+  {
+   "word": "in",
+   "start": 11.24,
+   "end": 11.4
+  },
+  {
+   "word": "a",
+   "start": 11.4,
+   "end": 11.46
+  },
+  {
+   "word": "locked",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "back",
+   "start": 11.64,
+   "end": 11.92
+  },
+  {
+   "word": "room.",
+   "start": 11.92,
+   "end": 12.68
+  }
+ ]
+}

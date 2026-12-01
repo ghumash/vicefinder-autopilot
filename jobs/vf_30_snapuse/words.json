@@ -1,0 +1,331 @@
+{
+ "key": "b703ee4e820d",
+ "tempo": 1.105,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.12
+  },
+  {
+   "word": "use",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "word": "the",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "word": "Snap",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": "Gun",
+   "start": 0.48,
+   "end": 0.68
+  },
+  {
+   "word": "in",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "word": "GTA",
+   "start": 0.82,
+   "end": 1.16
+  },
+  {
+   "word": "6.",
+   "start": 1.16,
+   "end": 1.6
+  },
+  {
+   "word": "Walk",
+   "start": 1.54,
+   "end": 1.76
+  },
+  {
+   "word": "up",
+   "start": 1.76,
+   "end": 1.88
+  },
+  {
+   "word": "to",
+   "start": 1.88,
+   "end": 1.98
+  },
+  {
+   "word": "a",
+   "start": 1.98,
+   "end": 2.08
+  },
+  {
+   "word": "locked",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "word": "door.",
+   "start": 2.24,
+   "end": 2.5
+  },
+  {
+   "word": "You",
+   "start": 2.5,
+   "end": 2.56
+  },
+  {
+   "word": "don't",
+   "start": 2.56,
+   "end": 2.66
+  },
+  {
+   "word": "equip",
+   "start": 2.66,
+   "end": 2.88
+  },
+  {
+   "word": "it.",
+   "start": 2.88,
+   "end": 3.08
+  },
+  {
+   "word": "A",
+   "start": 3.06,
+   "end": 3.2
+  },
+  {
+   "word": "prompt",
+   "start": 3.2,
+   "end": 3.38
+  },
+  {
+   "word": "appears,",
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "word": "Triangle",
+   "start": 3.68,
+   "end": 3.98
+  },
+  {
+   "word": "on",
+   "start": 3.98,
+   "end": 4.18
+  },
+  {
+   "word": "PlayStation,",
+   "start": 4.18,
+   "end": 4.42
+  },
+  {
+   "word": "Y",
+   "start": 4.42,
+   "end": 4.82
+  },
+  {
+   "word": "on",
+   "start": 4.82,
+   "end": 5
+  },
+  {
+   "word": "Xbox.",
+   "start": 5,
+   "end": 5.58
+  },
+  {
+   "word": "Pick",
+   "start": 5.52,
+   "end": 5.66
+  },
+  {
+   "word": "the",
+   "start": 5.66,
+   "end": 5.78
+  },
+  {
+   "word": "lock",
+   "start": 5.78,
+   "end": 5.94
+  },
+  {
+   "word": "instead",
+   "start": 5.94,
+   "end": 6.08
+  },
+  {
+   "word": "of",
+   "start": 6.08,
+   "end": 6.26
+  },
+  {
+   "word": "breaking",
+   "start": 6.26,
+   "end": 6.42
+  },
+  {
+   "word": "the",
+   "start": 6.42,
+   "end": 6.6
+  },
+  {
+   "word": "door.",
+   "start": 6.6,
+   "end": 6.92
+  },
+  {
+   "word": "Move",
+   "start": 6.92,
+   "end": 7.02
+  },
+  {
+   "word": "the",
+   "start": 7.02,
+   "end": 7.14
+  },
+  {
+   "word": "left",
+   "start": 7.14,
+   "end": 7.3
+  },
+  {
+   "word": "stick",
+   "start": 7.3,
+   "end": 7.48
+  },
+  {
+   "word": "to",
+   "start": 7.48,
+   "end": 7.62
+  },
+  {
+   "word": "find",
+   "start": 7.62,
+   "end": 7.78
+  },
+  {
+   "word": "the",
+   "start": 7.78,
+   "end": 7.9
+  },
+  {
+   "word": "sweet",
+   "start": 7.9,
+   "end": 8.06
+  },
+  {
+   "word": "spot.",
+   "start": 8.06,
+   "end": 8.36
+  },
+  {
+   "word": "Hold",
+   "start": 8.4,
+   "end": 8.6
+  },
+  {
+   "word": "R2",
+   "start": 8.6,
+   "end": 8.88
+  },
+  {
+   "word": "until",
+   "start": 8.88,
+   "end": 9.1
+  },
+  {
+   "word": "the",
+   "start": 9.1,
+   "end": 9.26
+  },
+  {
+   "word": "meter",
+   "start": 9.26,
+   "end": 9.38
+  },
+  {
+   "word": "fills.",
+   "start": 9.38,
+   "end": 9.78
+  },
+  {
+   "word": "It",
+   "start": 9.72,
+   "end": 9.92
+  },
+  {
+   "word": "opens",
+   "start": 9.92,
+   "end": 10.12
+  },
+  {
+   "word": "doors",
+   "start": 10.12,
+   "end": 10.34
+  },
+  {
+   "word": "quietly,",
+   "start": 10.34,
+   "end": 10.72
+  },
+  {
+   "word": "but",
+   "start": 10.72,
+   "end": 10.96
+  },
+  {
+   "word": "it",
+   "start": 10.96,
+   "end": 11.08
+  },
+  {
+   "word": "won't",
+   "start": 11.08,
+   "end": 11.14
+  },
+  {
+   "word": "switch",
+   "start": 11.14,
+   "end": 11.4
+  },
+  {
+   "word": "off",
+   "start": 11.4,
+   "end": 11.58
+  },
+  {
+   "word": "cameras",
+   "start": 11.58,
+   "end": 11.86
+  },
+  {
+   "word": "or",
+   "start": 11.86,
+   "end": 12.08
+  },
+  {
+   "word": "open",
+   "start": 12.08,
+   "end": 12.34
+  },
+  {
+   "word": "keypad",
+   "start": 12.34,
+   "end": 12.66
+  },
+  {
+   "word": "safes.",
+   "start": 12.66,
+   "end": 13.48
+  }
+ ]
+}
