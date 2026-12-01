@@ -1,0 +1,17 @@
+[0.8] Okay.
+[3.5] Don't draw your weapon.
+[5.5] Get to the edge of the bridge.
+[7.0] We jump.
+[8.4] We swim for it.
+[10.0] Jump?
+[11.7] People do it all the time.
+[14.3] Stay calm when we hit the water.
+[16.6] The current will take us out.
+[18.8] There'll be a sand water.
+[20.2] Someone will have a boat.
+[22.5] Take him.
+[23.5] Go all the way to Cuba.
+[25.5] Trust me.
+[26.4] Okay?
+[28.5] Okay.
+[30.0] Thank you.
