@@ -1,25 +1,25 @@
 {
- "key": "5dcd34a36d27",
- "tempo": 0.975,
+ "key": "db4d9406b4eb",
+ "tempo": 1.092,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.04
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.04,
-   "end": 0.16
+   "start": 0.1,
+   "end": 0.14
   },
   {
    "word": "meet",
-   "start": 0.16,
-   "end": 0.26
+   "start": 0.12,
+   "end": 0.24
   },
   {
    "word": "Randy",
-   "start": 0.26,
+   "start": 0.24,
    "end": 0.4
   },
   {
@@ -30,232 +30,302 @@
   {
    "word": "GTA",
    "start": 0.56,
-   "end": 0.88
+   "end": 0.9
   },
   {
    "word": "6.",
-   "start": 0.88,
-   "end": 1.26
+   "start": 0.9,
+   "end": 1.4
   },
   {
    "word": "Reach",
-   "start": 1.26,
-   "end": 1.42
+   "start": 1.3,
+   "end": 1.5
   },
   {
    "word": "Chapter",
-   "start": 1.42,
-   "end": 1.56
+   "start": 1.5,
+   "end": 1.68
   },
   {
    "word": "3.",
-   "start": 1.56,
-   "end": 2
+   "start": 1.68,
+   "end": 2.12
+  },
+  {
+   "word": "About",
+   "start": 2.06,
+   "end": 2.22
+  },
+  {
+   "word": "halfway",
+   "start": 2.22,
+   "end": 2.44
+  },
+  {
+   "word": "through,",
+   "start": 2.44,
+   "end": 2.62
   },
   {
    "word": "Raul",
-   "start": 1.94,
-   "end": 2.24
+   "start": 2.62,
+   "end": 2.88
   },
   {
    "word": "sends",
-   "start": 2.24,
-   "end": 2.46
+   "start": 2.88,
+   "end": 3.1
   },
   {
    "word": "you",
-   "start": 2.46,
-   "end": 2.56
+   "start": 3.1,
+   "end": 3.22
   },
   {
    "word": "the",
-   "start": 2.56,
-   "end": 2.7
+   "start": 3.22,
+   "end": 3.34
   },
   {
    "word": "Car",
-   "start": 2.7,
-   "end": 2.86
+   "start": 3.34,
+   "end": 3.5
   },
   {
    "word": "Service",
-   "start": 2.86,
-   "end": 3.06
+   "start": 3.5,
+   "end": 3.76
   },
   {
    "word": "mission.",
-   "start": 3.06,
-   "end": 3.4
+   "start": 3.76,
+   "end": 4.18
   },
   {
    "word": "Go",
-   "start": 3.4,
-   "end": 3.48
+   "start": 4.1,
+   "end": 4.3
   },
   {
    "word": "here,",
-   "start": 3.48,
-   "end": 3.64
+   "start": 4.3,
+   "end": 4.48
   },
   {
    "word": "to",
-   "start": 3.64,
-   "end": 3.8
+   "start": 4.48,
+   "end": 4.62
   },
   {
    "word": "the",
-   "start": 3.8,
-   "end": 3.88
+   "start": 4.62,
+   "end": 4.7
   },
   {
    "word": "Salton",
-   "start": 3.88,
-   "end": 4.2
+   "start": 4.7,
+   "end": 4.92
   },
   {
    "word": "chop",
-   "start": 4.2,
-   "end": 4.34
+   "start": 4.92,
+   "end": 5.18
   },
   {
    "word": "shop.",
-   "start": 4.34,
-   "end": 4.74
+   "start": 5.18,
+   "end": 5.54
   },
   {
    "word": "Steal",
-   "start": 4.7,
-   "end": 4.96
+   "start": 5.6,
+   "end": 5.76
   },
   {
    "word": "the",
-   "start": 4.96,
-   "end": 5.12
+   "start": 5.76,
+   "end": 5.94
   },
   {
    "word": "Schafter",
-   "start": 5.12,
-   "end": 5.28
+   "start": 5.94,
+   "end": 6.1
   },
   {
    "word": "V12",
-   "start": 5.28,
-   "end": 5.62
+   "start": 6.1,
+   "end": 6.44
   },
   {
    "word": "and",
-   "start": 5.62,
-   "end": 5.84
+   "start": 6.44,
+   "end": 6.66
   },
   {
    "word": "lose",
-   "start": 5.84,
-   "end": 5.98
+   "start": 6.66,
+   "end": 6.82
   },
   {
    "word": "the",
-   "start": 5.98,
-   "end": 6.12
+   "start": 6.82,
+   "end": 6.98
   },
   {
    "word": "cops.",
-   "start": 6.12,
-   "end": 6.56
+   "start": 6.98,
+   "end": 7.36
   },
   {
    "word": "Drive",
-   "start": 6.14,
-   "end": 6.72
+   "start": 7.28,
+   "end": 7.5
   },
   {
    "word": "it",
-   "start": 6.72,
-   "end": 6.84
+   "start": 7.5,
+   "end": 7.62
   },
   {
    "word": "to",
-   "start": 6.84,
-   "end": 6.94
+   "start": 7.62,
+   "end": 7.7
   },
   {
    "word": "Randy's",
-   "start": 6.94,
-   "end": 7.18
+   "start": 7.7,
+   "end": 7.96
   },
   {
    "word": "lot,",
-   "start": 7.18,
-   "end": 7.44
+   "start": 7.96,
+   "end": 8.62
   },
   {
    "word": "Leonida",
-   "start": 7.44,
-   "end": 7.56
+   "start": 8.18,
+   "end": 8.46
   },
   {
    "word": "Auto",
-   "start": 7.56,
-   "end": 7.82
+   "start": 8.46,
+   "end": 8.66
   },
   {
    "word": "World.",
-   "start": 7.82,
-   "end": 8.18
+   "start": 8.66,
+   "end": 9.26
   },
   {
    "word": "That",
-   "start": 7.94,
-   "end": 8.4
+   "start": 9.02,
+   "end": 9.16
   },
   {
    "word": "is",
-   "start": 8.4,
-   "end": 8.5
+   "start": 9.16,
+   "end": 9.24
   },
   {
    "word": "your",
-   "start": 8.5,
-   "end": 8.6
+   "start": 9.24,
+   "end": 9.32
   },
   {
    "word": "first",
-   "start": 8.6,
-   "end": 8.72
+   "start": 9.32,
+   "end": 9.48
   },
   {
    "word": "meeting",
-   "start": 8.72,
-   "end": 8.92
+   "start": 9.48,
+   "end": 9.68
   },
   {
    "word": "with",
-   "start": 8.92,
-   "end": 9.08
+   "start": 9.68,
+   "end": 9.86
   },
   {
    "word": "Randy.",
-   "start": 9.08,
-   "end": 9.4
+   "start": 9.86,
+   "end": 10.2
   },
   {
    "word": "He",
-   "start": 9.4,
-   "end": 9.5
+   "start": 10.18,
+   "end": 10.34
   },
   {
    "word": "becomes",
-   "start": 9.5,
-   "end": 9.7
+   "start": 10.34,
+   "end": 10.54
   },
   {
    "word": "your",
-   "start": 9.7,
-   "end": 9.88
+   "start": 10.54,
+   "end": 10.7
   },
   {
-   "word": "fence.",
-   "start": 9.88,
-   "end": 10.5
+   "word": "fence,",
+   "start": 10.7,
+   "end": 10.86
+  },
+  {
+   "word": "and",
+   "start": 10.86,
+   "end": 11.02
+  },
+  {
+   "word": "takes",
+   "start": 11.02,
+   "end": 11.18
+  },
+  {
+   "word": "stolen",
+   "start": 11.18,
+   "end": 11.42
+  },
+  {
+   "word": "cars",
+   "start": 11.42,
+   "end": 11.72
+  },
+  {
+   "word": "with",
+   "start": 11.72,
+   "end": 11.88
+  },
+  {
+   "word": "a",
+   "start": 11.88,
+   "end": 11.96
+  },
+  {
+   "word": "standard",
+   "start": 11.96,
+   "end": 12.16
+  },
+  {
+   "word": "tracker.",
+   "start": 12.16,
+   "end": 12.68
+  },
+  {
+   "word": "Bring",
+   "start": 12.58,
+   "end": 12.76
+  },
+  {
+   "word": "him",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "word": "one.",
+   "start": 12.88,
+   "end": 13.48
   }
  ]
 }
