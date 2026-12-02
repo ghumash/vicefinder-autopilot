@@ -1,0 +1,25 @@
+{
+ "hook": "Customize your *supercar*",
+ "title": "Where to Customize Your Supercar in GTA 6 (Euroform)",
+ "script": "Where to customize your supercar in GTA 6. Go here, to Little Cuba. Euroform Automotive is the shop for luxury and European cars. Drive your car inside. Pick body kits, wheels, performance upgrades and paint. There is a purple paint that looks great on the Thrax. The free Thrax already has its engine maxed, so you only pay for style. Park it on the pad and make it yours.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/arekkz.mp4", "vf_asset": "yt_tjp9WItqejs.mp4"}],
+ "shots": [
+  {"src": "src/arekkz.mp4", "start": 528.0, "end": 531.0, "x": 960, "until": "GTA"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [3810, 4200], "until": "Cuba"},
+  {"src": "src/arekkz.mp4", "start": 532.0, "end": 535.0, "x": 960, "until": "Automotive"},
+  {"src": "src/arekkz.mp4", "start": 536.0, "end": 539.0, "x": 960, "until": "cars"},
+  {"src": "src/arekkz.mp4", "start": 548.0, "end": 551.0, "x": 960, "until": "inside"},
+  {"src": "src/arekkz.mp4", "start": 552.0, "end": 555.0, "x": 960, "until": "wheels"},
+  {"src": "src/arekkz.mp4", "start": 556.0, "end": 559.0, "x": 960, "until": "paint"},
+  {"src": "src/arekkz.mp4", "start": 570.0, "end": 573.0, "x": 960, "until": "Thrax"},
+  {"src": "src/arekkz.mp4", "start": 574.0, "end": 577.0, "x": 960, "until": "maxed"},
+  {"src": "src/arekkz.mp4", "start": 578.0, "end": 581.0, "x": 960, "until": "style"},
+  {"src": "src/arekkz.mp4", "start": 562.0, "end": 565.0, "x": 960}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "TUNE YOUR *SUPERCAR*", "badge": "LITTLE CUBA"},
+ "credit": "Gameplay: Arekkz Gaming - https://www.youtube.com/watch?v=tjp9WItqejs"
+}
