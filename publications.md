@@ -46,3 +46,4 @@
 | vf_37_robprep | GTA 6 Robbery Prep: Disguise and Body Armor (Do This First) | 2026-12-01 17:00 | youtube.com/shorts/pzxyUZDZ-l4 |
 | vf_38_invitepartner | How to Invite Your Partner to a Robbery in GTA 6 | 2026-12-01 20:00 | youtube.com/shorts/Utq_JHdIij4 |
 | vf_39_euroform | Where to Customize Your Supercar in GTA 6 (Euroform) | 2026-12-02 09:00 | youtube.com/shorts/W23Fpa8ONyw |
+| vf_40_parachute | How to Get a Parachute in GTA 6 (Ammu-Nation) | 2026-12-02 11:00 | youtube.com/shorts/RTKBgGfCFbc |
