@@ -1,6 +1,4 @@
-[0;93m2026-12-02 06:23:48.667451102 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_39_euroform/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_39_euroform/clip.mp4 (12.0 с, слов 58, -14.1 LUFS)
-check vf_39_euroform: ОШИБКИ {'duration': 12.0, 'wps': 4.83, 'voice_tempo': 0.953, 'lufs': -14.1, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 158, 'contrast': 57, 'sharp': 4089}}
-  ✗ 1. длина 12.0 с, нужно 12-35 с
-  ! 5. кусок исходника показан второй раз: ['11.3 с']
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_39_euroform/clip.mp4 (13.8 с, слов 67, -14.0 LUFS)
+check vf_39_euroform: ОШИБКИ {'duration': 13.8, 'wps': 4.89, 'voice_tempo': 1.125, 'lufs': -14.0, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 158, 'contrast': 58, 'sharp': 3720}}
+  ✗ 6. голос ускорен в 1.125 раза - тембр меняется, Kokoro должен читать сам (speed)
