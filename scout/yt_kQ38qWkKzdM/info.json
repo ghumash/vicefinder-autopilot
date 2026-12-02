@@ -1,0 +1,15 @@
+{
+ "id": "yt_kQ38qWkKzdM",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GuidingLight",
+ "title": "Gta 6 - Steal a gallivanter baller (Gallivanter Baller Location) | randys wishlist",
+ "views": 23741,
+ "duration_s": 53,
+ "url": "https://www.youtube.com/watch?v=kQ38qWkKzdM",
+ "query": "gta 6 gallivanter baller st-d location",
+ "topic": "Gallivanter Baller ST-D location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_kQ38qWkKzdM_raw.mp4', 'https://www.youtube.com/watch?v=kQ38qWkKzdM']' returne",
+ "found": "2026-12-02T08:53:29+00:00"
+}

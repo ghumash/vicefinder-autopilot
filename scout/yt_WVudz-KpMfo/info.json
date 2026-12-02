@@ -1,0 +1,15 @@
+{
+ "id": "yt_WVudz-KpMfo",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "SpookyFairy",
+ "title": "GTA 6: How to Unlock Vice City Goods Drop-Off (Tyrone)",
+ "views": 12726,
+ "duration_s": 111,
+ "url": "https://www.youtube.com/watch?v=WVudz-KpMfo",
+ "query": "gta 6 how to find tyrone",
+ "topic": "how to find Tyrone",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_WVudz-KpMfo_raw.mp4', 'https://www.youtube.com/watch?v=WVudz-KpMfo']' returne",
+ "found": "2026-12-02T08:53:29+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "yt_GGvEoJd5GY0",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "NoobBlox",
+ "title": "How To SPEAK WITH TYRONE In GTA 6! (Mission Location)",
+ "views": 15240,
+ "duration_s": 62,
+ "url": "https://www.youtube.com/watch?v=GGvEoJd5GY0",
+ "query": "gta 6 how to find tyrone",
+ "topic": "how to find Tyrone",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_GGvEoJd5GY0_raw.mp4', 'https://www.youtube.com/watch?v=GGvEoJd5GY0']' returne",
+ "found": "2026-12-02T08:53:29+00:00"
+}

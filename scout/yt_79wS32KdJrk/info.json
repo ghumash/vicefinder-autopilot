@@ -1,0 +1,15 @@
+{
+ "id": "yt_79wS32KdJrk",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "How To GTA 6 Tutorials",
+ "title": "How To Unlock Tyrone in GTA 6",
+ "views": 6181,
+ "duration_s": 96,
+ "url": "https://www.youtube.com/watch?v=79wS32KdJrk",
+ "query": "gta 6 how to find tyrone",
+ "topic": "how to find Tyrone",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_79wS32KdJrk_raw.mp4', 'https://www.youtube.com/watch?v=79wS32KdJrk']' returne",
+ "found": "2026-12-02T08:53:29+00:00"
+}
