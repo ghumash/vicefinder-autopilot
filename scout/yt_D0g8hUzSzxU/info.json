@@ -1,0 +1,15 @@
+{
+ "id": "yt_D0g8hUzSzxU",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "hella-flush",
+ "title": "GTA 6 - Truffade Thrax Customization & How To Get It (Bugatti Divo) In Euroform Automotive",
+ "views": 29302,
+ "duration_s": 1169,
+ "url": "https://www.youtube.com/watch?v=D0g8hUzSzxU",
+ "query": "gta 6 euroform automotive customize car location",
+ "topic": "where to customize cars",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_D0g8hUzSzxU_raw.mp4', 'https://www.youtube.com/watch?v=D0g8hUzSzxU']' returne",
+ "found": "2026-12-02T07:14:14+00:00"
+}

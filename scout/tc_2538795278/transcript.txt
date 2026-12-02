@@ -1,0 +1,17 @@
+[0.0] You?
+[1.2] What are you doing here?
+[3.0] Get out!
+[3.7] Sir, we thought you were...
+[5.7] Wait, where's our statue?
+[7.5] Clearly not on me.
+[10.0] What's in the bag?
+[11.4] This bag?
+[12.5] Show us what's in the bag.
+[13.7] This bag?
+[14.4] There's no...
+[15.2] Oh, Lord, his cheeks is out!
+[18.2] Ones, just my gift from Annabelle.
+[21.6] My darling, it is too much.
+[24.8] I saw you admiring it.
+[27.3] Isn't that delicious?
+[29.7] Ah!

@@ -1168,5 +1168,35 @@
   "status": "new",
   "found": "2026-12-02T02:53:15+00:00",
   "url": "https://www.twitch.tv/jasontheween/clip/ExpensiveExuberantDurianUWot-f5iZJzglZkN9w42d"
+ },
+ "yt_4PYXrKbKC9c": {
+  "status": "error",
+  "found": "2026-12-02T07:14:14+00:00",
+  "url": "https://www.youtube.com/watch?v=4PYXrKbKC9c"
+ },
+ "yt_gzQUPbK7N1s": {
+  "status": "error",
+  "found": "2026-12-02T07:14:14+00:00",
+  "url": "https://www.youtube.com/watch?v=gzQUPbK7N1s"
+ },
+ "yt_D0g8hUzSzxU": {
+  "status": "error",
+  "found": "2026-12-02T07:14:14+00:00",
+  "url": "https://www.youtube.com/watch?v=D0g8hUzSzxU"
+ },
+ "kc_CE2FXAW9GFTQ": {
+  "status": "new",
+  "found": "2026-12-02T07:14:14+00:00",
+  "url": "https://kick.com/teamtemaki/clips/clip_01M8T6MKQ5ZVJNCE2FXAW9GFTQ"
+ },
+ "kc_Q89MJS3G5DWQ": {
+  "status": "new",
+  "found": "2026-12-02T07:14:14+00:00",
+  "url": "https://kick.com/westcol/clips/clip_01M8SEAQYYKEBXQ89MJS3G5DWQ"
+ },
+ "tc_2538795278": {
+  "status": "new",
+  "found": "2026-12-02T07:14:14+00:00",
+  "url": "https://www.twitch.tv/caseoh_/clip/AntediluvianFilthyGarageLeeroyJenkins-GwzfiDHHfUxI8p5n"
  }
 }
