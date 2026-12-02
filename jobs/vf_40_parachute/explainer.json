@@ -1,7 +1,7 @@
 {
  "hook": "Get a *Parachute*",
  "title": "How to Get a Parachute in GTA 6 (Ammu-Nation)",
- "script": "How to get a parachute in GTA 6. Buy one at any Ammu-Nation gun store. Then open the weapon wheel and switch the parachute on. Can't deploy it? Body armor shares the slot. Now climb a rooftop and jump. When the prompt shows, press the button and glide down. No parachute, no jump.",
+ "script": "How to get a parachute in GTA 6. Buy one at any Ammu-Nation gun store. Then open the weapon wheel and switch the parachute on. Can't deploy it? Body armor shares the slot, so check that first. Now climb to a tall rooftop. Walk to the edge and jump. When the prompt shows on screen, press the button and your chute opens. Then glide down to the street. No parachute, no jump.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -43,14 +43,42 @@
    "start": 0.0,
    "end": 3.0,
    "x": 960,
-   "until": "jump"
+   "until": "rooftop"
   },
   {
    "src": "src/a.mp4",
-   "start": 17.0,
-   "end": 21.0,
+   "start": 16.0,
+   "end": 19.0,
    "x": 960,
-   "until": "glide"
+   "until": "edge"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19.5,
+   "end": 22.0,
+   "x": 960,
+   "until": "prompt"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22.5,
+   "end": 25.0,
+   "x": 960,
+   "until": "opens"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25.5,
+   "end": 28.5,
+   "x": 960,
+   "until": "street"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8.0,
+   "end": 9.0,
+   "x": 960,
+   "until": "no"
   }
  ],
  "music": "@/assets/music/hypnosis.mp3",
