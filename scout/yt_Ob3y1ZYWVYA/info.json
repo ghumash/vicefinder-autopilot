@@ -1,0 +1,15 @@
+{
+ "id": "yt_Ob3y1ZYWVYA",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "JustBOZ and 2 more",
+ "title": "How To Find All Car Dealership Locations In GTA 6 - Full Guide",
+ "views": 2419,
+ "duration_s": 76,
+ "url": "https://www.youtube.com/watch?v=Ob3y1ZYWVYA",
+ "query": "gta 6 where to buy cars dealership location",
+ "topic": "where to buy cars dealership",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_Ob3y1ZYWVYA_raw.mp4', 'https://www.youtube.com/watch?v=Ob3y1ZYWVYA']' returne",
+ "found": "2026-12-02T20:54:02+00:00"
+}

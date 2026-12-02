@@ -1,0 +1,15 @@
+{
+ "id": "yt_tJb1hz4EGNU",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "ConCon",
+ "title": "How to do The Cartel Heist for the MOST Money ► GTA 6",
+ "views": 133926,
+ "duration_s": 636,
+ "url": "https://www.youtube.com/watch?v=tJb1hz4EGNU",
+ "query": "gta 6 max money cartel heist",
+ "topic": "max money cartel heist",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_tJb1hz4EGNU_raw.mp4', 'https://www.youtube.com/watch?v=tJb1hz4EGNU']' returne",
+ "found": "2026-12-02T20:54:02+00:00"
+}

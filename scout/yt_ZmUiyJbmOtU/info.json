@@ -1,0 +1,15 @@
+{
+ "id": "yt_ZmUiyJbmOtU",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "How To Gaming",
+ "title": "GTA 6 – Mamba GT Location (Randy’s Wishlist)",
+ "views": 28,
+ "duration_s": 50,
+ "url": "https://www.youtube.com/watch?v=ZmUiyJbmOtU",
+ "query": "gta 6 randy wish list mamba gt location",
+ "topic": "Randy's wish list Mamba GT",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_ZmUiyJbmOtU_raw.mp4', 'https://www.youtube.com/watch?v=ZmUiyJbmOtU']' returne",
+ "found": "2026-12-02T20:54:02+00:00"
+}

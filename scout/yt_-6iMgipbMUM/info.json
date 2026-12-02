@@ -1,0 +1,15 @@
+{
+ "id": "yt_-6iMgipbMUM",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "WoW Quests",
+ "title": "GTA 6 - 64 Declasse Mamba GT Location - Randy's Wish List",
+ "views": 521,
+ "duration_s": 282,
+ "url": "https://www.youtube.com/watch?v=-6iMgipbMUM",
+ "query": "gta 6 randy wish list mamba gt location",
+ "topic": "Randy's wish list Mamba GT",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_-6iMgipbMUM_raw.mp4', 'https://www.youtube.com/watch?v=-6iMgipbMUM']' returne",
+ "found": "2026-12-02T20:54:02+00:00"
+}
