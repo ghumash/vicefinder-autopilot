@@ -1,7 +1,7 @@
 {
  "hook": "Customize your *supercar*",
  "title": "Where to Customize Your Supercar in GTA 6 (Euroform)",
- "script": "Where to customize your supercar in GTA 6. Go here, to Little Cuba. Euroform Automotive is the shop for luxury and European cars. Drive your car inside. Pick kits, wheels, upgrades and paint. There is a purple paint that looks great on the Thrax. The free Thrax already has its engine maxed, so you only pay for style.",
+ "script": "Where to customize your supercar in GTA 6. Go here, to Little Cuba. Euroform Automotive is the shop for luxury and European cars. Drive your car inside. Pick kits, wheels, upgrades and paint. There is a purple paint that looks great on the Thrax. The free Thrax already has its engine maxed, so you only pay for style. Park it on the pad and make it yours.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -87,6 +87,12 @@
    "end": 581.0,
    "x": 960,
    "until": "style"
+  },
+  {
+   "src": "src/arekkz.mp4",
+   "start": 562.0,
+   "end": 565.0,
+   "x": 960
   }
  ],
  "music": "@/assets/music/hypnosis.mp3",
