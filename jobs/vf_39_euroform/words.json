@@ -1,0 +1,351 @@
+{
+ "key": "fae3e44d9a24",
+ "tempo": 1.112,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "word": "customize",
+   "start": 0.18,
+   "end": 0.4
+  },
+  {
+   "word": "your",
+   "start": 0.4,
+   "end": 0.68
+  },
+  {
+   "word": "supercar",
+   "start": 0.68,
+   "end": 1.04
+  },
+  {
+   "word": "in",
+   "start": 1.04,
+   "end": 1.16
+  },
+  {
+   "word": "GTA",
+   "start": 1.16,
+   "end": 1.5
+  },
+  {
+   "word": "6.",
+   "start": 1.5,
+   "end": 1.94
+  },
+  {
+   "word": "Go",
+   "start": 1.94,
+   "end": 2.06
+  },
+  {
+   "word": "here,",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "word": "to",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "word": "Little",
+   "start": 2.4,
+   "end": 2.5
+  },
+  {
+   "word": "Cuba.",
+   "start": 2.5,
+   "end": 2.92
+  },
+  {
+   "word": "Euroform",
+   "start": 2.92,
+   "end": 3.3
+  },
+  {
+   "word": "Automotive",
+   "start": 3.3,
+   "end": 3.68
+  },
+  {
+   "word": "is",
+   "start": 3.68,
+   "end": 3.82
+  },
+  {
+   "word": "the",
+   "start": 3.82,
+   "end": 3.9
+  },
+  {
+   "word": "shop",
+   "start": 3.9,
+   "end": 4.04
+  },
+  {
+   "word": "for",
+   "start": 4.04,
+   "end": 4.2
+  },
+  {
+   "word": "luxury",
+   "start": 4.2,
+   "end": 4.46
+  },
+  {
+   "word": "and",
+   "start": 4.46,
+   "end": 4.68
+  },
+  {
+   "word": "European",
+   "start": 4.68,
+   "end": 4.86
+  },
+  {
+   "word": "cars.",
+   "start": 4.86,
+   "end": 5.44
+  },
+  {
+   "word": "Drive",
+   "start": 5.38,
+   "end": 5.58
+  },
+  {
+   "word": "your",
+   "start": 5.58,
+   "end": 5.74
+  },
+  {
+   "word": "car",
+   "start": 5.74,
+   "end": 5.88
+  },
+  {
+   "word": "inside.",
+   "start": 5.88,
+   "end": 6.36
+  },
+  {
+   "word": "Pick",
+   "start": 6.3,
+   "end": 6.42
+  },
+  {
+   "word": "body",
+   "start": 6.42,
+   "end": 6.6
+  },
+  {
+   "word": "kits,",
+   "start": 6.6,
+   "end": 6.92
+  },
+  {
+   "word": "wheels,",
+   "start": 6.92,
+   "end": 7.16
+  },
+  {
+   "word": "performance",
+   "start": 7.16,
+   "end": 7.46
+  },
+  {
+   "word": "upgrades",
+   "start": 7.46,
+   "end": 7.78
+  },
+  {
+   "word": "and",
+   "start": 7.78,
+   "end": 7.92
+  },
+  {
+   "word": "paint.",
+   "start": 7.92,
+   "end": 8.24
+  },
+  {
+   "word": "There",
+   "start": 8.16,
+   "end": 8.289
+  },
+  {
+   "word": "is",
+   "start": 8.289,
+   "end": 8.34
+  },
+  {
+   "word": "a",
+   "start": 8.34,
+   "end": 8.42
+  },
+  {
+   "word": "purple",
+   "start": 8.42,
+   "end": 8.64
+  },
+  {
+   "word": "paint",
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "word": "that",
+   "start": 8.84,
+   "end": 9
+  },
+  {
+   "word": "looks",
+   "start": 9,
+   "end": 9.12
+  },
+  {
+   "word": "great",
+   "start": 9.12,
+   "end": 9.32
+  },
+  {
+   "word": "on",
+   "start": 9.32,
+   "end": 9.44
+  },
+  {
+   "word": "the",
+   "start": 9.44,
+   "end": 9.54
+  },
+  {
+   "word": "Thrax.",
+   "start": 9.54,
+   "end": 9.86
+  },
+  {
+   "word": "The",
+   "start": 9.82,
+   "end": 9.98
+  },
+  {
+   "word": "free",
+   "start": 9.98,
+   "end": 10.08
+  },
+  {
+   "word": "Thrax",
+   "start": 10.08,
+   "end": 10.28
+  },
+  {
+   "word": "already",
+   "start": 10.28,
+   "end": 10.52
+  },
+  {
+   "word": "has",
+   "start": 10.52,
+   "end": 10.7
+  },
+  {
+   "word": "its",
+   "start": 10.7,
+   "end": 10.82
+  },
+  {
+   "word": "engine",
+   "start": 10.82,
+   "end": 11.02
+  },
+  {
+   "word": "maxed,",
+   "start": 11.02,
+   "end": 11.42
+  },
+  {
+   "word": "so",
+   "start": 11.42,
+   "end": 11.48
+  },
+  {
+   "word": "you",
+   "start": 11.48,
+   "end": 11.56
+  },
+  {
+   "word": "only",
+   "start": 11.56,
+   "end": 11.74
+  },
+  {
+   "word": "pay",
+   "start": 11.74,
+   "end": 11.88
+  },
+  {
+   "word": "for",
+   "start": 11.88,
+   "end": 12.04
+  },
+  {
+   "word": "style.",
+   "start": 12.04,
+   "end": 12.4
+  },
+  {
+   "word": "Park",
+   "start": 12.42,
+   "end": 12.64
+  },
+  {
+   "word": "it",
+   "start": 12.64,
+   "end": 12.78
+  },
+  {
+   "word": "on",
+   "start": 12.78,
+   "end": 12.88
+  },
+  {
+   "word": "the",
+   "start": 12.88,
+   "end": 12.96
+  },
+  {
+   "word": "pad",
+   "start": 12.96,
+   "end": 13.14
+  },
+  {
+   "word": "and",
+   "start": 13.14,
+   "end": 13.26
+  },
+  {
+   "word": "make",
+   "start": 13.26,
+   "end": 13.4
+  },
+  {
+   "word": "it",
+   "start": 13.4,
+   "end": 13.5
+  },
+  {
+   "word": "yours.",
+   "start": 13.5,
+   "end": 14.28
+  }
+ ]
+}
