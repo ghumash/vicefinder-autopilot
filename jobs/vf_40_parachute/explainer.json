@@ -1,0 +1,20 @@
+{
+ "hook": "Get a *Parachute*",
+ "title": "How to Get a Parachute in GTA 6 (Ammu-Nation)",
+ "script": "How to get a parachute in GTA 6. Buy one at any Ammu-Nation gun store. Then open the weapon wheel and switch the parachute on. Can't deploy it? Body armor shares the slot. Now climb a rooftop and jump. When the prompt shows, press the button and glide down. No parachute, no jump.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [{"file": "src/a.mp4", "vf_asset": "tc_1585052608.mp4"}],
+ "shots": [
+  {"src": "src/a.mp4", "start": 4.0, "end": 7.0, "x": 960, "until": "parachute"},
+  {"src": "src/a.mp4", "start": 0.0, "end": 3.0, "x": 960, "until": "store"},
+  {"src": "src/a.mp4", "start": 8.0, "end": 11.0, "x": 960, "until": "wheel"},
+  {"src": "src/a.mp4", "start": 12.0, "end": 15.0, "x": 960, "until": "slot"},
+  {"src": "src/a.mp4", "start": 16.0, "end": 19.0, "x": 960, "until": "jump"},
+  {"src": "src/a.mp4", "start": 20.0, "end": 23.0, "x": 960, "until": "glide"}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "GET A *PARACHUTE*", "badge": "AMMU-NATION"},
+ "credit": "Gameplay: KaiCenat - https://www.twitch.tv/kaicenat/clip/ConcernedPerfectPineappleHumbleLife-e0amm06LFUbVsdSZ"
+}
