@@ -1,0 +1,15 @@
+{
+ "id": "yt_nUS6dadHCNQ",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Jay Dunna ",
+ "title": "LA CASCARA MOTEL 100% Loot Locations & Safe Code in GTA 6",
+ "views": 131878,
+ "duration_s": 303,
+ "url": "https://www.youtube.com/watch?v=nUS6dadHCNQ",
+ "query": "gta 6 la cascara motel safe code",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_nUS6dadHCNQ_raw.mp4', 'https://www.youtube.com/watch?v=nUS6dadHCNQ']' returne",
+ "found": "2026-12-02T17:53:47+00:00"
+}

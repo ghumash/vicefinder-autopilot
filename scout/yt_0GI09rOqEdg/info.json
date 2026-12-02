@@ -1,0 +1,15 @@
+{
+ "id": "yt_0GI09rOqEdg",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GosuNoob",
+ "title": "GTA 6 Brooks Boatworks Safe Code",
+ "views": 110471,
+ "duration_s": 156,
+ "url": "https://www.youtube.com/watch?v=0GI09rOqEdg",
+ "query": "gta 6 brooks boatworks safe code",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_0GI09rOqEdg_raw.mp4', 'https://www.youtube.com/watch?v=0GI09rOqEdg']' returne",
+ "found": "2026-12-02T17:53:47+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "yt_L2KyPgfjNf8",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Perfect Score",
+ "title": "GTA 6 - Brooks Boatworks 100% Stealth Walkthrough (Safe Code & All Key Valuables)",
+ "views": 43246,
+ "duration_s": 498,
+ "url": "https://www.youtube.com/watch?v=L2KyPgfjNf8",
+ "query": "gta 6 brooks boatworks safe code",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_L2KyPgfjNf8_raw.mp4', 'https://www.youtube.com/watch?v=L2KyPgfjNf8']' returne",
+ "found": "2026-12-02T17:53:47+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "yt_EzGSXnFuvQ0",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": null,
+ "title": "GTA 6 - Kingpin Bowling 100% Stealth Walkthrough (Safe Code & All Key Valuables)",
+ "views": 0,
+ "duration_s": 383,
+ "url": "https://www.youtube.com/watch?v=EzGSXnFuvQ0",
+ "query": "gta 6 kingpin bowling safe code",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_EzGSXnFuvQ0_raw.mp4', 'https://www.youtube.com/watch?v=EzGSXnFuvQ0']' returne",
+ "found": "2026-12-02T17:53:47+00:00"
+}

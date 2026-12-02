@@ -1,0 +1,15 @@
+{
+ "id": "yt_8OX347b5mPY",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GosuNoob",
+ "title": "GTA 6 La Cascara Motel Safe Code",
+ "views": 182789,
+ "duration_s": 346,
+ "url": "https://www.youtube.com/watch?v=8OX347b5mPY",
+ "query": "gta 6 la cascara motel safe code",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_8OX347b5mPY_raw.mp4', 'https://www.youtube.com/watch?v=8OX347b5mPY']' returne",
+ "found": "2026-12-02T17:53:47+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "yt_MkR-GIi5hog",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": null,
+ "title": "KINGPIN BOWLING 100% Loot Locations & Safe Code in GTA 6",
+ "views": 0,
+ "duration_s": 201,
+ "url": "https://www.youtube.com/watch?v=MkR-GIi5hog",
+ "query": "gta 6 kingpin bowling safe code",
+ "topic": "safe codes",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_MkR-GIi5hog_raw.mp4', 'https://www.youtube.com/watch?v=MkR-GIi5hog']' returne",
+ "found": "2026-12-02T17:53:47+00:00"
+}
