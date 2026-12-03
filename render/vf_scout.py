@@ -208,9 +208,13 @@ def yt_cookies() -> list[str]:
     return ["--cookies", str(f)]
 
 
-def wanted_candidates(seen: dict, known: set[str]) -> list[dict]:
+def wanted_candidates(seen: dict, known: set[str], limit: int = 9) -> list[dict]:
+    """Поиск YouTube по scout/wanted.json. Запрос помечается «искали» (q:...) только когда его находки взяты в этот
+    запуск: набрали limit - остальные запросы ждут следующего (2026-12-03: искали все 64, брали 9, остальное терялось)."""
     out = []
     for w in load(SCOUT / "wanted.json", []):
+        if len(out) >= limit:
+            break
         q = w.get("q", "").strip()
         if not q or seen.get(f"q:{q}"):
             continue
@@ -229,9 +233,10 @@ def wanted_candidates(seen: dict, known: set[str]) -> list[dict]:
                         "title": e.get("title"), "views": e.get("view_count") or 0, "duration_s": dur, "url": url,
                         "dl": url, "query": q, "topic": w.get("topic")})
             n += 1
-            if n >= 3:
+            if n >= 3 or len(out) >= limit:
                 break
-        seen[f"q:{q}"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        if len(out) < limit or n >= 3:               # запрос не дочитан из-за лимита - повторить в следующий запуск
+            seen[f"q:{q}"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     return out
 
 
@@ -356,7 +361,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"{fn.__name__}: {e}")
             return []
-    todo = (safe(wanted_candidates, seen, known)[:a.wanted] + safe(clip_candidates, src, seen, known)[:a.clips]
+    todo = (safe(wanted_candidates, seen, known, a.wanted)[:a.wanted] + safe(clip_candidates, src, seen, known)[:a.clips]
             + safe(vod_candidates, src, seen, known)[:a.vod])
     print(f"новых кандидатов: {len(todo)}")
     started = datetime.now(timezone.utc)
