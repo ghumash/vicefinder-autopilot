@@ -1,0 +1,15 @@
+{
+ "id": "yt_GN3y7scpMYw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "IGN",
+ "title": "GTA 6 - How to Get Tank From a Secret Bunker",
+ "views": 99067,
+ "duration_s": 389,
+ "url": "https://www.youtube.com/watch?v=GN3y7scpMYw",
+ "query": "gta 6 secret bunker location",
+ "topic": "secret bunker",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T20:52:23+00:00"
+}

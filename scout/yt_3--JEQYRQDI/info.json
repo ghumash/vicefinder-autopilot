@@ -2,14 +2,14 @@
  "id": "yt_3--JEQYRQDI",
  "kind": "video",
  "platform": "youtube",
- "streamer": null,
+ "streamer": "IGN",
  "title": "GTA 6 - How to Get the Kingpin Bowling Safe Code",
- "views": 0,
+ "views": 347162,
  "duration_s": 236,
  "url": "https://www.youtube.com/watch?v=3--JEQYRQDI",
- "query": "gta 6 kingpin bowling safe code",
+ "query": "gta 6 safe codes location",
  "topic": "safe codes",
  "status": "error",
- "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_3--JEQYRQDI_raw.mp4', 'https://www.youtube.com/watch?v=3--JEQYRQDI']' returne",
- "found": "2026-12-02T17:53:47+00:00"
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T20:52:23+00:00"
 }

@@ -1283,5 +1283,75 @@
   "status": "error",
   "found": "2026-12-03T18:26:13+00:00",
   "url": "https://www.youtube.com/watch?v=BSDu8sz4GNo"
+ },
+ "yt_Ew_tcjbaN_4": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=Ew_tcjbaN_4"
+ },
+ "yt_3--JEQYRQDI": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=3--JEQYRQDI"
+ },
+ "yt_4qGnuH-V0bM": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=4qGnuH-V0bM"
+ },
+ "yt_rLeVqfAQAU8": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=rLeVqfAQAU8"
+ },
+ "yt_GN3y7scpMYw": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=GN3y7scpMYw"
+ },
+ "yt_7vJqftMQDZ8": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8"
+ },
+ "yt_d0C9-9kP368": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=d0C9-9kP368"
+ },
+ "yt_X8y0Bp24IsM": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=X8y0Bp24IsM"
+ },
+ "yt_Onxy_6VPsQg": {
+  "status": "error",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.youtube.com/watch?v=Onxy_6VPsQg"
+ },
+ "tc_2148038640": {
+  "status": "new",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.twitch.tv/jynxzi/clip/BusyEvilLlamaBudBlast-2Iufekcus4wmFbEu"
+ },
+ "tc_784810415": {
+  "status": "new",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/CrunchySuaveJaguarHeyGuys--8fbtStY3LVeBZrv"
+ },
+ "tc_1413850578": {
+  "status": "new",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/PeppySaltyAlpacaBudStar-75VQVw9Ha8FWDoEM"
+ },
+ "tc_568798077": {
+  "status": "new",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/SuspiciousJoyousStaplePicoMause-c3Qh8ZFGJqJT1NSV"
+ },
+ "tc_865345064": {
+  "status": "new",
+  "found": "2026-12-03T20:52:23+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/KathishStupidSkunkBuddhaBar-LthnbV3ZeegM09t9"
  }
 }

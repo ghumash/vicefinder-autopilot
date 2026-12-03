@@ -4,12 +4,12 @@
  "platform": "youtube",
  "streamer": "NoobBlox",
  "title": "How To GET SCUBA GEAR In GTA 6! (Full Guide)",
- "views": 18983,
+ "views": 28513,
  "duration_s": 110,
  "url": "https://www.youtube.com/watch?v=Onxy_6VPsQg",
- "query": "gta 6 scuba gear how to get",
+ "query": "gta 6 scuba gear location",
  "topic": "scuba gear",
  "status": "error",
- "error": "Command '['yt-dlp', '-q', '--no-warnings', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_Onxy_6VPsQg_raw.mp4', 'https://www.youtube.com/watch?v=Onxy_6VPsQg']' returne",
- "found": "2026-11-29T19:30:01+00:00"
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T20:52:23+00:00"
 }
