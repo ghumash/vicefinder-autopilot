@@ -572,6 +572,35 @@ def prep_vod(c: dict) -> dict:
     return c
 
 
+# ---------- сохранение: два запуска поиска записали одно и то же ----------
+def merge_versions(path: str, remote: bytes, mine: bytes) -> bytes:
+    """Конфликт при сохранении (другой запуск успел запушить раньше): словари JSON объединяются (этот запуск
+    важнее), расшифровки эфиров - строки обеих версий по времени, остальное (кадры, info.json) - этот запуск."""
+    if path.endswith(".json"):
+        try:
+            a, b = json.loads(remote), json.loads(mine)
+        except ValueError:
+            return mine
+        if isinstance(a, dict) and isinstance(b, dict):
+            return (json.dumps({**a, **b}, ensure_ascii=False, indent=1)).encode("utf-8")
+        return mine
+    if "/streams/" in path and path.endswith(".txt"):
+        rows = dict.fromkeys(remote.decode("utf-8").splitlines() + mine.decode("utf-8").splitlines())
+        key = lambda x: float(m.group(1)) if (m := re.match(r"\[(\d+(?:\.\d+)?)\]", x)) else 0.0  # noqa: E731
+        return "".join(x + "\n" for x in sorted((r for r in rows if r.strip()), key=key)).encode("utf-8")
+    return mine
+
+
+def resolve_conflicts() -> int:
+    """Во время git pull --rebase: каждую конфликтную запись собрать merge_versions и отметить решённой."""
+    files = subprocess.run(["git", "diff", "--name-only", "--diff-filter=U"], capture_output=True, text=True).stdout.split()
+    for f in files:
+        show = lambda stage: subprocess.run(["git", "show", f":{stage}:{f}"], capture_output=True).stdout  # noqa: E731
+        Path(f).write_bytes(merge_versions(f, show(2), show(3)))   # при rebase 2 - уже на сервере, 3 - этот запуск
+        run("git", "add", f)
+    return len(files)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hits", type=int, default=4, help="сколько кусков эфиров по темам (wanted.json) скачать за запуск")
@@ -579,7 +608,11 @@ def main():
     ap.add_argument("--wanted", type=int, default=0, help="сколько видео YouTube по теме (сервер GitHub YouTube не пускает)")
     ap.add_argument("--clips", type=int, default=2, help="сколько клипов подготовить за запуск")
     ap.add_argument("--vod", type=int, default=0, help="сколько эфиров (громкие моменты) разобрать за запуск")
+    ap.add_argument("--resolve", action="store_true", help="решить конфликт сохранения (scout.yml, шаг save)")
     a = ap.parse_args()
+    if a.resolve:
+        print(f"решено конфликтов: {resolve_conflicts()}")
+        return
     src = load(SCOUT / "sources.json", {})
     seen = load(SCOUT / "seen.json", {})
     index = load(SCOUT / "index.json", {})

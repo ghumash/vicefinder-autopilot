@@ -46,5 +46,13 @@ jobs:
           git add scout
           git diff --cached --quiet && exit 0
           git commit -m "scout: new finds"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -q; then git push && exit 0; fi
+            # другой запуск поиска успел сохранить раньше: объединяем, ничего не теряя (vf_scout.py --resolve)
+            while [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; do
+              python -X utf8 render/vf_scout.py --resolve && GIT_EDITOR=true git rebase --continue || { git rebase --abort; break; }
+            done
+            git push && exit 0
+            sleep 5
+          done
           exit 1
