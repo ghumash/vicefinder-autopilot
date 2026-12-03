@@ -1,0 +1,15 @@
+{
+ "id": "yt_HzkPQFc7DPo",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "MrRoflWaffles",
+ "title": "How to Get FASTEST CAR in GTA 6 FOR FREE! (Truffade Thrax ANY Chapter Easy Guide)",
+ "views": 136453,
+ "duration_s": 793,
+ "url": "https://www.youtube.com/watch?v=HzkPQFc7DPo",
+ "query": "gta 6 free bugatti thrax location",
+ "topic": "free Bugatti Thrax",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T18:26:13+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "yt_pLmjhrv1VVw",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "DPJ",
+ "title": "GTA 6 - How To Get, STEAL & KEEP SUPERCARS! (Key Cloner & Tracker Guide)",
+ "views": 31758,
+ "duration_s": 830,
+ "url": "https://www.youtube.com/watch?v=pLmjhrv1VVw",
+ "query": "gta 6 key cloner location",
+ "topic": "key cloner",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T18:26:13+00:00"
+}
