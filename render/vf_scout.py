@@ -41,6 +41,11 @@ CLIP_FRESH = timedelta(days=2)
 CHUNK = 8 * 3600                    # за раз разбираем не больше 8 ч эфира (последние)
 MIN_NEW = 20 * 60                   # меньше 20 мин нового - ждём следующего запуска
 BLOCKED = {"ishowspeed", "adinross", "xqc"}    # страйки (правило канала)
+
+
+def blocked(name: str) -> bool:
+    """Имя канала без регистра, пробелов и знаков: «Adin Ross», «adin_ross» -> adinross (тест «scout: YouTube без запрещённых»)."""
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower()) in BLOCKED
 FONT = ImageFont.truetype(str(HERE / "fonts" / "LuckiestGuy-Regular.ttf"), 28)
 UA = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
 
@@ -160,7 +165,7 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
             cid = f"kc_{x['id'][-12:]}"
             url = f"https://kick.com/{ch}/clips/{x['id']}"
             ts = datetime.fromisoformat(x["created_at"].replace("Z", "+00:00"))
-            if (cid in seen or ch.lower() in BLOCKED or not GTA6.search(x["category"]["name"])
+            if (cid in seen or blocked(ch) or not GTA6.search(x["category"]["name"])
                     or now - ts > CLIP_FRESH or url in known or any(c["id"] == cid for c in out)):
                 continue
             out.append({"id": cid, "kind": "clip", "platform": "kick", "streamer": x["channel"]["username"],
@@ -218,7 +223,7 @@ def wanted_candidates(seen: dict, known: set[str]) -> list[dict]:
             url = f"https://www.youtube.com/watch?v={e['id']}"
             cid = f"yt_{e['id']}"
             dur = e.get("duration") or 0
-            if cid in seen or url in known or not 20 <= dur <= 1200 or (e.get("channel") or "").lower() in BLOCKED:
+            if cid in seen or url in known or not 20 <= dur <= 1200 or blocked(e.get("channel")):
                 continue
             out.append({"id": cid, "kind": "video", "platform": "youtube", "streamer": e.get("channel") or e.get("uploader"),
                         "title": e.get("title"), "views": e.get("view_count") or 0, "duration_s": dur, "url": url,
