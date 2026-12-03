@@ -1,6 +1,7 @@
 # Свой поиск кадров ViceFinder (исходник - 03_Vice_Explained/pipeline/cloud/scout.yml в репозитории Claude;
 # здесь - .github/workflows/scout.yml в ghumash/vicefinder-autopilot). Скрипт - render/vf_scout.py.
-# Клипы зрителей и эфиры Kick/Twitch с GTA 6 -> scout/<id>/ (кадры, расшифровка, сетка) + релиз «finds».
+# Главное (2026-12-04): эфиры GTA 6 -> текст (scout/streams/) -> куски по темам wanted.json (sh_*) + спрос scout/demand.json;
+# плюс клипы Kick/Twitch -> scout/<id>/ (кадры, расшифровка, сетка) + релиз «finds».
 # Запуск: каждые 3 часа (за 20 мин до облачного редактора) + в конце каждого запуска редактор пушит scout/tick.txt.
 # Ни от одного другого проекта не зависит (Тигран 2026-11-28): свои секреты VF_*, свой релиз.
 name: scout

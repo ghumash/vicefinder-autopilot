@@ -8,10 +8,15 @@ ViceFinder ни от одного другого проекта не завис�
   Если YouTube попросит вход («not a bot») - секрет VF_YT_COOKIES (cookies Google-аккаунта для скачивания);
   эфиры (VOD) Kick/Twitch с GTA - только новая часть (не больше 8 ч с конца; seen.json помнит, до какой секунды
   разобрано): громкие моменты (find_moments.py), их расшифровка и кадры.
+  эфиры по темам (главное с 2026-12-04: YouTube не пускает серверы GitHub даже со входом) - облако само берёт
+  эфиры GTA 6 (Kick: кто сейчас стримит GTA VI, сюжет/100%/без комментариев первыми; Twitch: каналы из sources.json),
+  переводит звук в текст кусками (scout/streams/<эфир>.txt), ищет там слова тем из wanted.json ("keys") и скачивает
+  только найденный кусок (kind: streamhit, id sh_...) -> как клип: релиз «finds», кадры каждые 2 с, расшифровка;
+  спрос - раз в день подсказки поиска YouTube (scout/demand.json: что люди ищут про GTA 6).
 Для каждого нового кандидата - папка scout/<id>/: info.json, transcript.txt (слова с секундами), sheet.jpg (кадр
 каждую секунду с подписью времени), grid.jpg (сетка 100 px - координаты игры). Клип целиком - в релиз «finds»
 этого же репозитория как <id>.mp4 (render.yml берёт его по "vf_asset"); у эфира - "url" + "section".
-Запуск: python -X utf8 render/vf_scout.py [--clips N] [--vod N]  (из корня репозитория; GH_TOKEN, GROQ_API_KEY)
+Запуск: python -X utf8 render/vf_scout.py [--hits N] [--index-min M] [--clips N] [--vod N] [--wanted N]  (из корня репозитория; GH_TOKEN, GROQ_API_KEY)
 """
 import argparse
 import json
@@ -20,6 +25,8 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -41,6 +48,22 @@ CLIP_FRESH = timedelta(days=2)
 CHUNK = 8 * 3600                    # за раз разбираем не больше 8 ч эфира (последние)
 MIN_NEW = 20 * 60                   # меньше 20 мин нового - ждём следующего запуска
 BLOCKED = {"ishowspeed", "adinross", "xqc"}    # страйки (правило канала)
+STREAMS = SCOUT / "streams"                      # расшифровки эфиров: <эфир>.txt + index.json (до какой секунды)
+POOL_FRESH = timedelta(days=7)                  # эфиры не старше недели
+INDEX_CHUNK = 30 * 60                           # за раз у одного эфира переводим в текст не больше 30 мин
+PIECE = 10 * 60                                 # кусок звука для Groq (файл до 25 МБ)
+HIT_BEFORE, HIT_AFTER = 60, 120                 # кусок эфира вокруг найденного слова, с
+TOPIC_MAX = 4                                   # кусков эфиров на одну тему всего (дальше хватит)
+STORY = re.compile(r"100 ?%|walk ?through|story|chapter|mission|no ?(commentary|mic|talking)|first time|playthrough"
+                   r"|part \d|easter egg|guide|completion|full game|blind|explor", re.I)
+STOP = set("gta 6 vi how to get find where is the a an in location locations of and for what unlock beat best all "
+           "fast easy guide".split())
+KICK_LIVE = "https://kick.com/stream/livestreams/en?page={}&limit=24&subcategory=grand-theft-auto-vi&sort=desc"
+NOISE = re.compile(r"leak|release|trailer|when|price|preorder|pre-order|preload|download|mobile|apk|vs|gta ?5|"
+                   r"reaction|news|rumou?r|map size|pc requirements|ps5 pro", re.I)   # не how-to
+SUGGEST = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&q="
+DEMAND_PREFIXES = ["gta 6 how to ", "gta 6 where to find ", "gta 6 where is ", "gta 6 how to get ",
+                   "gta 6 how to unlock ", "gta 6 secret ", "gta 6 location ", "gta 6 mission "]
 
 
 def blocked(name: str) -> bool:
@@ -129,6 +152,13 @@ def transcript(audio_src: Path, out: Path, offset: float = 0.0, t0: float = 0.0,
     except Exception as e:  # noqa: BLE001 - без расшифровки кандидат всё равно смотрится по кадрам
         print(f"  расшифровка не вышла: {e}")
         words = []
+    text = "\n".join(word_lines(words, offset)) or "(речи нет или расшифровка не вышла)"
+    out.write_text(text, encoding="utf-8")
+    return text
+
+
+def word_lines(words: list[dict], offset: float = 0.0) -> list[str]:
+    """Слова Groq -> строки «[сек] текст» (до 12 слов или до конца фразы; сек + offset)."""
     lines, cur, start = [], [], None
     for w in words:
         start = w["start"] if start is None else start
@@ -138,9 +168,7 @@ def transcript(audio_src: Path, out: Path, offset: float = 0.0, t0: float = 0.0,
             cur, start = [], None
     if cur:
         lines.append(f"[{start + offset:.1f}] {' '.join(cur)}")
-    text = "\n".join(lines) or "(речи нет или расшифровка не вышла)"
-    out.write_text(text, encoding="utf-8")
-    return text
+    return lines
 
 
 def ensure_release():
@@ -246,8 +274,9 @@ def prep_clip(c: dict) -> dict:
     d.mkdir(parents=True, exist_ok=True)
     WORK.mkdir(parents=True, exist_ok=True)
     video, raw = WORK / f"{c['id']}.mp4", WORK / f"{c['id']}_raw.mp4"
-    run("yt-dlp", "-q", "--no-warnings", *(yt_cookies() if c["platform"] == "youtube" else []),
-        "-f", "bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
+    sec = ["--download-sections", f"*{c['section'][0]}-{c['section'][1]}"] if c.get("section") else []
+    run("yt-dlp", "-q", "--no-warnings", *(yt_cookies() if c["platform"] == "youtube" else []), *sec,
+        "-f", "bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b", "--merge-output-format", "mp4",
         "-o", raw, c.pop("dl"))                     # YouTube отдаёт видео и звук отдельно - склеиваем
     run("ffmpeg", "-v", "error", "-y", "-i", raw, "-vf",
         "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30",
@@ -263,7 +292,208 @@ def prep_clip(c: dict) -> dict:
     return c
 
 
-# ---------- эфиры (Kick / Twitch) ----------
+# ---------- что ищут люди (подсказки поиска YouTube) ----------
+def get_json(url: str, timeout: int = 30):
+    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout))
+
+
+def demand(seen: dict) -> list[str]:
+    """Раз в день: подсказки поиска YouTube по началам how-to запросов -> scout/demand.json (чем выше и чаще
+    подсказка, тем больше её ищут). Редактор берёт отсюда темы и слова (keys) для wanted.json."""
+    today = datetime.now(timezone.utc).date().isoformat()
+    if str(seen.get("demand_at", ""))[:10] == today:
+        return []
+    score: dict[str, int] = {}
+    for p in DEMAND_PREFIXES:
+        for suf in [""] + list("abcdefghijklmnopqrstuvwxyz"):
+            try:
+                r = get_json(SUGGEST + urllib.parse.quote(p + suf), timeout=15)
+            except Exception:  # noqa: BLE001 - одна подсказка не пришла - остальные есть
+                continue
+            for rank, q in enumerate(r[1] if isinstance(r, list) and len(r) > 1 else []):
+                q = q.strip().lower()
+                if GTA6.search(q) and not NOISE.search(q):
+                    score[q] = score.get(q, 0) + 10 - min(rank, 9)
+    if not score:
+        return []
+    top = sorted(score, key=lambda q: (-score[q], q))
+    save(SCOUT / "demand.json", {"date": today, "source": "подсказки поиска YouTube (suggestqueries, ds=yt)",
+                                 "queries": [{"q": q, "score": score[q]} for q in top]})
+    seen["demand_at"] = today
+    return top
+
+
+# ---------- эфиры по темам: перевод в текст и поиск слов ----------
+def stream_pool(src: dict) -> list[dict]:
+    """Эфиры GTA 6 для перевода в текст. Twitch - story_twitch (проходят сюжет, первыми) и twitch из sources.json;
+    Kick - кто сейчас стримит GTA VI по-английски + kick/story_kick (с 2026-12 Kick не отдаёт запись эфира без
+    входа - source пустой, такие пропускаем; вернёт - заработает само)."""
+    now = datetime.now(timezone.utc)
+    kick = {}                                          # канал -> приоритет
+    for page in (1, 2):
+        try:
+            live = get_json(KICK_LIVE.format(page)).get("data", [])
+        except Exception as e:  # noqa: BLE001
+            print(f"kick live: {e}")
+            break
+        for x in live:
+            slug = x["channel"]["slug"]
+            if blocked(slug) or (x.get("language") or "en").lower()[:2] != "en":   # is_mature у GTA - всегда
+                continue
+            kick[slug] = max(kick.get(slug, 0), (x.get("viewer_count") or 0) * (3 if STORY.search(x.get("session_title") or "") else 1))
+    for ch in src.get("story_kick", []):
+        kick[ch] = 10 ** 9
+    for ch in src.get("kick", []):
+        kick.setdefault(ch, 0)
+    pool = []
+    for ch in sorted(kick, key=kick.get, reverse=True)[:12]:
+        try:
+            vids = get_json(f"https://kick.com/api/v2/channels/{ch}/videos")
+        except Exception as e:  # noqa: BLE001
+            print(f"kick {ch}: {e}")
+            continue
+        for v in vids[:4]:
+            cats = " ".join(c.get("name", "") for c in v.get("categories") or [])
+            ts = datetime.fromisoformat(v["created_at"].replace("Z", "+00:00"))
+            ts = ts if ts.tzinfo else ts.replace(tzinfo=timezone.utc)
+            if v.get("is_live") or not v.get("source") or not GTA6.search(cats) or now - ts > POOL_FRESH:
+                continue
+            pool.append({"base": f"kick_{v['video']['uuid'][:8]}", "platform": "kick", "streamer": ch,
+                         "title": v.get("session_title"), "url": v["source"], "duration": (v.get("duration") or 0) / 1000,
+                         "page": f"https://kick.com/{ch}/videos/{v['video']['uuid']}", "prio": kick[ch]})
+    for ch in src.get("story_twitch", []) + src.get("twitch", []):
+        if blocked(ch):
+            continue
+        r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "3",
+                            f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True,
+                           timeout=180)
+        if r.returncode:
+            print(f"twitch {ch}: {r.stderr[-200:]}")
+            continue
+        for e in json.loads(r.stdout).get("entries", []):
+            if not GTA.search(e.get("title") or ""):
+                continue
+            vid = e["id"].lstrip("v")
+            pool.append({"base": f"tw_{vid}", "platform": "twitch", "streamer": ch, "title": e.get("title"),
+                         "url": f"https://www.twitch.tv/videos/{vid}", "page": f"https://www.twitch.tv/videos/{vid}",
+                         "duration": e.get("duration") or 0, "prio": 10 ** 9 if ch in src.get("story_twitch", []) else 0})
+    for v in pool:                                     # сюжет/100%/без комментариев в названии эфира - первыми
+        v["prio"] = v["prio"] * (3 if STORY.search(v.get("title") or "") else 1)
+    return sorted(pool, key=lambda v: v["prio"], reverse=True)
+
+
+def listen(url: str, t0: float, t1: float) -> list[str]:
+    """Звук эфира t0..t1 -> строки «[сек эфира] текст» (Groq кусками по PIECE)."""
+    w = WORK / "listen"
+    shutil.rmtree(w, ignore_errors=True)
+    w.mkdir(parents=True)
+    run("yt-dlp", "-q", "--no-warnings", "-f", "ba/worst", "--download-sections", f"*{t0:.0f}-{t1:.0f}",
+        "-o", w / "a.%(ext)s", url, timeout=1200)
+    audio = next(p for p in w.glob("a.*") if not p.name.endswith(".part"))
+    lines = []
+    for k in range(0, int(t1 - t0), PIECE):
+        wav = w / f"p{k}.wav"
+        run("ffmpeg", "-v", "error", "-y", "-ss", k, "-t", PIECE, "-i", audio, "-vn", "-ac", "1", "-ar", "16000", wav)
+        if wav.stat().st_size < 64_000:              # тишина или конец звука
+            continue
+        lines += word_lines(groq_words(wav), offset=t0 + k)
+    shutil.rmtree(w, ignore_errors=True)
+    return lines
+
+
+def index_streams(pool: list[dict], minutes: float) -> float:
+    """Перевести в текст следующие куски эфиров (всего не больше minutes мин за запуск). Возвращает минуты."""
+    meta = load(STREAMS / "index.json", {})
+    budget, done = minutes * 60, 0.0
+    for v in pool:
+        if budget < 5 * 60:
+            break
+        m = meta.setdefault(v["base"], {"until": 0})
+        m.update({k: v[k] for k in ("platform", "streamer", "title", "url", "page", "duration")})
+        t0 = m.get("until", 0)
+        if v["duration"] - t0 < 5 * 60 or m.get("errors", 0) >= 3:
+            continue
+        t1 = min(v["duration"], t0 + min(INDEX_CHUNK, budget))
+        print(f"перевод в текст: {v['base']} {v['streamer']} {t0 / 60:.0f}-{t1 / 60:.0f} мин")
+        try:
+            lines = listen(v["url"], t0, t1)
+        except urllib.error.HTTPError as e:
+            print(f"  Groq: {e.code} - на этот запуск хватит")
+            if e.code == 429:
+                break
+            m["errors"] = m.get("errors", 0) + 1
+            continue
+        except Exception as e:  # noqa: BLE001
+            print(f"  не вышло: {str(e)[:200]}")
+            m["errors"] = m.get("errors", 0) + 1
+            continue
+        STREAMS.mkdir(parents=True, exist_ok=True)
+        with open(STREAMS / f"{v['base']}.txt", "a", encoding="utf-8") as f:
+            f.write("".join(x + "\n" for x in lines))
+        m["until"], m["at"] = round(t1), datetime.now(timezone.utc).isoformat(timespec="seconds")
+        budget -= t1 - t0
+        done += t1 - t0
+    save(STREAMS / "index.json", meta)
+    return done / 60
+
+
+def topic_keys(w: dict) -> list[str]:
+    """Слова темы для поиска в эфирах: "keys" от редактора, иначе - тема без общих слов («gta 6 snap gun location» -> snap gun)."""
+    keys = [k.strip().lower() for k in w.get("keys") or [] if k.strip()]
+    if keys:
+        return keys
+    words = [x for x in re.findall(r"[a-z0-9'-]+", (w.get("topic") or w.get("q") or "").lower()) if x not in STOP]
+    return [" ".join(words)] if words else []
+
+
+def norm_text(t: str) -> str:
+    return " " + re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() + " "
+
+
+def find_keys(text: str, keys: list[str], gap: float = 180) -> list[tuple[float, str]]:
+    """Моменты расшифровки, где звучит одна из фраз keys (строка + следующая - фраза может переноситься).
+    Совпадения ближе gap секунд к предыдущему - один момент."""
+    rows = [(float(m.group(1)), m.group(2)) for m in re.finditer(r"^\[(\d+(?:\.\d+)?)\] (.*)$", text, re.M)]
+    want = [norm_text(k) for k in keys if k.strip()]
+    hits, last = [], -1e9
+    for i, (t, line) in enumerate(rows):
+        both = norm_text(line + " " + (rows[i + 1][1] if i + 1 < len(rows) else ""))
+        if t - last >= gap and any(k in both for k in want):
+            hits.append((t, line))
+            last = t
+    return hits
+
+
+def topic_hits(seen: dict, known: set[str], limit: int = 4) -> list[dict]:
+    """Темы из wanted.json -> куски эфиров, где звучат их слова (по одному на эфир и тему, не больше TOPIC_MAX на тему)."""
+    meta = load(STREAMS / "index.json", {})
+    out = []
+    for w in load(SCOUT / "wanted.json", []):
+        keys, topic = topic_keys(w), w.get("topic") or w.get("q")
+        if not keys or seen.get(f"t:{topic}", 0) >= TOPIC_MAX:
+            continue
+        for base, m in meta.items():
+            f = STREAMS / f"{base}.txt"
+            if not f.exists() or m.get("page") in known or blocked(m.get("streamer")):
+                continue
+            for t, line in find_keys(f.read_text(encoding="utf-8"), keys):
+                cid = f"sh_{base}_{int(t) // 60}m"
+                if cid in seen or any(o["id"] == cid for o in out):
+                    continue
+                s0, s1 = max(0, round(t - HIT_BEFORE)), round(min(m.get("duration") or t + HIT_AFTER, t + HIT_AFTER))
+                out.append({"id": cid, "kind": "streamhit", "platform": m["platform"], "streamer": m["streamer"],
+                            "title": m.get("title"), "url": m["page"], "dl": m["url"], "section": [s0, s1],
+                            "hit_s": round(t, 1), "hit_text": line, "topic": topic, "keys": keys, "query": w.get("q")})
+                seen[f"t:{topic}"] = seen.get(f"t:{topic}", 0) + 1
+                break                                  # из одного эфира на тему - один кусок
+            if len(out) >= limit or seen.get(f"t:{topic}", 0) >= TOPIC_MAX:
+                break
+        if len(out) >= limit:
+            break
+    return out
+
+
+# ---------- эфиры (Kick / Twitch): громкие моменты ----------
 def vod_part(base: str, hours: float, seen: dict) -> tuple[float, float] | None:
     """Какой кусок эфира разбирать: от разобранного (или последние 8 ч) до конца; None - нового мало."""
     dur = hours * 3600
@@ -344,9 +574,11 @@ def prep_vod(c: dict) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--wanted", type=int, default=9, help="сколько видео по теме (scout/wanted.json) за запуск")
-    ap.add_argument("--clips", type=int, default=6, help="сколько клипов подготовить за запуск")
-    ap.add_argument("--vod", type=int, default=1, help="сколько эфиров (новых кусков) разобрать за запуск")
+    ap.add_argument("--hits", type=int, default=4, help="сколько кусков эфиров по темам (wanted.json) скачать за запуск")
+    ap.add_argument("--index-min", type=float, default=60, help="сколько минут эфиров перевести в текст за запуск (Groq)")
+    ap.add_argument("--wanted", type=int, default=0, help="сколько видео YouTube по теме (сервер GitHub YouTube не пускает)")
+    ap.add_argument("--clips", type=int, default=2, help="сколько клипов подготовить за запуск")
+    ap.add_argument("--vod", type=int, default=0, help="сколько эфиров (громкие моменты) разобрать за запуск")
     a = ap.parse_args()
     src = load(SCOUT / "sources.json", {})
     seen = load(SCOUT / "seen.json", {})
@@ -361,15 +593,19 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"{fn.__name__}: {e}")
             return []
-    todo = (safe(wanted_candidates, seen, known, a.wanted)[:a.wanted] + safe(clip_candidates, src, seen, known)[:a.clips]
-            + safe(vod_candidates, src, seen, known)[:a.vod])
+    print(f"спрос: {len(safe(demand, seen))} подсказок поиска")
+    pool = safe(stream_pool, src)
+    print(f"эфиров GTA 6: {len(pool)}; переведено в текст {safe(index_streams, pool, a.index_min) or 0:.0f} мин")
+    todo = (safe(topic_hits, seen, known, a.hits)
+            + (safe(wanted_candidates, seen, known, a.wanted)[:a.wanted] if a.wanted else [])
+            + safe(clip_candidates, src, seen, known)[:a.clips] + (safe(vod_candidates, src, seen, known)[:a.vod] if a.vod else []))
     print(f"новых кандидатов: {len(todo)}")
     started = datetime.now(timezone.utc)
     for c in todo:
         if datetime.now(timezone.utc) - started > timedelta(minutes=70):
             print("время вышло - остальное в следующий запуск")
             break
-        print(f"- {c['id']} {c.get('streamer')} {c.get('page') or c['url']}")
+        print(f"- {c['id']} {c.get('streamer')} {c.get('page') or c['url']} {c.get('topic') or ''}")
         try:
             c = prep_vod(c) if c["kind"] == "vod" else prep_clip(c)
             c["status"] = "new"
