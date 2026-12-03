@@ -1,0 +1,15 @@
+{
+ "id": "yt_zd85kLl6ar0",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "GosuNoob",
+ "title": "GTA 6 Thrax Locations - How to get Truffade Thrax fastest car - No Flushers Tag Locations",
+ "views": 113100,
+ "duration_s": 668,
+ "url": "https://www.youtube.com/watch?v=zd85kLl6ar0",
+ "query": "gta 6 free bugatti thrax location",
+ "topic": "free Bugatti Thrax",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T18:11:46+00:00"
+}

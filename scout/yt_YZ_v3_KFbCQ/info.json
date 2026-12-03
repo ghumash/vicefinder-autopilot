@@ -1,0 +1,15 @@
+{
+ "id": "yt_YZ_v3_KFbCQ",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "MainQuest Only",
+ "title": "GTA 6 Bugatti Glitch Still Works After the New Update (Nov 30): FREE Thrax, Fastest Car",
+ "views": 12250,
+ "duration_s": 176,
+ "url": "https://www.youtube.com/watch?v=YZ_v3_KFbCQ",
+ "query": "gta 6 free bugatti thrax location",
+ "topic": "free Bugatti Thrax",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T18:11:46+00:00"
+}

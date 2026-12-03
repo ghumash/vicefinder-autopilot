@@ -1,0 +1,15 @@
+{
+ "id": "yt_MR-vS_Vwgro",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "Mr Lawrence",
+ "title": "How To Unlock EVERY TOOL in GTA 6",
+ "views": 13582,
+ "duration_s": 176,
+ "url": "https://www.youtube.com/watch?v=MR-vS_Vwgro",
+ "query": "gta 6 snap gun location",
+ "topic": "snap gun",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
+ "found": "2026-12-03T18:11:46+00:00"
+}
