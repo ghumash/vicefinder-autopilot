@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-03",
+ "accounts": {
+  "youtube": {
+   "subscriberCount": 3,
+   "viewCount": 47891,
+   "videoCount": 43
+  }
+ },
+ "youtube": [
+  {
+   "id": "RTKBgGfCFbc",
+   "title": "How to Get a Parachute in GTA 6 (Ammu-Nation)",
+   "published": "2026-12-02T16:00:37Z",
+   "privacy": "public",
+   "views_public": 907,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "id": "W23Fpa8ONyw",
+   "title": "Where to Customize Your Supercar in GTA 6 (Euroform)",
+   "published": "2026-12-02T14:00:07Z",
+   "privacy": "public",
+   "views_public": 1031,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "Utq_JHdIij4",
+   "title": "How to Invite Your Partner to a Robbery in GTA 6",
+   "published": "2026-12-02T01:00:26Z",
+   "privacy": "public",
+   "views_public": 1046,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "pzxyUZDZ-l4",
+   "title": "GTA 6 Robbery Prep: Disguise and Body Armor (Do This First)",
+   "published": "2026-12-01T22:00:26Z",
+   "privacy": "public",
+   "views_public": 2132,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "PPcGhglWDwA",
+   "title": "How to Meet Randy in GTA 6 (Car Service, Chapter 3)",
+   "published": "2026-12-01T19:00:25Z",
+   "privacy": "public",
+   "views_public": 1533,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "id": "wJeqCbrZqBE",
+   "title": "How to Get the Slim Jim in GTA 6 (Moses, Chapter 2)",
+   "published": "2026-12-01T18:00:14Z",
+   "privacy": "public",
+   "views_public": 1304,
+   "likes": 10,
+   "comments": 0
+  },
+  {
+   "id": "rWYXN4rwgOg",
+   "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
+   "published": "2026-12-01T17:00:00Z",
+   "privacy": "public",
+   "views_public": 2095,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "MZd4WMhdYoE",
+   "title": "How to Knock Out Guards Silently in GTA 6 (Takedown)",
+   "published": "2026-12-01T16:00:10Z",
+   "privacy": "public",
+   "views_public": 986,
+   "likes": 2,
+   "comments": 0
+  },
+  {
+   "id": "tsE5LNF2jAs",
+   "title": "How to Use the Snap Gun in GTA 6 (Lockpick Doors)",
+   "published": "2026-12-01T15:00:23Z",
+   "privacy": "public",
+   "views_public": 1859,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "id": "J6TT5TBgHtE",
+   "title": "How to See Which Doors You Can Enter in GTA 6 (Focus)",
+   "published": "2026-12-01T14:00:09Z",
+   "privacy": "public",
+   "views_public": 1188,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "HwjK5ZafFMs",
+   "title": "How to Keep the Engine Running in GTA 6 (Getaway)",
+   "published": "2026-12-01T04:00:07Z",
+   "privacy": "public",
+   "views_public": 961,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "id": "3bXvWlNXWkI",
+   "title": "How to Escape Cops After a Robbery in GTA 6",
+   "published": "2026-12-01T01:00:11Z",
+   "privacy": "public",
+   "views_public": 591,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "h3dqSOwnCi0",
+   "title": "How to Wipe CCTV Footage in GTA 6 (Robbery Evidence)",
+   "published": "2026-11-30T22:00:14Z",
+   "privacy": "public",
+   "views_public": 477,
+   "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "y2QaVuct5JA",
+   "title": "How to Rob a Bank Quietly in GTA 6 (Back Door Trick)",
+   "published": "2026-11-30T19:00:20Z",
+   "privacy": "public",
+   "views_public": 873,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "id": "C-2nCnjfu00",
+   "title": "Thrax Garage Trick in GTA 6 (Skip the Quest)",
+   "published": "2026-11-30T16:00:16Z",
+   "privacy": "public",
+   "views_public": 986,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "66TweDUoHno",
+   "title": "GTA 6 Casa de Empeno Safe Code (Pawn Shop Job)",
+   "published": "2026-11-30T15:00:15Z",
+   "privacy": "public",
+   "views_public": 786,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "id": "dWCEv-x1K_k",
+   "title": "How to Open the Thrax Mansion Gate in GTA 6 (Whistle)",
+   "published": "2026-11-30T14:00:03Z",
+   "privacy": "public",
+   "views_public": 644,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "5n1x8qRXCVM",
+   "title": "How to Keep Any Stolen Car in GTA 6 (Register It)",
+   "published": "2026-11-30T04:00:03Z",
+   "privacy": "public",
+   "views_public": 343,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "id": "5V7Ikd4nyq0",
+   "title": "Where to Find No Flusher Tags in GTA 6 (Ocean Beach)",
+   "published": "2026-11-30T01:00:05Z",
+   "privacy": "public",
+   "views_public": 1136,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "UhYCuwY1uZ4",
+   "title": "How to Beat the Thrax Mansion Guards in GTA 6",
+   "published": "2026-11-30T00:00:16Z",
+   "privacy": "public",
+   "views_public": 947,
+   "likes": 8,
+   "comments": 0
+  },
+  {
+   "id": "8vth6gJmrg4",
+   "title": "Free Thrax Is Already Maxed in GTA 6 (Skip the Engine)",
+   "published": "2026-11-29T23:00:20Z",
+   "privacy": "public",
+   "views_public": 835,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "nJ7_9-EPl8I",
+   "title": "How to Use the Key Cloner in GTA 6 (Pink Circle Trick)",
+   "published": "2026-11-29T19:00:26Z",
+   "privacy": "public",
+   "views_public": 1185,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "7Vk6QBwXRRA",
+   "title": "GTA 6 Donovan Banks Safe Code (Jewelry Job, Clean Getaway)",
+   "published": "2026-11-29T17:00:29Z",
+   "privacy": "public",
+   "views_public": 1518,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "v0TKGiNYj7s",
+   "title": "How to Keep the Thrax in GTA 6 Without $70,000",
+   "published": "2026-11-29T16:00:30Z",
+   "privacy": "public",
+   "views_public": 1070,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "fil-JiRfLL0",
+   "title": "GTA 6 Sneak Thief Trophy (Jewelry Store, Safe Code)",
+   "published": "2026-11-29T15:00:34Z",
+   "privacy": "public",
+   "views_public": 1249,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "IBdckbi42MY",
+   "title": "GTA 6 Thrax Garage Code (No Flusher Tags Quest)",
+   "published": "2026-11-29T14:00:19Z",
+   "privacy": "public",
+   "views_public": 1261,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "uTdEPDs3Z4U",
+   "title": "How to Unlock the Key Cloner in GTA 6 (Randy's Mission)",
+   "published": "2026-11-29T04:00:29Z",
+   "privacy": "public",
+   "views_public": 1541,
+   "likes": 16,
+   "comments": 0
+  },
+  {
+   "id": "b81h7kYHwd4",
+   "title": "How to Get the Snap Gun in GTA 6 (Yasmani's Shop)",
+   "published": "2026-11-29T03:00:02Z",
+   "privacy": "public",
+   "views_public": 1223,
+   "likes": 14,
+   "comments": 1
+  },
+  {
+   "id": "PiMzw5TvaEM",
+   "title": "Where to Find the Monster Crab in GTA 6 (Secret SMG)",
+   "published": "2026-11-28T18:00:07Z",
+   "privacy": "public",
+   "views_public": 1355,
+   "likes": 18,
+   "comments": 0
+  },
+  {
+   "id": "I-Qs15emlrE",
+   "title": "Where to Get a Free Bugatti in GTA 6 (Thrax Garage)",
+   "published": "2026-11-28T17:00:37Z",
+   "privacy": "public",
+   "views_public": 3056,
+   "likes": 31,
+   "comments": 2
+  },
+  {
+   "id": "Sym83AMEWlc",
+   "title": "Where to Find the GT-R R33 in GTA 6 (Hidden Container)",
+   "published": "2026-11-28T15:00:32Z",
+   "privacy": "public",
+   "views_public": 1227,
+   "likes": 18,
+   "comments": 0
+  },
+  {
+   "id": "Rvodd-PNhoY",
+   "title": "Where to Find the BMW M2 in GTA 6 (Burning Cypher)",
+   "published": "2026-11-28T14:00:08Z",
+   "privacy": "public",
+   "views_public": 1558,
+   "likes": 13,
+   "comments": 0
+  },
+  {
+   "id": "jrZieP1vRhY",
+   "title": "Where to Get a Free Ferrari in GTA 6 (No Key Cloner)",
+   "published": "2026-11-28T04:00:35Z",
+   "privacy": "public",
+   "views_public": 1259,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "id": "AK4QnRaMUj8",
+   "title": "Where to Find the Free Rainbow Rolex in GTA 6",
+   "published": "2026-11-28T01:00:00Z",
+   "privacy": "public",
+   "views_public": 1267,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "PIFgDm8m_OA",
+   "title": "GTA 6 How to Rob Stores Without Getting Wanted",
+   "published": "2026-11-27T01:00:31Z",
+   "privacy": "public",
+   "views_public": 1352,
+   "likes": 16,
+   "comments": 0
+  },
+  {
+   "id": "MlusLnxGmMA",
+   "title": "Where to See a UFO in GTA 6",
+   "published": "2026-11-26T23:00:12Z",
+   "privacy": "public",
+   "views_public": 531,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "GokbCWoe-Qg",
+   "title": "How to Get Stronger in GTA 6",
+   "published": "2026-11-26T22:00:00Z",
+   "privacy": "public",
+   "views_public": 1155,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "xsz0U2Fkc2s",
+   "title": "Where to Find Bigfoot in GTA 6",
+   "published": "2026-11-26T21:00:27Z",
+   "privacy": "public",
+   "views_public": 1073,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "MUKdGpzgCA4",
+   "title": "Dexter's Kill Room in GTA 6",
+   "published": "2026-11-26T20:00:07Z",
+   "privacy": "public",
+   "views_public": 1153,
+   "likes": 17,
+   "comments": 0
+  },
+  {
+   "id": "z11IiML1MHw",
+   "title": "How to Get 6 Stars in GTA 6",
+   "published": "2026-11-26T19:00:14Z",
+   "privacy": "public",
+   "views_public": 986,
+   "likes": 6,
+   "comments": 0
+  },
+  {
+   "id": "b1EJ9F2rFG8",
+   "title": "How to Steal a Tank in GTA 6",
+   "published": "2026-11-26T03:00:14Z",
+   "privacy": "public",
+   "views_public": 1226,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "7ift5tLoanY",
+   "title": "GTA 6 Tactical Outfit Location (Armor, Boots)",
+   "published": "2026-11-26T01:00:28Z",
+   "privacy": "public",
+   "views_public": 1953,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "id": "Nt0uGOTgeQo",
+   "title": "Steal ANY Supercar in GTA 6 (Key Cloner)",
+   "published": "2026-11-26T00:00:37Z",
+   "privacy": "public",
+   "views_public": 1324,
+   "likes": 11,
+   "comments": 0
+  }
+ ],
+ "instagram": []
+}
