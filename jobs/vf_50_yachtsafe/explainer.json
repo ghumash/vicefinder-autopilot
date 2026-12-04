@@ -1,0 +1,93 @@
+{
+ "hook": "Free *Luxury Watch* location",
+ "title": "Where to Find a Free Luxury Watch in GTA 6 (Belpoint Yacht Safe)",
+ "script": "Free luxury watch and cash in GTA 6. Grab a helicopter at the Southwind air station. Fly to Belpoint Island. Land beside the capsized yacht. Climb inside to the safe. Turn around: the code is on the painting. Type 731997. Inside: a luxury watch and a stack of cash.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17994779393863308.mp4",
+   "game": "0,360,1080,790"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 57,
+   "end": 59,
+   "x": 540,
+   "until": "cash"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 540,
+   "until": "helicopter"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1060,
+    4390
+   ],
+   "until": "Island"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 540,
+   "until": "yacht"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 540,
+   "until": "safe"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "x": 540,
+   "until": "painting"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 42,
+   "end": 44,
+   "x": 540,
+   "until": "731997"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "x": 540,
+   "until": "watch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 51,
+   "end": 53,
+   "x": 540,
+   "until": "cash"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *LUXURY WATCH*",
+  "badge": "WHERE TO FIND"
+ },
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DggOe4bIde0/"
+}
