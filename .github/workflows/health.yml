@@ -4,7 +4,7 @@
 name: health
 on:
   workflow_run:
-    workflows: [analytics, cleanup, publish, render, scout]
+    workflows: [analytics, cleanup, publish, render, scout, instagram]
     types: [completed]
 permissions:
   contents: write

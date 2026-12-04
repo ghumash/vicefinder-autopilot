@@ -24,6 +24,8 @@ jobs:
       - name: collect
         env:
           VF_YT_TOKEN: ${{ secrets.VF_YT_TOKEN }}
+          VF_IG_TOKEN: ${{ secrets.VF_IG_TOKEN }}        # Instagram @vicefinder (с 2026-12-04)
+          VF_IG_USER_ID: ${{ secrets.VF_IG_USER_ID }}
         run: |
           mkdir -p ~/.config/vicefinder && printf '%s' "$VF_YT_TOKEN" > ~/.config/vicefinder/yt_token.json
           python -X utf8 vf_analytics.py
