@@ -20,14 +20,14 @@
   "at": "2026-12-04T01:23:13+00:00"
  },
  "tw_2946462230": {
-  "until": 15838,
+  "until": 17638,
   "platform": "twitch",
   "streamer": "ludwig",
   "title": "🔴LETHAL POSTGAME EASTER EGG HUNTING IN GTA 6🔴!MERCH",
   "url": "https://www.twitch.tv/videos/2946462230",
   "page": "https://www.twitch.tv/videos/2946462230",
   "duration": 27058.0,
-  "at": "2026-12-04T14:05:13+00:00"
+  "at": "2026-12-04T14:54:06+00:00"
  },
  "tw_2944931492": {
   "until": 7858,
@@ -46,7 +46,17 @@
   "title": "A Great Day for GTA (6)! - Subnautica 2 (with Barry!) at 10am ET! - !Beanie is BACK - !Emberville on Jan 7th!",
   "url": "https://www.twitch.tv/videos/2948867853",
   "page": "https://www.twitch.tv/videos/2948867853",
-  "duration": 3387.0,
-  "errors": 1
+  "duration": 6328.0,
+  "errors": 2
+ },
+ "tw_2948190676": {
+  "until": 1800,
+  "platform": "twitch",
+  "streamer": "zackrawrr",
+  "title": "[DROPS ON] UNBANNED GTA 6 PC GAME SHOW FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+  "url": "https://www.twitch.tv/videos/2948190676",
+  "page": "https://www.twitch.tv/videos/2948190676",
+  "duration": 32956.0,
+  "at": "2026-12-04T15:14:52+00:00"
  }
 }
