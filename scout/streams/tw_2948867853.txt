@@ -2415,3 +2415,624 @@
 [7197.0] Matt has only designed these things a couple of months ago.
 [7199.5] One second.
 [7199.5] Is it?
+[7200.0] We're playing along.
+[7226.6] Alright, we're going down.
+[7228.6] Barry, you ready?
+[7229.5] Let's do this.
+[7248.6] Okay, here's where it was connected to.
+[7249.6] And now we got, what, another one over here?
+[7251.9] Didn't we just see another one?
+[7253.7] I think this is here.
+[7254.9] Yeah, look down here.
+[7255.5] Look down here.
+[7256.0] Look down here.
+[7260.5] I do not like the sound of that.
+[7262.0] We got more down here.
+[7267.6] Whoa.
+[7274.8] Oh, we got another log down here.
+[7287.4] I'm gonna play the log real quick.
+[7289.0] I have water in my rebreather.
+[7291.5] How do I purge this thing?
+[7293.6] We're at bottom.
+[7295.0] Where's that hot water sink, Harvest?
+[7296.1] It's cold down here.
+[7299.0] It's all cold compared to your cave.
+[7300.7] I do get some food and water from the place upstairs, Barry.
+[7302.4] I'll be right back.
+[7302.9] And Nahima likes you because you're growing white fuzz on your skin,
+[7306.6] eh?
+[7307.2] You are her lab culture.
+[7309.3] Hey, it's a heat adaptation.
+[7312.3] It is creepy, like Nahima.
+[7315.4] I can't get this water out.
+[7317.5] Creepy?
+[7318.0] I don't see you passing up Anita's digestive trick even though she
+[7321.9] fed herself to...
+[7322.7] Whoa.
+[7327.7] Let's bail out.
+[7329.6] Wait.
+[7329.6] Wait, boss.
+[7331.5] Whoa.
+[7331.5] Do you recognize anything?
+[7333.7] Of course not.
+[7333.7] That was a different me.
+[7336.5] But it was still you.
+[7337.5] You came all this way out.
+[7338.5] You built both elevators.
+[7339.7] Doesn't even bury...
+[7340.4] oh, he's fine.
+[7340.5] Yeah.
+[7341.5] Why?
+[7342.7] I don't know.
+[7343.5] Lead poisoning makes you stupid.
+[7346.4] Not you boss you were looking for something something hot something we
+[7351.8] need but can't make PDA go to ship Ow.
+[7357.8] Ow.
+[7360.0] Ow.
+[7361.0] Concentration of CTO-137 detected at Bering-315.
+[7366.6] My god.
+[7368.2] Zip, you head back now.
+[7369.5] Tell them.
+[7374.7] Why would you build a reactor down here?
+[7377.5] I didn't.
+[7379.4] I found one.
+[7381.1] PVA, print this to quartz.
+[7384.6] Oh, interesting.
+[7385.5] Water as well.
+[7388.5] Grab these.
+[7389.6] Be good for that for a while.
+[7392.7] Lovely.
+[7395.1] Wait, I thought that was supposed to give water.
+[7398.4] There it goes.
+[7399.2] Great.
+[7404.9] Awesome.
+[7405.8] All right, you all set?
+[7407.2] Yep, I'm just eating food and water.
+[7409.8] Oh, wait, do we have other power?
+[7412.9] Welcome aboard, Captain.
+[7419.6] Survival multi-tool.
+[7423.0] Cool.
+[7424.8] Even in game, he doesn't know what hydration is.
+[7427.4] Nice.
+[7428.6] Oh, I forgot to get my coffee.
+[7431.4] I'm a sad little potato.
+[7432.5] I'll have to get it later.
+[7438.2] Where did I leave it?
+[7438.4] There it is.
+[7442.0] All right.
+[7442.6] Let's go, Barry.
+[7447.8] Let's see.
+[7448.6] Yeah, we were right near it, weren't we?
+[7450.1] We just got to find little things back down.
+[7451.9] Yeah, so back to the west.
+[7453.8] Yep, coming to you.
+[7459.7] How is this working in co-op?
+[7460.9] It's great.
+[7461.5] It's working great in co-op.
+[7462.6] It was super easy to get together and synced up really well.
+[7465.8] And we're, yeah, it's been real easy so far.
+[7470.5] It's my first time playing this in co-op.
+[7471.7] I've normally played all of Subnautica solo.
+[7474.0] So it's pretty cool.
+[7480.4] Is this going to be a whole new run?
+[7482.1] Doubtful.
+[7482.6] I've got a lot of other games I'm playing right now.
+[7484.6] So I don't think so.
+[7487.2] But I do want to...
+[7487.2] We're going to do a 1.0 run for sure.
+[7489.7] I kind of want to do a new one of those too.
+[7497.6] It can be real cool to play this with all the new
+[7499.0] changes and stuff.
+[7501.0] All right, Mr.
+[7501.7] Barry.
+[7503.6] Let's pull us and explore.
+[7506.3] We've got some lights and stuff on the ground we can follow,
+[7508.1] it looks like.
+[7510.1] Right behind you.
+[7512.3] Right behind you.
+[7517.0] Ooh.
+[7519.2] Whoa.
+[7525.3] I wonder what broke the sea wall?
+[7528.1] Yeah.
+[7530.6] Also, the sea wall isn't a very good sea wall if it
+[7534.0] doesn't really keep the sea out.
+[7536.0] Yeah.
+[7538.1] Another valid point.
+[7540.5] For sure.
+[7542.7] What do we got down here?
+[7543.5] Anything we want to scan?
+[7544.6] I'm going to take a look real quick.
+[7549.0] Oh, something to scan here.
+[7550.3] What's this?
+[7551.0] Power?
+[7555.8] Prior colonists connected Altera power supplies to gain access.
+[7561.5] Results were unsatisfactory.
+[7564.8] Oh, interesting.
+[7566.7] Radiothermal generator?
+[7571.4] Radiothermal generator?
+[7574.1] Oh, there's no description?
+[7575.6] Oh, maybe I have to get the whole thing.
+[7578.5] Can we scan this thing?
+[7580.1] Nope.
+[7580.9] Okay, let's go.
+[7587.8] Look at these Altera balloons everywhere.
+[7589.8] Interesting.
+[7597.6] Damn.
+[7604.9] Big human construction site.
+[7606.3] Smells strange.
+[7607.3] Best buried.
+[7608.4] Left notes in old hut.
+[7612.1] So the aliens came here after the humans?
+[7617.3] Yeah.
+[7621.1] Running?
+[7624.3] Yeah, we got our scanner a little bit.
+[7626.1] Yeah, yeah.
+[7626.1] Analysing.
+[7629.4] Unknown agents ordered Altera salvage here.
+[7633.7] Power from the Karakoram turbine has unlocked the doors.
+[7640.3] I think it's kind of Oh Altera rug Axum shed Altera rug
+[7650.1] unlocked Oh we got new things we can make our oh oh
+[7654.1] They're gonna make me do another run of this game But new
+[7666.1] pickup graphic is nice, but it's this tadpole depth module mark two
+[7671.5] oh Oh, hell yeah.
+[7674.9] Trollite and tar graphene.
+[7694.1] There's a sigil on the wall.
+[7696.7] Oh, thank you.
+[7697.3] Good call.
+[7700.3] Humans were building something in collector territory.
+[7702.4] Why?
+[7702.3] Humans used an old Axum reactor, but the collectors took it to
+[7706.0] their nest.
+[7706.7] Eventually, humans died.
+[7707.9] We buried their construction.
+[7709.4] The reactor is still lost.
+[7718.5] Dude, this music's great.
+[7730.9] Look at all this.
+[7733.2] Space wasn't on the maps in Habitat.
+[7736.0] She must have hid it under the thermocline so I couldn't hear
+[7738.6] it on sonar.
+[7740.1] Sophie?
+[7740.7] Yeah, sounds like her.
+[7743.5] Give me a flare.
+[7744.9] PDA record.
+[7746.6] We found a deep-sea construction site for something...
+[7749.2] massive.
+[7751.3] Sophie abandoned us and I didn't understand, but it looks like she
+[7754.8] was hiding things.
+[7756.1] Hey, Ganso, what's this?
+[7759.0] That's an EMT, good for adjusting stuff.
+[7762.0] Look at those crates.
+[7763.8] She was hoarding food here.
+[7765.5] Hey, look at this.
+[7767.9] She had us on starvation rations.
+[7770.1] This could have been a new farm at Habitat.
+[7772.3] Oh, stop making audio logs and look.
+[7775.3] What?
+[7776.6] Oh, man.
+[7778.2] Is that...
+[7778.2] It still has charge.
+[7781.0] We can build here.
+[7782.6] Where can it be?
+[7788.5] Not here.
+[7789.3] This is Leviathan territory.
+[7791.6] Look, they tore the reactor right off its mounting.
+[7794.5] Okay.
+[7795.0] I'll deconstruct as much as we can carry.
+[7797.4] Check out the main structure.
+[7799.0] The hatch is
+[7800.0] A frog suit?
+[7808.5] I need help carrying the salvage.
+[7811.5] Ruby knew, didn't she?
+[7814.8] She was so eager to find an exosuit, and then she stopped
+[7818.3] talking about- An exosuit.
+[7819.9] Because she found it, and Sophie wouldn't let her tell me.
+[7824.0] Hera, what were you doing?
+[7826.0] Sofie made a lot of people keep secrets.
+[7829.0] I'm sorry your wife had to lie, but...
+[7832.9] But she's dead and we're not.
+[7834.8] And...
+[7835.5] And we need to move.
+[7841.4] Interesting.
+[7846.1] Can I look at this barricade that we scanned?
+[7851.2] Obtain an exosuit from cicada stores or the nearest Frontierman...
+[7855.7] Obtain an exosuit from cicada stores or the nearest Frontiersman garrison.
+[7862.1] Wait.
+[7862.8] Exciting news.
+[7864.7] This blockage requires heavy load handling equipment.
+[7869.0] Did I miss that?
+[7872.2] Frontiersman garrison.
+[7873.5] I guess the Frontiersman garrison...
+[7875.0] This has a question mark on it.
+[7876.8] Can I scan it again?
+[7877.5] I think we haven't researched the thing that it's for yet.
+[7882.7] Because it just told us about the frogman suit, but now we
+[7885.5] need to learn the frogman suit.
+[7887.4] Yeah, we need to find the exosuit, wherever the hell that is.
+[7890.6] Did we get a hint?
+[7893.3] What we got here?
+[7894.6] Beacon 1.
+[7899.1] Let's poke around here somewhere.
+[7900.1] Maybe there's something.
+[7900.9] Let's look around down here somewhere.
+[7906.6] yeah when i picked up a note barry it popped up on
+[7910.2] barry's thing so we didn't we didn't have to like all keep
+[7913.1] doing the same thing oh yeah there's definitely like a lot of
+[7915.4] stuff over here Hmm.
+[7920.1] Hmm.
+[7922.4] Morning.
+[7928.9] Leviathan aggression may be aggravated near nest sites.
+[7932.1] Oh.
+[7934.1] Oh.
+[7936.1] Oh.
+[7938.4] Oh.
+[7942.4] Oh.
+[7942.4] Oh.
+[7945.2] Oh.
+[7947.2] It's a Collector Curio.
+[7950.1] Nice, man.
+[7951.6] A malformed mineral orb created by interactions between the Great Jaw and
+[7954.3] the Collector Leviathan.
+[7956.5] Cool, dude.
+[7959.2] There's a more crashed ship down here.
+[7962.5] Oh.
+[7964.0] Let's go.
+[7970.3] How are you pinging?
+[7972.1] Middlemouse.
+[7973.5] Nice, man.
+[7974.7] Cool system.
+[7974.7] Ooh.
+[7978.4] I don't know if there's anything down here, but there is debris.
+[7982.3] Ooh.
+[7982.4] Distribution patterns trench northeast of this location with a high probability of
+[7988.1] a discoverable wreck at much lower depths.
+[7991.0] Okay, so we're going to need to build this depth thing because
+[7995.2] it looks like we're just about where our limit is here.
+[7999.0] Oh, yeah, 450.
+[8005.3] Oh, we got a coat rack.
+[8006.4] Hooray!
+[8011.7] Oh, here's another one.
+[8011.8] Here's another one.
+[8013.9] The radiothermal generator is an ideal starter.
+[8018.2] Underwater hammer.
+[8021.2] To limit radiation damage while handling the generator, try to shield your
+[8026.3] gonads with less heritable body parts.
+[8032.5] Okay.
+[8034.5] produces a steady trickle of power intended as a starter power source.
+[8040.1] Unsafe for long-term human exposure.
+[8044.2] All right, so one of the things we're going to need, by
+[8045.7] the way, is tar graphene.
+[8047.7] Have you seen any of that anywhere?
+[8048.9] Not yet, but there's another unblocked door on my ping in the
+[8054.1] same style as the other blocked door.
+[8056.3] Well, we weren't able to unblock the door, were we?
+[8058.4] Yeah, not yet.
+[8058.9] Maybe we're not supposed—maybe tar graphene's over here.
+[8062.4] Like, what is this thing?
+[8066.4] You see this down here?
+[8073.2] Oh, the plant.
+[8073.7] Maximum depth reached.
+[8076.6] All damage.
+[8076.7] Yeah.
+[8081.5] Yeah, yeah, yeah, I know at maximum depth.
+[8084.2] What are you?
+[8087.0] Songstar?
+[8089.9] Passive sonar detects a bulb of hydraulic waxes.
+[8093.2] Oh!
+[8096.9] How does one pluck it?
+[8111.7] Carefully, obviously.
+[8114.2] Do I- wait, am I missing a tool?
+[8119.1] No, this should work, right?
+[8121.0] We just got an expansion on our lions.
+[8125.7] We just got what?
+[8126.6] Oh, God.
+[8127.4] Oh, God.
+[8127.3] What's happening?
+[8128.3] Oh!
+[8129.7] Oh, it's got me.
+[8131.0] Ah!
+[8132.5] Help!
+[8133.0] Oh!
+[8134.2] I'm being eaten!
+[8135.7] Ah!
+[8137.7] Get off me.
+[8138.3] Where's my gun?
+[8143.4] I have died.
+[8146.1] So the hope is going to be that he's full now.
+[8149.5] Okay.
+[8149.7] Okay, so, so, chat, I can't cut this thing.
+[8156.5] We can't seem to loot it or cut it.
+[8159.7] At least I can't.
+[8162.0] I died and lost some of my stuff.
+[8165.3] Whoa.
+[8169.3] I'm going to try to go over here.
+[8172.9] I don't even know where my vehicle is.
+[8174.1] There it is.
+[8178.0] Yeah, I'm going to try and get back.
+[8180.7] Okay.
+[8180.8] It dumped me back in the life.
+[8184.1] Oh, shit.
+[8185.2] Oh, shit.
+[8190.7] Okay, so our first John.
+[8193.3] Oh.
+[8194.6] What are those clam things?
+[8195.6] Okay, I'm leaving.
+[8196.3] I'm leaving, bro.
+[8197.1] I'm leaving.
+[8198.2] I'm leaving.
+[8201.0] Barry, I might be getting eight, too.
+[8203.4] Nice.
+[8206.1] Hey, are you back at base?
+[8206.9] Oh, what's this?
+[8209.3] Is that tar?
+[8210.1] No, no, no.
+[8210.1] This is something different.
+[8211.3] What's that?
+[8214.2] Oh, he is still very much coming to me.
+[8217.0] We got to look down here.
+[8217.8] Maybe the tar...
+[8217.8] Is this tar?
+[8219.3] Maybe this is tar.
+[8223.8] Yeah, we got to poke around down here, man.
+[8226.8] On my way.
+[8228.5] Is this guy following me?
+[8229.7] I think we're good.
+[8230.4] Okay.
+[8232.7] Okay, let's look around down here.
+[8234.1] Let's try to scan some stuff and see what we're dealing with.
+[8238.5] What are you?
+[8240.0] A mollusk.
+[8241.9] Can I cut you open?
+[8244.1] Oh, I scanned that.
+[8245.7] When I scanned it, we got an expansion to our bio mods.
+[8251.3] Oh.
+[8253.0] Oh, cool.
+[8253.8] Okay.
+[8259.9] You always...
+[8260.7] Okay, cool.
+[8261.4] It says when I can cut them.
+[8262.5] Great.
+[8275.4] I'm 600 meters away.
+[8277.8] Great.
+[8285.6] The green tacos?
+[8286.8] Yes.
+[8288.3] Yes.
+[8290.5] I don't think we can do anything with these.
+[8292.0] At least not right now.
+[8294.5] Let's go take a look at this tar.
+[8296.6] See if we can do anything with the tar.
+[8303.0] Oh.
+[8307.6] Whoa.
+[8313.3] Troy light.
+[8314.3] Dude, nice.
+[8314.7] We need some of this.
+[8316.4] Hell yeah.
+[8319.4] Requires sonic resonating.
+[8322.0] 420 meters away.
+[8325.1] I just got a bunch of Troy light, which I think we
+[8327.1] actually need to build our...
+[8333.0] 450 plus death module.
+[8335.3] Ah, the depth of one.
+[8336.2] Yeah.
+[8337.9] So that's good.
+[8341.3] So very good.
+[8344.5] Tadpole rug.
+[8345.4] Hell yeah.
+[8347.6] What is this?
+[8351.7] Salt.
+[8352.4] Oh, okay.
+[8353.1] Cool.
+[8354.4] Always going to get salt for Twitch chat.
+[8356.6] All right.
+[8359.2] Tar?
+[8360.0] Scan tar.
+[8374.7] Yes, I know oxygen.
+[8375.8] Useful carbon structures may be found in or near tar flows.
+[8382.9] Okay, so we can't actually harvest the tar, but something near them
+[8388.9] should be harvestable, maybe?
+[8392.7] I have dingus-ed myself.
+[8395.2] Did you just die?
+[8396.9] Yeah.
+[8396.9] Okay.
+[8400.0] It's not that.
+[8402.2] Oh, shit.
+[8403.2] What the hell?
+[8405.3] Uh, hold on.
+[8420.8] Ew.
+[8427.9] Whoa.
+[8428.6] Look at that thing.
+[8429.4] Cool.
+[8435.3] Hmm Whoa Okay, so We need this tar stuff to build The
+[8450.7] 450 plus depth thing So whatever we need, it's gotta be back
+[8453.2] here somewhere Have you noticed anything by the tar, Barry?
+[8457.9] I need to get back to you and then I can have
+[8460.4] a look.
+[8460.6] Okay, okay.
+[8461.2] Take your time.
+[8463.6] I don't think it's little green things.
+[8470.5] I want tacos?
+[8471.2] Big same.
+[8471.6] Big same.
+[8477.1] No.
+[8477.1] Contact.
+[8478.1] Altera starship wreck detected.
+[8499.9] oh oh is that like a oh it is dude whoa okay
+[8507.4] what are we looking for uh i think it's like tar residue
+[8511.2] or something i'm not even sure oh god oh god cool cool
+[8525.3] you have found a crab very cool I like tar crab oh
+[8536.0] I haven't died once so far what is this wait what can
+[8540.5] I scan tar crabby oh here we go yeah here it is
+[8544.6] great This is what we need right here.
+[8547.5] This perfect structure can be destroyed by a single floor.
+[8553.1] A biological system's wet inefficiency provides a reservoir of resilience.
+[8559.3] I think we need like four of these.
+[8563.7] Oh, yeah.
+[8565.8] Oh, is this guy digging up tar graphene too?
+[8571.6] I think he is.
+[8573.3] Yeah, this bro is going around and making targrafting, too.
+[8575.3] That's awesome.
+[8577.4] Oh, there's multiple over here.
+[8578.9] Crap.
+[8579.6] Yeah.
+[8580.5] Cool, cool, cool.
+[8583.3] Okay.
+[8584.0] Where's my...
+[8584.5] I'm just going to my...
+[8584.8] Oh, shit.
+[8589.0] All right, we need to go home and make the bigger depth
+[8590.3] module.
+[8590.6] Let's do that now.
+[8591.5] Do you have trollite and tar stuff?
+[8595.0] Do you have enough to make yours?
+[8596.7] Okay.
+[8597.5] Okay, good.
+[8599.0] Look for the purple crystals.
+[8602.8] and see if you can get four of those.
+[8604.0] I think we need four Trollite and four Tarthing, if I'm not
+[8607.2] mistaken.
+[8607.6] Can I look at that?
+[8609.3] Yeah, yeah, yeah.
+[8610.6] So if you can get three Targraphe, and I have one for
+[8612.6] you, and I have all the Trollite you need.
+[8614.3] So if you get three Targraphe, we can go back and make
+[8616.9] our new death modules, which we're going to go do now.
+[8620.3] Where's OPR base?
+[8622.9] We want that one.
+[8624.8] There it is, Ogre.
+[8631.2] sir can you dig some up for me please oh you're talking
+[8635.3] to the crab yes there's a there's purple crystals around the periphery
+[8640.0] that also have them spawns as well how far did I get
+[8652.0] solo thank you Irish Titan bear I definitely got to the end
+[8656.5] of the original content, but they just released a new content.
+[8660.3] Also, man, I don't...
+[8664.3] Okay.
+[8666.1] I say this as a friend, and I...
+[8669.6] Not to you, Barry.
+[8670.8] And I say this as a fan, and I say this as
+[8674.5] a fellow developer to our friends over at Crafton.
+[8679.6] It's a little weird to call your early access 2.0.
+[8684.4] Like 1.0 is kind of like the release.
+[8687.2] Like when you say a product is 1.0, that's like, that's when
+[8691.6] it's done.
+[8692.4] So to call the update early access 2.0, to many of us
+[8697.3] is very confusing.
+[8698.9] Just a heads up for future marketing i think they actually called
+[8701.8] it 2.0 right yeah like 0.2 would have been great yes 0.2
+[8705.3] would have been perfect but like 1.0 is usually the the complete
+[8708.5] it's like the 100 so you can't really go over 100 before
+[8712.3] release minor thing of course maybe somebody said maybe they just mistyped
+[8717.8] it maybe absolutely but no it's i saw somebody in chat getting
+[8721.4] a little confused by that it is not released.
+[8723.2] It is early access 2.0 is what they're calling the patch, I
+[8727.0] believe.
+[8727.5] So, and the reason they're saying that is because there's a huge
+[8730.1] update.
+[8730.5] They just added like a big new biome, ton of new stuff.
+[8733.2] So, it's early access and got a big content update, essentially.
+[8736.3] Update 2.
+[8737.0] But yeah.
+[8740.0] So, that's kind of where we are with that.
+[8744.5] But no, there was some confusion in chat.
+[8746.5] This is early access.
+[8747.7] Yes.
+[8750.9] This is not a complete product.
+[8753.8] Did I need four or just three?
+[8755.9] Welcome aboard.
+[8757.5] You need four.
+[8758.3] Four of both.
+[8759.3] Oh, cool.
+[8761.0] You said you had the trializer, right?
+[8763.2] I do.
+[8765.8] I just need to get one more target.
+[8773.3] Oh, did they redo this interface?
+[8775.7] It's crispy.
+[8778.4] Very crispy.
+[8779.6] Oh, I need the vehicle builder.
+[8783.6] Yeah, death module 2.
+[8788.5] Lovely.
+[8790.2] Oh, I could have just docked my boy in here, couldn't I?
+[8797.4] Where's my thing?
+[8800.8] I'm being hunted.
+[8803.3] Apparently.
+[8805.8] Barry and that Leviathan are having a whale of a time today.
+[8809.2] I think I'm being hunted by a smaller thing.
+[8812.0] Oh, something smaller.
+[8813.0] Oh, even better.
+[8815.4] Oh, C-Mad.
+[8816.9] Absolutely, man.
+[8817.8] Very nice of you to say, dude.
+[8820.8] Thanks, buddy.
+[8821.6] Thank you.
+[8822.6] I am on my way back.
+[8823.9] I got my...
+[8824.2] Oh, we got abilities to add, don't we?
+[8828.0] Let's see.
+[8828.1] My active bio mod is going to be...
+[8834.5] A sonar pulse to highlight resources.
+[8837.0] That sounds amazing.
+[8838.3] Let's put that in.
+[8839.7] And passive is going to be glow in the dark.
+[8842.9] That's awesome.
+[8845.3] Detect Altera Rex and ruined bases.
+[8847.6] Awesome.
+[8850.8] Slowly grow nutritious algae on your skin.
+[8855.9] Wow.
+[8857.1] Reduce food use by feeding the brain with fatty acids instead of
+[8859.5] sugar.
+[8861.0] Reduce oxygen when not moving.
+[8864.7] That's a good one.
+[8865.6] Good for reading things.
+[8871.2] Ooh, we got a couple unknowns still, too.
+[8878.8] I'm going to do some faster when close to surfaces or the
+[8883.8] seafloor.
+[8884.3] I like that one.
+[8886.1] Cool.
+[8886.7] Awesome.
+[8888.0] What's the key to use our active bio mod?
+[8893.6] I don't know often.
+[8898.7] Q.
+[8900.4] Is it?
+[8900.8] I just tried hitting Q.
+[8901.6] It didn't do anything.
+[8905.1] Tool quarter nary.
+[8909.4] What?
+[8909.8] Is that a word?
+[8910.7] Ordinary?
+[8911.4] Yeah.
+[8912.7] I didn't know that.
+[8913.7] Nice.
+[8914.2] I love it.
+[8915.6] So what is bio mod?
+[8920.2] Oh, oh.
+[8922.6] Hello.
+[8924.9] Also cute?
+[8927.3] Oh, here.
+[8927.6] No, let me give it to you.
+[8927.6] Here.
+[8931.5] Thank you, bud.
+[8934.7] Oh, maybe I have to be out in the ocean?
+[8940.7] Oh, I do.
+[8944.1] I have to be out in the ocean.
+[8945.1] Yep, that was it.
+[8945.8] Cool.
+[8948.2] Cool, cool.
+[8948.5] Alright, let's take the pressure depth charger and go to our tables.
+[8953.7] You're way ahead of me, I see.
+[8955.0] And no surprise there.
+[8957.2] Welcome aboard.
+[8959.4] Well, I say that, but I see if I can find the...
+[8961.4] It's on the top.
+[8963.8] Is it?
+[8964.6] It is.
+[8966.2] Oh, the upgrade slot.
+[8968.0] I'll put this in here.
+[8969.3] Boop.
+[8969.4] Perfect.
+[8970.4] I'll have to take the old one out first.
+[8979.0] Dunk.
+[8982.0] All right.
+[8983.0] Are we playing bumper tack poles?
+[8984.9] Bumper poles.
+[8985.6] Because I'll get you.
+[8988.5] Oh look your other tadpoles down there Yeah I have no idea
+[8993.3] what that's doing That's not mine at all Oh the little storage
+[8998.5] that's on the back of the tadpole It's got

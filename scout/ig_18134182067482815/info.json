@@ -1,0 +1,25 @@
+{
+ "id": "ig_18134182067482815",
+ "kind": "clip",
+ "platform": "instagram",
+ "streamer": "schlayerr",
+ "title": "Don’t Miss the BEST Weapon in GTA 6! ",
+ "views": 1607,
+ "url": "https://www.instagram.com/reel/DgirnMtOuMI/",
+ "posted": "2026-12-04T21:35:28+00:00",
+ "duration_s": 77.4,
+ "size": [
+  1080,
+  1920
+ ],
+ "vf_asset": "ig_18134182067482815.mp4",
+ "box": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '77.433008', '-i', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/ig_18134182067482815.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/a.wav']' retu",
+ "found": "2026-12-04T23:52:20+00:00"
+}
