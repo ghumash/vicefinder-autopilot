@@ -53,3 +53,4 @@
 | vf_44_blackeagle | Where to Find the Black Eagle Rifle in GTA 6 (Balsero) | 2026-12-04 12:00 | youtube.com/shorts/QPdr7P_eVnc |
 | vf_45_armoredtruck | How to Rob an Armored Truck in GTA 6 (Yasmani's Tip) | 2026-12-04 13:00 | youtube.com/shorts/bBw8I4egUzk |
 | vf_46_gloves | How to Get Gloves in GTA 6 (Mall Rats Trick) | 2026-12-04 14:00 | youtube.com/shorts/Ua1JRk4Em7Y |
+| vf_47_bunkertank | How to Get a Free Tank in GTA 6 (Secret Bunker Codes) | 2026-12-04 15:00 | youtube.com/shorts/BQQ3n-b2zRc |
