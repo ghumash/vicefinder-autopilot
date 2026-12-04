@@ -220,8 +220,8 @@
 [1034.9] Jesus Christ.
 [1036.8] Don't put so much arc on it, bro.
 [1039.4] That motherfucker looks like he's vegan.
-[1045.2] Damn it!
 [1045.0] Does it not like apples?
+[1045.2] Damn it!
 [1052.1] Oh, bro.
 [1055.3] Maybe something...
 [1056.3] Is there anything else in here?
@@ -262,8 +262,8 @@
 [1157.4] This is some shit right here.
 [1160.0] Oh, hell.
 [1163.6] Oh, nah.
-[1165.4] Mm-hmm.
 [1165.3] There's only one way, and it's not the hand.
+[1165.4] Mm-hmm.
 [1168.0] Oh, hell no.
 [1170.5] But we have dildos right here.
 [1172.6] What do you mean, no?
@@ -368,7 +368,6 @@
 [1474.1] And what the fuck are you going through about it, huh?
 [1476.0] What the fuck are you going through?
 [1476.6] Punch him.
-[1476.6] Punch him.
 [1477.4] I've been up on the camera.
 [1478.4] Get that camera out of my face, bro.
 [1479.8] Get that camera out of my face, bro.
@@ -390,8 +389,8 @@
 [1567.2] I already have a shotgun.
 [1568.3] Let's swap out that for the golden AK.
 [1572.7] That's the John Wick shotty.
-[1575.5] Is it?
 [1575.4] Is it the...
+[1575.5] Is it?
 [1579.0] Yeah, you might be right.
 [1582.6] It's tough to decide.
 [1583.8] Actually, I also have a revolver already, but this one looks really
@@ -550,8 +549,8 @@
 [2365.8] I'm telling you now.
 [2366.1] You stubborn old bastard.
 [2369.0] How could you start haggling with the kidnappers over money that you
-[2372.6] don't even know?
 [2372.3] You're gonna kill him.
+[2372.6] don't even know?
 [2373.7] You're gonna kill him.
 [2374.4] Well, I had a lot of pigs eating from the trough for
 [2377.5] a long time, Mr.
@@ -692,8 +691,8 @@
 [2681.3] What's he want?
 [2683.8] Rafa, it's okay.
 [2684.7] I'm here.
-[2686.1] Everything is going to be okay.
 [2685.8] Oh, the kid planned it.
+[2686.1] Everything is going to be okay.
 [2687.3] As soon as we get the money.
 [2688.7] It was his idea He was way too calm Yes, sir, he's
 [2695.4] the mastermind Rafa's not here.
@@ -771,9 +770,9 @@
 [3005.4] No!
 [3006.9] No!
 [3007.1] Stop!
+[3007.4] This is useless.
 [3008.1] Stop!
 [3008.3] Stop!
-[3007.4] This is useless.
 [3008.4] And it's all moral.
 [3010.2] Let me call Cesar.
 [3011.3] I'm fine now.
@@ -793,8 +792,8 @@
 [3029.1] We're heading out, big man.
 [3029.9] I work for your dad.
 [3031.4] So up on your feet.
-[3032.7] Come on.
 [3032.6] Let's go.
+[3032.7] Come on.
 [3033.5] Bang.
 [3034.3] So they paid the money then.
 [3035.8] Finally.
@@ -996,8 +995,8 @@
 [3704.3] I've been down since the last video and my agents want to
 [3706.7] follow up you.
 [3707.7] Trust me, you'll understand this when you get older, okay?
-[3710.0] Just...
 [3709.8] Gustavo.
+[3710.0] Just...
 [3712.3] Oh, that fucker.
 [3712.9] I'm gonna fuck you.
 [3714.1] Gustavo you son of a bitch!
@@ -1102,13 +1101,13 @@
 [3947.8] That's great.
 [3949.1] Okay, I'll be in touch.
 [3952.0] Shit.
+[3953.0] But I want to stay.
 [3953.1] You hear that?
 [3954.1] Yeah.
 [3955.1] That's good news.
 [3955.6] Yeah.
 [3957.3] It's passports, Jay.
 [3960.3] We might actually get the hell out of here.
-[3953.0] But I want to stay.
 [3970.9] We've made so many good memories here.
 [3973.4] Oh, 30k.
 [3974.3] Wow, they did find some money.
@@ -1364,8 +1363,8 @@
 [5111.3] Any survivors?
 [5115.1] Skunk ape's body is nowhere to be found.
 [5136.3] Okay, I guess we have to take the boat all the way
-[5138.1] out.
 [5137.9] Holy shit, we're far from civilization now.
+[5138.1] out.
 [5143.2] That couldn't have- actually, we're not that bad.
 [5144.9] We go this way.
 [5152.7] oh true i haven't saved it all tonight.
@@ -1454,8 +1453,8 @@
 [5714.0] Damn.
 [5714.0] That one collision really fucked this up.
 [5732.8] I'm sorry.
-[5762.8] Thank you.
 [5753.0] you Thank you.
+[5762.8] Thank you.
 [5813.0] Thank you.
 [5843.0] Thank you.
 [5873.0] Thank you.
@@ -1466,14 +1465,23 @@
 [5987.6] room they're using in there and give me pictures of everything I'm
 [6016.2] sorry.
 [6024.4] There's some old gym gear in here.
+[6024.4] ...
+[6030.5] There's some old gym gear in here.
 [6032.2] It's gotta be the room they're using.
+[6032.2] It's got to be the room they're using.
 [6034.0] What do you see?
 [6035.4] Anything in particular?
+[6035.5] Anything in particular?
 [6037.7] Aside from the weights, there's bags, vests, and...
+[6037.8] Aside from the weights, there's bags, vests, and...
+[6040.3] Still doing it like a totem, huh?
 [6043.0] Still doing it like a totem, huh?
 [6046.5] Que clase tigre.
 [6049.5] OK, mano.
+[6049.6] Okay, mano.
 [6050.3] We need photos.
+[6050.7] We need photos.
 [6053.3] It looks like they're workout playing on a board here.
+[6053.3] It looks like their workout plan on a board here.
 [6055.6] It doesn't seem like anything too out of the ordinary for these
 [6057.7] guys.
