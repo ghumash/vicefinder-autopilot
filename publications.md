@@ -49,3 +49,4 @@
 | vf_40_parachute | How to Get a Parachute in GTA 6 (Ammu-Nation) | 2026-12-02 11:00 | youtube.com/shorts/RTKBgGfCFbc |
 | vf_41_underglow | How to Unlock Underglow in GTA 6 (Neon Lights) | 2026-12-04 09:00 | youtube.com/shorts/61K8qW1kBlU |
 | vf_42_redtracker | How to Remove Red Trackers in GTA 6 (Randy's Mamba GT) | 2026-12-04 10:00 | youtube.com/shorts/D21CsyUDcKw |
+| vf_43_bankvault | How to Open a Bank Vault in GTA 6 (Armored Truck Trick) | 2026-12-04 11:00 | youtube.com/shorts/3ZwjnfhYm3c |
