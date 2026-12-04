@@ -1,22 +1,20 @@
 {
- "ok": false,
- "errors": [
-  "2. субтитр висит дольше 1,5 с: ['«CODE 731997» 1.7 с']"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
-  "5. кусок исходника показан второй раз: ['13.6 с']"
+  "5. кусок исходника показан второй раз: ['13.9 с']"
  ],
  "info": {
-  "duration": 14.2,
-  "wps": 4.83,
-  "voice_tempo": 0.979,
+  "duration": 14.4,
+  "wps": 4.99,
+  "voice_tempo": 1.086,
   "lufs": -14.1,
-  "true_peak": -1.2,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 150,
-   "contrast": 58,
-   "sharp": 6757
+   "luma": 143,
+   "contrast": 57,
+   "sharp": 7529
   }
  }
 }
