@@ -1,0 +1,276 @@
+{
+ "key": "f60256c0310c",
+ "tempo": 0.945,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "word": "rob",
+   "start": 0.18,
+   "end": 0.28
+  },
+  {
+   "word": "an",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "word": "armored",
+   "start": 0.42,
+   "end": 0.64
+  },
+  {
+   "word": "truck",
+   "start": 0.64,
+   "end": 0.86
+  },
+  {
+   "word": "in",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "word": "GTA",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "word": "6.",
+   "start": 1.36,
+   "end": 1.9
+  },
+  {
+   "word": "Pay",
+   "start": 1.8,
+   "end": 2.04
+  },
+  {
+   "word": "Yasmani",
+   "start": 2.04,
+   "end": 2.27
+  },
+  {
+   "word": "ten",
+   "start": 2.27,
+   "end": 2.368
+  },
+  {
+   "word": "thousand",
+   "start": 2.368,
+   "end": 2.63
+  },
+  {
+   "word": "dollars",
+   "start": 2.63,
+   "end": 2.86
+  },
+  {
+   "word": "for",
+   "start": 2.86,
+   "end": 3.24
+  },
+  {
+   "word": "a",
+   "start": 3.24,
+   "end": 3.28
+  },
+  {
+   "word": "tip.",
+   "start": 3.26,
+   "end": 3.62
+  },
+  {
+   "word": "The",
+   "start": 3.54,
+   "end": 3.76
+  },
+  {
+   "word": "truck",
+   "start": 3.76,
+   "end": 3.88
+  },
+  {
+   "word": "shows",
+   "start": 3.88,
+   "end": 4.06
+  },
+  {
+   "word": "up",
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "word": "on",
+   "start": 4.2,
+   "end": 4.3
+  },
+  {
+   "word": "your",
+   "start": 4.3,
+   "end": 4.4
+  },
+  {
+   "word": "map.",
+   "start": 4.4,
+   "end": 4.74
+  },
+  {
+   "word": "Bank",
+   "start": 4.7,
+   "end": 4.92
+  },
+  {
+   "word": "trucks",
+   "start": 4.92,
+   "end": 5.06
+  },
+  {
+   "word": "always",
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "word": "drive",
+   "start": 5.28,
+   "end": 5.52
+  },
+  {
+   "word": "downtown.",
+   "start": 5.52,
+   "end": 6.06
+  },
+  {
+   "word": "Wait",
+   "start": 6.04,
+   "end": 6.28
+  },
+  {
+   "word": "until",
+   "start": 6.28,
+   "end": 6.42
+  },
+  {
+   "word": "the",
+   "start": 6.42,
+   "end": 6.56
+  },
+  {
+   "word": "guards",
+   "start": 6.56,
+   "end": 6.76
+  },
+  {
+   "word": "go",
+   "start": 6.76,
+   "end": 6.88
+  },
+  {
+   "word": "inside",
+   "start": 6.88,
+   "end": 7.14
+  },
+  {
+   "word": "to",
+   "start": 7.14,
+   "end": 7.34
+  },
+  {
+   "word": "drop",
+   "start": 7.34,
+   "end": 7.52
+  },
+  {
+   "word": "cash.",
+   "start": 7.52,
+   "end": 8
+  },
+  {
+   "word": "Open",
+   "start": 7.54,
+   "end": 8.18
+  },
+  {
+   "word": "the",
+   "start": 8.18,
+   "end": 8.32
+  },
+  {
+   "word": "back",
+   "start": 8.32,
+   "end": 8.38
+  },
+  {
+   "word": "of",
+   "start": 8.38,
+   "end": 8.5
+  },
+  {
+   "word": "the",
+   "start": 8.5,
+   "end": 8.62
+  },
+  {
+   "word": "truck,",
+   "start": 8.62,
+   "end": 8.9
+  },
+  {
+   "word": "grab",
+   "start": 8.9,
+   "end": 9
+  },
+  {
+   "word": "the",
+   "start": 9,
+   "end": 9.18
+  },
+  {
+   "word": "loot,",
+   "start": 9.18,
+   "end": 9.38
+  },
+  {
+   "word": "then",
+   "start": 9.38,
+   "end": 9.48
+  },
+  {
+   "word": "drive",
+   "start": 9.48,
+   "end": 9.64
+  },
+  {
+   "word": "away",
+   "start": 9.64,
+   "end": 9.84
+  },
+  {
+   "word": "until",
+   "start": 9.84,
+   "end": 10.04
+  },
+  {
+   "word": "your",
+   "start": 10.04,
+   "end": 10.22
+  },
+  {
+   "word": "stars",
+   "start": 10.22,
+   "end": 10.48
+  },
+  {
+   "word": "clear.",
+   "start": 10.48,
+   "end": 10.84
+  }
+ ]
+}
