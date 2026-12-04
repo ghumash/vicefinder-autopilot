@@ -52,3 +52,4 @@
 | vf_43_bankvault | How to Open a Bank Vault in GTA 6 (Armored Truck Trick) | 2026-12-04 11:00 | youtube.com/shorts/3ZwjnfhYm3c |
 | vf_44_blackeagle | Where to Find the Black Eagle Rifle in GTA 6 (Balsero) | 2026-12-04 12:00 | youtube.com/shorts/QPdr7P_eVnc |
 | vf_45_armoredtruck | How to Rob an Armored Truck in GTA 6 (Yasmani's Tip) | 2026-12-04 13:00 | youtube.com/shorts/bBw8I4egUzk |
+| vf_46_gloves | How to Get Gloves in GTA 6 (Mall Rats Trick) | 2026-12-04 14:00 | youtube.com/shorts/Ua1JRk4Em7Y |
