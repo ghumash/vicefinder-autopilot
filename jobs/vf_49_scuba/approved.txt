@@ -1,0 +1,1 @@
+2026-12-04 ok (map ends mid-route, source subscribe overlay in last frame; approved because stock 0)
