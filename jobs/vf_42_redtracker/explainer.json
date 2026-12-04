@@ -1,7 +1,7 @@
 {
  "hook": "Remove *red trackers*",
  "title": "How to Remove Red Trackers in GTA 6 (Randy's Mamba GT)",
- "script": "How to remove red trackers in GTA 6. Work for Randy in Chapter 3. Steal cars from his wish list. In Chapter 4, he calls about a Declasse Mamba GT. Steal it and deliver it. Then Randy calls again. Now any Pay 'n' Spray will register cars with advanced trackers. Register it and the car is yours.",
+ "script": "How to remove red trackers in GTA 6. Work for Randy in Chapter 3. Steal cars from his wish list. You do not need the whole board, but do a bunch of them. In Chapter 4, he calls about a Declasse Mamba GT. Steal it and deliver it. Then Randy calls again. Now any Pay 'n' Spray will register cars with advanced trackers. Register it and the car is yours.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -37,6 +37,13 @@
    "end": 147,
    "x": 960,
    "until": "list"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 128,
+   "end": 131,
+   "x": 960,
+   "until": "them"
   },
   {
    "src": "src/a.mp4",
