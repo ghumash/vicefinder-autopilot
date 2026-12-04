@@ -20,13 +20,23 @@
   "at": "2026-12-04T01:23:13+00:00"
  },
  "tw_2946462230": {
-  "until": 3238,
+  "until": 5038,
   "platform": "twitch",
   "streamer": "ludwig",
   "title": "🔴LETHAL POSTGAME EASTER EGG HUNTING IN GTA 6🔴!MERCH",
   "url": "https://www.twitch.tv/videos/2946462230",
   "page": "https://www.twitch.tv/videos/2946462230",
   "duration": 27058.0,
-  "at": "2026-12-04T02:02:59+00:00"
+  "at": "2026-12-04T03:30:32+00:00"
+ },
+ "tw_2944931492": {
+  "until": 1800,
+  "platform": "twitch",
+  "streamer": "moistcr1tikal",
+  "title": "Gta 6",
+  "url": "https://www.twitch.tv/videos/2944931492",
+  "page": "https://www.twitch.tv/videos/2944931492",
+  "duration": 16280.0,
+  "at": "2026-12-04T03:31:50+00:00"
  }
 }
