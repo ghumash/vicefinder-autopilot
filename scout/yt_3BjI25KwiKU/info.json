@@ -1,0 +1,16 @@
+{
+ "id": "yt_3BjI25KwiKU",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "PhillyBeatzGames",
+ "title": "You're Missing PERMANENT Stat Boosts in GTA 6 (Get Them Before It's Too Late)",
+ "views": 435543,
+ "duration_s": 1134,
+ "url": "https://www.youtube.com/watch?v=3BjI25KwiKU",
+ "query": "gta 6 permanent stamina increase",
+ "topic": "permanent stamina increase",
+ "via": "компьютер Тиграна (YouTube не пускает GitHub)",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-i', 'C:\\\\Users\\\\Tigran\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\64c765a9068326e2\\\\f38a1d94-31ab-4f7e-bbc5-2ae1139e38aa\\\\scratchpad\\\\vfrepo\\\\work\\\\scout\\\\yt_3BjI25KwiKU_raw.mp4', '-vf', 'scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-",
+ "found": "2026-12-03T21:14:29+00:00"
+}

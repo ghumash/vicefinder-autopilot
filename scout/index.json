@@ -1310,8 +1310,8 @@
   "url": "https://www.youtube.com/watch?v=GN3y7scpMYw"
  },
  "yt_7vJqftMQDZ8": {
-  "status": "error",
-  "found": "2026-12-03T20:52:23+00:00",
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
   "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8"
  },
  "yt_d0C9-9kP368": {
@@ -1320,8 +1320,8 @@
   "url": "https://www.youtube.com/watch?v=d0C9-9kP368"
  },
  "yt_X8y0Bp24IsM": {
-  "status": "error",
-  "found": "2026-12-03T20:52:23+00:00",
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
   "url": "https://www.youtube.com/watch?v=X8y0Bp24IsM"
  },
  "yt_Onxy_6VPsQg": {
@@ -1363,5 +1363,55 @@
   "status": "new",
   "found": "2026-12-03T23:54:16+00:00",
   "url": "https://kick.com/dasgasd3m/clips/clip_01M8VDBX0D5B0BCXBX0BKMQ459"
+ },
+ "yt_UJUjovVVeVw": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=UJUjovVVeVw"
+ },
+ "yt_FeZgt7pZ7NI": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=FeZgt7pZ7NI"
+ },
+ "yt_cVBUlscWYR0": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=cVBUlscWYR0"
+ },
+ "yt_3BjI25KwiKU": {
+  "status": "error",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=3BjI25KwiKU"
+ },
+ "yt_z7BAbUlQXgE": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=z7BAbUlQXgE"
+ },
+ "yt_KzKFKVAxt0c": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=KzKFKVAxt0c"
+ },
+ "yt_GJw1eth5m1M": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=GJw1eth5m1M"
+ },
+ "yt_1yL-x37Z1kA": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=1yL-x37Z1kA"
+ },
+ "yt_ccywZF_WQQ8": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=ccywZF_WQQ8"
+ },
+ "yt_8N2RbT9IKRc": {
+  "status": "new",
+  "found": "2026-12-03T21:14:29+00:00",
+  "url": "https://www.youtube.com/watch?v=8N2RbT9IKRc"
  }
 }

@@ -1,0 +1,17 @@
+[0.0] There I am.
+[45.6] Watch the road, asshat!
+[49.0] Oh, God.
+[49.4] Has this been a wild trip or what?
+[60.0] I'm not sure what's going on.
+[90.0] I'm sorry.
+[100.2] All units, please be advised.
+[109.8] Receiving reports of an explosion near Keen Lando.
+[110.0] Origin and cause unknown.
+[115.3] Standby for further details.
+[114.7] All units, please be advised.
+[120.0] Receiving reports of an explosion near Keen Lando.
+[120.7] Origin and cause unknown.
+[122.7] Standby for further details.
+[126.2] Stand by for the service of the kill.
+[156.2] I'm going to go to the next one.
+[186.2] Thank you.

@@ -4,12 +4,17 @@
  "platform": "youtube",
  "streamer": "SubscribeForTacos",
  "title": "How to Unlock the Hidden Military Bunker in GTA 6 (Free Tank + Legendary Weapons)",
- "views": 148393,
- "duration_s": 694,
+ "views": 148636,
+ "duration_s": 693.3,
  "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8",
  "query": "gta 6 secret bunker location",
  "topic": "secret bunker",
- "status": "error",
- "error": "Command '['yt-dlp', '-q', '--no-warnings', '--cookies', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/yt_cookies.txt', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder",
- "found": "2026-12-03T20:52:23+00:00"
+ "via": "компьютер Тиграна (YouTube не пускает GitHub)",
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "yt_7vJqftMQDZ8.mp4",
+ "status": "new",
+ "found": "2026-12-03T21:14:29+00:00"
 }
