@@ -1,23 +1,98 @@
 {
  "hook": "Free *Scuba Gear* location",
  "title": "Where to Find Free Scuba Gear in GTA 6 (Key Lento)",
- "script": "Where to find free scuba gear in GTA 6. Go to Key Lento. Find Jason's house and walk out onto the dock behind it. Climb into the fishing boat. The scuba gear sits next to the fishing rods. Interact with it to equip. Gear missing? Head to Kenton's Island Dreams dock and use the dive boat there.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "script": "Where to find free scuba gear in GTA 6. Go to Key Lento. Find Jason's house and walk out onto the dock behind it. Climb into the fishing boat. The scuba gear sits next to the fishing rods. Interact with it to equip. Gear missing? Players report saving and reloading brings it back. Or head to Kenton's Island Dreams dock and use the dive boat there.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
- "sources": [{"file": "src/a.mp4", "vf_asset": "yt_X8y0Bp24IsM.mp4"}],
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_X8y0Bp24IsM.mp4"
+  }
+ ],
  "shots": [
-  {"src": "src/a.mp4", "start": 164.0, "end": 167.0, "x": 960, "until": "gear"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [3260, 6570], "until": "Lento"},
-  {"src": "src/a.mp4", "start": 84.0, "end": 87.0, "x": 960, "until": "house"},
-  {"src": "src/a.mp4", "start": 96.0, "end": 99.0, "x": 960, "until": "dock"},
-  {"src": "src/a.mp4", "start": 106.0, "end": 109.0, "x": 960, "until": "boat"},
-  {"src": "src/a.mp4", "start": 168.0, "end": 171.0, "x": 960, "until": "rods"},
-  {"src": "src/a.mp4", "start": 172.0, "end": 175.0, "x": 960, "until": "missing"},
-  {"src": "src/a.mp4", "start": 44.0, "end": 47.0, "x": 960, "until": "dock"},
-  {"src": "src/a.mp4", "start": 58.0, "end": 61.0, "x": 960}
+  {
+   "src": "src/a.mp4",
+   "start": 164,
+   "end": 167,
+   "x": 960,
+   "until": "gear"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3260,
+    6570
+   ],
+   "until": "Lento"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 96,
+   "end": 99,
+   "x": 960,
+   "until": "house"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 100,
+   "end": 103,
+   "x": 960,
+   "until": "dock"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 106,
+   "end": 109,
+   "x": 960,
+   "until": "boat"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 168,
+   "end": 171,
+   "x": 960,
+   "until": "rods"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 172,
+   "end": 175,
+   "x": 960,
+   "until": "equip"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 176,
+   "end": 179,
+   "x": 960,
+   "until": "reloading"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 67,
+   "x": 960,
+   "until": "dock"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64,
+   "x": 960
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "FREE *SCUBA GEAR*", "badge": "WHERE TO FIND"},
+ "cover": {
+  "text": "FREE *SCUBA GEAR*",
+  "badge": "WHERE TO FIND"
+ },
  "credit": "Gameplay: GosuNoob (YouTube) - https://www.youtube.com/watch?v=X8y0Bp24IsM"
 }

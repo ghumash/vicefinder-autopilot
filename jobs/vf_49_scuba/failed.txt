@@ -1,6 +1,0 @@
-[0;93m2026-12-04 11:55:51.111012331 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_49_scuba/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_49_scuba/clip.mp4 (11.8 с, слов 57, -14.0 LUFS)
-check vf_49_scuba: ОШИБКИ {'duration': 11.8, 'wps': 4.88, 'voice_tempo': 0.975, 'lufs': -14.0, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 96, 'contrast': 64, 'sharp': 953}}
-  ✗ 1. длина 11.8 с, нужно 12-35 с
-  ! 13. Demucs снял только 0.2 дБ: в исходнике чужой монтаж (музыка, эффекты) - лучше кадры из стрима или клипа 1080p
