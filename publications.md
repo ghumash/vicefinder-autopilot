@@ -55,3 +55,4 @@
 | vf_46_gloves | How to Get Gloves in GTA 6 (Mall Rats Trick) | 2026-12-04 14:00 | youtube.com/shorts/Ua1JRk4Em7Y |
 | vf_47_bunkertank | How to Get a Free Tank in GTA 6 (Secret Bunker Codes) | 2026-12-04 15:00 | youtube.com/shorts/BQQ3n-b2zRc |
 | vf_48_skyline | Where to Find a Free Skyline in GTA 6 (Capri Container) | 2026-12-04 16:00 | youtube.com/shorts/v3QKqhYzyqA |
+| vf_49_scuba | Where to Find Free Scuba Gear in GTA 6 (Key Lento) | 2026-12-04 17:00 | youtube.com/shorts/mNcAB7SsgiI |
