@@ -67,6 +67,9 @@ STOP = set("gta 6 vi how to get find where is the a an in location locations of 
 KICK_LIVE = "https://kick.com/stream/livestreams/en?page={}&limit=24&subcategory=grand-theft-auto-vi&sort=desc"
 NOISE = re.compile(r"leak|release|trailer|when|price|preorder|pre-order|preload|download|mobile|apk|vs|gta ?5|"
                    r"reaction|news|rumou?r|map size|pc requirements|ps5 pro", re.I)   # не how-to
+HOWTO = re.compile(r"how to|where (to|is|are)|location|find|get |getting|free|unlock|secret|hidden|rare|guide|tutorial"
+                   r"|money|cash|million|\$\d|spawn|easter egg|\btips?\b|mission|\bbeat\b|complete", re.I)   # подпись how-to
+FUN = re.compile(r"funny|\blol\b|lmao|😂|🤣|meme|\bfails?\b|troll|prank|ragdoll|chaos|\bvs\b|reaction|\bedit\b", re.I)  # не how-to
 SUGGEST = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&q="
 DEMAND_PREFIXES = ["gta 6 how to ", "gta 6 where to find ", "gta 6 where is ", "gta 6 how to get ",
                    "gta 6 how to unlock ", "gta 6 secret ", "gta 6 location ", "gta 6 mission "]
@@ -232,7 +235,8 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
 
 # ---------- Reels-гайды Instagram (API Meta Business Discovery) ----------
 def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[dict]:
-    """Свежие Reels авторов из sources.json «instagram» (только бизнес/авторские аккаунты - их читает API).
+    """Свежие Reels авторов из sources.json «instagram» и «instagram_howto» (у тех - только how-to по подписи)
+    (только бизнес/авторские аккаунты - их читает API).
     fetch(username) -> список media (подменяется в тестах)."""
     tok, me = os.environ.get("VF_IG_TOKEN", "").strip(), os.environ.get("VF_IG_USER_ID", "").strip()
     if fetch is None:
@@ -247,7 +251,8 @@ def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[di
             return get_json(f"{IG_API}/{me}?{q}")["business_discovery"]["media"]["data"]
     now = datetime.now(timezone.utc)
     out = []
-    for u in src.get("instagram", []):
+    mixed = set(src.get("instagram_howto", []))          # авторы, у которых и смешное: берём только how-to (Тигран 2026-12-04)
+    for u in [*src.get("instagram", []), *sorted(mixed)]:
         try:
             media = fetch(u)
         except Exception as e:  # noqa: BLE001
@@ -258,6 +263,10 @@ def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[di
             ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
             if (cid in seen or m.get("media_type") != "VIDEO" or not m.get("media_url") or now - ts > IG_FRESH
                     or m.get("permalink") in known or not GTA6.search(m.get("caption") or "")):
+                continue
+            cap = m.get("caption") or ""
+            if u in mixed and (not HOWTO.search(cap) or FUN.search(cap) or NOISE.search(cap)):
+                seen[cid] = "not-howto"
                 continue
             out.append({"id": cid, "kind": "clip", "platform": "instagram", "streamer": u,
                         "title": (m.get("caption") or "").split(chr(10))[0][:150], "views": m.get("like_count") or 0,
