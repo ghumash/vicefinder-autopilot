@@ -1,45 +1,45 @@
 {
- "key": "66c73f20820a",
- "tempo": 0.975,
+ "key": "d9e5bf253b6c",
+ "tempo": 1.088,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.06
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.06,
-   "end": 0.16
+   "start": 0.1,
+   "end": 0.14
   },
   {
    "word": "find",
-   "start": 0.16,
+   "start": 0.12,
    "end": 0.3
   },
   {
    "word": "free",
    "start": 0.3,
-   "end": 0.46
+   "end": 0.44
   },
   {
    "word": "scuba",
-   "start": 0.46,
-   "end": 0.74
+   "start": 0.44,
+   "end": 0.72
   },
   {
    "word": "gear",
-   "start": 0.74,
+   "start": 0.72,
    "end": 0.9
   },
   {
    "word": "in",
    "start": 0.9,
-   "end": 1.06
+   "end": 1.04
   },
   {
    "word": "GTA",
-   "start": 1.06,
+   "start": 1.04,
    "end": 1.42
   },
   {
@@ -49,243 +49,288 @@
   },
   {
    "word": "Go",
-   "start": 1.9,
+   "start": 1.82,
    "end": 2
   },
   {
    "word": "to",
    "start": 2,
-   "end": 2.14
+   "end": 2.1
   },
   {
    "word": "Key",
-   "start": 2.14,
-   "end": 2.313
+   "start": 2.1,
+   "end": 2.26
   },
   {
    "word": "Lento.",
-   "start": 2.313,
-   "end": 2.66
+   "start": 2.26,
+   "end": 2.58
   },
   {
    "word": "Find",
-   "start": 2.66,
-   "end": 2.9
+   "start": 2.62,
+   "end": 2.82
   },
   {
    "word": "Jason's",
-   "start": 2.9,
-   "end": 3.28
+   "start": 2.82,
+   "end": 3.18
   },
   {
    "word": "house",
-   "start": 3.28,
-   "end": 3.46
+   "start": 3.18,
+   "end": 3.34
   },
   {
    "word": "and",
-   "start": 3.46,
-   "end": 3.64
+   "start": 3.34,
+   "end": 3.5
   },
   {
    "word": "walk",
-   "start": 3.64,
-   "end": 3.82
+   "start": 3.5,
+   "end": 3.68
   },
   {
    "word": "out",
-   "start": 3.82,
-   "end": 3.94
+   "start": 3.68,
+   "end": 3.82
   },
   {
    "word": "onto",
-   "start": 3.94,
-   "end": 4.12
+   "start": 3.82,
+   "end": 3.96
   },
   {
    "word": "the",
    "start": 3.96,
-   "end": 4.26
+   "end": 4.1
   },
   {
    "word": "dock",
-   "start": 4.26,
-   "end": 4.38
+   "start": 4.1,
+   "end": 4.22
   },
   {
    "word": "behind",
-   "start": 4.38,
-   "end": 4.64
+   "start": 4.22,
+   "end": 4.48
   },
   {
    "word": "it.",
-   "start": 4.64,
-   "end": 4.88
+   "start": 4.48,
+   "end": 4.72
   },
   {
    "word": "Climb",
-   "start": 4.88,
-   "end": 5.08
+   "start": 4.64,
+   "end": 4.86
   },
   {
    "word": "into",
-   "start": 5.08,
-   "end": 5.24
+   "start": 4.86,
+   "end": 5
   },
   {
    "word": "the",
-   "start": 5.24,
-   "end": 5.34
+   "start": 5,
+   "end": 5.12
   },
   {
    "word": "fishing",
-   "start": 5.34,
-   "end": 5.52
+   "start": 5.12,
+   "end": 5.26
   },
   {
    "word": "boat.",
-   "start": 5.52,
-   "end": 5.84
+   "start": 5.26,
+   "end": 5.6
   },
   {
    "word": "The",
-   "start": 5.8,
-   "end": 5.98
+   "start": 5.58,
+   "end": 5.72
   },
   {
    "word": "scuba",
-   "start": 5.98,
-   "end": 6.16
+   "start": 5.72,
+   "end": 5.9
   },
   {
    "word": "gear",
-   "start": 6.16,
-   "end": 6.32
+   "start": 5.9,
+   "end": 6.08
   },
   {
    "word": "sits",
-   "start": 6.32,
-   "end": 6.54
+   "start": 6.08,
+   "end": 6.28
   },
   {
    "word": "next",
-   "start": 6.54,
-   "end": 6.66
+   "start": 6.28,
+   "end": 6.44
   },
   {
    "word": "to",
-   "start": 6.66,
-   "end": 6.8
+   "start": 6.44,
+   "end": 6.58
   },
   {
    "word": "the",
-   "start": 6.8,
-   "end": 6.88
+   "start": 6.58,
+   "end": 6.68
   },
   {
    "word": "fishing",
-   "start": 6.88,
-   "end": 7.08
+   "start": 6.68,
+   "end": 6.86
   },
   {
    "word": "rods.",
-   "start": 7.08,
-   "end": 7.58
+   "start": 6.86,
+   "end": 7.22
   },
   {
    "word": "Interact",
-   "start": 7.58,
-   "end": 7.82
+   "start": 7.22,
+   "end": 7.54
   },
   {
    "word": "with",
-   "start": 7.82,
-   "end": 7.98
+   "start": 7.54,
+   "end": 7.68
   },
   {
    "word": "it",
-   "start": 7.98,
-   "end": 8.06
+   "start": 7.68,
+   "end": 7.74
   },
   {
    "word": "to",
-   "start": 8.06,
-   "end": 8.16
+   "start": 7.74,
+   "end": 7.86
   },
   {
    "word": "equip.",
-   "start": 8.16,
-   "end": 8.48
+   "start": 7.86,
+   "end": 8.06
   },
   {
    "word": "Gear",
-   "start": 8.56,
-   "end": 8.78
+   "start": 8.2,
+   "end": 8.38
   },
   {
    "word": "missing?",
+   "start": 8.38,
+   "end": 8.78
+  },
+  {
+   "word": "Players",
    "start": 8.78,
-   "end": 9.2
+   "end": 9.06
   },
   {
-   "word": "Head",
-   "start": 9.2,
-   "end": 9.3
+   "word": "report",
+   "start": 9.06,
+   "end": 9.32
   },
   {
-   "word": "to",
-   "start": 9.3,
-   "end": 9.42
-  },
-  {
-   "word": "Kenton's",
-   "start": 9.42,
-   "end": 9.68
-  },
-  {
-   "word": "Island",
-   "start": 9.68,
-   "end": 9.8
-  },
-  {
-   "word": "Dreams",
-   "start": 9.8,
-   "end": 10.04
-  },
-  {
-   "word": "dock",
-   "start": 10.04,
-   "end": 10.32
+   "word": "saving",
+   "start": 9.32,
+   "end": 9.62
   },
   {
    "word": "and",
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "word": "reloading",
+   "start": 9.8,
+   "end": 10.12
+  },
+  {
+   "word": "brings",
+   "start": 10.12,
+   "end": 10.32
+  },
+  {
+   "word": "it",
    "start": 10.32,
-   "end": 10.52
+   "end": 10.46
   },
   {
-   "word": "use",
-   "start": 10.52,
-   "end": 10.64
+   "word": "back.",
+   "start": 10.46,
+   "end": 10.62
   },
   {
-   "word": "the",
-   "start": 10.64,
+   "word": "Or",
+   "start": 10.62,
    "end": 10.8
   },
   {
-   "word": "dive",
+   "word": "head",
    "start": 10.8,
-   "end": 11
+   "end": 10.98
+  },
+  {
+   "word": "to",
+   "start": 10.98,
+   "end": 11.12
+  },
+  {
+   "word": "Kenton's",
+   "start": 11.12,
+   "end": 11.36
+  },
+  {
+   "word": "Island",
+   "start": 11.36,
+   "end": 11.56
+  },
+  {
+   "word": "Dreams",
+   "start": 11.56,
+   "end": 11.84
+  },
+  {
+   "word": "dock",
+   "start": 11.58,
+   "end": 12.14
+  },
+  {
+   "word": "and",
+   "start": 12.14,
+   "end": 12.34
+  },
+  {
+   "word": "use",
+   "start": 12.34,
+   "end": 12.48
+  },
+  {
+   "word": "the",
+   "start": 12.48,
+   "end": 12.62
+  },
+  {
+   "word": "dive",
+   "start": 12.62,
+   "end": 12.82
   },
   {
    "word": "boat",
-   "start": 11,
-   "end": 11.14
+   "start": 12.82,
+   "end": 13.02
   },
   {
    "word": "there.",
-   "start": 11.14,
-   "end": 11.68
+   "start": 13.02,
+   "end": 13.68
   }
  ]
 }
