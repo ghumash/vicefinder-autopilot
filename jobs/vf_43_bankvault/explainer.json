@@ -1,0 +1,90 @@
+{
+ "hook": "Open a *bank vault*",
+ "title": "How to Open a Bank Vault in GTA 6 (Armored Truck Trick)",
+ "script": "How to open a bank vault in GTA 6. From Chapter 4, you cannot crack it yourself. An armored truck must visit the bank first. Trucks drive set routes around Downtown and Ocean Beach. Follow one to a big bank. When the guard walks in, the vault opens. Sneak in through the back door. Bring your partner, there is more loot than one bag.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_KzKFKVAxt0c.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 3,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 19,
+   "x": 960,
+   "until": "yourself"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 110,
+   "end": 113,
+   "x": 960,
+   "until": "visit"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 65,
+   "x": 960,
+   "until": "Beach"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 39,
+   "x": 960,
+   "until": "bank"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 72,
+   "end": 75,
+   "x": 960,
+   "until": "vault"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 55,
+   "x": 960,
+   "until": "door"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98,
+   "end": 101,
+   "x": 960,
+   "until": "loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 120,
+   "end": 123,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "OPEN *ANY* VAULT",
+  "badge": "HOW TO"
+ },
+ "credit": "Gameplay: Gamers Heroes (YouTube) - https://www.youtube.com/watch?v=KzKFKVAxt0c"
+}
