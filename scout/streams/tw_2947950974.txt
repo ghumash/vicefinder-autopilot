@@ -1350,3 +1350,460 @@
 [5365.2] Oh, we cruisin' My favorite things to do in this game.
 [5383.3] Very soon.
 [5391.4] I'm sorry.
+[5400.0] You Oh!
+[5428.5] He's fine.
+[5429.5] Oh!
+[5435.5] Very zen chat, very zen.
+[5448.8] I hope driving motorcycles in Cyberpunk 2 feels as good as this.
+[5455.0] It's like a dream.
+[5477.5] I just realized there's not enough motorcycle racing games.
+[5481.3] I don't know if the Gran Turismo for motorcycles are.
+[5489.3] Is that a thing?
+[5493.7] If it is, I don't know what it is.
+[5505.6] Is that it?
+[5507.5] That was it.
+[5511.0] Next action.
+[5511.7] Bryce, tell us all how you are turning the world of men
+[5514.4] upside down.
+[5515.1] How you're taking the testosterone from, taking masculine to the wind, making
+[5519.5] mama's boys cry with your...
+[5521.1] Whoa, Richard, am I allowed to speak here?
+[5524.6] Somebody turn the old guy's mic down before I get slapped with
+[5527.4] another tortured metaphor.
+[5528.5] Hey, let's give it up for Richard Basham retiring.
+[5532.4] Yeah!
+[5533.5] Yeah!
+[5534.3] Oh, very good, Bryce.
+[5536.7] Good burn, sick burn.
+[5538.4] Isn't that what you kids say?
+[5540.0] Back in the 90s, when you were playing pocket hockey with the
+[5543.0] other...
+[5543.2] Ma says this neighborhood's got a lot of potential.
+[5545.5] Oh, really?
+[5546.0] Where?
+[5548.1] Just around, I guess.
+[5551.2] She said a couple of properties over here are gonna be on
+[5553.1] the market soon.
+[5553.9] Yeah, well, nothing wrong with a fixer-upper.
+[5556.3] Yeah, get your hands dirty.
+[5558.6] Yeah, they'd get dirty around here.
+[5561.1] I lived in worse.
+[5562.7] We haven't even seen a rat yet, so that's a good sign.
+[5566.6] Oh, there's one.
+[5569.9] Give it a couple years.
+[5570.9] Turn this place into stockyard in no time.
+[5573.0] week a little louder Bryce I'm not sure every dog in Vice
+[5575.8] City heard you all right time out time out the more we
+[5578.2] fight the more the traders win am I right I agree we
+[5581.3] need to turn our anger on the real enemy we need to
+[5583.4] be more like the revolutionary war than the silver what's this the
+[5586.5] revolutionary war when men were so manly even though they wore wigs
+[5589.9] and makeup they would still be able to kick the ass yeah
+[5592.3] bro I get it fuck yeah okay you too good you talk
+[5599.1] all this What?
+[5600.4] What is this?
+[5603.0] Whatever.
+[5604.0] Just being friendly.
+[5605.7] Sure.
+[5608.4] I don't like this.
+[5612.3] Let me tell you something.
+[5613.8] Everybody down here is so fucking slow.
+[5615.8] This morning I was trying to get a...
+[5617.6] Knock it all.
+[5619.4] I really thought he saved the day.
+[5640.1] What a weird situation.
+[5644.9] That's weird.
+[5646.8] Like, what is that truck doing?
+[5651.5] Did I save?
+[5652.1] No.
+[5652.5] Am I still professional?
+[5654.1] I don't know.
+[5654.7] Probably not.
+[5655.9] Oh, professional.
+[5657.9] Professional.
+[5658.5] Somehow still professional.
+[5659.6] Yes.
+[5661.0] Somehow.
+[5669.9] Okay, no collectibles or anything in here.
+[5678.5] All right.
+[5686.9] Hmm.
+[5691.1] Lucia needs to visit the ATM, probably.
+[5693.9] Oh, yeah.
+[5696.5] Brown rat.
+[5697.2] Nice.
+[5702.3] What else are we looking at here?
+[5704.5] We got another structure at the end of this area.
+[5707.0] Let's go look at that.
+[5714.4] Grant says, you worry about the professional thing way too much.
+[5716.3] I rarely ever go for non-fatal shots.
+[5718.0] My character is still professional.
+[5718.9] Just don't murder civilians.
+[5719.8] Yeah, that's what I'm doing.
+[5721.0] Just not murdering civilians.
+[5721.6] I still like to check all the time.
+[5722.9] I definitely got to hardened a few times.
+[5725.7] So I'm just kind of making sure I don't dip back into
+[5727.6] it.
+[5728.7] Remember cruising USA red lines?
+[5729.9] Hell yeah, I've been.
+[5737.0] Hey, Mr.
+[5738.5] Snobbler.
+[5739.1] Thank you so much, man.
+[5741.9] Appreciate that, bud.
+[5744.3] Uh-oh.
+[5744.8] That worked.
+[5746.8] There we go.
+[5750.2] Thanks, man.
+[5755.0] Wow.
+[5756.5] That was going places, wasn't it?
+[5762.9] Oh, bummer.
+[5768.9] Okay.
+[5773.6] This is it.
+[5778.5] Hey, I'm at the hangar.
+[5779.6] Hey, good to be back at South Point?
+[5781.8] I love this guy.
+[5782.0] No IAA this time, huh?
+[5785.3] Okay, brother.
+[5786.8] Check your plane.
+[5787.8] Check your cell.
+[5788.5] I'll let you know when to roll out.
+[5791.6] The Hawk.
+[5792.0] Oh, I know.
+[5792.3] Thank you.
+[5794.4] Yeah, I have the option to put up messages just so people
+[5796.5] can read it or TTS it.
+[5801.8] Jay Bird, you there?
+[5803.3] Here.
+[5803.6] We're good to go?
+[5804.4] We're good, brother.
+[5805.5] Just got to go ahead.
+[5806.7] I'm sending you the coordinates for the collection now.
+[5809.5] Thanks, man.
+[5810.2] Alright, we gotta have this stuff picked up and kicked out by
+[5812.6] 8 o'clock.
+[5813.4] So you better run wide open.
+[5815.4] Hey, you know, I once got grounded at South Point.
+[5818.9] Uh-huh.
+[5819.8] Decades ago.
+[5821.3] Chased through a storm by the cartel.
+[5823.3] Took my chances and landed in the fall.
+[5824.8] I holed up in that busted old hangar for three days.
+[5829.1] Living off old Mary Jane and B.J.
+[5831.7] Kind of how I pictured my retirement.
+[5833.5] I'm not far off, huh?
+[5835.1] Woo!
+[5840.1] That is gorgeous.
+[5842.4] Our supplier just missed us.
+[5843.9] They're having a bit of an issue with some of their competitors
+[5845.9] down there.
+[5846.6] Sounds like an attempt at a hostile takeover, but don't get suckered
+[5850.2] in, all right?
+[5851.2] All right.
+[5851.8] Get in, get the good stuff, and get on out of there.
+[5856.8] Okay.
+[5862.4] Wait, am I landing?
+[5872.2] Shit.
+[5873.3] Come on, let's grab it and go.
+[5875.0] Look at the wheels on this thing.
+[5902.5] Units be advised.
+[5903.8] We are receiving a chance of a disturbance in grass river.
+[5906.7] Leave me alone.
+[5908.8] No information available on our suspect.
+[5935.1] Hey, that was pretty messy, man.
+[5936.9] Oh, shit.
+[5937.7] Really?
+[5938.9] You okay?
+[5939.9] Did he get stuck?
+[5941.2] Yeah, I got it.
+[5942.7] I don't think your contact's okay.
+[5944.3] Ah, whatever.
+[5945.3] He's a tough nut.
+[5946.3] He'll work it out.
+[5947.2] You know the drill.
+[5947.9] Kick him out, fly low, don't get caught, et cetera.
+[5951.9] Yep, no problem.
+[5953.0] And remember, no testing the product.
+[5956.6] Lord knows it's tempting, but sweet lady cocaine, she's a lousy copilot.
+[5961.6] I need to know where to go.
+[5967.7] I could be flying like the wrong direction.
+[5969.9] Where am I going?
+[5972.1] Are you seriously?
+[5972.8] Oh, I still have to lose the cops, bro?
+[5974.6] Come on, man.
+[5980.4] I need my waypoints, bro.
+[5981.7] The suspect is still at large.
+[5987.8] Oh, my Lord.
+[5989.4] Yeah, I was flying the exact opposite direction.
+[5991.9] I don't know if I'm going to be able to even do
+[5993.1] this now.
+[5996.3] Okay, we got to go here first.
+[5997.1] Okay.
+[6000.4] That was real dumb.
+[6001.3] They should not take the objectives off the map when you're being
+[6003.4] chased by the cops.
+[6004.3] Like, I don't know why they do that.
+[6006.0] It's a weird decision.
+[6006.9] It screwed me multiple times.
+[6008.4] It just screwed me again.
+[6009.7] I don't know what the thinking there was.
+[6012.3] I think they were maybe thinking, like, don't clutter up the mini-map,
+[6015.6] but it's a weird decision.
+[6019.5] We tried the checkpoint.
+[6020.4] Maybe.
+[6021.5] Oh, chat's saying I was on the ground for too long.
+[6023.1] Oh, you think so?
+[6026.0] So if I would have just run and grabbed the bag and
+[6027.7] got back in and taken off, they wouldn't have seen me.
+[6030.5] Maybe that's it.
+[6034.9] Could be.
+[6037.0] We'll still see if we can do it.
+[6037.8] If the time it becomes a factor, we'll restart.
+[6051.3] Next up, let's go to here.
+[6055.8] You got it.
+[6063.4] Hey, while we're going through the basics, do you know the optimal
+[6066.1] disguise for eluding an IAA track net?
+[6069.7] I don't know.
+[6070.8] Am I going to need to?
+[6071.7] Hey, man, always be prepared.
+[6073.2] The answer is full frontal nudity.
+[6075.8] Oh, that seems unlikely.
+[6078.2] Exactly, Jay Bird.
+[6079.6] Got it in one.
+[6081.1] No one expects the nudist, and no one can look him in
+[6083.8] the eye either.
+[6084.7] I've been trapped inside a men's locker room in Panama with special
+[6087.5] ops.
+[6091.1] Oh God.
+[6103.9] Interesting.
+[6104.6] That's actually pretty great.
+[6117.0] I'm trying, bro.
+[6124.6] I think we have to deliver what?
+[6125.0] By 8?
+[6125.3] He said?
+[6142.0] Okay.
+[6146.5] It's gonna be tight.
+[6153.0] Hey, you ever join the Mile High Club?
+[6155.9] Well, no right way to interact, but you.
+[6158.4] Oh, well then.
+[6161.5] It'd be kind of practical in here, huh?
+[6164.0] Sure.
+[6164.8] Not the cockpit.
+[6165.3] The cockpit.
+[6170.8] Nice, nice.
+[6179.5] 720.
+[6182.4] 720.
+[6190.6] This is going to be tight.
+[6193.7] This is going to be tight.
+[6213.1] Which one's closer?
+[6215.8] This one.
+[6223.5] And then we got it.
+[6226.1] I think we got it.
+[6237.8] Good.
+[6238.9] No such thing as a deal with these people, man.
+[6241.0] I learned that the hard way.
+[6242.4] Whatever the fence throw at you, remember, you're on your own.
+[6247.2] Damn.
+[6247.6] Okay.
+[6249.7] Under bridges is stunts as well?
+[6251.3] Yeah, if I'm going to do stunts in planes, I don't want
+[6253.3] to do it during a mission.
+[6254.5] Because if I screw up one of those stunts, that's another...
+[6256.2] That's like 10 minutes of flying like this, right?
+[6259.6] We'll play a little safe.
+[6260.9] Oh, good job.
+[6262.0] Okay.
+[6277.2] Are y'all good?
+[6277.1] Uh, also.
+[6290.9] Boop.
+[6291.9] Yep, all done.
+[6293.9] All right, Pete.
+[6294.8] Deliveries made.
+[6295.6] All of them made.
+[6297.2] Your speed reminds me of a pilot I used to fly with
+[6300.4] I mean holy shit the space agency could learn to figure this
+[6303.6] guy so fast I love these flying missions.
+[6324.7] They're so chill.
+[6341.1] Oh, wait.
+[6380.5] Beautiful.
+[6384.0] Okay.
+[6385.7] I've sent you your pay.
+[6386.0] Don't sniff it all at once.
+[6388.6] Love it, dude.
+[6389.4] Thanks, Pete.
+[6391.4] What a bro.
+[6395.2] Love it.
+[6395.8] 20K too.
+[6396.8] Hell yeah, man.
+[6397.7] All right, chat.
+[6398.7] Quick bio break.
+[6399.7] I'll be back in one second.
+[6401.2] Plan right now is I'm going to take a super fast break.
+[6404.3] Just a few minutes.
+[6405.3] When I get back, we're going to play this for another about
+[6407.0] 20 minutes.
+[6408.2] and then at 10 a.m.
+[6409.4] we are switching over for my first look at warhammer 40k dawn
+[6412.9] of war 4 so mods you know what to do i'll be
+[6417.9] back in just a minute oh before i go red eye gaming
+[6420.7] super chat loving the streams just beat the game yesterday with 110
+[6425.0] hours played and i feel so lost now like what do i
+[6428.0] play lol oh i know but hey if there's if there's one
+[6430.8] time that you've had a an amazing amount of new games to
+[6433.8] pick from it's right now hopefully you can find some Ko is
+[6436.8] going to sniff the product.
+[6437.9] I will obviously.
+[6439.9] All right.
+[6439.8] I'll be back in just a few minutes.
+[6440.9] Mods, you know what to do?
+[6441.8] BRB?
+[6441.6] BRB?
+[6445.0] Thank you.
+[6475.0] you Thank you.
+[6535.0] Thank you.
+[6565.0] Thank you.
+[6595.0] Thank you.
+[6600.0] Thank you.
+[6630.0] Thank you.
+[6660.0] Music thank you so much for waiting.
+[6694.5] I appreciate that, guys.
+[6696.6] Okay.
+[6700.1] Awesome.
+[6701.4] Let's do it.
+[6703.7] Oh.
+[6705.7] What went wrong?
+[6707.1] Bad planning.
+[6713.7] Pouring out for all those guys.
+[6715.0] They deserve better.
+[6716.2] At least they went down effing shit up.
+[6721.2] Yeah, that whole situation, man, that whole quest line is just like,
+[6723.8] ugh.
+[6726.0] Does not feel good.
+[6729.1] Um, buy a fishing lure.
+[6734.6] Hell yeah.
+[6736.2] Go to the building north of the airstrip.
+[6740.1] This one?
+[6743.0] I think we already went there.
+[6744.8] That's where we did that mission earlier, right?
+[6747.8] Or is that a different airstrip?
+[6750.1] Of course.
+[6750.5] Damn, okay.
+[6753.1] This ain't about race, okay?
+[6754.8] It's about culture.
+[6756.7] Wait.
+[6757.2] Oh, no, that's a different one.
+[6758.7] I mean, look at Reggie Pierce.
+[6760.5] This isn't the one with the beat-up radio tower, or radar tower,
+[6763.2] is it?
+[6762.5] No mental acuity, no mental fortitude.
+[6765.6] What's that about?
+[6767.0] Maybe if his father was in his life teaching him right from
+[6769.6] wrong, he could fucking focus on the biggest play of the game,
+[6772.9] okay?
+[6773.0] I mean we're talking about, you know, these guys, they grew up,
+[6776.1] they don't got, they don't got the kind of home life you
+[6777.9] need.
+[6780.6] Oh, no, no, no, this is...
+[6783.9] Wait, I don't remember this one having a fence.
+[6786.5] Um.
+[6799.4] What?
+[6800.6] This is it.
+[6801.7] From my tree.
+[6803.0] This was in the orb.
+[6804.4] Oh shit.
+[6807.3] Oh shit after you We found it we found it somebody looks
+[6819.7] a bit fancy What is this place?
+[6834.6] We had a dream.
+[6836.3] We got abducted by an alien.
+[6838.9] And we went through these really weird things.
+[6842.5] Oh god, what was the code?
+[6843.4] It was 4...
+[6844.3] 4132?
+[6847.1] 4132.
+[6848.2] 4132.
+[6848.9] 4132.
+[6849.7] 4132.
+[6850.8] 4132.
+[6858.9] Uh...
+[6869.5] basement that's weird looks abandoned but it's still operational yeah it's low-key
+[6883.9] kind of creeping me out yeah same here let's just see what
+[6887.5] this is and get the hell out of here Come on, don't
+[6900.8] do that.
+[6905.6] The mini-map looks pretty big.
+[6911.1] Double.
+[6913.9] It looks like a pretty normal basement, though.
+[6915.7] The hell is this?
+[6916.9] I don't know.
+[6918.0] It feels government.
+[6920.4] This is some horror movie shit.
+[6922.0] Tell me about it.
+[6934.4] What the...
+[6934.4] Oh, it's like in the dream.
+[6937.3] What the hell?
+[6938.8] Oh.
+[6940.2] This looks familiar.
+[6947.3] Controlled feeding protocol, subject NHI-01.
+[6950.7] It is possible the subject's digestive system secretes through the skin.
+[6956.9] This would explain the heavier smell of sulfur and ammonia post-feeding.
+[6961.7] The life form seems to have a particular taste for milk.
+[6966.4] Unpasteurized, non-homogenized, raw cow's milk.
+[6971.1] It seems to act like some kind of drug-like substance.
+[6974.9] This would also explain the historical incidence of cow abductions in the
+[6980.0] state.
+[6981.2] Electrical interferences continue to persist.
+[6984.6] Unsure if it is related to the subject's nutritional intake.
+[6988.7] We'll continue to monitor.
+[6991.0] Thus far, isotope containment unaffected.
+[6993.8] Tomorrow we begin exposure tests.
+[6995.7] Cesium-137, a promising candidate.
+[6999.7] If we're correct, would expect a strong reaction.
+[7010.7] I'm going to go ahead and get it.
+[7045.4] Okay.
+[7045.4] That one only controls that one.
+[7051.4] So we got to set this one green first.
+[7056.8] Perfect.
+[7063.2] Backup generator online.
+[7065.3] Power at 73%.
+[7067.8] Containment lockdown.
+[7069.3] Terminated.
+[7071.3] Oh shit, you did it.
+[7090.5] That's where they kept the cows.
+[7092.7] These were cows.
+[7098.3] Goat milk, almond milk, soy cow, why cow, why milk?
+[7101.4] Sample 007.
+[7104.2] Reactions, subject stable, promising specimens need more cow.
+[7113.5] Milk.
+[7119.4] Is there something to...
+[7122.9] What in the hell is going on?
+[7128.6] My bad.
+[7128.8] My bad.
+[7129.7] My bad.
+[7132.2] Can I open these?
+[7133.0] Oh, I can't.
+[7134.5] Oh, God.
+[7136.9] The dead guy right there.
+[7139.3] Okay.
+[7140.7] Not going in there again.
+[7144.6] Okay.
+[7147.5] The middle is super radiant.
+[7148.7] That must be where the cesium testing goes, right?
+[7151.6] Insert?
+[7153.0] What's in there?
+[7155.3] Walker.
+[7158.0] Arthur.
+[7159.9] There.
+[7164.5] Holy shit.
+[7166.9] Bro.
+[7166.9] Oh, there is no way that's an alien.
+[7169.5] Yeah.
+[7170.7] Oh, God.
+[7170.8] It's an alien, isn't it?
+[7172.5] Oh, yeah.
+[7176.2] You alive?
+[7178.7] What the fuck are you?
+[7181.5] Oh, my God, dude.
+[7182.2] What is happening right now?
+[7187.0] Okay.
+[7187.9] I guess.
+[7189.0] In case I gotta get you out of here.
+[7195.3] Oh, that's not good.
+[7197.3] Oh shit.
