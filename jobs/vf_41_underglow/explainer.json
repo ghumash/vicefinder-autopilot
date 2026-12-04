@@ -1,0 +1,24 @@
+{
+  "hook": "Unlock *underglow*",
+  "title": "How to Unlock Underglow in GTA 6 (Neon Lights)",
+  "script": "How to unlock underglow in GTA 6. Neon lights are fitted at a customization shop. Side glow opens early. Front and rear glow need a top three finish in all nine Hit and Run street races. Finish them, then pick any color. Switch it on from the vehicle menu.",
+  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+  "layout": "full",
+  "sources": [
+    {"file": "src/sh.mp4", "vf_asset": "sh_tw_2947950974_35m.mp4"}
+  ],
+  "shots": [
+    {"src": "src/sh.mp4", "start": 66.0, "end": 69.0, "x": 960, "until": "GTA"},
+    {"src": "src/sh.mp4", "start": 70.0, "end": 73.0, "x": 960, "until": "shop"},
+    {"src": "src/sh.mp4", "start": 84.0, "end": 87.0, "x": 960, "until": "early"},
+    {"src": "src/sh.mp4", "start": 88.0, "end": 91.0, "x": 960, "until": "rear"},
+    {"src": "src/sh.mp4", "start": 92.0, "end": 95.0, "x": 960, "until": "nine"},
+    {"src": "src/sh.mp4", "start": 126.0, "end": 129.0, "x": 960, "until": "races"},
+    {"src": "src/sh.mp4", "start": 130.0, "end": 133.0, "x": 960, "until": "color"},
+    {"src": "src/sh.mp4", "start": 174.0, "end": 178.0, "x": 960}
+  ],
+  "music": "@/assets/music/hypnosis.mp3",
+  "music_gap": 17,
+  "cover": {"text": "GTA 6 *UNDERGLOW*", "badge": "HOW TO UNLOCK"},
+  "credit": "Gameplay: CohhCarnage (Twitch) - https://www.twitch.tv/videos/2947950974"
+}
