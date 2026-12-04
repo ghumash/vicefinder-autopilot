@@ -1,0 +1,291 @@
+{
+ "key": "66c73f20820a",
+ "tempo": 0.975,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.16
+  },
+  {
+   "word": "find",
+   "start": 0.16,
+   "end": 0.3
+  },
+  {
+   "word": "free",
+   "start": 0.3,
+   "end": 0.46
+  },
+  {
+   "word": "scuba",
+   "start": 0.46,
+   "end": 0.74
+  },
+  {
+   "word": "gear",
+   "start": 0.74,
+   "end": 0.9
+  },
+  {
+   "word": "in",
+   "start": 0.9,
+   "end": 1.06
+  },
+  {
+   "word": "GTA",
+   "start": 1.06,
+   "end": 1.42
+  },
+  {
+   "word": "6.",
+   "start": 1.42,
+   "end": 1.9
+  },
+  {
+   "word": "Go",
+   "start": 1.9,
+   "end": 2
+  },
+  {
+   "word": "to",
+   "start": 2,
+   "end": 2.14
+  },
+  {
+   "word": "Key",
+   "start": 2.14,
+   "end": 2.313
+  },
+  {
+   "word": "Lento.",
+   "start": 2.313,
+   "end": 2.66
+  },
+  {
+   "word": "Find",
+   "start": 2.66,
+   "end": 2.9
+  },
+  {
+   "word": "Jason's",
+   "start": 2.9,
+   "end": 3.28
+  },
+  {
+   "word": "house",
+   "start": 3.28,
+   "end": 3.46
+  },
+  {
+   "word": "and",
+   "start": 3.46,
+   "end": 3.64
+  },
+  {
+   "word": "walk",
+   "start": 3.64,
+   "end": 3.82
+  },
+  {
+   "word": "out",
+   "start": 3.82,
+   "end": 3.94
+  },
+  {
+   "word": "onto",
+   "start": 3.94,
+   "end": 4.12
+  },
+  {
+   "word": "the",
+   "start": 3.96,
+   "end": 4.26
+  },
+  {
+   "word": "dock",
+   "start": 4.26,
+   "end": 4.38
+  },
+  {
+   "word": "behind",
+   "start": 4.38,
+   "end": 4.64
+  },
+  {
+   "word": "it.",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "word": "Climb",
+   "start": 4.88,
+   "end": 5.08
+  },
+  {
+   "word": "into",
+   "start": 5.08,
+   "end": 5.24
+  },
+  {
+   "word": "the",
+   "start": 5.24,
+   "end": 5.34
+  },
+  {
+   "word": "fishing",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "word": "boat.",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "word": "The",
+   "start": 5.8,
+   "end": 5.98
+  },
+  {
+   "word": "scuba",
+   "start": 5.98,
+   "end": 6.16
+  },
+  {
+   "word": "gear",
+   "start": 6.16,
+   "end": 6.32
+  },
+  {
+   "word": "sits",
+   "start": 6.32,
+   "end": 6.54
+  },
+  {
+   "word": "next",
+   "start": 6.54,
+   "end": 6.66
+  },
+  {
+   "word": "to",
+   "start": 6.66,
+   "end": 6.8
+  },
+  {
+   "word": "the",
+   "start": 6.8,
+   "end": 6.88
+  },
+  {
+   "word": "fishing",
+   "start": 6.88,
+   "end": 7.08
+  },
+  {
+   "word": "rods.",
+   "start": 7.08,
+   "end": 7.58
+  },
+  {
+   "word": "Interact",
+   "start": 7.58,
+   "end": 7.82
+  },
+  {
+   "word": "with",
+   "start": 7.82,
+   "end": 7.98
+  },
+  {
+   "word": "it",
+   "start": 7.98,
+   "end": 8.06
+  },
+  {
+   "word": "to",
+   "start": 8.06,
+   "end": 8.16
+  },
+  {
+   "word": "equip.",
+   "start": 8.16,
+   "end": 8.48
+  },
+  {
+   "word": "Gear",
+   "start": 8.56,
+   "end": 8.78
+  },
+  {
+   "word": "missing?",
+   "start": 8.78,
+   "end": 9.2
+  },
+  {
+   "word": "Head",
+   "start": 9.2,
+   "end": 9.3
+  },
+  {
+   "word": "to",
+   "start": 9.3,
+   "end": 9.42
+  },
+  {
+   "word": "Kenton's",
+   "start": 9.42,
+   "end": 9.68
+  },
+  {
+   "word": "Island",
+   "start": 9.68,
+   "end": 9.8
+  },
+  {
+   "word": "Dreams",
+   "start": 9.8,
+   "end": 10.04
+  },
+  {
+   "word": "dock",
+   "start": 10.04,
+   "end": 10.32
+  },
+  {
+   "word": "and",
+   "start": 10.32,
+   "end": 10.52
+  },
+  {
+   "word": "use",
+   "start": 10.52,
+   "end": 10.64
+  },
+  {
+   "word": "the",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "word": "dive",
+   "start": 10.8,
+   "end": 11
+  },
+  {
+   "word": "boat",
+   "start": 11,
+   "end": 11.14
+  },
+  {
+   "word": "there.",
+   "start": 11.14,
+   "end": 11.68
+  }
+ ]
+}
