@@ -85,7 +85,8 @@
  "music_gap": 17,
  "cover": {
   "text": "FREE *SKYLINE*",
-  "badge": "HIDDEN CAR"
+  "badge": "HIDDEN CAR",
+  "t": 2.9
  },
  "credit": "Gameplay: AlibiGator (YouTube) - https://www.youtube.com/watch?v=1yL-x37Z1kA"
 }
