@@ -20,23 +20,33 @@
   "at": "2026-12-04T01:23:13+00:00"
  },
  "tw_2946462230": {
-  "until": 14038,
+  "until": 15838,
   "platform": "twitch",
   "streamer": "ludwig",
   "title": "🔴LETHAL POSTGAME EASTER EGG HUNTING IN GTA 6🔴!MERCH",
   "url": "https://www.twitch.tv/videos/2946462230",
   "page": "https://www.twitch.tv/videos/2946462230",
   "duration": 27058.0,
-  "at": "2026-12-04T12:50:11+00:00"
+  "at": "2026-12-04T14:05:13+00:00"
  },
  "tw_2944931492": {
-  "until": 6058,
+  "until": 7858,
   "platform": "twitch",
   "streamer": "moistcr1tikal",
   "title": "Gta 6",
   "url": "https://www.twitch.tv/videos/2944931492",
   "page": "https://www.twitch.tv/videos/2944931492",
   "duration": 16280.0,
-  "at": "2026-12-04T12:51:37+00:00"
+  "at": "2026-12-04T14:26:06+00:00"
+ },
+ "tw_2948867853": {
+  "until": 0,
+  "platform": "twitch",
+  "streamer": "cohhcarnage",
+  "title": "A Great Day for GTA (6)! - Subnautica 2 (with Barry!) at 10am ET! - !Beanie is BACK - !Emberville on Jan 7th!",
+  "url": "https://www.twitch.tv/videos/2948867853",
+  "page": "https://www.twitch.tv/videos/2948867853",
+  "duration": 3387.0,
+  "errors": 1
  }
 }
