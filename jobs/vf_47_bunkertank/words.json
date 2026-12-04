@@ -1,0 +1,316 @@
+{
+ "key": "f4f98970bdf0",
+ "tempo": 1.005,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.072
+  },
+  {
+   "word": "to",
+   "start": 0.072,
+   "end": 0.12
+  },
+  {
+   "word": "get",
+   "start": 0.12,
+   "end": 0.18
+  },
+  {
+   "word": "a",
+   "start": 0.18,
+   "end": 0.26
+  },
+  {
+   "word": "free",
+   "start": 0.26,
+   "end": 0.38
+  },
+  {
+   "word": "tank",
+   "start": 0.38,
+   "end": 0.54
+  },
+  {
+   "word": "in",
+   "start": 0.54,
+   "end": 0.64
+  },
+  {
+   "word": "GTA",
+   "start": 0.64,
+   "end": 1.036
+  },
+  {
+   "word": "6.",
+   "start": 1.036,
+   "end": 1.3
+  },
+  {
+   "word": "Find",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "the",
+   "start": 1.44,
+   "end": 1.56
+  },
+  {
+   "word": "ranting",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "word": "man,",
+   "start": 1.68,
+   "end": 2
+  },
+  {
+   "word": "then",
+   "start": 2,
+   "end": 2.04
+  },
+  {
+   "word": "search",
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "word": "his",
+   "start": 2.2,
+   "end": 2.34
+  },
+  {
+   "word": "apartment",
+   "start": 2.34,
+   "end": 2.54
+  },
+  {
+   "word": "with",
+   "start": 2.54,
+   "end": 2.72
+  },
+  {
+   "word": "the",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "word": "Cuban",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "word": "flags.",
+   "start": 2.96,
+   "end": 3.3
+  },
+  {
+   "word": "Play",
+   "start": 3.24,
+   "end": 3.38
+  },
+  {
+   "word": "the",
+   "start": 3.38,
+   "end": 3.5
+  },
+  {
+   "word": "tape.",
+   "start": 3.5,
+   "end": 3.68
+  },
+  {
+   "word": "Go",
+   "start": 3.52,
+   "end": 3.8
+  },
+  {
+   "word": "to",
+   "start": 3.8,
+   "end": 3.92
+  },
+  {
+   "word": "Sharktooth",
+   "start": 3.92,
+   "end": 4.14
+  },
+  {
+   "word": "Island.",
+   "start": 4.14,
+   "end": 4.4
+  },
+  {
+   "word": "Door",
+   "start": 4.42,
+   "end": 4.58
+  },
+  {
+   "word": "code:",
+   "start": 4.58,
+   "end": 4.7
+  },
+  {
+   "word": "010317.",
+   "start": 4.7,
+   "end": 5.76
+  },
+  {
+   "word": "Safe",
+   "start": 5.78,
+   "end": 5.98
+  },
+  {
+   "word": "code:",
+   "start": 5.98,
+   "end": 6.14
+  },
+  {
+   "word": "2975.",
+   "start": 6.14,
+   "end": 7.32
+  },
+  {
+   "word": "The",
+   "start": 7.34,
+   "end": 7.48
+  },
+  {
+   "word": "safe",
+   "start": 7.48,
+   "end": 7.62
+  },
+  {
+   "word": "holds",
+   "start": 7.62,
+   "end": 7.76
+  },
+  {
+   "word": "a",
+   "start": 7.76,
+   "end": 7.9
+  },
+  {
+   "word": "legendary",
+   "start": 7.9,
+   "end": 8.04
+  },
+  {
+   "word": "pistol.",
+   "start": 8.04,
+   "end": 8.44
+  },
+  {
+   "word": "Then",
+   "start": 8.44,
+   "end": 8.54
+  },
+  {
+   "word": "find",
+   "start": 8.54,
+   "end": 8.7
+  },
+  {
+   "word": "the",
+   "start": 8.7,
+   "end": 8.82
+  },
+  {
+   "word": "hatch",
+   "start": 8.82,
+   "end": 9.06
+  },
+  {
+   "word": "keypad",
+   "start": 9.06,
+   "end": 9.16
+  },
+  {
+   "word": "in",
+   "start": 9.16,
+   "end": 9.26
+  },
+  {
+   "word": "the",
+   "start": 9.26,
+   "end": 9.36
+  },
+  {
+   "word": "pine",
+   "start": 9.36,
+   "end": 9.42
+  },
+  {
+   "word": "woods.",
+   "start": 9.42,
+   "end": 9.8
+  },
+  {
+   "word": "Code:",
+   "start": 9.72,
+   "end": 9.88
+  },
+  {
+   "word": "085355.",
+   "start": 9.88,
+   "end": 10.98
+  },
+  {
+   "word": "Turn",
+   "start": 10.9,
+   "end": 11.1
+  },
+  {
+   "word": "on",
+   "start": 11.1,
+   "end": 11.18
+  },
+  {
+   "word": "the",
+   "start": 11.18,
+   "end": 11.28
+  },
+  {
+   "word": "power,",
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "word": "open",
+   "start": 11.52,
+   "end": 11.62
+  },
+  {
+   "word": "the",
+   "start": 11.62,
+   "end": 11.78
+  },
+  {
+   "word": "bay.",
+   "start": 11.78,
+   "end": 12
+  },
+  {
+   "word": "The",
+   "start": 11.96,
+   "end": 12.14
+  },
+  {
+   "word": "tank",
+   "start": 12.14,
+   "end": 12.287
+  },
+  {
+   "word": "is",
+   "start": 12.287,
+   "end": 12.36
+  },
+  {
+   "word": "yours.",
+   "start": 12.36,
+   "end": 12.92
+  }
+ ]
+}
