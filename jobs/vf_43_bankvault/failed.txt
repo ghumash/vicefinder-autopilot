@@ -1,4 +1,0 @@
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_43_bankvault/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_43_bankvault/clip.mp4 (13.2 с, слов 64, -14.0 LUFS)
-check vf_43_bankvault: ОШИБКИ {'duration': 13.2, 'wps': 4.89, 'voice_tempo': 1.062, 'lufs': -14.0, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 196, 'contrast': 29, 'sharp': 385}}
-  ✗ 9. фон обложки тёмный или мыльный {'luma': 196, 'contrast': 29, 'sharp': 385} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче
