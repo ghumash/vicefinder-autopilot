@@ -2260,3 +2260,409 @@
 [8989.0] Awesome.
 [8992.2] All right, let's keep moving.
 [8997.4] Sir, this is 40k, not, sir, it's not.
+[9000.0] It's the machine spirits tended by the Adeptus Mechanicus.
+[9003.2] Praise the Omniscien.
+[9004.2] That's fair.
+[9004.7] That's very fair.
+[9006.1] That's very fair.
+[9008.4] Praise the Omniscien.
+[9016.5] The Orcs were trying to get away with resources.
+[9019.5] We can put them to good use.
+[9021.5] Oh.
+[9021.9] Cool.
+[9024.8] Capture and control.
+[9026.4] Secure those resources and increase our firepower.
+[9035.0] Some units can equip upgrades, like new weapons or gear.
+[9039.0] Select a unit and open its War Gear menu to see what's
+[9042.2] available.
+[9043.2] Upgrades can increase your damage against certain targets, and sometimes unlock entirely
+[9047.5] new abilities.
+[9049.7] You can swap upgrades at any time, but be aware, each change
+[9054.1] costs resources.
+[9057.2] Some upgrades must be unlocked before they can be equipped.
+[9060.9] View the upgrade tooltip to learn more and compare it with your
+[9064.5] current loadout.
+[9065.4] Dude.
+[9066.7] To save time, select multiple units and apply upgrades to all of
+[9070.8] them at once.
+[9074.5] Cool.
+[9075.4] Okay.
+[9077.3] So let's see.
+[9078.2] Standing ready.
+[9079.6] I can upgrade this guy with a Meltagun.
+[9085.8] swaps weaponry for a member good verse heavy armor good verse vehicles
+[9089.8] for a grenade launcher um i can also do wait what is
+[9095.1] o and l oh i can i can dual wield equipping melter
+[9099.6] gun i'd give my life for the emperor oh it assigns like
+[9108.2] half and half oh so each one can have like two so
+[9116.1] this guy could do grenade launcher and melta gun oh it's only
+[9128.7] giving one person in the squad the gun okay and then if
+[9133.2] i do this It's going to switch it.
+[9137.2] Cool.
+[9139.7] Okay.
+[9140.7] Awesome.
+[9142.4] What about you guys?
+[9143.6] You guys don't get any weaponry.
+[9145.0] You don't get any weaponry.
+[9147.7] Alright, I think we're good.
+[9156.6] Oh.
+[9159.6] Okay, we're good.
+[9160.6] Awesome.
+[9162.2] Can I put...
+[9163.3] Oh, it's because he's not part of the group.
+[9168.3] One, control, click, control, one.
+[9170.3] Perfect.
+[9170.6] There we go.
+[9172.1] Great.
+[9173.4] Alright, man.
+[9174.1] Excellent.
+[9175.0] Excellent, excellent.
+[9190.0] Excellent.
+[9195.4] Okay, let's go.
+[9200.7] Oh!
+[9204.1] Minata's third squadron.
+[9205.6] Where is the rest of your squadron?
+[9208.8] We were attacked by...
+[9210.6] Them.
+[9213.7] By them.
+[9215.2] Yeah.
+[9216.1] Firing!
+[9219.6] Confirm...
+[9219.7] President and accounting for self.
+[9221.2] We need to make the attack.
+[9223.9] It's an offensive serve to the last of our...
+[9225.9] Second general, we can't work with...
+[9227.6] We're out!
+[9229.8] We're out!
+[9231.1] Dead one!
+[9238.1] I'll be back.
+[9264.1] Mike!
+[9264.4] The missions to re-attack it!
+[9265.8] We're engaged!
+[9268.1] Re-distant!
+[9268.6] Careful!
+[9270.6] Immediate!
+[9272.0] We're in forcement!
+[9274.0] I'm going to jump in!
+[9278.6] Sentient awaiting orders!
+[9281.0] Fire!
+[9292.0] Enemy into hammer!
+[9294.9] Orders!
+[9295.4] We're engaged!
+[9297.7] Combat order shift!
+[9298.8] I'm going to get out!
+[9303.6] Still receiving!
+[9305.3] In combat!
+[9306.5] We're engaged!
+[9309.7] Airy infantry attacking!
+[9312.9] Combat orders incoming!
+[9314.7] The waiting orders!
+[9320.7] Standing by!
+[9323.1] In combat!
+[9334.0] These things are awesome My lord man Absolute That's with our guys
+[9352.5] having all armor breaking stuff.
+[9377.1] Acadia stands.
+[9386.9] Oh, what's this?
+[9388.4] Oh, level?
+[9398.8] Cool.
+[9410.8] oh that frame or that that end scene was framing on stream
+[9413.6] really oh i thought i thought we fixed that with the tutorial
+[9420.4] things okay uh huh this is this is a very weird issue
+[9425.0] i don't know what's going on it's something to do with the
+[9426.6] capture card i'm not i'm I'm not seeing any of that framing.
+[9429.0] Like right now, there goes, okay.
+[9440.7] Very weird.
+[9448.2] Cyrus is a commander.
+[9450.3] Commanders are unique units with a wide range of abilities and equipment
+[9454.2] options.
+[9445.6] Slay the Xenos!
+[9475.0] become incapacitated move another unit nearby to revive them in base building
+[9481.3] missions you can also choose to rebuild them at your headquarters okay
+[9485.8] cool great okay that all looked good and i looked like that
+[9492.0] wasn't too framey excellent Let's take a look at this guy Okay,
+[9503.7] first of all, let's attack How do I lean?
+[9516.1] Bam Can I do anything real quick?
+[9523.2] Increased the range damage dealt.
+[9528.7] Plants proximity explosive.
+[9531.2] Ready.
+[9531.9] Hey, why am I?
+[9542.8] High damage marksman effective at range invisible at a distance.
+[9553.2] signals there are astra militarum forces under attack in the area they
+[9558.7] are outnumbered and encircled we are in range to intervene the call
+[9563.1] of war knows no rest for the Adeptus Astartes we will purge
+[9568.6] the orcs to the last Switching to stalker bolt rifles.
+[9582.2] Auxiliary grenade launcher.
+[9587.4] We are the emperor's chosen.
+[9589.3] There we go.
+[9590.8] Cool.
+[9592.2] We stand ready.
+[9594.1] Standing by.
+[9595.7] We're going to wait on that one.
+[9597.7] Okay, so how do I attach...
+[9600.0] There we go.
+[9600.6] V.
+[9602.1] I stand with you.
+[9603.7] Stepping from the shadows.
+[9607.8] Okay.
+[9609.9] Ready.
+[9611.9] Infiltrating.
+[9613.0] We are at your side.
+[9615.0] Going.
+[9622.5] Shifting position.
+[9626.9] Hostile infantry.
+[9628.0] Damn, that's some good damage.
+[9645.5] Oh, he has to walk up and put the mine down?
+[9658.8] He shall, but he is cunning and not to be underestimated again.
+[9665.0] Moving.
+[9670.4] Getting into position.
+[9671.6] Enemy in sight.
+[9672.8] Hidden and ready.
+[9675.0] Where did these humans come from?
+[9678.6] Infantry attacking.
+[9680.8] Troops killed.
+[9681.7] Be swift.
+[9685.4] Troops killed.
+[9688.0] I'm fighting Enemy troops slayed Awesome Oh Yes, there we go hidden
+[9714.1] shifting position going are we liking this game it's it's pretty great
+[9725.7] so far enemy troops Oh, troops attacking!
+[9733.3] Setting charge.
+[9741.5] Command us.
+[9745.1] Swiftly.
+[9745.1] I am in combat.
+[9748.4] Be swift.
+[9749.2] Repositioning.
+[9753.6] Lining up target.
+[9745.0] swiftly be swift repositioning lining up target great moving Well said.
+[9798.7] Oh Enemy infantry assaulting Oh That's right get out of there Firing
+[9812.3] Swift Brother Captain Cyrus it is good to see you live Death
+[9818.5] has yet to catch me Nice Do you know where the rest
+[9821.6] of our forces are?
+[9823.4] We landed alone You are the first of the chapter we have
+[9826.2] found We should search for others that may yet live.
+[9829.4] Later.
+[9830.0] Now we have Orcs to slay and Imperial forces to save.
+[9836.0] Combat in Dawn of War 4 is split between ranged and melee.
+[9840.4] Units engaged in melee can't move freely, can't use their ranged weapons,
+[9844.7] and may not be able to use all of their abilities.
+[9847.9] If you can tie up your opponent's strongest ranged units with your
+[9851.4] melee forces, you gain a major advantage.
+[9854.9] At the same time, keep your own ranged units out of melee
+[9858.3] combat whenever possible.
+[9860.5] In missions with base building, you can use the retreat command to
+[9864.3] quickly escape melee or get a unit to safety.
+[9867.8] The unit will disengage and fall back to your nearest building.
+[9872.1] While retreating, it moves faster and takes reduced damage.
+[9876.6] You won't be able to control it until it arrives, or until
+[9879.9] the retreat icon above the unit changes from red to yellow.
+[9885.6] Okay Moving side by side Oh, I just quick saves Now I
+[9894.5] wonder if we do the red box I think if we do
+[9896.8] the red box stuff, it's going to intelligently move the melee against
+[9899.2] their range.
+[9908.1] Dude, look at those shields.
+[9910.0] That is badass.
+[9913.4] The blade guard are kind of getting their ass kicked, though.
+[9915.3] Wait, what is the green and...
+[9917.4] We are already engaged.
+[9924.2] That's the armor of contempt Is that what it is in all
+[9928.9] of them?
+[9930.4] Asuna absorbs extra damage when it loses a member Kills an enemy
+[9933.9] or gains a Veteraness Sula How far can you zoom?
+[9947.2] Hell yeah Nice Yeah, it's like extra HP We gotta do that
+[9956.6] in 5 Hold on putting it down is it down oh that
+[9997.2] was it that blue thing is the explosion cool cool Dude, that's
+[10010.5] gonna look so good with the big machines and the tanks and
+[10013.0] stuff Spaz, you're fired Except the presence and vileness of Orcs.
+[10038.8] True.
+[10040.3] Once they infest a world, the Orc can never be truly rooted
+[10043.6] out.
+[10044.2] The green tide only stemmed until they rise once again.
+[10045.0] I think my guys are a little bit slower.
+[10072.4] Go help, go help, go help.
+[10075.0] There it is.
+[10085.9] I was waiting for that.
+[10093.2] Awesome.
+[10105.4] Double click to fully reinforce the unit.
+[10109.0] It's almost always better to reinforce a unit than to replace it.
+[10113.1] Keeping units alive costs fewer resources and preserves their equipment and experience.
+[10119.2] Like many abilities, you can right-click reinforce to set it to auto.
+[10123.9] This can make your units much harder to kill and turn the
+[10127.0] tide of battle.
+[10128.3] But be careful.
+[10129.6] Auto-reinforcing multiple units will quickly drain your resources.
+[10132.9] Yeah.
+[10135.5] interesting that's cool though You saved us.
+[10166.8] This battle is not over.
+[10168.8] There will be more orcs coming.
+[10171.8] We have a base nearby.
+[10173.3] We can pull back to there.
+[10175.8] A wise course of action.
+[10178.0] Lead the way.
+[10178.9] Yes, my lord.
+[10178.9] Oh, it turns on for everyone automatically.
+[10180.5] Yes.
+[10185.3] Is that right?
+[10187.0] Uh.
+[10187.1] Present and accounting for, sir.
+[10188.4] I stand ready to serve.
+[10192.0] Is this a DLC?
+[10193.5] No, no.
+[10194.0] This is Dawn of War 4.
+[10195.4] This is the fourth game.
+[10196.9] Yeah.
+[10199.0] Oh, you guys are talking about something.
+[10200.0] else i'm sorry i'm sorry i caught up let's look back here
+[10206.0] and make sure there's no extra resources or anything actually this way
+[10223.1] lies nothing but i just want to check it for resources okay
+[10227.8] the hand of the emperor guides all great all right let's move
+[10233.1] as a group to here i like that it puts the arrow
+[10236.6] and the stuff on the mini map that's super cool hey thank
+[10243.0] you for the cheer from uh overtron at co carnage playing dow
+[10248.2] four yes please hope all as well thank you buddy and uh
+[10252.5] thank you for the cheer really appreciate it bud and yeah man
+[10255.5] digging it so far this is very cool very cool oh wait
+[10260.2] lieutenant dansk uh let's do this and then can I also attach
+[10266.0] you to a squad I can now what are you melee no
+[10269.7] you're effective at range so let's do you.
+[10275.9] Awesome.
+[10276.7] There we go.
+[10277.9] Alright, great.
+[10278.7] Alright, let's move.
+[10286.2] No, no, no.
+[10287.0] She's still got her legs.
+[10288.3] It's Lieutenant Danksk.
+[10288.8] There's an SK.
+[10290.7] The Blood Ravens.
+[10302.3] I love seeing they're actually like animated here.
+[10329.2] Bullshit.
+[10331.5] Oh, that sucked and I gotta be a lot better about that.
+[10335.3] Wow Is there any way for me to quickly tell what units
+[10349.9] can have upgrades?
+[10353.8] Did they get like an icon or something?
+[10360.9] Oh god, ow.
+[10364.2] Psycho with tab and with freedom.
+[10367.3] Okay.
+[10371.5] That's a good call.
+[10377.4] Assault Intercessor Squad.
+[10381.2] Hell yeah, Jetpacks.
+[10382.9] And Power Sword Hand Flamer.
+[10385.8] Okay, you're reinforcing.
+[10391.9] I'm going to give you...
+[10392.5] Oh, stop, stop.
+[10393.7] I'm going to give you...
+[10395.9] Plasma is good versus all targets.
+[10398.9] Melta is good versus heavy armor.
+[10400.9] Grenade Launcher deals extra area damage.
+[10403.7] and flamer is good for light armor.
+[10406.9] Let's give you two plasma guns.
+[10409.6] I'm going to have one that's like just kind of general.
+[10412.3] You are currently using the stalker bolt rifle.
+[10417.5] That's fine.
+[10419.0] I want to keep everything that you've got where it is, I
+[10420.4] think.
+[10428.1] That's fine.
+[10431.0] Alright, I think everyone's good.
+[10433.9] Oh, that one.
+[10436.0] That goes on.
+[10437.9] You're good.
+[10440.3] You're all good.
+[10444.7] Great.
+[10446.4] Okay.
+[10447.6] Let's do this.
+[10450.0] What is this thing?
+[10458.1] Oh.
+[10463.2] I am engaged!
+[10469.7] We are the shadow on Angel's wings.
+[10472.7] Let's go!
+[10474.7] Ready for combat!
+[10476.7] Send us into battle!
+[10479.3] Ready for orders!
+[10480.7] Standing ready!
+[10482.7] Standing by!
+[10484.7] Don't like this.
+[10486.7] Awaiting orders!
+[10488.7] Repositioned and ready!
+[10491.2] It's an honor to serve in the Astra Militarum, sir.
+[10498.5] We are already engaged.
+[10498.7] I are already engaged.
+[10500.6] Who's received?
+[10510.0] Still receiving?
+[10513.3] Come on, us.
+[10529.3] Oh, jeez!
+[10533.6] That was brutal.
+[10545.8] Oh, man.
+[10549.4] Did we lose that?
+[10550.3] No, we didn't.
+[10550.3] They're here.
+[10554.2] they're slowly reinforcing in the back here that was brutal man everyone's
+[10562.7] reinforcing let's let's let this let's let this chill for a sec
+[10566.7] good god almighty is there what was the button to select all
+[10575.6] of your units control there we go awesome What must be done?
+[10582.0] What does the chapter require?
+[10583.2] We stand ready.
+[10584.1] Bladeguard stand ready.
+[10585.5] Glory to the end of the ground.
+[10586.6] Great.
+[10587.3] Okay.
+[10590.6] We move.
+[10591.4] Thanks, chat.
+[10594.5] Moving.
+[10598.5] Bladeguard advancing.
+[10602.5] We move.
+[10606.3] Bladeguard advancing.
+[10608.6] I'm gonna go check this little corner over here.
+[10610.7] See what's in here first.
+[10613.3] Let's let everyone catch up.
+[10615.7] These guys are so slow.
+[10617.1] We gotta make sure we don't let them get too far behind.
+[10630.8] Oh, shoot.
+[10637.4] battle Oh Oh I'm engaged.
+[10671.6] Wonderful.
+[10672.8] We're ready to burn the enemy to ash.
+[10675.4] New unit available, Cadian Shock Troops.
+[10678.0] It's an honor to serve in the Astro Militarum, sir.
+[10680.5] Peeling up.
+[10682.0] Oh, Flamer Unit.
+[10682.8] Cool.
+[10683.3] Great.
+[10683.9] You heard them.
+[10684.6] Jump too.
+[10685.2] Bring them in.
+[10688.5] Is there anything back here?
+[10692.1] I'm assuming there's going to be something back here, right?
+[10693.8] Like some resources or something?
+[10699.1] Huh.
+[10700.6] So there's not really a lot of reason to explore in this
+[10702.8] so far, it seems.
+[10705.0] Maybe that's where the enemies were, like, hanging out or something.
+[10712.0] Yeah, okay.
+[10718.8] Keep moving.
+[10721.6] In the bigger missions, there's good reason to look around.
+[10724.5] Great.
+[10725.1] Okay.
+[10725.8] Awesome.
+[10729.7] Good to know.
+[10732.9] Can I do anything with this?
+[10737.5] I don't think so.
+[10739.5] All right.
+[10739.2] Everyone caught up?
+[10742.6] Is there anything we can do with, like, a formation?
+[10745.1] Like, I want to have my, my, um, melee guys kind of
+[10749.8] be at front by default.
+[10752.0] They seem to be chilling at the back most of the time.
+[10754.7] Maybe I just need to assign different groups and kind of caterpillar
+[10756.9] them up.
+[10759.7] Which is fine.
+[10761.6] That works.
+[10774.7] We're going in.
+[10774.9] Stand ready.
+[10775.7] Plague guard stand ready.
+[10779.9] What does the chapter require?
+[10780.1] Glory to the emperor.
+[10783.1] Good to go soon.
+[10783.1] Stand ready to serve.
+[10788.5] Stand ready to battle.
+[10790.1] Healing up.
+[10794.1] Ooh, I like their artillery.
+[10794.1] We shall see it done.
+[10798.0] Bam.
+[10798.1] This is a storm.
