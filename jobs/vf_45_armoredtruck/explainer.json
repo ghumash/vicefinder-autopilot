@@ -1,7 +1,7 @@
 {
  "hook": "Rob an *armored truck*",
  "title": "How to Rob an Armored Truck in GTA 6 (Yasmani's Tip)",
- "script": "How to rob an armored truck in GTA 6. Pay Yasmani ten thousand dollars for a tip. The truck shows up on your map. Bank trucks always drive downtown. Wait until the guards go inside to drop cash. Open the back of the truck, grab the loot, then drive away until your stars clear.",
+ "script": "How to rob an armored truck in GTA 6. Pay Yasmani ten thousand dollars for a tip. The truck shows up on your map. Bank trucks have green markings and always drive downtown. Park nearby and wait until the guards go inside to drop cash. Then open the back of the truck and grab the loot. Take your partner, it is faster. Drive away until your stars clear.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -65,6 +65,13 @@
    "end": 87,
    "x": 960,
    "until": "loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 72,
+   "end": 75,
+   "x": 960,
+   "until": "faster"
   },
   {
    "src": "src/a.mp4",
