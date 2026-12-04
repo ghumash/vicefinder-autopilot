@@ -29,6 +29,9 @@ SCOPES = ["https://www.googleapis.com/auth/youtube", "https://www.googleapis.com
           "https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"]
 ET = ZoneInfo("America/New_York")
 SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]
+DAY_CAP = 3                 # не больше 3 роликов в день: запас на 2-3 дня, а не всё в один день (Тигран 2026-12-04)
+LATER_HOURS = (11, 16, 21)  # следующие дни - ровно по дню (ET)
+STOCK_DAYS = 2              # расписание на 2+ дня вперёд (итого 2-3 дня) - редактор новые ролики не делает (health/stock.json)
 LEAD = timedelta(hours=3)   # грузим минимум за 3 ч до выхода: YouTube успевает обработать HD (Тигран 2026-11-27)
 TOKEN = Path(os.environ.get("VF_YT_TOKEN_FILE") or Path.home() / ".config" / "vicefinder" / "yt_token.json")
 QUEUE = HERE / "upload_queue.json"
@@ -100,16 +103,30 @@ def free_slot(taken: list, after: datetime) -> datetime:
     sys.exit("нет свободного слота на 60 дней")
 
 
-def fast_slot(taken: list) -> datetime:
-    """Свежая тема - в тот же день (правило Тиграна 2026-11-25): ближайший целый час 9-23 ET через LEAD+,
-    в который не выходит другой ролик (±25 мин)."""
-    t = (datetime.now(timezone.utc) + LEAD).astimezone(ET).replace(minute=0, second=0, microsecond=0)
-    t += timedelta(hours=1)
-    for _ in range(72):
-        if 9 <= t.hour <= 23 and not any(abs((t - x).total_seconds()) < 1500 for x in taken):
+def fast_slot(taken: list, now: datetime | None = None) -> datetime:
+    """Свежая тема - как можно раньше (правило Тиграна 2026-11-25), но не больше DAY_CAP в день (2026-12-04):
+    сегодня - ближайший целый час 9-23 ET через LEAD+, свободный ±25 мин; день полон - следующий день в LATER_HOURS."""
+    now = now or datetime.now(timezone.utc)
+    t = (now + LEAD).astimezone(ET).replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
+    today = now.astimezone(ET).date()
+    per_day = lambda d: sum(1 for x in taken if x.astimezone(ET).date() == d)
+    for _ in range(24 * 60):
+        d = t.date()
+        if (9 <= t.hour <= 23 and per_day(d) < DAY_CAP and (d == today or t.hour in LATER_HOURS)
+                and not any(abs((t - x).total_seconds()) < 1500 for x in taken)):
             return t
         t += timedelta(hours=1)
-    return free_slot(taken, datetime.now(timezone.utc) + LEAD)
+    return free_slot(taken, now + LEAD)
+
+
+def stock(taken: list, now: datetime | None = None) -> dict:
+    """Запас: сколько роликов ещё не вышло и на сколько дней их хватит (для редактора и Доктора)."""
+    now = now or datetime.now(timezone.utc)
+    ahead = sorted(x for x in taken if x > now)
+    days = round((ahead[-1] - now).total_seconds() / 86400, 1) if ahead else 0.0
+    return {"at": now.isoformat(timespec="seconds"), "ahead": len(ahead), "days": days,
+            "last": ahead[-1].astimezone(ET).strftime("%Y-%m-%d %H:%M ET") if ahead else None,
+            "full": days >= STOCK_DAYS, "day_cap": DAY_CAP}
 
 
 def credits(cfg: dict, folder: Path) -> list[str]:
@@ -191,7 +208,7 @@ def thumbs(yt):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["auth", "up", "queue", "thumbs", "thumb"])
+    ap.add_argument("cmd", choices=["auth", "up", "queue", "thumbs", "thumb", "stock"])
     ap.add_argument("folder", nargs="?")
     ap.add_argument("--at")
     ap.add_argument("--dry", action="store_true")
@@ -208,6 +225,10 @@ def main():
         set_thumb(yt, a.folder, Path(a.file))
         return print(f"ok: обложка {a.folder}")
     taken = [] if a.dry else scheduled(yt)
+    if a.cmd == "stock":    # облако: health/stock.json - редактор не делает новое, когда запас полон
+        st = stock(taken)
+        Path(a.folder or "health/stock.json").write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+        return print(f"запас: {st['ahead']} роликов, {st['days']} дн., до {st['last']}")
     after = datetime.now(timezone.utc) + LEAD
     folders = [Path(a.folder)] if a.cmd == "up" else [CLIPS / f for f in json.loads(QUEUE.read_text(encoding="utf-8"))]
     for f in folders:

@@ -1,0 +1,79 @@
+{
+ "hook": "Steal a *supercar* in GTA 6",
+ "script": "How to steal a supercar in GTA 6. Most of them are locked. Smash the window, and it still won't start. You need the key cloner. You get it in Chapter 3, from Randy's Zorrusso mission. Scan the car with the WAiNK app first. It shows the lock and the tracker. Clone the key at the driver's door, and drive off. But keep moving fast. An advanced tracker tells the cops where you are when you slow down. Take it to a Pay 'n' Spray and register it. Now it's yours.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "src": "src/caylus_640-725.mp4",
+   "start": 63.2,
+   "end": 69,
+   "x": 620,
+   "until": "Most of"
+  },
+  {
+   "src": "src/caylus_640-725.mp4",
+   "start": 20.5,
+   "end": 27,
+   "x": 860,
+   "until": "You need"
+  },
+  {
+   "src": "src/caylus_750-790.mp4",
+   "start": 2.5,
+   "end": 9,
+   "x": 700,
+   "until": "Scan the"
+  },
+  {
+   "src": "src/caylus_750-790.mp4",
+   "start": 24,
+   "end": 33,
+   "x": 900,
+   "until": "Clone the"
+  },
+  {
+   "src": "src/caylus_1135-1165.mp4",
+   "start": 14,
+   "end": 22,
+   "x": 900,
+   "until": "But keep"
+  },
+  {
+   "src": "src/caylus_230-262.mp4",
+   "start": 0,
+   "end": 12,
+   "x": 800,
+   "until": "Take it"
+  },
+  {
+   "src": "src/caylus_1135-1165.mp4",
+   "start": 23,
+   "end": 30,
+   "x": 900
+  }
+ ],
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "game_db": -24,
+ "cover": {
+  "text": "ANY CAR *IS YOURS*",
+  "badge": "KEY CLONER",
+  "src": "covers2/a.jpg",
+  "ring": [
+   430,
+   1390,
+   250
+  ],
+  "t": 1.6
+ },
+ "out": "clip.mp4",
+ "credit": "Gameplay: Caylus - youtube.com/watch?v=y2VpDEDI_34",
+ "title": "Steal ANY Supercar in GTA 6 (Key Cloner)"
+}

@@ -1,5 +1,5 @@
 {
- "_": "Источники поиска кадров ViceFinder (render/vf_scout.py; в vicefinder-autopilot - scout/sources.json). Всегда - лучшие клипы суток категории GTA VI на Kick. Плюс каналы стримеров Kick/Twitch, которые много ходят по карте GTA 6 (места, предметы, миссии). Не добавлять: IShowSpeed, Adin Ross, xQc (страйки). Список ведёт редактор ViceFinder сам. story_twitch - стримеры Twitch, которые проходят сюжет GTA 6 (их эфиры переводятся в текст первыми; 2026-12-04).",
+ "_": "Источники поиска кадров ViceFinder (render/vf_scout.py; в vicefinder-autopilot - scout/sources.json). Всегда - лучшие клипы суток категории GTA VI на Kick. Плюс каналы стримеров Kick/Twitch, которые много ходят по карте GTA 6 (места, предметы, миссии). Не добавлять: IShowSpeed, Adin Ross, xQc (страйки). Список ведёт редактор ViceFinder сам. story_twitch - стримеры Twitch, которые проходят сюжет GTA 6 (их эфиры переводятся в текст первыми; 2026-12-04). instagram - авторы Reels-гайдов GTA 6 (Тигран одобрил 2026-12-04, список с причинами - Документы/Авторы_Instagram.md); читаются через API Meta Business Discovery, только бизнес/авторские аккаунты.",
  "kick": [
   "n3on"
  ],
@@ -16,5 +16,20 @@
   "moistcr1tikal",
   "zackrawrr",
   "ludwig"
+ ],
+ "instagram": [
+  "millzaatv",
+  "gunsenburner",
+  "warnerreu",
+  "xpzup",
+  "iqcontained",
+  "caspahzyt",
+  "schlayerr",
+  "armoryacegaming",
+  "chaz.sg",
+  "slamflush",
+  "nexiph",
+  "jdmadful",
+  "itzzdday"
  ]
 }

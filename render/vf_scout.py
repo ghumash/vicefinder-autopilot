@@ -13,10 +13,14 @@ ViceFinder ни от одного другого проекта не завис�
   переводит звук в текст кусками (scout/streams/<эфир>.txt), ищет там слова тем из wanted.json ("keys") и скачивает
   только найденный кусок (kind: streamhit, id sh_...) -> как клип: релиз «finds», кадры каждые 2 с, расшифровка;
   спрос - раз в день подсказки поиска YouTube (scout/demand.json: что люди ищут про GTA 6).
+  Reels-гайды Instagram (с 2026-12-04, Тигран одобрил список) - авторы из sources.json «instagram» через API Meta
+  Business Discovery (свой ключ VF_IG_TOKEN, свой аккаунт @vicefinder = VF_IG_USER_ID): только свежие (IG_FRESH, 3 дня -
+  запас всегда свежий, ничего не копим впрок), с GTA 6 в подписи; видео вертикальное 1080x1920 (size, box на весь кадр).
 Для каждого нового кандидата - папка scout/<id>/: info.json, transcript.txt (слова с секундами), sheet.jpg (кадр
 каждую секунду с подписью времени), grid.jpg (сетка 100 px - координаты игры). Клип целиком - в релиз «finds»
 этого же репозитория как <id>.mp4 (render.yml берёт его по "vf_asset"); у эфира - "url" + "section".
-Запуск: python -X utf8 render/vf_scout.py [--hits N] [--index-min M] [--clips N] [--vod N] [--wanted N]  (из корня репозитория; GH_TOKEN, GROQ_API_KEY)
+Запуск: python -X utf8 render/vf_scout.py [--hits N] [--index-min M] [--clips N] [--ig N] [--vod N] [--wanted N]
+(из корня репозитория; GH_TOKEN, GROQ_API_KEY, VF_IG_TOKEN, VF_IG_USER_ID)
 """
 import argparse
 import json
@@ -45,6 +49,8 @@ GTA = re.compile(r"gta|grand ?theft|vice ?city", re.I)
 GTA6 = re.compile(r"grand theft auto vi\b|gta ?(vi|6)\b", re.I)
 VOD_FRESH = timedelta(days=2)
 CLIP_FRESH = timedelta(days=2)
+IG_FRESH = timedelta(days=3)                     # Reels не старше 3 дней: запас свежий, впрок не копим (Тигран 2026-12-04)
+IG_API = "https://graph.facebook.com/v21.0"
 CHUNK = 8 * 3600                    # за раз разбираем не больше 8 ч эфира (последние)
 MIN_NEW = 20 * 60                   # меньше 20 мин нового - ждём следующего запуска
 BLOCKED = {"ishowspeed", "adinross", "xqc"}    # страйки (правило канала)
@@ -224,6 +230,41 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
     return sorted(out, key=lambda c: c["views"], reverse=True)
 
 
+# ---------- Reels-гайды Instagram (API Meta Business Discovery) ----------
+def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[dict]:
+    """Свежие Reels авторов из sources.json «instagram» (только бизнес/авторские аккаунты - их читает API).
+    fetch(username) -> список media (подменяется в тестах)."""
+    tok, me = os.environ.get("VF_IG_TOKEN", "").strip(), os.environ.get("VF_IG_USER_ID", "").strip()
+    if fetch is None:
+        if not tok or not me:
+            print("instagram: нет VF_IG_TOKEN / VF_IG_USER_ID - пропускаю")
+            return []
+        fields = ("media.limit(8){id,caption,media_type,media_product_type,media_url,permalink,timestamp,"
+                  "like_count,comments_count}")
+
+        def fetch(u):
+            q = urllib.parse.urlencode({"fields": f"business_discovery.username({u}){{{fields}}}", "access_token": tok})
+            return get_json(f"{IG_API}/{me}?{q}")["business_discovery"]["media"]["data"]
+    now = datetime.now(timezone.utc)
+    out = []
+    for u in src.get("instagram", []):
+        try:
+            media = fetch(u)
+        except Exception as e:  # noqa: BLE001
+            print(f"instagram {u}: {str(e)[:200]}")
+            continue
+        for m in media:
+            cid = f"ig_{m['id']}"
+            ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+            if (cid in seen or m.get("media_type") != "VIDEO" or not m.get("media_url") or now - ts > IG_FRESH
+                    or m.get("permalink") in known or not GTA6.search(m.get("caption") or "")):
+                continue
+            out.append({"id": cid, "kind": "clip", "platform": "instagram", "streamer": u,
+                        "title": (m.get("caption") or "").split(chr(10))[0][:150], "views": m.get("like_count") or 0,
+                        "url": m["permalink"], "dl": m["media_url"], "posted": ts.isoformat()})
+    return sorted(out, key=lambda c: c["views"], reverse=True)
+
+
 # ---------- по теме (YouTube) ----------
 def yt_cookies() -> list[str]:
     """Вход YouTube для скачивания: VF_YT_COOKIES (Netscape cookies) -> файл -> аргументы yt-dlp."""
@@ -275,15 +316,21 @@ def prep_clip(c: dict) -> dict:
     WORK.mkdir(parents=True, exist_ok=True)
     video, raw = WORK / f"{c['id']}.mp4", WORK / f"{c['id']}_raw.mp4"
     sec = ["--download-sections", f"*{c['section'][0]}-{c['section'][1]}"] if c.get("section") else []
-    run("yt-dlp", "-q", "--no-warnings", *(yt_cookies() if c["platform"] == "youtube" else []), *sec,
-        "-f", "bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b", "--merge-output-format", "mp4",
-        "-o", raw, c.pop("dl"))                     # YouTube отдаёт видео и звук отдельно - склеиваем
+    if c["platform"] == "instagram":               # прямая ссылка на файл Reels (API Meta)
+        urllib.request.urlretrieve(c.pop("dl"), raw)
+    else:
+        run("yt-dlp", "-q", "--no-warnings", *(yt_cookies() if c["platform"] == "youtube" else []), *sec,
+            "-f", "bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b", "--merge-output-format",
+            "mp4", "-o", raw, c.pop("dl"))           # YouTube отдаёт видео и звук отдельно - склеиваем
+    w, h = (1080, 1920) if c["platform"] == "instagram" else (1920, 1080)   # Reels - вертикальные, без полос
     run("ffmpeg", "-v", "error", "-y", "-i", raw, "-vf",
-        "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30",
+        f"scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,fps=30",
         "-c:v", "libx264", "-crf", "17", "-preset", "fast", "-c:a", "aac", "-ar", "48000", video)
     raw.unlink(missing_ok=True)
     dur = duration(video)
-    c.update(duration_s=round(dur, 1), size=[1920, 1080], vf_asset=f"{c['id']}.mp4")
+    c.update(duration_s=round(dur, 1), size=[w, h], vf_asset=f"{c['id']}.mp4")
+    if h > w:
+        c["box"] = [0, 0, w, h]                      # для explainer.json: игра - весь кадр (вертикальный)
     transcript(video, d / "transcript.txt", t1=min(dur, 600))   # Groq берёт файл до 25 МБ (~13 мин wav)
     step = max(1.0, dur / 48) if c["kind"] == "clip" else 2.0     # видео по теме - кадр каждые 2 с (ищем само место)
     frames(video, d / "sheet.jpg", [i * step for i in range(int(dur / step))], cols=8, w=180)
@@ -607,6 +654,7 @@ def main():
     ap.add_argument("--index-min", type=float, default=60, help="сколько минут эфиров перевести в текст за запуск (Groq)")
     ap.add_argument("--wanted", type=int, default=0, help="сколько видео YouTube по теме (сервер GitHub YouTube не пускает)")
     ap.add_argument("--clips", type=int, default=2, help="сколько клипов подготовить за запуск")
+    ap.add_argument("--ig", type=int, default=3, help="сколько свежих Reels-гайдов Instagram подготовить за запуск")
     ap.add_argument("--vod", type=int, default=0, help="сколько эфиров (громкие моменты) разобрать за запуск")
     ap.add_argument("--resolve", action="store_true", help="решить конфликт сохранения (scout.yml, шаг save)")
     a = ap.parse_args()
@@ -631,6 +679,7 @@ def main():
     print(f"эфиров GTA 6: {len(pool)}; переведено в текст {safe(index_streams, pool, a.index_min) or 0:.0f} мин")
     todo = (safe(topic_hits, seen, known, a.hits)
             + (safe(wanted_candidates, seen, known, a.wanted)[:a.wanted] if a.wanted else [])
+            + safe(ig_candidates, src, seen, known)[:a.ig]
             + safe(clip_candidates, src, seen, known)[:a.clips] + (safe(vod_candidates, src, seen, known)[:a.vod] if a.vod else []))
     print(f"новых кандидатов: {len(todo)}")
     started = datetime.now(timezone.utc)

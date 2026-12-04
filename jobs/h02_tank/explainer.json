@@ -1,0 +1,146 @@
+{
+ "hook": "How to steal a *tank* in GTA 6",
+ "script": "How to steal a tank in GTA 6. Go here. Mile Zero Air Station, the military base in the southwest, west of Key Lento. It opens up after the Chapter 1 mission Gone Fishing. Parachute in like this, or take the stunt jump that lands you inside the base. The tanks are parked in the south. Climb on top and jump in. Now you've got a tank, and the base knows it. It's slow, so get out of there fast, before the whole army shows up.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "shots": [
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 13,
+   "end": 15.5,
+   "x": 960,
+   "until": "Go here",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "map": "@/assets/map/keylento_hamlet.png",
+   "from": [
+    150,
+    812,
+    1100
+   ],
+   "to": [
+    150,
+    812,
+    700
+   ],
+   "pin": [
+    150,
+    812
+   ],
+   "label": "MILE ZERO BASE",
+   "until": "It opens"
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 22,
+   "end": 26,
+   "x": 960,
+   "until": "Parachute",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ],
+   "whoosh": true
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 0.3,
+   "end": 3.2,
+   "x": 960,
+   "until": "or take",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 7.5,
+   "end": 10.5,
+   "x": 960,
+   "until": "The tanks",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 10.5,
+   "end": 12.5,
+   "x": 960,
+   "until": "Climb",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 2.8,
+   "end": 7.3,
+   "x": 960,
+   "until": "Now you've",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 15.5,
+   "end": 18,
+   "x": 960,
+   "until": "It's slow",
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  },
+  {
+   "src": "../../../01_GTA6_Shorts/clips/gta6_29_tank/src.mp4",
+   "start": 26,
+   "end": 32,
+   "x": 960,
+   "box": [
+    382,
+    0,
+    1154,
+    1080
+   ]
+  }
+ ],
+ "game_db": -24,
+ "cover": {
+  "text": "*TANK* TIME",
+  "badge": "MILE ZERO"
+ },
+ "out": "clip.mp4",
+ "music": "@/assets/music/01_pizz_mystery.mp3",
+ "music_gap": 17,
+ "title": "How to Steal a Tank in GTA 6"
+}

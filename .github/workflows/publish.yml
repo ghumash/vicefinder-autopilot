@@ -1,7 +1,8 @@
 # Выход одобренного ролика ViceFinder на YouTube (исходник - 03_Vice_Explained/pipeline/cloud/publish.yml в репозитории
 # Claude; здесь - .github/workflows/publish.yml в ghumash/vicefinder-autopilot).
 # jobs/<папка>/approved.txt (ставит облачный редактор) -> ролик и обложки из релиза «clips» -> vf_upload.py up --fast:
-# private с publishAt на ближайший свободный час 9-23 ET (свежее - в тот же день) -> jobs/<папка>/published.json и строка
+# private с publishAt на ближайший свободный час 9-23 ET, не больше 3 в день (лишнее - на следующие дни 11/16/21 ET;
+# запас 2-3 дня, Тигран 2026-12-04) -> health/stock.json (запас), jobs/<папка>/published.json и строка
 # в publications.md. Каждый час: одобренные, но не выложенные (лимит загрузок YouTube на сутки) - снова; обложка
 # cover_yt.jpg - через 20+ мин после загрузки (сразу YouTube её теряет) -> jobs/<папка>/thumb.txt; лимит обложек - повтор.
 name: publish
@@ -49,6 +50,7 @@ jobs:
             [ -n "$vid" ] || continue
             printf '{"youtube": "%s", "at": "%s", "uploaded": "%s"}\n' "$vid" "$at" "$(date -u +%FT%TZ)" > "$d/published.json"
           done
+          python -X utf8 vf_upload.py stock health/stock.json || true   # запас для редактора: полон (2+ дня вперёд) - новое не делает
           for p in jobs/*/published.json; do
             [ -f "$p" ] || continue; d=$(dirname "$p"); f=$(basename "$d"); [ -f "$d/thumb.txt" ] && continue
             vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$p")
@@ -61,7 +63,7 @@ jobs:
         run: |
           git config user.name "vf-publish"
           git config user.email "vf-publish@users.noreply.github.com"
-          git add jobs publications.md 2>/dev/null || git add jobs
+          git add jobs health/stock.json publications.md 2>/dev/null || git add jobs
           git diff --cached --quiet && exit 0
           git commit -m "publish: new videos scheduled"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done

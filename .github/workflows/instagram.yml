@@ -1,0 +1,38 @@
+# Выкладка роликов ViceFinder в Instagram Reels @vicefinder (исходник - 03_Vice_Explained/pipeline/cloud/instagram.yml
+# в репозитории Claude; здесь - .github/workflows/instagram.yml в ghumash/vicefinder-autopilot). Скрипт - vf_instagram.py.
+# Каждый час: один ролик, который уже вышел на YouTube и ещё не в Instagram (свежие первыми, потом все старые),
+# не больше 4 в сутки, между постами 3 ч, 9-23 ET -> jobs/<папка>/ig.json. Свой ключ: VF_IG_TOKEN, VF_IG_USER_ID (2026-12-04).
+name: instagram
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: post
+        env:
+          VF_IG_TOKEN: ${{ secrets.VF_IG_TOKEN }}
+          VF_IG_USER_ID: ${{ secrets.VF_IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+        run: python -X utf8 vf_instagram.py post
+      - name: save
+        run: |
+          git config user.name "vf-instagram"
+          git config user.email "vf-instagram@users.noreply.github.com"
+          git add jobs
+          git diff --cached --quiet && exit 0
+          git commit -m "instagram: reel posted"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
