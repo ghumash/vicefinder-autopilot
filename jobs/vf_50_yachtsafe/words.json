@@ -1,5 +1,5 @@
 {
- "key": "45393ff94aa3",
+ "key": "ec070ef75ee6",
  "tempo": 0.979,
  "words": [
   {
@@ -10,11 +10,11 @@
   {
    "word": "luxury",
    "start": 0.08,
-   "end": 0.24
+   "end": 0.22
   },
   {
    "word": "watch",
-   "start": 0.24,
+   "start": 0.22,
    "end": 0.48
   },
   {
@@ -25,302 +25,327 @@
   {
    "word": "cash",
    "start": 0.6,
-   "end": 0.82
+   "end": 0.84
   },
   {
    "word": "in",
-   "start": 0.82,
-   "end": 0.98
+   "start": 0.84,
+   "end": 0.96
   },
   {
    "word": "GTA",
-   "start": 0.98,
-   "end": 1.34
+   "start": 0.96,
+   "end": 1.26
   },
   {
    "word": "6.",
-   "start": 1.34,
-   "end": 1.58
+   "start": 1.26,
+   "end": 1.72
   },
   {
    "word": "Grab",
-   "start": 1.6,
-   "end": 1.74
+   "start": 1.64,
+   "end": 1.8
   },
   {
    "word": "a",
-   "start": 1.74,
-   "end": 1.88
+   "start": 1.8,
+   "end": 1.94
   },
   {
    "word": "helicopter",
-   "start": 1.88,
-   "end": 2.08
+   "start": 1.94,
+   "end": 2.14
   },
   {
    "word": "at",
-   "start": 2.08,
-   "end": 2.34
+   "start": 2.14,
+   "end": 2.38
   },
   {
    "word": "the",
-   "start": 2.34,
-   "end": 2.42
+   "start": 2.38,
+   "end": 2.48
   },
   {
    "word": "Southwind",
-   "start": 2.42,
-   "end": 2.66
+   "start": 2.48,
+   "end": 2.8
   },
   {
    "word": "air",
-   "start": 2.66,
-   "end": 2.74
+   "start": 2.8,
+   "end": 2.88
   },
   {
    "word": "station.",
-   "start": 2.74,
-   "end": 3.16
-  },
-  {
-   "word": "Fly",
-   "start": 3.1,
+   "start": 2.88,
    "end": 3.28
   },
   {
-   "word": "north",
-   "start": 3.28,
+   "word": "Fly",
+   "start": 3.22,
    "end": 3.42
   },
   {
-   "word": "to",
+   "word": "north",
    "start": 3.42,
    "end": 3.56
   },
   {
-   "word": "Belpoint",
+   "word": "to",
    "start": 3.56,
-   "end": 3.8
+   "end": 3.7
+  },
+  {
+   "word": "Belpoint",
+   "start": 3.7,
+   "end": 3.94
   },
   {
    "word": "Island,",
-   "start": 3.8,
-   "end": 4.02
+   "start": 3.94,
+   "end": 4.18
   },
   {
    "word": "just",
-   "start": 4.02,
-   "end": 4.24
+   "start": 4.18,
+   "end": 4.44
   },
   {
    "word": "off",
-   "start": 4.24,
-   "end": 4.42
+   "start": 4.44,
+   "end": 4.6
   },
   {
    "word": "Capri.",
-   "start": 4.42,
-   "end": 4.74
+   "start": 4.6,
+   "end": 4.94
   },
   {
    "word": "Land",
-   "start": 4.74,
-   "end": 4.9
+   "start": 4.96,
+   "end": 5.12
   },
   {
    "word": "beside",
-   "start": 4.9,
-   "end": 5.08
+   "start": 5.12,
+   "end": 5.26
   },
   {
    "word": "the",
-   "start": 5.08,
-   "end": 5.22
+   "start": 5.26,
+   "end": 5.44
   },
   {
    "word": "capsized",
-   "start": 5.22,
-   "end": 5.52
+   "start": 5.44,
+   "end": 5.72
   },
   {
    "word": "yacht.",
-   "start": 5.52,
-   "end": 5.82
+   "start": 5.72,
+   "end": 6.04
   },
   {
    "word": "Walk",
-   "start": 5.74,
-   "end": 5.92
+   "start": 5.98,
+   "end": 6.16
   },
   {
    "word": "around",
-   "start": 5.92,
-   "end": 6.06
-  },
-  {
-   "word": "to",
-   "start": 6.06,
-   "end": 6.18
-  },
-  {
-   "word": "the",
-   "start": 6.18,
+   "start": 6.16,
    "end": 6.3
   },
   {
-   "word": "back",
+   "word": "to",
    "start": 6.3,
    "end": 6.42
   },
   {
-   "word": "and",
+   "word": "the",
    "start": 6.42,
-   "end": 6.52
+   "end": 6.56
   },
   {
-   "word": "climb",
-   "start": 6.52,
+   "word": "back",
+   "start": 6.56,
    "end": 6.66
   },
   {
-   "word": "inside.",
+   "word": "and",
    "start": 6.66,
-   "end": 7.02
+   "end": 6.78
+  },
+  {
+   "word": "climb",
+   "start": 6.78,
+   "end": 6.96
+  },
+  {
+   "word": "inside.",
+   "start": 6.96,
+   "end": 7.38
   },
   {
    "word": "The",
-   "start": 7.02,
-   "end": 7.18
+   "start": 7.36,
+   "end": 7.52
   },
   {
    "word": "safe",
-   "start": 7.18,
-   "end": 7.3
+   "start": 7.52,
+   "end": 7.64
   },
   {
    "word": "is",
-   "start": 7.3,
-   "end": 7.4
+   "start": 7.64,
+   "end": 7.72
   },
   {
    "word": "on",
-   "start": 7.4,
-   "end": 7.5
+   "start": 7.72,
+   "end": 7.82
   },
   {
    "word": "the",
-   "start": 7.5,
-   "end": 7.54
+   "start": 7.82,
+   "end": 7.86
   },
   {
    "word": "wall.",
-   "start": 7.52,
-   "end": 7.8
+   "start": 7.86,
+   "end": 8.06
   },
   {
    "word": "Turn",
-   "start": 7.7,
-   "end": 7.94
+   "start": 8.04,
+   "end": 8.28
   },
   {
    "word": "around:",
-   "start": 7.94,
-   "end": 8.16
+   "start": 8.28,
+   "end": 8.54
   },
   {
    "word": "the",
-   "start": 7.96,
-   "end": 8.3
+   "start": 8.3,
+   "end": 8.64
   },
   {
    "word": "code",
-   "start": 8.3,
-   "end": 8.44
-  },
-  {
-   "word": "is",
-   "start": 8.44,
-   "end": 8.52
-  },
-  {
-   "word": "written",
-   "start": 8.52,
-   "end": 8.62
-  },
-  {
-   "word": "on",
-   "start": 8.62,
+   "start": 8.64,
    "end": 8.74
   },
   {
-   "word": "the",
+   "word": "is",
    "start": 8.74,
-   "end": 8.8
+   "end": 8.86
+  },
+  {
+   "word": "written",
+   "start": 8.86,
+   "end": 8.96
+  },
+  {
+   "word": "on",
+   "start": 8.96,
+   "end": 9.08
+  },
+  {
+   "word": "the",
+   "start": 9.08,
+   "end": 9.14
   },
   {
    "word": "painting.",
-   "start": 8.8,
-   "end": 9.02
+   "start": 9.14,
+   "end": 9.42
   },
   {
-   "word": "Type",
-   "start": 9.12,
-   "end": 9.32
+   "word": "Enter",
+   "start": 9.52,
+   "end": 9.62
   },
   {
-   "word": "731997.",
-   "start": 9.32,
-   "end": 11.06
+   "word": "the",
+   "start": 9.62,
+   "end": 9.72
   },
   {
-   "word": "Inside:",
-   "start": 11.16,
-   "end": 11.56
+   "word": "code",
+   "start": 9.72,
+   "end": 9.84
   },
   {
-   "word": "a",
-   "start": 11.56,
-   "end": 11.64
-  },
-  {
-   "word": "luxury",
-   "start": 11.64,
-   "end": 11.8
-  },
-  {
-   "word": "watch",
-   "start": 11.8,
-   "end": 11.96
+   "word": "731997",
+   "start": 9.84,
+   "end": 11.52
   },
   {
    "word": "and",
-   "start": 11.96,
-   "end": 12.1
+   "start": 11.52,
+   "end": 11.68
   },
   {
-   "word": "a",
-   "start": 12.1,
-   "end": 12.2
+   "word": "open",
+   "start": 11.68,
+   "end": 11.88
   },
   {
-   "word": "big",
-   "start": 12.2,
+   "word": "it.",
+   "start": 11.88,
    "end": 12.3
   },
   {
+   "word": "Inside:",
+   "start": 12.04,
+   "end": 12.54
+  },
+  {
+   "word": "a",
+   "start": 12.54,
+   "end": 12.6
+  },
+  {
+   "word": "luxury",
+   "start": 12.6,
+   "end": 12.76
+  },
+  {
+   "word": "watch",
+   "start": 12.76,
+   "end": 12.94
+  },
+  {
+   "word": "and",
+   "start": 12.94,
+   "end": 13.08
+  },
+  {
+   "word": "a",
+   "start": 13.08,
+   "end": 13.16
+  },
+  {
+   "word": "big",
+   "start": 13.16,
+   "end": 13.26
+  },
+  {
    "word": "stack",
-   "start": 12.3,
-   "end": 12.46
+   "start": 13.26,
+   "end": 13.42
   },
   {
    "word": "of",
-   "start": 12.46,
-   "end": 12.58
+   "start": 13.42,
+   "end": 13.56
   },
   {
    "word": "cash.",
-   "start": 12.58,
-   "end": 13.28
+   "start": 13.56,
+   "end": 14.28
   }
  ]
 }
