@@ -1,0 +1,91 @@
+{
+ "hook": "Free *Skyline* location",
+ "title": "Where to Find a Free Skyline in GTA 6 (Capri Container)",
+ "script": "Where to find a free Skyline in GTA 6. Go to the Capri construction yard by the pier. Find the yellow SCOOP container. Push the toilet and pallet away. Cut the lock with the cut-off tool from Chapter 3. Open the doors. Inside is the Annis Pixel Elegy. Take it for free.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_1yL-x37Z1kA.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 138.0,
+   "end": 141.0,
+   "x": 960,
+   "until": "Skyline"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1540,
+    4270
+   ],
+   "until": "yard"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 94.0,
+   "end": 97.0,
+   "x": 960,
+   "until": "pier"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98.0,
+   "end": 101.0,
+   "x": 960,
+   "until": "container"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 102.0,
+   "end": 105.0,
+   "x": 960,
+   "until": "away"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 128.0,
+   "end": 131.0,
+   "x": 960,
+   "until": "3"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 134.0,
+   "end": 137.0,
+   "x": 960,
+   "until": "open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 142.0,
+   "end": 145.0,
+   "x": 960,
+   "until": "Elegy"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 152.0,
+   "end": 156.0,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *SKYLINE*",
+  "badge": "HIDDEN CAR"
+ },
+ "credit": "Gameplay: AlibiGator (YouTube) - https://www.youtube.com/watch?v=1yL-x37Z1kA"
+}
