@@ -1,0 +1,326 @@
+{
+ "key": "0f9310eb307e",
+ "tempo": 1.06,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.04,
+   "end": 0.18
+  },
+  {
+   "word": "open",
+   "start": 0.18,
+   "end": 0.3
+  },
+  {
+   "word": "a",
+   "start": 0.3,
+   "end": 0.44
+  },
+  {
+   "word": "bank",
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "word": "vault",
+   "start": 0.58,
+   "end": 0.78
+  },
+  {
+   "word": "in",
+   "start": 0.78,
+   "end": 0.94
+  },
+  {
+   "word": "GTA",
+   "start": 0.94,
+   "end": 1.3
+  },
+  {
+   "word": "6.",
+   "start": 1.3,
+   "end": 1.78
+  },
+  {
+   "word": "From",
+   "start": 1.7,
+   "end": 1.94
+  },
+  {
+   "word": "Chapter",
+   "start": 1.94,
+   "end": 2.08
+  },
+  {
+   "word": "4,",
+   "start": 2.08,
+   "end": 2.46
+  },
+  {
+   "word": "you",
+   "start": 2.46,
+   "end": 2.52
+  },
+  {
+   "word": "cannot",
+   "start": 2.52,
+   "end": 2.66
+  },
+  {
+   "word": "crack",
+   "start": 2.66,
+   "end": 2.94
+  },
+  {
+   "word": "it",
+   "start": 2.94,
+   "end": 3.06
+  },
+  {
+   "word": "yourself.",
+   "start": 3.06,
+   "end": 3.48
+  },
+  {
+   "word": "An",
+   "start": 3.2,
+   "end": 3.56
+  },
+  {
+   "word": "armored",
+   "start": 3.56,
+   "end": 3.8
+  },
+  {
+   "word": "truck",
+   "start": 3.8,
+   "end": 4
+  },
+  {
+   "word": "must",
+   "start": 4,
+   "end": 4.18
+  },
+  {
+   "word": "visit",
+   "start": 4.18,
+   "end": 4.4
+  },
+  {
+   "word": "the",
+   "start": 4.4,
+   "end": 4.52
+  },
+  {
+   "word": "bank",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "word": "first.",
+   "start": 4.7,
+   "end": 5.08
+  },
+  {
+   "word": "Trucks",
+   "start": 4.78,
+   "end": 5.26
+  },
+  {
+   "word": "drive",
+   "start": 5.26,
+   "end": 5.56
+  },
+  {
+   "word": "set",
+   "start": 5.56,
+   "end": 5.74
+  },
+  {
+   "word": "routes",
+   "start": 5.74,
+   "end": 5.96
+  },
+  {
+   "word": "around",
+   "start": 5.96,
+   "end": 6.22
+  },
+  {
+   "word": "Downtown",
+   "start": 6.22,
+   "end": 6.54
+  },
+  {
+   "word": "and",
+   "start": 6.54,
+   "end": 6.74
+  },
+  {
+   "word": "Ocean",
+   "start": 6.74,
+   "end": 6.98
+  },
+  {
+   "word": "Beach.",
+   "start": 6.98,
+   "end": 7.34
+  },
+  {
+   "word": "Follow",
+   "start": 7.3,
+   "end": 7.58
+  },
+  {
+   "word": "one",
+   "start": 7.58,
+   "end": 7.72
+  },
+  {
+   "word": "to",
+   "start": 7.72,
+   "end": 7.84
+  },
+  {
+   "word": "a",
+   "start": 7.84,
+   "end": 7.92
+  },
+  {
+   "word": "big",
+   "start": 7.92,
+   "end": 8.06
+  },
+  {
+   "word": "bank.",
+   "start": 8.06,
+   "end": 8.36
+  },
+  {
+   "word": "When",
+   "start": 8.08,
+   "end": 8.46
+  },
+  {
+   "word": "the",
+   "start": 8.46,
+   "end": 8.54
+  },
+  {
+   "word": "guard",
+   "start": 8.54,
+   "end": 8.74
+  },
+  {
+   "word": "walks",
+   "start": 8.74,
+   "end": 8.98
+  },
+  {
+   "word": "in,",
+   "start": 8.98,
+   "end": 9.2
+  },
+  {
+   "word": "the",
+   "start": 9.2,
+   "end": 9.28
+  },
+  {
+   "word": "vault",
+   "start": 9.28,
+   "end": 9.46
+  },
+  {
+   "word": "opens.",
+   "start": 9.46,
+   "end": 9.9
+  },
+  {
+   "word": "Sneak",
+   "start": 9.82,
+   "end": 10.14
+  },
+  {
+   "word": "in",
+   "start": 10.14,
+   "end": 10.3
+  },
+  {
+   "word": "through",
+   "start": 10.3,
+   "end": 10.42
+  },
+  {
+   "word": "the",
+   "start": 10.42,
+   "end": 10.5
+  },
+  {
+   "word": "back",
+   "start": 10.5,
+   "end": 10.7
+  },
+  {
+   "word": "door.",
+   "start": 10.7,
+   "end": 11.04
+  },
+  {
+   "word": "Bring",
+   "start": 10.94,
+   "end": 11.14
+  },
+  {
+   "word": "your",
+   "start": 11.14,
+   "end": 11.26
+  },
+  {
+   "word": "partner,",
+   "start": 11.26,
+   "end": 11.8
+  },
+  {
+   "word": "there",
+   "start": 11.28,
+   "end": 11.76
+  },
+  {
+   "word": "is",
+   "start": 11.76,
+   "end": 11.84
+  },
+  {
+   "word": "more",
+   "start": 11.84,
+   "end": 12.02
+  },
+  {
+   "word": "loot",
+   "start": 12.02,
+   "end": 12.2
+  },
+  {
+   "word": "than",
+   "start": 12.2,
+   "end": 12.38
+  },
+  {
+   "word": "one",
+   "start": 12.38,
+   "end": 12.56
+  },
+  {
+   "word": "bag.",
+   "start": 12.56,
+   "end": 13.18
+  }
+ ]
+}

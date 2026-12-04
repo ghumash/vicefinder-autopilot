@@ -1,0 +1,20 @@
+{
+ "ok": false,
+ "errors": [
+  "9. фон обложки тёмный или мыльный {'luma': 196, 'contrast': 29, 'sharp': 385} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+ ],
+ "warnings": [],
+ "info": {
+  "duration": 13.2,
+  "wps": 4.86,
+  "voice_tempo": 1.06,
+  "lufs": -14.0,
+  "true_peak": -1.4,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 196,
+   "contrast": 29,
+   "sharp": 385
+  }
+ }
+}
