@@ -1,0 +1,118 @@
+{
+ "hook": "Free *tank* bunker",
+ "title": "How to Get a Free Tank in GTA 6 (Secret Bunker Codes)",
+ "script": "How to get a free tank in GTA 6. Find the ranting man, then search his apartment with the Cuban flags. Play the tape. Go to Sharktooth Island. Door code: 010317. Safe code: 2975. The safe holds a legendary pistol. Then find the hatch keypad in the pine woods. Code: 085355. Turn on the power, open the bay. The tank is yours.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_7vJqftMQDZ8.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 660.0,
+   "end": 663.0,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 42.0,
+   "end": 45.0,
+   "x": 960,
+   "until": "man"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66.0,
+   "end": 69.0,
+   "x": 960,
+   "until": "flags"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 102.0,
+   "end": 105.0,
+   "x": 960,
+   "until": "tape"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 182.0,
+   "end": 185.0,
+   "x": 960,
+   "until": "Island"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 216.0,
+   "end": 219.0,
+   "x": 960,
+   "until": "010317"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 378.0,
+   "end": 381.0,
+   "x": 960,
+   "until": "2975"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 384.0,
+   "end": 387.0,
+   "x": 960,
+   "until": "pistol"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 456.0,
+   "end": 459.0,
+   "x": 960,
+   "until": "woods"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 462.0,
+   "end": 465.0,
+   "x": 960,
+   "until": "085355"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 592.0,
+   "end": 595.0,
+   "x": 960,
+   "until": "power"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 612.0,
+   "end": 615.0,
+   "x": 960,
+   "until": "bay"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 666.0,
+   "end": 670.0,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *TANK*",
+  "badge": "SECRET BUNKER"
+ },
+ "credit": "Gameplay: SubscribeForTacos (YouTube) - https://www.youtube.com/watch?v=7vJqftMQDZ8"
+}
