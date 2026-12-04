@@ -1,0 +1,91 @@
+{
+ "hook": "Black *Eagle* rifle location",
+ "title": "Where to Find the Black Eagle Rifle in GTA 6 (Balsero)",
+ "script": "Where to find the Black Eagle rifle in GTA 6. Go to the Black Eagle warehouse in Balsero, west of Vice City. Walk in through the open garage. Head to the caged room at the back. Use the forklift to move the crates blocking the way. Squeeze past and open the weapon case. The silenced M306 TMR rifle is free, no code needed.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_cVBUlscWYR0.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 19,
+   "x": 960,
+   "until": "GTA"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3380,
+    3944
+   ],
+   "until": "City"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 23,
+   "x": 960,
+   "until": "garage"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98,
+   "end": 101,
+   "x": 960,
+   "until": "back"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 110,
+   "end": 113,
+   "x": 960,
+   "until": "forklift"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 126,
+   "end": 129,
+   "x": 960,
+   "until": "way"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 154,
+   "end": 157,
+   "x": 960,
+   "until": "past"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 160,
+   "end": 163,
+   "x": 960,
+   "until": "case"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 164,
+   "end": 167,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *RIFLE* LOCATION",
+  "badge": "LEGENDARY"
+ },
+ "credit": "Gameplay: GTA 6 walkthrough (YouTube) - https://www.youtube.com/watch?v=cVBUlscWYR0"
+}
