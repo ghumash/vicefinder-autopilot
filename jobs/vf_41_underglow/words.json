@@ -1,251 +1,336 @@
 {
- "key": "987d3634a583",
- "tempo": 1.004,
+ "key": "2536050060dd",
+ "tempo": 1.047,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.12
   },
   {
    "word": "to",
-   "start": 0.1,
-   "end": 0.18
+   "start": 0.12,
+   "end": 0.16
   },
   {
    "word": "unlock",
-   "start": 0.18,
-   "end": 0.36
+   "start": 0.14,
+   "end": 0.38
   },
   {
    "word": "underglow",
-   "start": 0.36,
-   "end": 0.7
+   "start": 0.38,
+   "end": 0.74
   },
   {
    "word": "in",
-   "start": 0.7,
-   "end": 0.9
+   "start": 0.74,
+   "end": 0.92
   },
   {
    "word": "GTA",
-   "start": 0.9,
-   "end": 1.22
+   "start": 0.92,
+   "end": 1.28
   },
   {
    "word": "6.",
-   "start": 1.22,
-   "end": 1.54
+   "start": 1.28,
+   "end": 1.76
   },
   {
    "word": "Neon",
-   "start": 1.66,
-   "end": 1.96
+   "start": 1.68,
+   "end": 2
   },
   {
    "word": "lights",
-   "start": 1.96,
-   "end": 2.14
+   "start": 2,
+   "end": 2.18
   },
   {
    "word": "are",
-   "start": 2.14,
-   "end": 2.28
+   "start": 2.18,
+   "end": 2.3
   },
   {
    "word": "fitted",
-   "start": 2.28,
-   "end": 2.46
+   "start": 2.3,
+   "end": 2.48
   },
   {
    "word": "at",
-   "start": 2.46,
-   "end": 2.56
+   "start": 2.48,
+   "end": 2.62
   },
   {
    "word": "a",
-   "start": 2.56,
-   "end": 2.6
+   "start": 2.62,
+   "end": 2.66
   },
   {
    "word": "customization",
-   "start": 2.58,
-   "end": 2.9
+   "start": 2.64,
+   "end": 3.04
   },
   {
    "word": "shop.",
-   "start": 2.9,
-   "end": 3.28
+   "start": 3.04,
+   "end": 3.64
   },
   {
    "word": "Side",
-   "start": 3.34,
-   "end": 3.68
+   "start": 3.26,
+   "end": 3.76
   },
   {
    "word": "glow",
-   "start": 3.68,
-   "end": 3.84
+   "start": 3.76,
+   "end": 3.94
   },
   {
    "word": "opens",
-   "start": 3.84,
-   "end": 4.14
+   "start": 3.94,
+   "end": 4.26
   },
   {
    "word": "early.",
-   "start": 4.14,
-   "end": 4.42
+   "start": 4.26,
+   "end": 4.7
   },
   {
    "word": "Front",
-   "start": 4.48,
-   "end": 4.74
+   "start": 4.28,
+   "end": 4.78
   },
   {
    "word": "and",
-   "start": 4.74,
-   "end": 4.86
+   "start": 4.78,
+   "end": 4.92
   },
   {
    "word": "rear",
-   "start": 4.86,
-   "end": 5
+   "start": 4.92,
+   "end": 5.06
   },
   {
    "word": "glow",
-   "start": 5,
-   "end": 5.18
+   "start": 5.06,
+   "end": 5.26
   },
   {
    "word": "need",
-   "start": 5.18,
-   "end": 5.36
+   "start": 5.26,
+   "end": 5.42
   },
   {
    "word": "a",
-   "start": 5.36,
-   "end": 5.5
+   "start": 5.42,
+   "end": 5.58
   },
   {
    "word": "top",
-   "start": 5.5,
-   "end": 5.62
+   "start": 5.58,
+   "end": 5.74
   },
   {
    "word": "three",
-   "start": 5.62,
-   "end": 5.72
+   "start": 5.74,
+   "end": 5.84
   },
   {
    "word": "finish",
-   "start": 5.72,
-   "end": 5.98
+   "start": 5.84,
+   "end": 6.08
   },
   {
    "word": "in",
-   "start": 5.98,
-   "end": 6.12
+   "start": 6.08,
+   "end": 6.22
   },
   {
    "word": "all",
-   "start": 6.12,
-   "end": 6.2
+   "start": 6.22,
+   "end": 6.34
   },
   {
    "word": "nine",
-   "start": 6.2,
-   "end": 6.38
+   "start": 6.34,
+   "end": 6.5
   },
   {
    "word": "Hit",
-   "start": 6.38,
-   "end": 6.56
+   "start": 6.5,
+   "end": 6.7
   },
   {
    "word": "and",
-   "start": 6.56,
-   "end": 6.68
+   "start": 6.7,
+   "end": 6.8
   },
   {
    "word": "Run",
-   "start": 6.68,
-   "end": 6.84
-  },
-  {
-   "word": "street",
-   "start": 6.84,
+   "start": 6.8,
    "end": 6.98
   },
   {
-   "word": "races.",
+   "word": "street",
    "start": 6.98,
-   "end": 7.3
+   "end": 7.18
   },
   {
-   "word": "Finish",
-   "start": 7.36,
+   "word": "races.",
+   "start": 7.18,
+   "end": 7.68
+  },
+  {
+   "word": "You",
+   "start": 7.2,
    "end": 7.76
   },
   {
-   "word": "them,",
+   "word": "do",
    "start": 7.76,
-   "end": 7.94
+   "end": 7.84
   },
   {
-   "word": "then",
-   "start": 7.94,
+   "word": "not",
+   "start": 7.84,
+   "end": 7.96
+  },
+  {
+   "word": "have",
+   "start": 7.96,
    "end": 8.08
   },
   {
-   "word": "pick",
+   "word": "to",
    "start": 8.08,
-   "end": 8.22
+   "end": 8.18
   },
   {
-   "word": "any",
-   "start": 8.22,
-   "end": 8.34
+   "word": "win,",
+   "start": 8.18,
+   "end": 8.44
   },
   {
-   "word": "color.",
-   "start": 8.34,
-   "end": 8.56
+   "word": "third",
+   "start": 8.44,
+   "end": 8.54
   },
   {
-   "word": "Switch",
-   "start": 8.6,
-   "end": 8.9
+   "word": "place",
+   "start": 8.54,
+   "end": 8.76
   },
   {
-   "word": "it",
-   "start": 8.9,
-   "end": 9.04
+   "word": "counts.",
+   "start": 8.76,
+   "end": 9.22
   },
   {
-   "word": "on",
-   "start": 9.04,
-   "end": 9.16
+   "word": "Colors",
+   "start": 9.14,
+   "end": 9.42
   },
   {
-   "word": "from",
-   "start": 9.16,
-   "end": 9.28
+   "word": "with",
+   "start": 9.42,
+   "end": 9.56
+  },
+  {
+   "word": "a",
+   "start": 9.56,
+   "end": 9.62
+  },
+  {
+   "word": "padlock",
+   "start": 9.62,
+   "end": 9.9
+  },
+  {
+   "word": "are",
+   "start": 9.9,
+   "end": 10.04
+  },
+  {
+   "word": "still",
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "word": "locked.",
+   "start": 10.2,
+   "end": 10.68
+  },
+  {
+   "word": "Finish",
+   "start": 10.22,
+   "end": 10.8
   },
   {
    "word": "the",
-   "start": 9.28,
-   "end": 9.38
+   "start": 10.8,
+   "end": 10.96
+  },
+  {
+   "word": "races,",
+   "start": 10.96,
+   "end": 11.2
+  },
+  {
+   "word": "then",
+   "start": 11.2,
+   "end": 11.42
+  },
+  {
+   "word": "pick",
+   "start": 11.42,
+   "end": 11.54
+  },
+  {
+   "word": "any",
+   "start": 11.54,
+   "end": 11.7
+  },
+  {
+   "word": "color.",
+   "start": 11.7,
+   "end": 12.12
+  },
+  {
+   "word": "Switch",
+   "start": 12.12,
+   "end": 12.3
+  },
+  {
+   "word": "it",
+   "start": 12.3,
+   "end": 12.44
+  },
+  {
+   "word": "on",
+   "start": 12.44,
+   "end": 12.52
+  },
+  {
+   "word": "from",
+   "start": 12.52,
+   "end": 12.64
+  },
+  {
+   "word": "the",
+   "start": 12.64,
+   "end": 12.72
   },
   {
    "word": "vehicle",
-   "start": 9.38,
-   "end": 9.54
+   "start": 12.72,
+   "end": 12.94
   },
   {
    "word": "menu.",
-   "start": 9.54,
-   "end": 9.76
+   "start": 12.94,
+   "end": 13.6
   }
  ]
 }
