@@ -48,3 +48,4 @@
 | vf_39_euroform | Where to Customize Your Supercar in GTA 6 (Euroform) | 2026-12-02 09:00 | youtube.com/shorts/W23Fpa8ONyw |
 | vf_40_parachute | How to Get a Parachute in GTA 6 (Ammu-Nation) | 2026-12-02 11:00 | youtube.com/shorts/RTKBgGfCFbc |
 | vf_41_underglow | How to Unlock Underglow in GTA 6 (Neon Lights) | 2026-12-04 09:00 | youtube.com/shorts/61K8qW1kBlU |
+| vf_42_redtracker | How to Remove Red Trackers in GTA 6 (Randy's Mamba GT) | 2026-12-04 10:00 | youtube.com/shorts/D21CsyUDcKw |
