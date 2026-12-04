@@ -1,0 +1,5 @@
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_41_underglow/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_41_underglow/clip.mp4 (10.2 с, слов 49, -14.0 LUFS)
+check vf_41_underglow: ОШИБКИ {'duration': 10.3, 'wps': 5.02, 'voice_tempo': 1.004, 'lufs': -14.0, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 129, 'contrast': 94, 'sharp': 344}}
+  ✗ 1. длина 10.3 с, нужно 12-35 с
+  ! 13. Demucs снял только 4.0 дБ: в исходнике чужой монтаж (музыка, эффекты) - лучше кадры из стрима или клипа 1080p
