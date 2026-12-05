@@ -9,6 +9,9 @@ name: publish
 on:
   schedule:
     - cron: "17 * * * *"
+  workflow_run:                   # GitHub пропускает часовое расписание (2026-12-05: 3 из 24) - обложки висели по 6 ч;
+    workflows: [scout, render]    # запасной запуск после scout и render (не после instagram/analytics - те сами после publish)
+    types: [completed]
   workflow_dispatch:
   push:
     branches: [main]
