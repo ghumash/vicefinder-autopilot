@@ -1,6 +1,6 @@
 {
- "key": "f6a367a5967e",
- "tempo": 1.099,
+ "key": "1b66c35802a8",
+ "tempo": 1.019,
  "words": [
   {
    "word": "Where",
@@ -10,252 +10,322 @@
   {
    "word": "to",
    "start": 0.02,
-   "end": 0.08
+   "end": 0.12
   },
   {
    "word": "find",
-   "start": 0.08,
-   "end": 0.2
+   "start": 0.12,
+   "end": 0.22
   },
   {
    "word": "the",
-   "start": 0.2,
-   "end": 0.34
+   "start": 0.22,
+   "end": 0.36
   },
   {
    "word": "Applesauce",
-   "start": 0.34,
-   "end": 0.46
+   "start": 0.36,
+   "end": 0.6
   },
   {
    "word": "Bobcat",
-   "start": 0.46,
-   "end": 0.76
+   "start": 0.6,
+   "end": 0.9
   },
   {
    "word": "in",
-   "start": 0.76,
-   "end": 0.966
+   "start": 0.9,
+   "end": 1.06
   },
   {
    "word": "GTA",
-   "start": 0.966,
-   "end": 1.274
+   "start": 1.06,
+   "end": 1.444
   },
   {
    "word": "6.",
-   "start": 1.274,
-   "end": 1.48
-  },
-  {
-   "word": "Go",
-   "start": 1.48,
-   "end": 1.6
-  },
-  {
-   "word": "to",
-   "start": 1.6,
+   "start": 1.444,
    "end": 1.7
   },
   {
-   "word": "Red",
+   "word": "Go",
    "start": 1.7,
    "end": 1.78
   },
   {
-   "word": "Apple",
+   "word": "to",
    "start": 1.78,
-   "end": 1.92
+   "end": 1.86
+  },
+  {
+   "word": "Red",
+   "start": 1.86,
+   "end": 2
+  },
+  {
+   "word": "Apple",
+   "start": 2,
+   "end": 2.14
   },
   {
    "word": "Orchard.",
-   "start": 1.92,
-   "end": 2.26
+   "start": 2.14,
+   "end": 2.48
   },
   {
    "word": "Climb",
-   "start": 2.26,
-   "end": 2.36
+   "start": 2.48,
+   "end": 2.58
   },
   {
    "word": "the",
-   "start": 2.36,
-   "end": 2.46
+   "start": 2.58,
+   "end": 2.72
   },
   {
    "word": "tractor",
-   "start": 2.46,
-   "end": 2.66
+   "start": 2.72,
+   "end": 2.92
   },
   {
    "word": "into",
-   "start": 2.66,
-   "end": 2.8
+   "start": 2.92,
+   "end": 3.08
   },
   {
    "word": "the",
-   "start": 2.8,
-   "end": 2.94
+   "start": 3.08,
+   "end": 3.18
   },
   {
    "word": "barn.",
-   "start": 2.82,
-   "end": 3.22
+   "start": 3.18,
+   "end": 3.4
   },
   {
    "word": "Grab",
-   "start": 3.22,
-   "end": 3.32
+   "start": 3.4,
+   "end": 3.52
   },
   {
    "word": "the",
-   "start": 3.32,
-   "end": 3.46
+   "start": 3.52,
+   "end": 3.64
   },
   {
    "word": "magazine.",
-   "start": 3.46,
-   "end": 3.92
+   "start": 3.64,
+   "end": 4.1
   },
   {
    "word": "Issue",
-   "start": 3.92,
-   "end": 3.96
+   "start": 4.1,
+   "end": 4.16
   },
   {
    "word": "36,",
-   "start": 3.94,
-   "end": 4.24
+   "start": 4.16,
+   "end": 4.6
   },
   {
    "word": "July",
-   "start": 4.24,
-   "end": 4.46
+   "start": 4.6,
+   "end": 4.76
   },
   {
    "word": "1982.",
-   "start": 4.46,
-   "end": 5.38
+   "start": 4.76,
+   "end": 5.6
   },
   {
    "word": "That",
-   "start": 5.38,
-   "end": 5.44
+   "start": 5.6,
+   "end": 5.7
   },
   {
    "word": "is",
-   "start": 5.44,
-   "end": 5.48
-  },
-  {
-   "word": "the",
-   "start": 5.46,
-   "end": 5.56
-  },
-  {
-   "word": "code.",
-   "start": 5.56,
+   "start": 5.7,
    "end": 5.76
   },
   {
-   "word": "Enter",
+   "word": "the",
    "start": 5.76,
-   "end": 6.46
+   "end": 5.84
+  },
+  {
+   "word": "code.",
+   "start": 5.84,
+   "end": 6.14
+  },
+  {
+   "word": "Enter",
+   "start": 6.14,
+   "end": 6.84
   },
   {
    "word": "360782",
-   "start": 6.46,
-   "end": 7.3
+   "start": 6.84,
+   "end": 7.68
   },
   {
    "word": "at",
-   "start": 7.3,
-   "end": 7.4
+   "start": 7.68,
+   "end": 7.78
   },
   {
    "word": "the",
-   "start": 7.4,
-   "end": 7.5
+   "start": 7.78,
+   "end": 7.88
   },
   {
    "word": "garage",
-   "start": 7.5,
-   "end": 7.62
-  },
-  {
-   "word": "keypad.",
-   "start": 7.52,
+   "start": 7.88,
    "end": 8.08
   },
   {
+   "word": "keypad.",
+   "start": 8.08,
+   "end": 8.48
+  },
+  {
    "word": "Inside",
-   "start": 8.16,
-   "end": 8.36
+   "start": 8.48,
+   "end": 8.66
   },
   {
    "word": "is",
-   "start": 8.36,
-   "end": 8.5
+   "start": 8.66,
+   "end": 8.8
   },
   {
    "word": "the",
-   "start": 8.5,
-   "end": 8.58
-  },
-  {
-   "word": "red",
-   "start": 8.58,
-   "end": 8.7
-  },
-  {
-   "word": "and",
-   "start": 8.7,
-   "end": 8.78
-  },
-  {
-   "word": "cream",
-   "start": 8.78,
+   "start": 8.8,
    "end": 8.92
   },
   {
-   "word": "pickup.",
+   "word": "red",
    "start": 8.92,
-   "end": 9.24
+   "end": 9.06
+  },
+  {
+   "word": "and",
+   "start": 9.06,
+   "end": 9.12
+  },
+  {
+   "word": "cream",
+   "start": 9.12,
+   "end": 9.26
+  },
+  {
+   "word": "pickup.",
+   "start": 9.26,
+   "end": 9.64
   },
   {
    "word": "It",
-   "start": 9.24,
-   "end": 9.3
+   "start": 9.54,
+   "end": 9.68
   },
   {
    "word": "is",
-   "start": 9.3,
-   "end": 9.36
+   "start": 9.68,
+   "end": 9.76
   },
   {
    "word": "unlocked,",
-   "start": 9.36,
-   "end": 9.6
+   "start": 9.76,
+   "end": 10
   },
   {
    "word": "with",
-   "start": 9.6,
-   "end": 9.8
+   "start": 10,
+   "end": 10.16
   },
   {
    "word": "a",
-   "start": 9.8,
-   "end": 9.84
+   "start": 10.16,
+   "end": 10.24
   },
   {
    "word": "standard",
-   "start": 9.84,
-   "end": 10.08
+   "start": 10.24,
+   "end": 10.4
   },
   {
    "word": "tracker.",
-   "start": 10.08,
-   "end": 10.68
+   "start": 10.4,
+   "end": 10.84
+  },
+  {
+   "word": "Register",
+   "start": 10.76,
+   "end": 10.98
+  },
+  {
+   "word": "it",
+   "start": 10.98,
+   "end": 11.12
+  },
+  {
+   "word": "for",
+   "start": 11.12,
+   "end": 11.26
+  },
+  {
+   "word": "about",
+   "start": 11.26,
+   "end": 11.381
+  },
+  {
+   "word": "fourteen",
+   "start": 11.381,
+   "end": 11.576
+  },
+  {
+   "word": "thousand",
+   "start": 11.576,
+   "end": 11.77
+  },
+  {
+   "word": "dollars",
+   "start": 11.77,
+   "end": 11.94
+  },
+  {
+   "word": "to",
+   "start": 11.94,
+   "end": 12.32
+  },
+  {
+   "word": "keep",
+   "start": 12.32,
+   "end": 12.46
+  },
+  {
+   "word": "it.",
+   "start": 12.46,
+   "end": 12.68
+  },
+  {
+   "word": "Do",
+   "start": 12.48,
+   "end": 12.72
+  },
+  {
+   "word": "not",
+   "start": 12.72,
+   "end": 12.78
+  },
+  {
+   "word": "lose",
+   "start": 12.78,
+   "end": 13.48
+  },
+  {
+   "word": "it.",
+   "start": 13.48,
+   "end": 13.78
   }
  ]
 }

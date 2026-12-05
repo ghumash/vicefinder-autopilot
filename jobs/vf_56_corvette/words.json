@@ -1,6 +1,6 @@
 {
- "key": "072ae4a1f9c8",
- "tempo": 1.015,
+ "key": "aca3f3c61dce",
+ "tempo": 1.123,
  "words": [
   {
    "word": "Where",
@@ -15,217 +15,322 @@
   {
    "word": "find",
    "start": 0.14,
-   "end": 0.28
+   "end": 0.26
   },
   {
    "word": "the",
-   "start": 0.28,
+   "start": 0.26,
    "end": 0.4
   },
   {
    "word": "rusty",
    "start": 0.4,
-   "end": 0.6
+   "end": 0.64
   },
   {
    "word": "Corvette",
-   "start": 0.6,
-   "end": 0.76
+   "start": 0.64,
+   "end": 0.9
   },
   {
    "word": "in",
-   "start": 0.76,
-   "end": 0.92
+   "start": 0.9,
+   "end": 1.02
   },
   {
    "word": "GTA",
-   "start": 0.92,
-   "end": 1.24
+   "start": 1.02,
+   "end": 1.38
   },
   {
    "word": "6.",
-   "start": 1.24,
-   "end": 1.72
+   "start": 1.38,
+   "end": 1.8
   },
   {
    "word": "Go",
-   "start": 1.64,
-   "end": 1.84
+   "start": 1.74,
+   "end": 1.9
   },
   {
    "word": "to",
-   "start": 1.84,
-   "end": 1.94
+   "start": 1.9,
+   "end": 2
   },
   {
    "word": "La",
-   "start": 1.94,
-   "end": 2.08
+   "start": 2,
+   "end": 2.12
   },
   {
    "word": "Perle",
-   "start": 2.08,
-   "end": 2.14
+   "start": 2.12,
+   "end": 2.2
   },
   {
    "word": "in",
-   "start": 2.14,
-   "end": 2.38
+   "start": 2.2,
+   "end": 2.42
   },
   {
    "word": "Vice",
-   "start": 2.38,
-   "end": 2.46
+   "start": 2.42,
+   "end": 2.62
   },
   {
    "word": "City.",
-   "start": 2.46,
-   "end": 2.82
+   "start": 2.62,
+   "end": 2.86
   },
   {
    "word": "Find",
-   "start": 2.48,
+   "start": 2.78,
    "end": 2.98
   },
   {
    "word": "the",
    "start": 2.98,
-   "end": 3.12
+   "end": 3.14
   },
   {
    "word": "yellow",
-   "start": 3.12,
-   "end": 3.24
+   "start": 3.14,
+   "end": 3.28
   },
   {
    "word": "SCOOP",
-   "start": 3.24,
-   "end": 3.42
+   "start": 3.28,
+   "end": 3.46
   },
   {
    "word": "container.",
-   "start": 3.42,
-   "end": 3.86
+   "start": 3.46,
+   "end": 3.98
   },
   {
    "word": "Inside",
-   "start": 3.84,
-   "end": 4.26
+   "start": 3.98,
+   "end": 4.22
   },
   {
    "word": "is",
-   "start": 4.26,
-   "end": 4.42
+   "start": 4.22,
+   "end": 4.4
   },
   {
    "word": "a",
-   "start": 4.42,
-   "end": 4.5
+   "start": 4.4,
+   "end": 4.48
   },
   {
    "word": "rusted",
-   "start": 4.5,
+   "start": 4.48,
    "end": 4.68
   },
   {
    "word": "1960s",
    "start": 4.68,
-   "end": 5.54
+   "end": 5.56
   },
   {
    "word": "Corvette.",
-   "start": 5.54,
-   "end": 5.84
-  },
-  {
-   "word": "Drive",
-   "start": 5.76,
+   "start": 5.56,
    "end": 5.98
   },
   {
+   "word": "Drive",
+   "start": 5.9,
+   "end": 6.08
+  },
+  {
    "word": "to",
-   "start": 5.98,
-   "end": 6.1
+   "start": 6.08,
+   "end": 6.24
   },
   {
    "word": "the",
-   "start": 6.1,
-   "end": 6.18
+   "start": 6.24,
+   "end": 6.32
   },
   {
    "word": "Pay",
-   "start": 6.18,
-   "end": 6.307
+   "start": 6.32,
+   "end": 6.46
   },
   {
    "word": "N",
-   "start": 6.307,
-   "end": 6.349
+   "start": 6.46,
+   "end": 6.507
   },
   {
    "word": "Spray",
-   "start": 6.349,
-   "end": 6.56
+   "start": 6.507,
+   "end": 6.74
   },
   {
    "word": "nearby",
-   "start": 6.56,
-   "end": 6.8
+   "start": 6.74,
+   "end": 6.98
   },
   {
    "word": "to",
-   "start": 6.8,
-   "end": 6.96
-  },
-  {
-   "word": "restore",
-   "start": 6.96,
+   "start": 6.98,
    "end": 7.18
   },
   {
-   "word": "it.",
+   "word": "restore",
    "start": 7.18,
-   "end": 7.36
+   "end": 7.38
+  },
+  {
+   "word": "it.",
+   "start": 7.38,
+   "end": 7.56
   },
   {
    "word": "Players",
-   "start": 7.34,
-   "end": 7.58
+   "start": 7.58,
+   "end": 7.76
   },
   {
    "word": "report",
-   "start": 7.58,
-   "end": 7.86
+   "start": 7.76,
+   "end": 8.06
   },
   {
    "word": "no",
-   "start": 7.86,
-   "end": 8.02
+   "start": 8.06,
+   "end": 8.2
   },
   {
    "word": "alarm",
-   "start": 8.02,
-   "end": 8.28
+   "start": 8.2,
+   "end": 8.46
   },
   {
    "word": "and",
-   "start": 8.28,
-   "end": 8.42
+   "start": 8.46,
+   "end": 8.62
   },
   {
    "word": "a",
-   "start": 8.42,
-   "end": 8.48
-  },
-  {
-   "word": "standard",
-   "start": 8.48,
+   "start": 8.62,
    "end": 8.7
   },
   {
-   "word": "tracker.",
+   "word": "standard",
    "start": 8.7,
-   "end": 9.48
+   "end": 8.88
+  },
+  {
+   "word": "tracker.",
+   "start": 8.88,
+   "end": 9.24
+  },
+  {
+   "word": "Register",
+   "start": 9.38,
+   "end": 9.58
+  },
+  {
+   "word": "it",
+   "start": 9.58,
+   "end": 9.8
+  },
+  {
+   "word": "afterwards",
+   "start": 9.8,
+   "end": 10.02
+  },
+  {
+   "word": "to",
+   "start": 10.02,
+   "end": 10.28
+  },
+  {
+   "word": "keep",
+   "start": 10.28,
+   "end": 10.42
+  },
+  {
+   "word": "it.",
+   "start": 10.42,
+   "end": 10.58
+  },
+  {
+   "word": "Never",
+   "start": 10.56,
+   "end": 10.76
+  },
+  {
+   "word": "leave",
+   "start": 10.76,
+   "end": 10.96
+  },
+  {
+   "word": "it",
+   "start": 10.96,
+   "end": 11.06
+  },
+  {
+   "word": "parked",
+   "start": 11.06,
+   "end": 11.24
+  },
+  {
+   "word": "on",
+   "start": 11.24,
+   "end": 11.42
+  },
+  {
+   "word": "the",
+   "start": 11.42,
+   "end": 11.5
+  },
+  {
+   "word": "street.",
+   "start": 11.5,
+   "end": 11.86
+  },
+  {
+   "word": "Easy",
+   "start": 11.76,
+   "end": 11.98
+  },
+  {
+   "word": "free",
+   "start": 11.98,
+   "end": 12.16
+  },
+  {
+   "word": "classic",
+   "start": 12.16,
+   "end": 12.46
+  },
+  {
+   "word": "car.",
+   "start": 12.46,
+   "end": 12.78
+  },
+  {
+   "word": "Do",
+   "start": 12.7,
+   "end": 12.86
+  },
+  {
+   "word": "not",
+   "start": 12.86,
+   "end": 12.94
+  },
+  {
+   "word": "miss",
+   "start": 12.94,
+   "end": 13.1
+  },
+  {
+   "word": "it.",
+   "start": 13.1,
+   "end": 13.58
   }
  ]
 }
