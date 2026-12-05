@@ -59,6 +59,22 @@ def cover_quality(path) -> dict:
             "sharp": round(ImageStat.Stat(im.filter(ImageFilter.FIND_EDGES)).var[0])}
 
 
+def ending_problems(script: str, words: list, dur: float, voice_dur: float, tail_db: float,
+                    speech_db: float = -20.0) -> list[str]:
+    """15. Конец со смыслом (Тигран 2026-12-05: «чтобы видео закончилось, слова не обрезались наполовину»):
+    сценарий кончается законченной фразой, вся она прозвучала, голос не оборван и ролик не короче голоса."""
+    errs = []
+    if not script.strip().rstrip("\"')»").endswith((".", "!", "?")):
+        errs.append("15. сценарий кончается без точки - фраза не закончена")
+    if words and len(words) < len(script.split()):
+        errs.append(f"15. прозвучало {len(words)} слов из {len(script.split())} - конец сценария потерян")
+    if dur < voice_dur + 0.2:
+        errs.append(f"15. ролик ({dur:.2f} с) кончается раньше голоса ({voice_dur:.2f} с + 0,2 с)")
+    if tail_db > speech_db - 10:              # затухшее слово - на 13-17 дБ тише речи (vf_09, vf_10, h01, h04)
+        errs.append(f"15. голос обрывается на звуке (последние 50 мс {tail_db:.0f} дБ при речи {speech_db:.0f}) - слово срезано")
+    return errs
+
+
 def main(folder: str) -> int:
     d = Path(folder).resolve()
     cfg = json.loads((d / "explainer.json").read_text(encoding="utf-8"))
@@ -150,6 +166,15 @@ def main(folder: str) -> int:
     info["voice_tempo"] = tempo
     if abs(tempo - 1) > 0.1:
         err.append(f"6. голос ускорен в {tempo} раза - тембр меняется, Kokoro должен читать сам (speed)")
+
+    # 15. конец со смыслом: фраза целиком, голос не оборван, ролик не короче голоса
+    if vo.exists():
+        pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(vo), "-ac", "1", "-ar", "16000", "-f", "f32le",
+                                            "-"], capture_output=True).stdout, dtype=np.float32)
+        fr = pcm[len(pcm) % 800:].reshape(-1, 800) if len(pcm) >= 800 else np.zeros((1, 800), np.float32)
+        db = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-6)
+        speech = float(np.median(db[db > -50])) if (db > -50).any() else -20.0
+        err += ending_problems(cfg["script"], words, dur, len(pcm) / 16000, float(db[-1]), speech)
 
     # 7. звук: -14 LUFS, пик, музыка
     loud = sh(["ffmpeg", "-hide_banner", "-i", clip, "-af", "ebur128=peak=true", "-f", "null", "-"])
