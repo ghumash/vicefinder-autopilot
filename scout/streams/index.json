@@ -71,23 +71,33 @@
   "at": "2026-12-05T07:56:58+00:00"
  },
  "tw_2942917301": {
-  "until": 9000,
+  "until": 10800,
   "platform": "twitch",
   "streamer": "moistcr1tikal",
   "title": "Gta 6",
   "url": "https://www.twitch.tv/videos/2942917301",
   "page": "https://www.twitch.tv/videos/2942917301",
   "duration": 14870.0,
-  "at": "2026-12-05T11:53:43+00:00"
+  "at": "2026-12-05T14:59:33+00:00"
  },
  "tw_2949106274": {
-  "until": 3600,
+  "until": 5400,
   "platform": "twitch",
   "streamer": "zackrawrr",
   "title": "[DROPS ON] UNBANNED GTA 6 PC GAME SHOW FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
   "url": "https://www.twitch.tv/videos/2949106274",
   "page": "https://www.twitch.tv/videos/2949106274",
   "duration": 33110.0,
-  "at": "2026-12-05T11:55:00+00:00"
+  "at": "2026-12-05T15:00:17+00:00"
+ },
+ "tw_2949851855": {
+  "until": 0,
+  "platform": "twitch",
+  "streamer": "cohhcarnage",
+  "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
+  "url": "https://www.twitch.tv/videos/2949851855",
+  "page": "https://www.twitch.tv/videos/2949851855",
+  "duration": 6301.0,
+  "errors": 1
  }
 }
