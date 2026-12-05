@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "подсказки поиска YouTube (suggestqueries, ds=yt)",
  "queries": [
   {
    "q": "gta 6 location",
-   "score": 157
+   "score": 167
   },
   {
    "q": "gta 6 secret video",
-   "score": 152
+   "score": 153
   },
   {
    "q": "gta 6 secret locations",
@@ -16,39 +16,43 @@
   },
   {
    "q": "gta 6 easter eggs",
-   "score": 97
+   "score": 109
   },
   {
    "q": "gta 6 secret",
-   "score": 83
+   "score": 82
   },
   {
    "q": "gta 6 mission complete",
-   "score": 59
-  },
-  {
-   "q": "gta 6 mission 2",
-   "score": 51
+   "score": 58
   },
   {
    "q": "gta 6 how to not get spoiled",
-   "score": 45
+   "score": 46
+  },
+  {
+   "q": "gta 6 mission 2",
+   "score": 43
   },
   {
    "q": "gta 6 how to get key cloner",
-   "score": 40
+   "score": 38
+  },
+  {
+   "q": "gta 6 location in real life",
+   "score": 36
+  },
+  {
+   "q": "gta 6 how to get gloves",
+   "score": 35
   },
   {
    "q": "gta 6 secret mission",
    "score": 34
   },
   {
-   "q": "gta 6 how to get gloves",
-   "score": 33
-  },
-  {
    "q": "gta 6 locations vs real life",
-   "score": 31
+   "score": 32
   },
   {
    "q": "gta 6 first mission kill your old character",
@@ -59,7 +63,7 @@
    "score": 30
   },
   {
-   "q": "gta 6 easter egg",
+   "q": "gta 6 how to get good ending",
    "score": 29
   },
   {
@@ -67,15 +71,23 @@
    "score": 28
   },
   {
-   "q": "gta 6 how to get good ending",
-   "score": 26
+   "q": "gta 6 how to unlock randy",
+   "score": 25
   },
   {
-   "q": "gta 6 how to unlock bank vaults",
-   "score": 26
+   "q": "gta 6 secret location myth",
+   "score": 25
   },
   {
-   "q": "gta 6 how to get into vaults",
+   "q": "gta 6 easter egg",
+   "score": 24
+  },
+  {
+   "q": "gta 6 how to get snap gun",
+   "score": 24
+  },
+  {
+   "q": "gta 6 locations in vice city",
    "score": 24
   },
   {
@@ -87,15 +99,7 @@
    "score": 24
   },
   {
-   "q": "gta 6 secret location myth",
-   "score": 24
-  },
-  {
-   "q": "gta 6 locations in vice city",
-   "score": 23
-  },
-  {
-   "q": "gta 6 how to get thrax",
+   "q": "gta 6 how to get into vaults",
    "score": 22
   },
   {
@@ -103,15 +107,19 @@
    "score": 22
   },
   {
-   "q": "gta 6 how to unlock randy",
+   "q": "gta 6 how to unlock key cloner",
    "score": 21
   },
   {
-   "q": "gta 6 how to play early",
+   "q": "gta 6 how to get bugatti",
    "score": 20
   },
   {
-   "q": "gta 6 location car",
+   "q": "gta 6 how to play",
+   "score": 20
+  },
+  {
+   "q": "gta 6 how to rob vaults",
    "score": 20
   },
   {
@@ -131,6 +139,10 @@
    "score": 20
   },
   {
+   "q": "gta 6 where is the egassi infernus",
+   "score": 20
+  },
+  {
    "q": "gta 6 where to find thrax",
    "score": 20
   },
@@ -143,31 +155,11 @@
    "score": 19
   },
   {
-   "q": "gta 6 how to get the best ending",
-   "score": 19
-  },
-  {
-   "q": "gta 6 how to play",
-   "score": 19
-  },
-  {
-   "q": "gta 6 how to rob bank",
-   "score": 19
-  },
-  {
    "q": "gta 6 ki video",
    "score": 19
   },
   {
    "q": "gta 6 last mission in hindi",
-   "score": 19
-  },
-  {
-   "q": "gta 6 location in real life",
-   "score": 19
-  },
-  {
-   "q": "gta 6 mission music",
    "score": 19
   },
   {
@@ -187,15 +179,23 @@
    "score": 19
   },
   {
-   "q": "gta 6 how to get snap gun",
+   "q": "gta 6 how to play early",
    "score": 18
   },
   {
-   "q": "gta 6 how to open bank vault",
+   "q": "gta 6 how to rob bank",
    "score": 18
   },
   {
    "q": "gta 6 how to unlock rolling coal",
+   "score": 18
+  },
+  {
+   "q": "gta 6 location in rdr2",
+   "score": 18
+  },
+  {
+   "q": "gta 6 mission music",
    "score": 18
   },
   {
@@ -207,15 +207,7 @@
    "score": 18
   },
   {
-   "q": "gta 6 where is it",
-   "score": 18
-  },
-  {
-   "q": "gta 6 where is the gameplay",
-   "score": 18
-  },
-  {
-   "q": "gta 6 where to find bravado banshee",
+   "q": "gta 6 where to find pegassi toros",
    "score": 18
   },
   {
@@ -223,15 +215,7 @@
    "score": 18
   },
   {
-   "q": "gta 6 get paid",
-   "score": 17
-  },
-  {
-   "q": "gta 6 how to unlock fishing lures",
-   "score": 17
-  },
-  {
-   "q": "gta 6 is out",
+   "q": "gta 6 how to get money fast",
    "score": 17
   },
   {
@@ -239,11 +223,7 @@
    "score": 17
   },
   {
-   "q": "gta 6 location in rdr2",
-   "score": 17
-  },
-  {
-   "q": "gta 6 secret weapons",
+   "q": "gta 6 secret bunker",
    "score": 17
   },
   {
@@ -255,7 +235,7 @@
    "score": 17
   },
   {
-   "q": "gta 6 where to find gloves",
+   "q": "gta 6 where is it",
    "score": 17
   },
   {
@@ -271,15 +251,15 @@
    "score": 16
   },
   {
-   "q": "gta 6 how to rob vaults",
+   "q": "gta 6 how to open bank vault",
    "score": 16
   },
   {
-   "q": "gta 6 how to save nicole",
+   "q": "gta 6 how to unlock one eyed willy",
    "score": 16
   },
   {
-   "q": "gta 6 is bad",
+   "q": "gta 6 is out",
    "score": 16
   },
   {
@@ -291,7 +271,11 @@
    "score": 16
   },
   {
-   "q": "gta 6 secret bunker",
+   "q": "gta 6 secret weapons",
+   "score": 16
+  },
+  {
+   "q": "gta 6 where is the gameplay",
    "score": 16
   },
   {
@@ -299,19 +283,31 @@
    "score": 16
   },
   {
+   "q": "gta 6 where to find truffade thrax",
+   "score": 16
+  },
+  {
    "q": "gta 6 zelda",
    "score": 16
   },
   {
-   "q": "gta 6 how to get bugatti",
+   "q": "gta 6 get paid",
    "score": 15
   },
   {
-   "q": "gta 6 is going to be bad",
+   "q": "gta 6 how to get money",
    "score": 15
   },
   {
-   "q": "gta 6 mission headliners",
+   "q": "gta 6 how to save nicole",
+   "score": 15
+  },
+  {
+   "q": "gta 6 is bad",
+   "score": 15
+  },
+  {
+   "q": "gta 6 locations explained",
    "score": 15
   },
   {
@@ -319,11 +315,7 @@
    "score": 15
   },
   {
-   "q": "gta 6 where to find pegassi toros",
-   "score": 15
-  },
-  {
-   "q": "gta 6 where to play",
+   "q": "gta 6 where to find cars",
    "score": 15
   },
   {
@@ -331,15 +323,15 @@
    "score": 15
   },
   {
-   "q": "gta 6 get delayed again",
+   "q": "gta 6 get it on the floor",
    "score": 14
   },
   {
-   "q": "gta 6 get pushed back",
+   "q": "gta 6 how to get thrax",
    "score": 14
   },
   {
-   "q": "gta 6 how to lower criminal profile",
+   "q": "gta 6 how to get tommy vercetti shirt",
    "score": 14
   },
   {
@@ -347,11 +339,11 @@
    "score": 14
   },
   {
-   "q": "gta 6 is cheating",
+   "q": "gta 6 how to unlock storms",
    "score": 14
   },
   {
-   "q": "gta 6 locations explained",
+   "q": "gta 6 is going to be bad",
    "score": 14
   },
   {
@@ -359,11 +351,7 @@
    "score": 14
   },
   {
-   "q": "gta 6 mission bricked up",
-   "score": 14
-  },
-  {
-   "q": "gta 6 pre order how to get",
+   "q": "gta 6 mission gameplay",
    "score": 14
   },
   {
@@ -371,15 +359,19 @@
    "score": 14
   },
   {
-   "q": "gta 6 raul bautista mission theme music",
-   "score": 14
-  },
-  {
-   "q": "gta 6 secret clothes",
-   "score": 14
-  },
-  {
    "q": "gta 6 vs rdr2",
+   "score": 14
+  },
+  {
+   "q": "gta 6 welcome to vice city",
+   "score": 14
+  },
+  {
+   "q": "gta 6 where to find helicopter",
+   "score": 14
+  },
+  {
+   "q": "gta 6 where to play",
    "score": 14
   },
   {
@@ -387,27 +379,19 @@
    "score": 14
   },
   {
-   "q": "how to get gta 6 ultimate edition",
-   "score": 14
-  },
-  {
-   "q": "gta 6 get it on the floor",
+   "q": "gta 6 get ready",
    "score": 13
   },
   {
-   "q": "gta 6 how to drift",
+   "q": "gta 6 how to get hurricanes",
    "score": 13
   },
   {
-   "q": "gta 6 how to get money fast",
+   "q": "gta 6 how to lower criminal profile",
    "score": 13
   },
   {
-   "q": "gta 6 how to play on pc",
-   "score": 13
-  },
-  {
-   "q": "gta 6 if you get arrested",
+   "q": "gta 6 is cheating",
    "score": 13
   },
   {
@@ -415,23 +399,19 @@
    "score": 13
   },
   {
-   "q": "gta 6 mission theme music",
+   "q": "gta 6 map location",
    "score": 13
   },
   {
-   "q": "gta 6 raul mission theme",
+   "q": "gta 6 raul bautista mission theme music",
    "score": 13
   },
   {
-   "q": "gta 6 welcome to vice city",
+   "q": "gta 6 secret car locations",
    "score": 13
   },
   {
-   "q": "gta 6 where to find eastern spotted skunk",
-   "score": 13
-  },
-  {
-   "q": "gta 6 where to find gtr",
+   "q": "gta 6 secret garage",
    "score": 13
   },
   {
@@ -447,19 +427,19 @@
    "score": 13
   },
   {
+   "q": "how to get gta 6 ultimate edition",
+   "score": 13
+  },
+  {
    "q": "gta 6 first mission video",
    "score": 12
   },
   {
-   "q": "gta 6 get delayed again 2027",
+   "q": "gta 6 get delayed again",
    "score": 12
   },
   {
-   "q": "gta 6 get ready",
-   "score": 12
-  },
-  {
-   "q": "gta 6 heat check mission theme",
+   "q": "gta 6 get pushed back",
    "score": 12
   },
   {
@@ -475,19 +455,27 @@
    "score": 12
   },
   {
-   "q": "gta 6 is overhyped",
-   "score": 12
-  },
-  {
-   "q": "gta 6 map location",
-   "score": 12
-  },
-  {
    "q": "gta 6 mission pool boy",
    "score": 12
   },
   {
+   "q": "gta 6 mission theme music",
+   "score": 12
+  },
+  {
+   "q": "gta 6 pre order how to get",
+   "score": 12
+  },
+  {
    "q": "gta 6 quando rondo",
+   "score": 12
+  },
+  {
+   "q": "gta 6 raul mission theme",
+   "score": 12
+  },
+  {
+   "q": "gta 6 secret radio station",
    "score": 12
   },
   {
@@ -507,23 +495,11 @@
    "score": 11
   },
   {
-   "q": "gta 6 how to earn money",
+   "q": "gta 6 heat check mission theme",
    "score": 11
   },
   {
-   "q": "gta 6 how to get",
-   "score": 11
-  },
-  {
-   "q": "gta 6 how to get car out of impound",
-   "score": 11
-  },
-  {
-   "q": "gta 6 how to get money",
-   "score": 11
-  },
-  {
-   "q": "gta 6 how to get tommy vercetti shirt",
+   "q": "gta 6 is overhyped",
    "score": 11
   },
   {
@@ -547,27 +523,15 @@
    "score": 11
   },
   {
-   "q": "gta 6 secret car locations",
-   "score": 11
-  },
-  {
-   "q": "gta 6 secret garage",
-   "score": 11
-  },
-  {
-   "q": "gta 6 secret money locations",
-   "score": 11
-  },
-  {
-   "q": "gta 6 where to find skyline",
-   "score": 11
-  },
-  {
-   "q": "gta 6 where to find the best cars",
+   "q": "gta 6 secret society",
    "score": 11
   },
   {
    "q": "gta 6 xbox vs ps5",
+   "score": 11
+  },
+  {
+   "q": "gta 6 you can get fat",
    "score": 11
   },
   {
@@ -583,7 +547,7 @@
    "score": 10
   },
   {
-   "q": "gta 6 can you get a job",
+   "q": "gta 6 change location",
    "score": 10
   },
   {
@@ -603,6 +567,18 @@
    "score": 10
   },
   {
+   "q": "gta 6 gameplay missions",
+   "score": 10
+  },
+  {
+   "q": "gta 6 get delayed again 2027",
+   "score": 10
+  },
+  {
+   "q": "gta 6 get fat",
+   "score": 10
+  },
+  {
    "q": "gta 6 ghost locations",
    "score": 10
   },
@@ -615,15 +591,23 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to access vault",
+   "q": "gta 6 how to atm",
    "score": 10
   },
   {
-   "q": "gta 6 how to be professional",
+   "q": "gta 6 how to buy cars",
    "score": 10
   },
   {
    "q": "gta 6 how to catch fish",
+   "score": 10
+  },
+  {
+   "q": "gta 6 how to drift",
+   "score": 10
+  },
+  {
+   "q": "gta 6 how to earn money",
    "score": 10
   },
   {
@@ -635,15 +619,11 @@
    "score": 10
   },
   {
+   "q": "gta 6 how to get clone key",
+   "score": 10
+  },
+  {
    "q": "gta 6 how to get downplays car",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to get focus",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to get hurricanes",
    "score": 10
   },
   {
@@ -651,11 +631,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to get lots of money",
+   "q": "gta 6 how to get lucia",
    "score": 10
   },
   {
-   "q": "gta 6 how to get professional criminal profile",
+   "q": "gta 6 how to get professional",
    "score": 10
   },
   {
@@ -663,11 +643,15 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to get vault",
+   "q": "gta 6 how to get scuba gear",
    "score": 10
   },
   {
-   "q": "gta 6 how to hunt skunk",
+   "q": "gta 6 how to get ufo",
+   "score": 10
+  },
+  {
+   "q": "gta 6 how to heist",
    "score": 10
   },
   {
@@ -679,15 +663,7 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to open",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to pre order",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to push car",
+   "q": "gta 6 how to play on pc",
    "score": 10
   },
   {
@@ -695,7 +671,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to unlock coal roll",
+   "q": "gta 6 how to unlock advanced trackers",
+   "score": 10
+  },
+  {
+   "q": "gta 6 how to unlock fishing lures",
    "score": 10
   },
   {
@@ -707,11 +687,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 is ai",
+   "q": "gta 6 if you get arrested",
    "score": 10
   },
   {
-   "q": "gta 6 is delayed again",
+   "q": "gta 6 is ai",
    "score": 10
   },
   {
@@ -771,11 +751,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 ko unlock kaise kare",
+   "q": "gta 6 locations breakdown",
    "score": 10
   },
   {
-   "q": "gta 6 locations breakdown",
+   "q": "gta 6 locked content",
    "score": 10
   },
   {
@@ -795,11 +775,19 @@
    "score": 10
   },
   {
+   "q": "gta 6 mission bricked up",
+   "score": 10
+  },
+  {
    "q": "gta 6 mission chapter 1",
    "score": 10
   },
   {
-   "q": "gta 6 mission gameplay",
+   "q": "gta 6 mission chapter 2",
+   "score": 10
+  },
+  {
+   "q": "gta 6 mission hotel",
    "score": 10
   },
   {
@@ -831,15 +819,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 secret achievements",
-   "score": 10
-  },
-  {
    "q": "gta 6 secret hairstyles",
    "score": 10
   },
   {
-   "q": "gta 6 secret items",
+   "q": "gta 6 secret island",
    "score": 10
   },
   {
@@ -848,14 +832,6 @@
   },
   {
    "q": "gta 6 secret portal",
-   "score": 10
-  },
-  {
-   "q": "gta 6 secret radio station",
-   "score": 10
-  },
-  {
-   "q": "gta 6 secret society",
    "score": 10
   },
   {
@@ -868,6 +844,10 @@
   },
   {
    "q": "gta 6 secret vehicles",
+   "score": 10
+  },
+  {
+   "q": "gta 6 secrets and hidden details",
    "score": 10
   },
   {
@@ -884,10 +864,6 @@
   },
   {
    "q": "gta 6 vehicles",
-   "score": 10
-  },
-  {
-   "q": "gta 6 where to pre order",
    "score": 10
   },
   {
@@ -923,7 +899,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 change location",
+   "q": "gta 6 can you get a job",
+   "score": 9
+  },
+  {
+   "q": "gta 6 car details",
    "score": 9
   },
   {
@@ -932,10 +912,6 @@
   },
   {
    "q": "gta 6 edit",
-   "score": 9
-  },
-  {
-   "q": "gta 6 get fat",
    "score": 9
   },
   {
@@ -955,27 +931,31 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to buy cars",
+   "q": "gta 6 how to be professional",
    "score": 9
   },
   {
-   "q": "gta 6 how to catch catfish",
+   "q": "gta 6 how to clone keys",
    "score": 9
   },
   {
-   "q": "gta 6 how to drive better",
+   "q": "gta 6 how to drive",
    "score": 9
   },
   {
-   "q": "gta 6 how to everything",
+   "q": "gta 6 how to end chapter 3",
    "score": 9
   },
   {
-   "q": "gta 6 how to flip car",
+   "q": "gta 6 how to fight",
    "score": 9
   },
   {
-   "q": "gta 6 how to get a lot of money",
+   "q": "gta 6 how to get",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to get a pet",
    "score": 9
   },
   {
@@ -983,11 +963,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to get clone key",
-   "score": 9
-  },
-  {
-   "q": "gta 6 how to get desert eagle",
+   "q": "gta 6 how to get car out of impound",
    "score": 9
   },
   {
@@ -995,11 +971,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to get into bank vaults",
-   "score": 9
-  },
-  {
-   "q": "gta 6 how to get lucia",
+   "q": "gta 6 how to get in bunker",
    "score": 9
   },
   {
@@ -1007,15 +979,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to get professional",
+   "q": "gta 6 how to get perfect cartel heist",
    "score": 9
   },
   {
-   "q": "gta 6 how to get rocco",
-   "score": 9
-  },
-  {
-   "q": "gta 6 how to get skull mask",
+   "q": "gta 6 how to get rid of advanced trackers",
    "score": 9
   },
   {
@@ -1023,11 +991,15 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to lose weight",
+   "q": "gta 6 how to lose cops",
    "score": 9
   },
   {
-   "q": "gta 6 how to make money fast",
+   "q": "gta 6 how to make money chapter 2",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to make real money",
    "score": 9
   },
   {
@@ -1035,7 +1007,19 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to swap plates",
+   "q": "gta 6 how to play golf",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to rob bank vaults",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to sink the 8 ball",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to take atm",
    "score": 9
   },
   {
@@ -1048,6 +1032,10 @@
   },
   {
    "q": "gta 6 is coming",
+   "score": 9
+  },
+  {
+   "q": "gta 6 is delayed again",
    "score": 9
   },
   {
@@ -1099,15 +1087,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 locked content",
+   "q": "gta 6 ko unlock kaise kare",
    "score": 9
   },
   {
    "q": "gta 6 locked features",
-   "score": 9
-  },
-  {
-   "q": "gta 6 locked stores",
    "score": 9
   },
   {
@@ -1128,10 +1112,6 @@
   },
   {
    "q": "gta 6 map overview",
-   "score": 9
-  },
-  {
-   "q": "gta 6 mission chapter 2",
    "score": 9
   },
   {
@@ -1159,6 +1139,10 @@
    "score": 9
   },
   {
+   "q": "gta 6 mission the missing link",
+   "score": 9
+  },
+  {
    "q": "gta 6 mod",
    "score": 9
   },
@@ -1168,6 +1152,10 @@
   },
   {
    "q": "gta 6 online mission",
+   "score": 9
+  },
+  {
+   "q": "gta 6 ps5 missions",
    "score": 9
   },
   {
@@ -1191,7 +1179,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 secret island",
+   "q": "gta 6 secret items",
    "score": 9
   },
   {
@@ -1199,31 +1187,35 @@
    "score": 9
   },
   {
-   "q": "gta 6 secret loot",
+   "q": "gta 6 secret loot spots",
    "score": 9
   },
   {
-   "q": "gta 6 secret rewards",
+   "q": "gta 6 secret money locations",
    "score": 9
   },
   {
-   "q": "gta 6 secret serial killer",
+   "q": "gta 6 secret places",
    "score": 9
   },
   {
-   "q": "gta 6 secret tips",
+   "q": "gta 6 secret robbery",
    "score": 9
   },
   {
-   "q": "gta 6 secret unlocks",
+   "q": "gta 6 secret stash",
    "score": 9
   },
   {
-   "q": "gta 6 secret weapon stashes",
+   "q": "gta 6 secret tricks",
    "score": 9
   },
   {
-   "q": "gta 6 secrets and hidden details",
+   "q": "gta 6 secret underground",
+   "score": 9
+  },
+  {
+   "q": "gta 6 secret weapon locations",
    "score": 9
   },
   {
@@ -1235,11 +1227,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 where to find fast and furious cars",
+   "q": "gta 6 vice city location",
    "score": 9
   },
   {
-   "q": "gta 6 where to find serial killer",
+   "q": "gta 6 where to pre order",
    "score": 9
   },
   {
@@ -1248,10 +1240,6 @@
   },
   {
    "q": "gta 6 xbox series s gameplay",
-   "score": 9
-  },
-  {
-   "q": "how to get gta 6 20 hours early",
    "score": 9
   },
   {
@@ -1271,6 +1259,10 @@
    "score": 9
   },
   {
+   "q": "everything we know about gta 6 location clues",
+   "score": 8
+  },
+  {
    "q": "gta 6 bodyguard mission",
    "score": 8
   },
@@ -1283,7 +1275,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 extended hidden details",
+   "q": "gta 6 features",
    "score": 8
   },
   {
@@ -1319,71 +1311,75 @@
    "score": 8
   },
   {
-   "q": "gta 6 hidden details short",
+   "q": "gta 6 how to buy jewelry",
    "score": 8
   },
   {
-   "q": "gta 6 how to body slam",
+   "q": "gta 6 how to catch catfish",
    "score": 8
   },
   {
-   "q": "gta 6 how to choke",
+   "q": "gta 6 how to duplicate stash bags",
    "score": 8
   },
   {
-   "q": "gta 6 how to drive",
+   "q": "gta 6 how to everything",
    "score": 8
   },
   {
-   "q": "gta 6 how to fight",
+   "q": "gta 6 how to flip car",
    "score": 8
   },
   {
-   "q": "gta 6 how to get a rolls-royce",
+   "q": "gta 6 how to get a key cloner",
    "score": 8
   },
   {
-   "q": "gta 6 how to get cars",
+   "q": "gta 6 how to get chrome wheels",
    "score": 8
   },
   {
-   "q": "gta 6 how to get grinder",
+   "q": "gta 6 how to get gold on shooting range",
    "score": 8
   },
   {
-   "q": "gta 6 how to get in the vault",
+   "q": "gta 6 how to get hillinger m306 tmr",
    "score": 8
   },
   {
-   "q": "gta 6 how to get max focus",
+   "q": "gta 6 how to get into atm",
    "score": 8
   },
   {
-   "q": "gta 6 how to get perfect cartel heist",
+   "q": "gta 6 how to get max stats",
    "score": 8
   },
   {
-   "q": "gta 6 how to get roll coal",
+   "q": "gta 6 how to get pink porche",
    "score": 8
   },
   {
-   "q": "gta 6 how to get scuba gear",
+   "q": "gta 6 how to get steroids",
    "score": 8
   },
   {
-   "q": "gta 6 how to increase relationship",
+   "q": "gta 6 how to get the best ending",
    "score": 8
   },
   {
-   "q": "gta 6 how to lose cops",
+   "q": "gta 6 how to increase stats",
    "score": 8
   },
   {
-   "q": "gta 6 how to make real money",
+   "q": "gta 6 how to launch",
    "score": 8
   },
   {
-   "q": "gta 6 how to max out focus",
+   "q": "gta 6 how to make money fast",
+   "score": 8
+  },
+  {
+   "q": "gta 6 how to open",
    "score": 8
   },
   {
@@ -1391,27 +1387,23 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to play golf",
+   "q": "gta 6 how to play as kodak",
    "score": 8
   },
   {
-   "q": "gta 6 how to rob bank vaults",
+   "q": "gta 6 how to swap plates",
    "score": 8
   },
   {
-   "q": "gta 6 how to sink the 8 ball",
+   "q": "gta 6 how to use cheats",
    "score": 8
   },
   {
-   "q": "gta 6 how to wheelie",
+   "q": "gta 6 how to win every race",
    "score": 8
   },
   {
    "q": "gta 6 hype",
-   "score": 8
-  },
-  {
-   "q": "gta 6 ign",
    "score": 8
   },
   {
@@ -1451,10 +1443,6 @@
    "score": 8
   },
   {
-   "q": "gta 6 is trash",
-   "score": 8
-  },
-  {
    "q": "gta 6 is underwhelming",
    "score": 8
   },
@@ -1463,15 +1451,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 locations",
-   "score": 8
-  },
-  {
    "q": "gta 6 locations be like",
    "score": 8
   },
   {
-   "q": "gta 6 locked shops",
+   "q": "gta 6 locked stores",
    "score": 8
   },
   {
@@ -1503,6 +1487,10 @@
    "score": 8
   },
   {
+   "q": "gta 6 might get delayed again",
+   "score": 8
+  },
+  {
    "q": "gta 6 mission complete theme",
    "score": 8
   },
@@ -1531,11 +1519,19 @@
    "score": 8
   },
   {
+   "q": "gta 6 secret clothes",
+   "score": 8
+  },
+  {
+   "q": "gta 6 secret encounters",
+   "score": 8
+  },
+  {
    "q": "gta 6 secret gameplay",
    "score": 8
   },
   {
-   "q": "gta 6 secret loot spots",
+   "q": "gta 6 secret loot",
    "score": 8
   },
   {
@@ -1543,15 +1539,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 secret tank",
-   "score": 8
-  },
-  {
-   "q": "gta 6 secret weapon locations",
-   "score": 8
-  },
-  {
-   "q": "gta 6 things to do",
+   "q": "gta 6 secret serial killer",
    "score": 8
   },
   {
@@ -1563,19 +1551,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 vice city location",
-   "score": 8
-  },
-  {
    "q": "gta 6 vs cyberpunk 2077",
-   "score": 8
-  },
-  {
-   "q": "gta 6 where to buy",
-   "score": 8
-  },
-  {
-   "q": "gta 6 you can get fat",
    "score": 8
   },
   {
@@ -1587,7 +1563,15 @@
    "score": 8
   },
   {
+   "q": "how to get gta 6 20 hours early",
+   "score": 8
+  },
+  {
    "q": "how to get gta 6 early on xbox",
+   "score": 8
+  },
+  {
+   "q": "how to get gta 6 for cheaper",
    "score": 8
   },
   {
@@ -1607,11 +1591,11 @@
    "score": 8
   },
   {
-   "q": "everything we know about gta 6 location clues",
+   "q": "gta 6 asmongold",
    "score": 7
   },
   {
-   "q": "gta 6 asmongold",
+   "q": "gta 6 charlie kirk mission",
    "score": 7
   },
   {
@@ -1623,15 +1607,19 @@
    "score": 7
   },
   {
+   "q": "gta 6 extended hidden details",
+   "score": 7
+  },
+  {
    "q": "gta 6 extended look music",
    "score": 7
   },
   {
-   "q": "gta 6 gameplay hidden details",
+   "q": "gta 6 file",
    "score": 7
   },
   {
-   "q": "gta 6 get to allah",
+   "q": "gta 6 gameplay hidden details",
    "score": 7
   },
   {
@@ -1643,39 +1631,39 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to break into vaults",
+   "q": "gta 6 hidden details short",
    "score": 7
   },
   {
-   "q": "gta 6 how to complete chapter 3",
+   "q": "gta 6 how to body slam",
    "score": 7
   },
   {
-   "q": "gta 6 how to duplicate stash bags",
+   "q": "gta 6 how to clip",
    "score": 7
   },
   {
-   "q": "gta 6 how to earn",
+   "q": "gta 6 how to do money glitch",
    "score": 7
   },
   {
-   "q": "gta 6 how to find mattia",
+   "q": "gta 6 how to get a bugatti",
    "score": 7
   },
   {
-   "q": "gta 6 how to get chrome wheels",
+   "q": "gta 6 how to get cut off tool",
    "score": 7
   },
   {
-   "q": "gta 6 how to get in bunker",
+   "q": "gta 6 how to get gold rims",
    "score": 7
   },
   {
-   "q": "gta 6 how to get max stats",
+   "q": "gta 6 how to get max focus",
    "score": 7
   },
   {
-   "q": "gta 6 how to get steroids",
+   "q": "gta 6 how to get professional criminal profile",
    "score": 7
   },
   {
@@ -1683,39 +1671,35 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to install",
+   "q": "gta 6 how to increase relationship",
    "score": 7
   },
   {
-   "q": "gta 6 how to launch",
+   "q": "gta 6 how to max focus",
    "score": 7
   },
   {
-   "q": "gta 6 how to make money chapter 1",
+   "q": "gta 6 how to open stolen atm",
    "score": 7
   },
   {
-   "q": "gta 6 how to play early ps5",
+   "q": "gta 6 how to pre load",
    "score": 7
   },
   {
-   "q": "gta 6 how to put hoodie on",
+   "q": "gta 6 how to pre order",
    "score": 7
   },
   {
-   "q": "gta 6 how to rob jewelry store",
+   "q": "gta 6 how to push car",
    "score": 7
   },
   {
-   "q": "gta 6 how to sell watches",
+   "q": "gta 6 how to remove advanced tracker",
    "score": 7
   },
   {
-   "q": "gta 6 how to use cheats",
-   "score": 7
-  },
-  {
-   "q": "gta 6 how to wrestle",
+   "q": "gta 6 how to slap",
    "score": 7
   },
   {
@@ -1755,7 +1739,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 is too realistic",
+   "q": "gta 6 is trash",
    "score": 7
   },
   {
@@ -1772,6 +1756,10 @@
   },
   {
    "q": "gta 6 launch",
+   "score": 7
+  },
+  {
+   "q": "gta 6 locked shops",
    "score": 7
   },
   {
@@ -1799,11 +1787,11 @@
    "score": 7
   },
   {
-   "q": "gta 6 might get delayed again",
+   "q": "gta 6 mission 1 deutsch",
    "score": 7
   },
   {
-   "q": "gta 6 mission 1 deutsch",
+   "q": "gta 6 mission 16",
    "score": 7
   },
   {
@@ -1812,10 +1800,6 @@
   },
   {
    "q": "gta 6 mission passed sound",
-   "score": 7
-  },
-  {
-   "q": "gta 6 mission safe word",
    "score": 7
   },
   {
@@ -1831,23 +1815,23 @@
    "score": 7
   },
   {
-   "q": "gta 6 secret containers",
+   "q": "gta 6 secret controls",
    "score": 7
   },
   {
-   "q": "gta 6 secret lab",
+   "q": "gta 6 secret loot locations",
    "score": 7
   },
   {
-   "q": "gta 6 secret mechanics",
-   "score": 7
-  },
-  {
-   "q": "gta 6 secret trucks",
+   "q": "gta 6 secret money",
    "score": 7
   },
   {
    "q": "gta 6 sus mission",
+   "score": 7
+  },
+  {
+   "q": "gta 6 things to do",
    "score": 7
   },
   {
@@ -1856,6 +1840,10 @@
   },
   {
    "q": "gta 6 what is new",
+   "score": 7
+  },
+  {
+   "q": "gta 6 where to buy",
    "score": 7
   },
   {
@@ -1875,15 +1863,15 @@
    "score": 7
   },
   {
-   "q": "how to get gta 6 for cheaper",
+   "q": "how to get gta 6 for cheap",
+   "score": 7
+  },
+  {
+   "q": "how to get gta 6 loading screen",
    "score": 7
   },
   {
    "q": "how to get gta 6 on nintendo switch",
-   "score": 7
-  },
-  {
-   "q": "how to get gta 6 on ps5 home screen",
    "score": 7
   },
   {
@@ -1900,6 +1888,14 @@
   },
   {
    "q": "gta 6 ai",
+   "score": 6
+  },
+  {
+   "q": "gta 6 buy in pakistan",
+   "score": 6
+  },
+  {
+   "q": "gta 6 cost to make",
    "score": 6
   },
   {
@@ -1927,39 +1923,43 @@
    "score": 6
   },
   {
+   "q": "gta 6 how much fps",
+   "score": 6
+  },
+  {
    "q": "gta 6 how to buy garage",
    "score": 6
   },
   {
-   "q": "gta 6 how to clone keys",
+   "q": "gta 6 how to drive better",
    "score": 6
   },
   {
-   "q": "gta 6 how to date mandy",
+   "q": "gta 6 how to earn",
    "score": 6
   },
   {
-   "q": "gta 6 how to enter code",
+   "q": "gta 6 how to get a snap gun",
    "score": 6
   },
   {
-   "q": "gta 6 how to finish chapter 3",
+   "q": "gta 6 how to get criminal profile down",
    "score": 6
   },
   {
-   "q": "gta 6 how to get cut off tool",
+   "q": "gta 6 how to get matching tattoos",
    "score": 6
   },
   {
-   "q": "gta 6 how to get mandy",
+   "q": "gta 6 how to get pets",
    "score": 6
   },
   {
-   "q": "gta 6 how to get saw",
+   "q": "gta 6 how to get the snap gun",
    "score": 6
   },
   {
-   "q": "gta 6 how to get the key cloner",
+   "q": "gta 6 how to increase health",
    "score": 6
   },
   {
@@ -1967,11 +1967,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to order",
-   "score": 6
-  },
-  {
-   "q": "gta 6 how to play early on xbox",
+   "q": "gta 6 how to play early ps5",
    "score": 6
   },
   {
@@ -1979,23 +1975,27 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to pre load",
+   "q": "gta 6 how to pull atm",
    "score": 6
   },
   {
-   "q": "gta 6 how to remove advanced tracker",
+   "q": "gta 6 how to rob jewelry store",
    "score": 6
   },
   {
-   "q": "gta 6 how to slap",
+   "q": "gta 6 how to sell watches",
    "score": 6
   },
   {
-   "q": "gta 6 how to upgrade buckme",
+   "q": "gta 6 how to use snap gun",
    "score": 6
   },
   {
-   "q": "gta 6 intro",
+   "q": "gta 6 how will it be",
+   "score": 6
+  },
+  {
+   "q": "gta 6 ign",
    "score": 6
   },
   {
@@ -2031,6 +2031,10 @@
    "score": 6
   },
   {
+   "q": "gta 6 is too realistic",
+   "score": 6
+  },
+  {
    "q": "gta 6 is unfinished",
    "score": 6
   },
@@ -2040,10 +2044,6 @@
   },
   {
    "q": "gta 6 justice",
-   "score": 6
-  },
-  {
-   "q": "gta 6 ka pehla mission",
    "score": 6
   },
   {
@@ -2075,10 +2075,6 @@
    "score": 6
   },
   {
-   "q": "gta 6 mission 16",
-   "score": 6
-  },
-  {
    "q": "gta 6 mission cracking",
    "score": 6
   },
@@ -2091,11 +2087,11 @@
    "score": 6
   },
   {
-   "q": "gta 6 needs to fail",
+   "q": "gta 6 mission safe word",
    "score": 6
   },
   {
-   "q": "gta 6 online",
+   "q": "gta 6 needs to fail",
    "score": 6
   },
   {
@@ -2123,7 +2119,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 secret money",
+   "q": "gta 6 secret mechanics",
    "score": 6
   },
   {
@@ -2132,10 +2128,6 @@
   },
   {
    "q": "gta 6 starting mission",
-   "score": 6
-  },
-  {
-   "q": "gta 6 things to do first",
    "score": 6
   },
   {
@@ -2159,11 +2151,7 @@
    "score": 6
   },
   {
-   "q": "how to get gta 6 for cheap",
-   "score": 6
-  },
-  {
-   "q": "how to get gta 6 loading screen",
+   "q": "how to get gta 6 for pc",
    "score": 6
   },
   {
@@ -2171,7 +2159,7 @@
    "score": 6
   },
   {
-   "q": "how to get guns in gta 6",
+   "q": "how to get gta 6 on ps5 home screen",
    "score": 6
   },
   {
@@ -2187,15 +2175,19 @@
    "score": 6
   },
   {
+   "q": "pov gta 6 get delayed again",
+   "score": 6
+  },
+  {
+   "q": "everything gta 6 has to get right",
+   "score": 5
+  },
+  {
    "q": "gta 6 airport",
    "score": 5
   },
   {
-   "q": "gta 6 buy in pakistan",
-   "score": 5
-  },
-  {
-   "q": "gta 6 buy ps5",
+   "q": "gta 6 buy in india",
    "score": 5
   },
   {
@@ -2203,11 +2195,15 @@
    "score": 5
   },
   {
-   "q": "gta 6 extended look songs",
+   "q": "gta 6 comes out",
    "score": 5
   },
   {
-   "q": "gta 6 features",
+   "q": "gta 6 coming to pc",
+   "score": 5
+  },
+  {
+   "q": "gta 6 extended look songs",
    "score": 5
   },
   {
@@ -2219,35 +2215,47 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to build a drift car",
+   "q": "gta 6 going to flop",
    "score": 5
   },
   {
-   "q": "gta 6 how to clip",
+   "q": "gta 6 hidden details tamil",
    "score": 5
   },
   {
-   "q": "gta 6 how to do money glitch",
+   "q": "gta 6 how to beat the dream",
    "score": 5
   },
   {
-   "q": "gta 6 how to fix weather",
+   "q": "gta 6 how to do the perfect heist",
    "score": 5
   },
   {
-   "q": "gta 6 how to get comet s2",
+   "q": "gta 6 how to enter code",
    "score": 5
   },
   {
-   "q": "gta 6 how to get more money",
+   "q": "gta 6 how to get atm",
    "score": 5
   },
   {
-   "q": "gta 6 how to get the good ending",
+   "q": "gta 6 how to get coal roll",
    "score": 5
   },
   {
-   "q": "gta 6 how to make lucia thick",
+   "q": "gta 6 how to get tank",
+   "score": 5
+  },
+  {
+   "q": "gta 6 how to install",
+   "score": 5
+  },
+  {
+   "q": "gta 6 how to meet randy",
+   "score": 5
+  },
+  {
+   "q": "gta 6 how to order",
    "score": 5
   },
   {
@@ -2255,7 +2263,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to rob pawn shop",
+   "q": "gta 6 how to rob big banks",
    "score": 5
   },
   {
@@ -2263,11 +2271,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to unlock",
-   "score": 5
-  },
-  {
-   "q": "gta 6 how will it be",
+   "q": "gta 6 how to use winch",
    "score": 5
   },
   {
@@ -2283,15 +2287,11 @@
    "score": 5
   },
   {
-   "q": "gta 6 is the ultimate edition worth it",
-   "score": 5
-  },
-  {
    "q": "gta 6 jason simpson",
    "score": 5
   },
   {
-   "q": "gta 6 ka first mission",
+   "q": "gta 6 ka pehla mission",
    "score": 5
   },
   {
@@ -2311,6 +2311,10 @@
    "score": 5
   },
   {
+   "q": "gta 6 mission 3",
+   "score": 5
+  },
+  {
    "q": "gta 6 music",
    "score": 5
   },
@@ -2320,6 +2324,10 @@
   },
   {
    "q": "gta 6 old map",
+   "score": 5
+  },
+  {
+   "q": "gta 6 online",
    "score": 5
   },
   {
@@ -2335,7 +2343,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 secret car map",
+   "q": "gta 6 secret containers",
    "score": 5
   },
   {
@@ -2347,7 +2355,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 things to do before",
+   "q": "gta 6 things to do first",
    "score": 5
   },
   {
@@ -2367,7 +2375,7 @@
    "score": 5
   },
   {
-   "q": "how to get good at gta 6",
+   "q": "how to get gta 6 a day early",
    "score": 5
   },
   {
@@ -2375,11 +2383,15 @@
    "score": 5
   },
   {
+   "q": "how to get gta 6 disc",
+   "score": 5
+  },
+  {
    "q": "how to get gta 6 early new zealand",
    "score": 5
   },
   {
-   "q": "how to get gta 6 for pc",
+   "q": "how to get gta 6 for free on ps4",
    "score": 5
   },
   {
@@ -2391,19 +2403,15 @@
    "score": 5
   },
   {
+   "q": "how to get guns in gta 6",
+   "score": 5
+  },
+  {
    "q": "how to get xbox ready for gta 6",
    "score": 5
   },
   {
-   "q": "pov gta 6 get delayed again",
-   "score": 5
-  },
-  {
-   "q": "everything gta 6 has to get right",
-   "score": 4
-  },
-  {
-   "q": "gta 6 buy in india",
+   "q": "gta 6 buy in ps5",
    "score": 4
   },
   {
@@ -2411,7 +2419,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 cost to make",
+   "q": "gta 6 comparison to real life",
    "score": 4
   },
   {
@@ -2427,11 +2435,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 file",
+   "q": "gta 6 first mission music",
    "score": 4
   },
   {
-   "q": "gta 6 first mission music",
+   "q": "gta 6 footage",
    "score": 4
   },
   {
@@ -2443,31 +2451,43 @@
    "score": 4
   },
   {
+   "q": "gta 6 get to allah",
+   "score": 4
+  },
+  {
    "q": "gta 6 graphics is bad",
    "score": 4
   },
   {
-   "q": "gta 6 how it's made",
+   "q": "gta 6 how to beat satan",
    "score": 4
   },
   {
-   "q": "gta 6 how to be stealthy",
+   "q": "gta 6 how to buy tamil",
    "score": 4
   },
   {
-   "q": "gta 6 how to duplicate cars",
+   "q": "gta 6 how to do the money bag glitch",
    "score": 4
   },
   {
-   "q": "gta 6 how to get clear tail lights",
+   "q": "gta 6 how to get comet s2 hardtop",
    "score": 4
   },
   {
-   "q": "gta 6 how to get to professional",
+   "q": "gta 6 how to get to liberty city",
    "score": 4
   },
   {
-   "q": "gta 6 how to make money chapter 2",
+   "q": "gta 6 how to max out stats",
+   "score": 4
+  },
+  {
+   "q": "gta 6 how to play early on xbox",
+   "score": 4
+  },
+  {
+   "q": "gta 6 how to put hood on",
    "score": 4
   },
   {
@@ -2475,11 +2495,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to save gloves",
+   "q": "gta 6 how to suplex",
    "score": 4
   },
   {
-   "q": "gta 6 inner light",
+   "q": "gta 6 intro",
    "score": 4
   },
   {
@@ -2491,7 +2511,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 is to realistic",
+   "q": "gta 6 is the ultimate edition worth it",
    "score": 4
   },
   {
@@ -2500,6 +2520,10 @@
   },
   {
    "q": "gta 6 joker",
+   "score": 4
+  },
+  {
+   "q": "gta 6 ka first mission",
    "score": 4
   },
   {
@@ -2547,6 +2571,14 @@
    "score": 4
   },
   {
+   "q": "gta 6 things to do before",
+   "score": 4
+  },
+  {
+   "q": "gta 6 to love",
+   "score": 4
+  },
+  {
    "q": "gta 6 ultimate edition vs standard",
    "score": 4
   },
@@ -2567,7 +2599,7 @@
    "score": 4
   },
   {
-   "q": "how to get gta 6 a day early",
+   "q": "how to get good at gta 6",
    "score": 4
   },
   {
@@ -2575,11 +2607,11 @@
    "score": 4
   },
   {
-   "q": "how to get gta 6 disc",
+   "q": "how to get gta 6 discounted",
    "score": 4
   },
   {
-   "q": "how to get gta 6 for free on ps4",
+   "q": "how to get gta 6 from kick",
    "score": 4
   },
   {
@@ -2591,23 +2623,23 @@
    "score": 4
   },
   {
-   "q": "will gta 6 get a disc",
-   "score": 4
+   "q": "did gta 6 get cancelled",
+   "score": 3
   },
   {
    "q": "gta 6 animals",
    "score": 3
   },
   {
-   "q": "gta 6 buy in ps5",
+   "q": "gta 6 buy ps5",
    "score": 3
   },
   {
-   "q": "gta 6 buy pakistan",
+   "q": "gta 6 buy sri lanka",
    "score": 3
   },
   {
-   "q": "gta 6 coming to pc",
+   "q": "gta 6 compared to real life",
    "score": 3
   },
   {
@@ -2631,15 +2663,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 hidden details tamil",
-   "score": 3
-  },
-  {
    "q": "gta 6 hidden map",
-   "score": 3
-  },
-  {
-   "q": "gta 6 how much fps",
    "score": 3
   },
   {
@@ -2647,31 +2671,23 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to do vaults",
+   "q": "gta 6 how to make 2 million",
    "score": 3
   },
   {
-   "q": "gta 6 how to get criminal profile down",
+   "q": "gta 6 how to rob bank stealth",
    "score": 3
   },
   {
-   "q": "gta 6 how to get to chapter 4",
+   "q": "gta 6 how to stealth bank",
    "score": 3
   },
   {
-   "q": "gta 6 how to meet randy",
+   "q": "gta 6 inner light",
    "score": 3
   },
   {
-   "q": "gta 6 how to prepare",
-   "score": 3
-  },
-  {
-   "q": "gta 6 how to rob big banks",
-   "score": 3
-  },
-  {
-   "q": "gta 6 how to sell cars",
+   "q": "gta 6 is huge",
    "score": 3
   },
   {
@@ -2679,11 +2695,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 jason and lucia",
+   "q": "gta 6 is to realistic",
    "score": 3
   },
   {
-   "q": "gta 6 ka last mission",
+   "q": "gta 6 jason and lucia",
    "score": 3
   },
   {
@@ -2739,15 +2755,15 @@
    "score": 3
   },
   {
-   "q": "gta 6 to love",
-   "score": 3
-  },
-  {
    "q": "gta 6 unboxing",
    "score": 3
   },
   {
    "q": "gta 6 what is the story",
+   "score": 3
+  },
+  {
+   "q": "gta 6 what to expect",
    "score": 3
   },
   {
@@ -2763,11 +2779,11 @@
    "score": 3
   },
   {
-   "q": "how to get gta 6 discounted",
+   "q": "how to get gta 6 on a rock",
    "score": 3
   },
   {
-   "q": "how to get gta 6 from kick",
+   "q": "how to get gta 6 on laptop",
    "score": 3
   },
   {
@@ -2779,23 +2795,23 @@
    "score": 3
   },
   {
-   "q": "forget gta 6 get a motorcycle",
-   "score": 2
+   "q": "how to get ready for gta 6",
+   "score": 3
   },
   {
    "q": "gta 6 breakdown",
    "score": 2
   },
   {
-   "q": "gta 6 buy pre order",
+   "q": "gta 6 buy free",
    "score": 2
   },
   {
-   "q": "gta 6 comes out",
+   "q": "gta 6 coming to switch 2",
    "score": 2
   },
   {
-   "q": "gta 6 comparison to real life",
+   "q": "gta 6 countdown",
    "score": 2
   },
   {
@@ -2807,19 +2823,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 footage",
+   "q": "gta 6 flower in a hurricane",
    "score": 2
   },
   {
    "q": "gta 6 gameplay mission 10",
-   "score": 2
-  },
-  {
-   "q": "gta 6 gameplay missions",
-   "score": 2
-  },
-  {
-   "q": "gta 6 going to flop",
    "score": 2
   },
   {
@@ -2835,27 +2843,27 @@
    "score": 2
   },
   {
+   "q": "gta 6 how it's made",
+   "score": 2
+  },
+  {
    "q": "gta 6 how to basic",
    "score": 2
   },
   {
-   "q": "gta 6 how to get coal roll",
+   "q": "gta 6 how to make money chapter 3",
    "score": 2
   },
   {
-   "q": "gta 6 how to get the key clone",
+   "q": "gta 6 how to rob pawn shop",
    "score": 2
   },
   {
-   "q": "gta 6 how to max out stats",
+   "q": "gta 6 how to save raul",
    "score": 2
   },
   {
-   "q": "gta 6 how to rob bank stealth",
-   "score": 2
-  },
-  {
-   "q": "gta 6 how to slam",
+   "q": "gta 6 how to upgrade buckme",
    "score": 2
   },
   {
@@ -2867,11 +2875,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 is launch",
+   "q": "gta 6 jason voice actor",
    "score": 2
   },
   {
-   "q": "gta 6 jason voice actor",
+   "q": "gta 6 ka last mission",
    "score": 2
   },
   {
@@ -2891,11 +2899,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 mission",
-   "score": 2
-  },
-  {
-   "q": "gta 6 mission 20",
+   "q": "gta 6 mission 17",
    "score": 2
   },
   {
@@ -2931,7 +2935,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 skyscraper shootout mission theme music",
+   "q": "gta 6 real location",
    "score": 2
   },
   {
@@ -2951,7 +2955,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 what to expect",
+   "q": "gta 6 what to do first",
+   "score": 2
+  },
+  {
+   "q": "gta 6 where to live",
    "score": 2
   },
   {
@@ -2967,24 +2975,32 @@
    "score": 2
   },
   {
-   "q": "how to get gta 6 on a rock",
+   "q": "how to get cyber leek gta 6",
    "score": 2
   },
   {
-   "q": "how to get gta 6 on laptop",
+   "q": "how to get gta 6 in pc",
    "score": 2
   },
   {
-   "q": "how to get ready for gta 6",
+   "q": "how to get gta 6 on discord",
+   "score": 2
+  },
+  {
+   "q": "how to get gta 6 theme on ps5",
+   "score": 2
+  },
+  {
+   "q": "how to get ready to stream gta 6",
+   "score": 2
+  },
+  {
+   "q": "lucia gta 6 cracking mission",
    "score": 2
   },
   {
    "q": "mission in gta 6",
    "score": 2
-  },
-  {
-   "q": "did gta 6 get cancelled",
-   "score": 1
   },
   {
    "q": "gta 6 ad",
@@ -2995,19 +3011,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 buy free",
-   "score": 1
-  },
-  {
-   "q": "gta 6 buy sri lanka",
-   "score": 1
-  },
-  {
-   "q": "gta 6 compared to real life",
-   "score": 1
-  },
-  {
-   "q": "gta 6 countdown",
+   "q": "gta 6 buy pakistan",
    "score": 1
   },
   {
@@ -3016,10 +3020,6 @@
   },
   {
    "q": "gta 6 en xbox series s",
-   "score": 1
-  },
-  {
-   "q": "gta 6 flower in a hurricane",
    "score": 1
   },
   {
@@ -3043,27 +3043,19 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to buy tamil",
+   "q": "gta 6 how to make lucia thick",
    "score": 1
   },
   {
-   "q": "gta 6 how to get tank",
+   "q": "gta 6 how to prepare",
    "score": 1
   },
   {
-   "q": "gta 6 how to make 2 million",
+   "q": "gta 6 how to rob",
    "score": 1
   },
   {
-   "q": "gta 6 how to register super cars",
-   "score": 1
-  },
-  {
-   "q": "gta 6 how to start chapter 3",
-   "score": 1
-  },
-  {
-   "q": "gta 6 how to use winch",
+   "q": "gta 6 how to sneak",
    "score": 1
   },
   {
@@ -3071,7 +3063,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 is the end",
+   "q": "gta 6 is launch",
    "score": 1
   },
   {
@@ -3107,10 +3099,6 @@
    "score": 1
   },
   {
-   "q": "gta 6 mission 45",
-   "score": 1
-  },
-  {
    "q": "gta 6 mythpat",
    "score": 1
   },
@@ -3131,11 +3119,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 real location",
+   "q": "gta 6 run to you",
    "score": 1
   },
   {
-   "q": "gta 6 run to you",
+   "q": "gta 6 skyscraper shootout mission theme music",
    "score": 1
   },
   {
@@ -3143,19 +3131,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 theme song",
-   "score": 1
-  },
-  {
    "q": "gta 6 ultimate",
    "score": 1
   },
   {
-   "q": "gta 6 what to do first",
-   "score": 1
-  },
-  {
-   "q": "gta 6 where to live",
+   "q": "gta 6 what to do",
    "score": 1
   },
   {
@@ -3167,31 +3147,31 @@
    "score": 1
   },
   {
-   "q": "how to get a girlfriend in gta 6",
+   "q": "how to get gta 6 cheap",
    "score": 1
   },
   {
-   "q": "how to get cyber leek gta 6",
+   "q": "how to get gta 6 for free on ps5 from friends account",
    "score": 1
   },
   {
-   "q": "how to get gta 6 in pc",
+   "q": "how to get gta 6 in ps4",
    "score": 1
   },
   {
-   "q": "how to get gta 6 on discord",
+   "q": "how to get ps5 ready for gta 6",
    "score": 1
   },
   {
-   "q": "how to get playing gta 6 on discord",
-   "score": 1
-  },
-  {
-   "q": "how to get ready to stream gta 6",
+   "q": "how to get the gta 6 loading screen",
    "score": 1
   },
   {
    "q": "imagine the first gta 6 mission",
+   "score": 1
+  },
+  {
+   "q": "will gta 6 get a disc",
    "score": 1
   }
  ]
