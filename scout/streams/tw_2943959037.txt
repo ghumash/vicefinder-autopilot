@@ -1266,3 +1266,512 @@
 [5395.5] You gotta speak to the manager.
 [5397.4] Hector, he's gonna be pissed when he finds out how you treat
 [5400.3] him.
+[5400.0] My man's gonna lose his shit.
+[5403.1] This whole thing is turning into such a fucking mission, man.
+[5405.4] We could always go home.
+[5406.0] What?
+[5407.0] No way, bro.
+[5408.3] After all this effort, no way.
+[5410.8] Man, Hector's totally gonna come through, and the whole gonna be fucking
+[5413.8] sorry.
+[5414.9] Shit is hot, man.
+[5415.0] You're not hot?
+[5416.1] Yeah, maybe a little.
+[5420.8] Why doesn't it smell like sunscreen?
+[5422.4] Andres!
+[5423.4] Hey, Hector, bro, what's happening out there?
+[5424.0] You need to handle your people, bro.
+[5426.5] It's a busy night, Andres.
+[5427.0] Just chill, okay?
+[5428.5] chill okay oh wow wait so so you know about this how
+[5433.4] they're doing me out there come on man you can't forget about
+[5436.6] your regulars bro i practically pay the rent let me get in
+[5439.9] that man oh yeah i got you thanks man it's fucking bullshit
+[5443.5] bro you're not gonna leave me alone unless you're in the booth
+[5445.9] are you no no no way dude right behind the decks is
+[5449.9] where i belong I'm a performer!
+[5451.9] I need eyes on this!
+[5453.2] You know that!
+[5453.8] Okay.
+[5454.2] Marty, take them to the booth.
+[5457.0] Real?
+[5457.6] Okay.
+[5459.3] Don't embarrass me, Andres.
+[5460.4] It's me!
+[5461.5] Why would I embarrass you?
+[5462.7] Right decision, bro.
+[5463.4] Hey, one more hit for the girl.
+[5466.7] All right, now it's time to party.
+[5468.7] Let's show them the cool stuff, like the the Gangnam style up
+[5472.2] there.
+[5474.2] Whoa, that's fucking good!
+[5476.1] Pure Columbia Toosie, bro!
+[5478.4] I'm getting like sunscreen, that's legit bro!
+[5481.1] Yo, yo, any club you find all the best shit in the
+[5484.3] manager's office is like guaranteed rocket fuel!
+[5487.7] Can you shut the fuck up, please?
+[5489.8] Oh shit, my bad dude, my bad.
+[5492.0] Hey, nobody heard us man, the music's too loud, like really loud.
+[5495.9] Oh shit, has anyone's vision gone blurry?
+[5498.9] Mine's blurry, I can't see shit.
+[5500.7] You're too much.
+[5501.9] I'm coming, excuse me ladies.
+[5527.2] DJ Pretzel requires my presence.
+[5531.8] Pardon me ladies, I've got moves to bust.
+[5534.3] You ever seen the Dougie?
+[5543.0] Ladies please, ladies, ladies, ladies, please, ladies, ladies, please, ladies, ladies, please,
+[5548.6] ladies, excuse me.
+[5549.8] Ladies, please.
+[5551.3] Ladies.
+[5551.7] Pardon?
+[5551.7] Excuse me.
+[5553.5] This was fun.
+[5554.4] Bye.
+[5554.4] Okay.
+[5555.9] I can't believe we're meeting like this, man.
+[5558.1] Because that's fucking good acting, bro.
+[5560.4] That's like the gold standard.
+[5562.3] That was amazing, man.
+[5563.6] Like, I do that shit.
+[5564.9] What the fuck?
+[5565.9] We're talking here, man.
+[5567.6] You know who we are?
+[5569.4] Whoa, whoa, buddy.
+[5570.1] Yo, yo, Donnie.
+[5571.2] Yo, Donnie.
+[5572.2] Yo, we were Donnie.
+[5573.4] What happened, man?
+[5574.5] We were vibing, man.
+[5575.1] We was vibing.
+[5576.7] Donatello.
+[5578.5] Oh, fuck.
+[5578.9] Damali.
+[5580.5] Damali's gone now.
+[5582.7] I'll meet at the table.
+[5583.7] Meet at the table.
+[5585.7] Oh, shit.
+[5587.1] Don't worry.
+[5586.9] I'm going to go rendezvous.
+[5588.8] Let me run the set.
+[5591.0] Oh, they're kicking me out.
+[5592.4] They're kicking me out.
+[5593.5] Sorry, lady.
+[5594.8] Excuse me.
+[5595.5] Excuse me.
+[5595.5] Bye.
+[5611.8] Andres, this club is awesome, dude.
+[5618.9] That Theo Von?
+[5619.7] Who's here?
+[5645.9] We're having a wild night!
+[5649.5] Wrong one, sorry brother.
+[5679.6] Fuck yeah, bro.
+[5680.9] It just means it's working.
+[5682.5] Woo.
+[5683.5] Oh, shit.
+[5684.6] It's really working.
+[5686.9] Hey, you got a breath bin?
+[5688.6] Huh?
+[5689.2] Scan that flyer.
+[5692.5] Oh, hey.
+[5693.3] It's this guy.
+[5694.2] Wait, what flyer?
+[5694.2] Hey, what's up?
+[5695.2] I love this guy.
+[5696.5] Oh, up there.
+[5697.4] I see it.
+[5697.7] You're going to put your sturdy on me again?
+[5698.6] Oh, hey, man.
+[5700.0] I tell him.
+[5701.3] I tell him all the time you're too protective, bro.
+[5703.0] Nah, I fucking love you, man.
+[5705.4] Come on, come on.
+[5706.0] Bring it in, bitch.
+[5707.0] I love you, man.
+[5708.7] Wait, I need to scan this flyer for the poop conspiracy.
+[5710.9] My drug dealer's outside.
+[5712.2] Can you go meet him real quick?
+[5712.5] Say what?
+[5714.8] Yeah, I mean, maybe you've had enough.
+[5719.4] No, man, we need some more.
+[5720.8] Yeah, we need some more, J-Dawg.
+[5723.0] We need everything to hit at once!
+[5724.5] We need to turn this fucking item around!
+[5728.9] Come on, go get him real quick!
+[5730.8] Yeah, yeah, yeah, yeah, I'm on it, I'm on it.
+[5734.6] Woah, woah, woah!
+[5736.5] Feel that beat, man?
+[5738.5] Woah, woah, woah, yeah!
+[5740.5] Yo, is Pretzel still on?
+[5742.5] Who's Pretzel?
+[5744.5] It's the DJ, bro!
+[5746.5] You wanna hit the dance floor?
+[5748.5] Wait, how do I scan this?
+[5748.9] I thought it'd be through the camera.
+[5750.5] How do I scan it?
+[5753.6] Bro, FUOOOOOOAAAAAAA I have to wank it?
+[5757.4] Oh, I thought this was just for cars.
+[5759.4] Oh, shit.
+[5760.4] God, this...
+[5763.6] WOOOAAA Okay, we're good.
+[5765.2] OOOOOOOAAA so andreas definitely overdoses but that just means he had a
+[5792.1] really fun night out You know there's some ass backwards country where
+[5801.1] women like you can't even speak to me.
+[5805.6] Work is great.
+[5807.0] I've got Molly, Coke, shots.
+[5814.5] Um, whoa.
+[5817.3] Tom, we haven't been through them all in ages.
+[5820.1] Why don't we go check out the...
+[5820.9] Dude!
+[5821.4] Back in a sec.
+[5829.7] Hey, Rocco.
+[5831.9] Before you ask, yes, I'm that guy from the Worson Kill commercial.
+[5835.6] Oh, yeah?
+[5836.5] Yeah.
+[5837.2] Okay, all right.
+[5838.0] Yeah, just better to get that out of the way, you know.
+[5841.5] Sure.
+[5842.3] All right, let's see what we got here.
+[5843.8] Is this guy?
+[5844.8] No, Gonorrea.
+[5846.2] Andres de Leon, the actor.
+[5847.9] Andres de Leon?
+[5849.3] I don't know him.
+[5850.3] This should be easy and fast.
+[5851.9] Don't get us wrong this time.
+[5853.2] We don't want another one.
+[5854.1] Molly's cat.
+[5845.0] Oh god, it's about to go crazy in there.
+[5859.4] I can't bring out my gun.
+[5860.4] Oh, no, I can't.
+[5861.7] Oh, no, I can't.
+[5863.1] Oh, shit.
+[5864.1] Andreas, run!
+[5866.8] Fuck!
+[5877.8] Get out of there.
+[5879.0] oh he's still in the bathroom i don't know why i thought
+[5903.8] he might have made it up to the stage What a track
+[5914.5] Alright.
+[5944.5] All my times in the club, me and my twin, make it
+[5947.3] a joke.
+[5947.1] Woo!
+[5948.1] I don't remember the white people.
+[5950.9] Nobody fucking move!
+[5953.0] Oh, shit!
+[5956.3] Leon, you're coming with us!
+[5962.3] You seeing this?
+[5963.9] Oh, yeah.
+[5964.9] That's the molly, bro.
+[5966.9] Shit.
+[5967.9] Yeah, yeah, it's good shit, right?
+[5970.0] Yeah, we're rolling, brother.
+[5970.9] We're rolling.
+[5971.9] Oh, shit, we're rolling.
+[5978.1] What a blessing.
+[6000.0] Why is the DJ still here?
+[6030.6] guys a true professional Give me that, give me that.
+[6067.9] Come on, we're almost down.
+[6071.0] I'm almost like, yeah, I'm just down there.
+[6075.7] Move.
+[6075.5] Keep going.
+[6076.5] Straight down the stairs.
+[6077.7] Oh, I see air.
+[6079.6] Fresh air.
+[6080.5] Oh, we're free.
+[6083.4] Oh, I see air.
+[6086.4] Oh I see air!
+[6087.5] Fresh air!
+[6088.9] Oh we're free!
+[6101.8] No that's not what I wanted.
+[6103.2] Actually it's fine though.
+[6116.0] Oh.
+[6117.9] Oh shit.
+[6129.6] Almost caught you in the crossfire there, bud.
+[6138.0] bud gold all right there's 40 or whatever Andres!
+[6151.7] Best bodyguard ever.
+[6156.8] I'm gonna slut!
+[6160.0] Andres!
+[6161.2] Fucking, like, hit him or something.
+[6172.5] Oh, shit.
+[6193.4] Damn, we've been partying all night.
+[6194.8] I got him.
+[6197.4] Okay.
+[6198.7] Is he alright?
+[6200.2] He's fine.
+[6201.2] Step on it.
+[6202.9] Got it.
+[6203.9] Package secured.
+[6204.8] Heading to the exit.
+[6205.4] Man, they really wanted us.
+[6206.2] They're driving us to an extraction point.
+[6208.2] My team is coming in by helo.
+[6209.6] We have exit villain T-10.
+[6211.5] I'm with your mother.
+[6212.8] I'm with your mother.
+[6213.9] You've been a guy from before, right?
+[6215.7] Right?
+[6216.9] I'm with your...
+[6218.4] You couldn't make it clearer about the mother's regret.
+[6220.5] We were on lockdown.
+[6222.3] What the hell was he doing in a clone?
+[6223.9] I'm gonna ask the big guy.
+[6229.4] I can't shoot right now.
+[6230.6] Am I reloading?
+[6235.0] Wouldn't let me shoot.
+[6246.2] I'm not even going for non-lethal here at all.
+[6249.6] Not with this gun.
+[6250.6] There's just no chance.
+[6256.6] Coming up on the extraction point.
+[6258.5] Helo's gonna touch down on the roof of the Civic Center.
+[6261.8] To the roof.
+[6263.4] Yeah, something hit me, man.
+[6264.6] Am I shot?
+[6265.1] You just hit your head.
+[6266.1] This way, sir.
+[6266.7] Let's go.
+[6267.6] Keep VIP in the center.
+[6269.5] Icon all sides.
+[6274.5] Bro, these stairs are moving, man.
+[6276.9] Holy shit.
+[6278.5] Yep.
+[6278.8] Keep climbing.
+[6279.1] Keep pushing.
+[6281.8] On the side of the platform.
+[6283.0] I'm following you!
+[6304.3] 57 bucks, that ain't bad.
+[6308.2] I can't shoot.
+[6322.3] No, let him have the sandwich, he needs the car blow to
+[6324.5] ASAP.
+[6324.0] blow to ASAP.
+[6324.9] Man, I'm taking a lot of damage.
+[6354.0] going.
+[6354.5] I'm running.
+[6358.7] Go, go, go.
+[6363.8] Oh, wow.
+[6370.0] I am low and I don't want to waste an adrenaline shot.
+[6375.1] I think I make it.
+[6384.0] I'm coming down hard bro, real hard.
+[6390.9] He should let me finish that sandwich.
+[6392.6] Just hold it together.
+[6394.2] Follow me.
+[6399.5] I'm gonna have to rip one, I can already tell.
+[6405.5] We're almost out of this.
+[6407.8] Oh, that sandwich bro.
+[6410.0] So hungry.
+[6412.0] This is your signature style Andres Brother get in You win?
+[6443.4] Let's go.
+[6443.4] Okay.
+[6444.3] Pay for dust off.
+[6446.6] It would really help if those guys didn't shoot us.
+[6450.5] I'm on him.
+[6451.4] One shot, one kill.
+[6460.7] Holy shit.
+[6464.4] Who's hunting him?
+[6469.2] Oh, wow.
+[6475.0] Uh, J-Dog.
+[6480.9] All right.
+[6482.0] Oh, fuck.
+[6484.6] Hey, chop it, my gun.
+[6487.2] Need some rickin' fucking cover.
+[6489.4] Do we have any more weapons?
+[6490.0] Guns?
+[6491.8] Chop her down.
+[6497.4] Whoa!
+[6497.9] Whoa!
+[6498.1] The bazooka!
+[6498.8] Hey, hey, hey, hey!
+[6500.3] Watch it with that thing!
+[6501.6] Hey, hey, best for me.
+[6502.3] Oh, yeah, yeah, yeah!
+[6503.3] Fuck him up, bro!
+[6511.6] Oh that's a damn shame.
+[6516.7] I tried to free aim.
+[6518.7] Oh I thought he pulled out a DS.
+[6532.8] 40 minutes close bro, I'm fucked.
+[6535.1] Ah shit.
+[6536.4] Hey, you got that bag you filmed before?
+[6539.3] The one from Rocco?
+[6541.3] Oh, yeah.
+[6542.4] Oh, thank god.
+[6546.0] Oh yeah baby.
+[6547.9] And now he dies.
+[6550.1] Oh, oh yeah.
+[6552.5] Relax man, it's just coke.
+[6555.1] We're out to the house.
+[6557.7] Shit man, we need a good story bro.
+[6559.6] Like a good fucking story.
+[6577.5] Kidnap the son, Mia.
+[6592.8] into our house and they took Rafa.
+[6595.1] You were supposed to be watching him.
+[6597.4] He was, what do you mean?
+[6598.7] He was right here.
+[6600.0] The whole night.
+[6610.9] I don't know what to say.
+[6612.8] I mean, obviously this took us all by surprise.
+[6615.2] You're a fat clown that can't stay out of the fucking circus.
+[6619.1] Where were you?
+[6620.8] He was working.
+[6621.5] He was working.
+[6622.8] Some big producers.
+[6624.1] They wanted to run some ideas.
+[6625.5] And it was all last minute, right?
+[6627.2] Yep.
+[6627.0] I mean, how the fuck did this happen?
+[6628.8] What about all the security?
+[6630.6] Unfortunately, most of the men had been deployed to take care of
+[6634.4] your situation first, sir.
+[6636.4] Which seems very fucking convenient.
+[6639.2] Fuck you.
+[6639.2] I got a rat.
+[6641.0] I want them found today.
+[6642.9] Yes, sir.
+[6643.6] Oh my God.
+[6644.4] Oh my God.
+[6645.1] Oh my God.
+[6645.1] I wish they were just taking me.
+[6647.2] We all do.
+[6647.9] But you are of no value.
+[6651.3] Andres, is there anything you want me to do?
+[6653.3] Hey, hey, hey, hey.
+[6654.7] I think you've done enough.
+[6656.6] Brother I killed 2,000 men to save this dumb asshole.
+[6659.2] Don't you dare give me that attitude You are going to do
+[6687.4] nothing.
+[6688.7] Leave this for the grown-ups.
+[6692.1] Gustavo, how do we not have more guys on this?
+[6695.9] Senora Navarro, promise you, we are scaled to the absolute capacity of
+[6701.6] the resources available.
+[6705.6] Man, that mission popped off out of nowhere.
+[6707.5] See, that was a good mission.
+[6708.3] I like that one.
+[6712.3] Your support is on route.
+[6716.4] You've been out late don't those guys who hit the Megamundo party
+[6724.8] took on dress his kid They took his kid Jesus Christ it's
+[6729.2] a long story.
+[6730.0] Well, he's a witch the hell is that loser what I mean
+[6734.8] We'll do whatever we can to help but at least they got
+[6738.1] the money to pay these guys right here.
+[6741.1] Just let's talk later Crazy, crazy.
+[6746.3] Crazy.
+[6748.7] Crazy.
+[6755.6] The no flushers, huh?
+[6762.1] At least the no flushers got me.
+[6775.0] I'm back in the car, you just email.
+[6811.2] Oh, I thought he was going fully across, that would have felt
+[6814.5] disaster.
+[6855.5] Just drove by there.
+[6859.1] I'll be back, the no flushers need me.
+[6888.6] Damn it, I thought I could make it over.
+[6894.7] That's what I get for going against the GPS.
+[6896.7] Didn't realize this was going to take me on to an on-ramp.
+[6927.9] What's happening?
+[6934.3] Oh, wrong one.
+[6936.2] Oh, good lord.
+[6938.7] It's worse than I thought.
+[6943.8] You scared everyone, so now you can't do it.
+[6946.2] I scared everyone by what?
+[6952.1] What?
+[6954.3] I scared everyone.
+[6960.3] Okay, let's just do this then.
+[6963.0] Switch back.
+[6965.1] There was the guy in the blue shirt.
+[6966.6] Oh, I thought he was running away from all the poop that
+[6968.2] had scared him.
+[6982.4] You should reach out to Mia Kaminos, right there on the card.
+[6986.5] She's got way better properties than any of this trash, so just
+[6990.1] give her a call.
+[6990.8] Uh, thanks.
+[6992.1] Yeah, don't mention it.
+[6993.1] Good luck.
+[6998.0] That was sweet.
+[6999.1] Alright, go back to Jason, see if it's...
+[7001.5] See if everything's smoothed out.
+[7010.0] Okay, we're good.
+[7012.4] Yo, if I ever catch you wearing a raggedy ass selfie...
+[7014.7] Time stand.
+[7015.8] Seven...
+[7016.4] Hey, you that guy that texted me?
+[7017.9] You got all the flyers around town.
+[7020.4] You spin us in?
+[7021.3] Shut your ass.
+[7022.3] Oh my God.
+[7023.4] You're here.
+[7024.1] It's happening.
+[7024.9] Remain calm.
+[7025.5] I said remain calm.
+[7027.2] Sit.
+[7027.9] We don't have much time.
+[7032.1] Dr.
+[7032.5] Merle O'Shaughnessy.
+[7034.4] Ph.D.
+[7036.0] Jason.
+[7037.5] Your timing is perfect.
+[7039.1] Excuse me for a second.
+[7046.3] That was a tracking device.
+[7048.6] Uh-huh.
+[7049.3] Excuse me.
+[7050.5] I'd like another extra large E.
+[7051.7] Cola double syrup with a triple shot of espresso, please.
+[7055.2] Self-service, bro.
+[7056.8] If you would be so kind.
+[7058.8] Kind.
+[7060.3] Better get a fat tip.
+[7063.3] Free refills.
+[7063.0] That's why I chose this spot.
+[7065.0] That and my research suggests that the DNA siphoning facility has to
+[7069.2] be near this location.
+[7071.3] The what now?
+[7072.0] The siphoning of the fecal DNA, the recomposition, the transfer to a
+[7076.9] privately owned network.
+[7077.7] Oh, yeah.
+[7079.2] They're stealing our biometric data.
+[7081.1] Their infiltration of the municipal infrastructure is complete.
+[7084.3] Here.
+[7086.1] Asshole.
+[7086.8] Thank you.
+[7088.9] You're still new.
+[7090.4] You're still in the just asking questions stage.
+[7093.1] That's okay.
+[7093.9] I asked them myself.
+[7095.6] Why do we take the biological product of our own bodies, a
+[7098.6] repository of our DNA, and flush it into a federally owned network
+[7102.7] of so-called sewers an average of 2.3 times a day?
+[7107.2] If the government sent someone to your house to harvest your DNA,
+[7109.9] would you let them?
+[7111.6] No.
+[7112.4] Exactly.
+[7113.8] And that's just the start.
+[7115.5] America is the land of the free market.
+[7117.7] Wow, you're making a very compelling case.
+[7119.0] Why are all restaurant businesses required to have bathrooms?
+[7122.6] And why does corporate-controlled fast food have a documented laxative effect?
+[7128.4] What is Andrew Node really doing?
+[7130.8] Buying sewage treatment plants all across America to research, clean water, and
+[7135.4] fuel resources.
+[7136.1] It's all so blatant.
+[7136.8] It makes you feel insane.
+[7138.5] Yeah, I get that.
+[7139.8] Me too.
+[7141.4] Well, today, we get our answers.
+[7144.2] Look, man, I don't know...
+[7145.2] No, no, no, no, no.
+[7145.8] No, no, no, no.
+[7146.6] You don't understand.
+[7148.3] Do you remember that tracking device I swallowed?
+[7150.5] Well, in a moment's time, I'm going to enter that corporate-controlled bathroom.
+[7154.9] I'm going to let nature take its course and I'm going to
+[7158.5] flush my bodily product and the tracking device into the federally controlled
+[7163.3] You could just drop it in the toilet.
+[7166.5] Yeah, that's a plan or does it need to be disguised in
+[7169.5] the poop You're gonna use the tracking device to follow the whole
+[7173.3] operation to the source to find out what nodes doing Why don't
+[7177.6] you just drop the truck?
+[7178.9] See, that's what I was saying.
+[7180.4] Yeah.
+[7183.0] That wouldn't work.
+[7184.0] No, no, no, no, no.
+[7185.1] Andrew Node is far too sophisticated to fall for such a simple
+[7188.8] trick.
+[7188.7] Now, this is the only way.
+[7192.1] Oh, God.
+[7194.5] Okay, we don't have much time.
+[7195.8] Once I've made the deposit, I need you to drive, okay?
