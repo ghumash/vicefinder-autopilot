@@ -1,0 +1,316 @@
+{
+ "key": "dc30f6dd2f1d",
+ "tempo": 0.939,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0.0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.02,
+   "end": 0.12
+  },
+  {
+   "word": "find",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": "a",
+   "start": 0.24,
+   "end": 0.34
+  },
+  {
+   "word": "free",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": "hypercar",
+   "start": 0.48,
+   "end": 1.141
+  },
+  {
+   "word": "in",
+   "start": 1.141,
+   "end": 1.307
+  },
+  {
+   "word": "GTA",
+   "start": 1.307,
+   "end": 1.555
+  },
+  {
+   "word": "6.",
+   "start": 1.555,
+   "end": 1.72
+  },
+  {
+   "word": "Go",
+   "start": 1.72,
+   "end": 1.8
+  },
+  {
+   "word": "to",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "Vespucci",
+   "start": 1.92,
+   "end": 2.2
+  },
+  {
+   "word": "Island",
+   "start": 2.2,
+   "end": 2.44
+  },
+  {
+   "word": "in",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "word": "the",
+   "start": 2.6,
+   "end": 2.68
+  },
+  {
+   "word": "Rialto",
+   "start": 2.68,
+   "end": 2.88
+  },
+  {
+   "word": "Islands,",
+   "start": 2.88,
+   "end": 3.14
+  },
+  {
+   "word": "on",
+   "start": 3.14,
+   "end": 3.34
+  },
+  {
+   "word": "Neptune",
+   "start": 3.34,
+   "end": 3.54
+  },
+  {
+   "word": "Circle.",
+   "start": 3.54,
+   "end": 3.98
+  },
+  {
+   "word": "Behind",
+   "start": 3.96,
+   "end": 4.12
+  },
+  {
+   "word": "the",
+   "start": 4.12,
+   "end": 4.26
+  },
+  {
+   "word": "gate",
+   "start": 4.26,
+   "end": 4.42
+  },
+  {
+   "word": "is",
+   "start": 4.42,
+   "end": 4.5
+  },
+  {
+   "word": "Vespucci",
+   "start": 4.5,
+   "end": 4.78
+  },
+  {
+   "word": "Mansion.",
+   "start": 4.78,
+   "end": 5.28
+  },
+  {
+   "word": "Clear",
+   "start": 5.2,
+   "end": 5.4
+  },
+  {
+   "word": "the",
+   "start": 5.4,
+   "end": 5.54
+  },
+  {
+   "word": "guards.",
+   "start": 5.54,
+   "end": 5.86
+  },
+  {
+   "word": "Walk",
+   "start": 5.8,
+   "end": 5.94
+  },
+  {
+   "word": "to",
+   "start": 5.94,
+   "end": 6.06
+  },
+  {
+   "word": "the",
+   "start": 6.06,
+   "end": 6.18
+  },
+  {
+   "word": "open",
+   "start": 6.18,
+   "end": 6.3
+  },
+  {
+   "word": "garage",
+   "start": 6.3,
+   "end": 6.52
+  },
+  {
+   "word": "by",
+   "start": 6.52,
+   "end": 6.7
+  },
+  {
+   "word": "the",
+   "start": 6.7,
+   "end": 6.8
+  },
+  {
+   "word": "front",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "word": "courtyard.",
+   "start": 6.96,
+   "end": 7.38
+  },
+  {
+   "word": "Inside",
+   "start": 7.42,
+   "end": 7.66
+  },
+  {
+   "word": "is",
+   "start": 7.66,
+   "end": 7.88
+  },
+  {
+   "word": "the",
+   "start": 7.88,
+   "end": 7.98
+  },
+  {
+   "word": "red",
+   "start": 7.98,
+   "end": 8.1
+  },
+  {
+   "word": "Progen",
+   "start": 8.1,
+   "end": 8.32
+  },
+  {
+   "word": "Royal",
+   "start": 8.32,
+   "end": 8.54
+  },
+  {
+   "word": "Ruby",
+   "start": 8.54,
+   "end": 8.82
+  },
+  {
+   "word": "Emerus.",
+   "start": 8.82,
+   "end": 9.24
+  },
+  {
+   "word": "Guides",
+   "start": 9.3,
+   "end": 9.52
+  },
+  {
+   "word": "report",
+   "start": 9.52,
+   "end": 9.8
+  },
+  {
+   "word": "no",
+   "start": 9.8,
+   "end": 9.98
+  },
+  {
+   "word": "lock",
+   "start": 9.98,
+   "end": 10.14
+  },
+  {
+   "word": "and",
+   "start": 10.14,
+   "end": 10.26
+  },
+  {
+   "word": "no",
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "word": "tracker.",
+   "start": 10.4,
+   "end": 10.82
+  },
+  {
+   "word": "Open",
+   "start": 10.76,
+   "end": 10.96
+  },
+  {
+   "word": "the",
+   "start": 10.96,
+   "end": 11.08
+  },
+  {
+   "word": "driveway",
+   "start": 11.08,
+   "end": 11.32
+  },
+  {
+   "word": "gate",
+   "start": 11.32,
+   "end": 11.48
+  },
+  {
+   "word": "first.",
+   "start": 11.48,
+   "end": 11.86
+  },
+  {
+   "word": "Then",
+   "start": 11.86,
+   "end": 11.96
+  },
+  {
+   "word": "drive",
+   "start": 11.96,
+   "end": 12.12
+  },
+  {
+   "word": "it",
+   "start": 12.12,
+   "end": 12.28
+  },
+  {
+   "word": "out.",
+   "start": 12.28,
+   "end": 12.88
+  }
+ ]
+}
