@@ -1,7 +1,7 @@
 {
  "hook": "Free *modded car* location",
  "title": "Where to Find the Lagoon Schafter in GTA 6 (Ocean Beach)",
- "script": "Where to find the Lagoon Schafter in GTA 6. Go to Ocean Beach. Find the baseball field. Across from it is a yellow SCOOP container. Cut the lock with the cut-off tool. Inside is the Lagoon Schafter. Players report blue underglow and nitrous. It has a standard tracker, so register it to keep it.",
+ "script": "Where to find the Lagoon Schafter in GTA 6. Go to Ocean Beach in Vice City. Find the baseball field. Across from it is a yellow SCOOP container. Cut the lock with the cut-off tool. Inside is the Lagoon Schafter. Players report blue underglow and nitrous. It has a standard tracker, so register it to keep it. Do not lose it.",
  "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
  "layout": "full",
  "sources": [
@@ -15,7 +15,7 @@
   {"src": "src/a.mp4", "start": 16, "end": 18, "until": "Inside"},
   {"src": "src/a.mp4", "start": 19, "end": 21, "until": "Players"},
   {"src": "src/a.mp4", "start": 24, "end": 27, "until": "standard"},
-  {"src": "src/a.mp4", "start": 27, "end": 30}
+  {"src": "src/a.mp4", "start": 27, "end": 31}
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
