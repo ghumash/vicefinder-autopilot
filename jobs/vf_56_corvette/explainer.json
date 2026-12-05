@@ -1,0 +1,67 @@
+{
+ "hook": "Rusty *Corvette* location",
+ "title": "Where to Find the Rusty Corvette in GTA 6 (La Perle)",
+ "script": "Where to find the rusty Corvette in GTA 6. Go to La Perle in Vice City. Find the yellow SCOOP container. Inside is a rusted 1960s Corvette. Drive to the Pay N Spray nearby to restore it. Players report no alarm and a standard tracker.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18123370160471128.mp4",
+   "game": "0,440,1080,1100"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3925,
+    3668
+   ],
+   "until": "Vice City"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7,
+   "until": "container"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "until": "Corvette"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "until": "restore"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17,
+   "until": "tracker"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *RUSTY* CORVETTE",
+  "badge": "LA PERLE"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dgdj97uo3wg/"
+}

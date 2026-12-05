@@ -1,0 +1,71 @@
+{
+ "hook": "Free *classic pickup* location",
+ "title": "Where to Find the Applesauce Bobcat in GTA 6 (Garage Code)",
+ "script": "Where to find the Applesauce Bobcat in GTA 6. Go to Red Apple Orchard. Climb the tractor into the barn. Grab the magazine. Issue 36, July 1982. That is the code. Enter 360782 at the garage keypad. Inside is the red and cream pickup. It is unlocked, with a standard tracker.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18447788347180532.mp4",
+   "game": "0,440,1080,1100"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "until": "tractor"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "until": "barn"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 27,
+   "until": "1982"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "until": "code"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 42,
+   "until": "keypad"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 49,
+   "until": "pickup"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 52,
+   "until": "tracker"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *1955* PICKUP",
+  "badge": "GARAGE CODE"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dgh8h5VoB7I/"
+}
