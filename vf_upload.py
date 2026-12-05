@@ -194,6 +194,15 @@ def thumbs(yt):
             print(f"нет: {m[1]} - {str(e)[:120]}")
 
 
+def cli_args(argv: list[str]) -> list[str]:
+    """id ролика YouTube может начинаться с «-» (-vHZu6l6e3s, 2026-12-05): argparse принимает его за ключ,
+    обложка не ставилась 6+ ч. Такой id (11 знаков, не наш ключ) уходит после «--» - как обычный аргумент."""
+    out, tail = [], []
+    for x in argv:
+        (tail if len(x) == 11 and x.startswith("-") and not x.startswith("--") else out).append(x)
+    return out + (["--", *tail] if tail else [])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["auth", "up", "queue", "thumbs", "thumb", "stock"])
@@ -202,7 +211,7 @@ def main():
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--file", help="thumb: файл обложки (folder = id ролика)")
     ap.add_argument("--fast", action="store_true", help="ближайший свободный час 9-23 ET, а не сетка 5 слотов")
-    a = ap.parse_args()
+    a = ap.parse_args(cli_args(sys.argv[1:]))
     yt = service(interactive=a.cmd == "auth")
     if a.cmd == "auth":
         print("ok: вход в Vice Finder")
