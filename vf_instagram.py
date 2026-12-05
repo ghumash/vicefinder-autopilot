@@ -82,6 +82,15 @@ def can_post(posted: list[datetime], now: datetime) -> tuple[bool, str]:
     return True, "ok"
 
 
+def next_wait(posted: list[datetime], now: datetime) -> int:
+    """Через сколько секунд можно выложить следующий (по can_post, шаг 1 мин). Нужен запуску-сторожу в instagram.yml:
+    расписание GitHub пропускает запуски (2026-12-05 2 из 48), поэтому запуск сам ждёт следующего поста."""
+    for m in range(0, 24 * 60 + 1):
+        if can_post(posted, now + timedelta(minutes=m))[0]:
+            return m * 60
+    return 24 * 3600
+
+
 def caption(folder: Path) -> str:
     cfg = json.loads((folder / "explainer.json").read_text(encoding="utf-8"))
     title = (cfg.get("title") or cfg["hook"]).replace("*", "").strip()
@@ -136,7 +145,7 @@ def publish(job: dict, token: str, user: str) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["post", "plan"])
+    ap.add_argument("cmd", choices=["post", "plan", "wait"])
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     now = datetime.now(timezone.utc)
@@ -148,6 +157,8 @@ def main():
         for j in q:
             print(f"- {j['name']} (YouTube {j['yt_at']:%Y-%m-%d %H:%M} ET)")
         return
+    if a.cmd == "wait":                       # для сторожа: секунды до следующего поста, -1 - очередь пуста
+        return print(next_wait(posted, now) if q else -1)
     if not q:
         return print("instagram: очередь пуста")
     ok, why = can_post(posted, now)

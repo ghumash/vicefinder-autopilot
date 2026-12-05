@@ -1,5 +1,7 @@
 # Выкладка роликов ViceFinder в Instagram Reels @vicefinder (исходник - 03_Vice_Explained/pipeline/cloud/instagram.yml
 # в репозитории Claude; здесь - .github/workflows/instagram.yml в ghumash/vicefinder-autopilot). Скрипт - vf_instagram.py.
+# Сторож (2026-12-05): расписание GitHub пропускает запуски (за сутки 2 из 48, ночью по ET ни одного - 12 ч без постов),
+# поэтому запуск не выходит после одного поста, а ждёт следующего (vf_instagram.py wait) до ~5,5 ч и перезапускает сам себя.
 # Два раза в час: один ролик, который уже вышел на YouTube и ещё не в Instagram (от старых к новым - догоняем YouTube,
 # Тигран 2026-12-05), не больше 10 в сутки, между постами 80 мин, 9-23 ET -> jobs/<папка>/ig.json. Свой ключ: VF_IG_TOKEN, VF_IG_USER_ID (2026-12-04).
 name: instagram
@@ -15,13 +17,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write              # сторож перезапускает сам себя (gh workflow run)
 concurrency:
   group: instagram
   cancel-in-progress: false
 jobs:
   instagram:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v5
         with:
@@ -29,18 +32,29 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: post
+      - name: keeper
         env:
           VF_IG_TOKEN: ${{ secrets.VF_IG_TOKEN }}
           VF_IG_USER_ID: ${{ secrets.VF_IG_USER_ID }}
           GH_TOKEN: ${{ github.token }}
-        run: python -X utf8 vf_instagram.py post
-      - name: save
         run: |
           git config user.name "vf-instagram"
           git config user.email "vf-instagram@users.noreply.github.com"
-          git add jobs
-          git diff --cached --quiet && exit 0
-          git commit -m "instagram: reel posted"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
-          exit 1
+          end=$(( $(date +%s) + 330 * 60 ))
+          while :; do
+            git pull --rebase -q
+            python -X utf8 vf_instagram.py post
+            git add jobs
+            if ! git diff --cached --quiet; then
+              git commit -qm "instagram: reel posted"
+              ok=0; for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && ok=1 && break; sleep 5; done
+              [ "$ok" = 1 ] || exit 1
+            fi
+            w=$(python -X utf8 vf_instagram.py wait)
+            [ "$w" -lt 0 ] && { echo "очередь пуста - ждём новых роликов YouTube (запуск после publish)"; exit 0; }
+            left=$(( end - $(date +%s) ))
+            [ "$w" -ge "$left" ] && break
+            echo "следующий пост через $(( w / 60 )) мин"; sleep $(( w + 30 ))
+          done
+          echo "время запуска кончается - перезапуск, следующий пост через $(( w / 60 )) мин"
+          gh workflow run instagram.yml --ref main
