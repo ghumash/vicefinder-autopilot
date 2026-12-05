@@ -1,0 +1,104 @@
+{
+ "hook": "Steal *Randy's Cars* easy",
+ "title": "Randy's Wish List Trick in GTA 6 (No Police Chase)",
+ "script": "Randy's wish list trick in GTA 6. Find a wish list car at a dealership. Get in with Jason and Lucia, then tell your partner to wait in the car. Step out and book a ride to Randy's garage. Once you arrive, call your partner over. They drive the stolen car straight to you. Players report no chase this way. Pull it into the garage and get paid.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_FeZgt7pZ7NI.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 36,
+   "x": 960,
+   "until": "dealership"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 37,
+   "end": 40,
+   "x": 960,
+   "until": "Lucia"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 43,
+   "x": 960,
+   "until": "wait"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 47,
+   "x": 960,
+   "until": "ride"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 48,
+   "end": 51,
+   "x": 960,
+   "until": "garage"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 65,
+   "x": 960,
+   "until": "arrive"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 69,
+   "x": 960,
+   "until": "partner"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 70,
+   "end": 73,
+   "x": 960,
+   "until": "drive"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76,
+   "end": 79,
+   "x": 960,
+   "until": "straight"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 88,
+   "end": 91,
+   "x": 960,
+   "until": "chase"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 92,
+   "end": 95,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "RANDY'S CARS *EASY*",
+  "badge": "NO CHASE TRICK"
+ },
+ "credit": "Gameplay: LunarGaming (YouTube) - https://www.youtube.com/watch?v=FeZgt7pZ7NI"
+}
