@@ -1,0 +1,27 @@
+{
+ "id": "sh_tw_2942917301_220m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "moistcr1tikal",
+ "title": "Gta 6",
+ "url": "https://www.twitch.tv/videos/2942917301",
+ "section": [
+  13140,
+  13320
+ ],
+ "hit_s": 13200.0,
+ "hit_text": "Oh No Nice car.",
+ "topic": "how to find Randy",
+ "keys": [
+  "randy"
+ ],
+ "query": "gta 6 how to find randy",
+ "duration_s": 180.0,
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "sh_tw_2942917301_220m.mp4",
+ "status": "new",
+ "found": "2026-12-05T17:52:13+00:00"
+}

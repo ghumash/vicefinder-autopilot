@@ -71,14 +71,14 @@
   "at": "2026-12-05T07:56:58+00:00"
  },
  "tw_2942917301": {
-  "until": 12600,
+  "until": 14400,
   "platform": "twitch",
   "streamer": "moistcr1tikal",
   "title": "Gta 6",
   "url": "https://www.twitch.tv/videos/2942917301",
   "page": "https://www.twitch.tv/videos/2942917301",
   "duration": 14870.0,
-  "at": "2026-12-05T15:34:15+00:00"
+  "at": "2026-12-05T17:53:49+00:00"
  },
  "tw_2949106274": {
   "until": 7200,
@@ -91,13 +91,14 @@
   "at": "2026-12-05T15:35:33+00:00"
  },
  "tw_2949851855": {
-  "until": 0,
+  "until": 1800,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
   "url": "https://www.twitch.tv/videos/2949851855",
   "page": "https://www.twitch.tv/videos/2949851855",
-  "duration": 8324.0,
-  "errors": 2
+  "duration": 14242.0,
+  "errors": 2,
+  "at": "2026-12-05T17:53:10+00:00"
  }
 }
