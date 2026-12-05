@@ -1,0 +1,91 @@
+{
+ "hook": "Free *hypercar* location",
+ "title": "Where to Find a Free Hypercar in GTA 6 (Vespucci Mansion)",
+ "script": "Where to find a free hypercar in GTA 6. Go to Vespucci Island in the Rialto Islands, on Neptune Circle. Behind the gate is Vespucci Mansion. Clear the guards. Walk to the open garage by the front courtyard. Inside is the red Progen Royal Ruby Emerus. Guides report no lock and no tracker. Open the driveway gate first. Then drive it out.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_1yL-x37Z1kA.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 226,
+   "end": 229,
+   "x": 960,
+   "until": "hypercar"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4475,
+    3800
+   ],
+   "until": "Circle"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 194,
+   "end": 197,
+   "x": 960,
+   "until": "gate"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 206,
+   "end": 209,
+   "x": 960,
+   "until": "mansion"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 240,
+   "end": 243,
+   "x": 960,
+   "until": "guards"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 228,
+   "end": 231,
+   "x": 960,
+   "until": "Emerus"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 250,
+   "end": 253,
+   "x": 960,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 244,
+   "end": 247,
+   "x": 960,
+   "until": "first"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 234,
+   "end": 237,
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *HYPERCAR*",
+  "badge": "HIDDEN GARAGE"
+ },
+ "credit": "Gameplay: AlibiGator (YouTube) - https://www.youtube.com/watch?v=1yL-x37Z1kA"
+}

@@ -1,0 +1,78 @@
+{
+ "hook": "Best *heist truck* location",
+ "title": "Where to Find the Best Heist Truck in GTA 6 (Karin Contender)",
+ "script": "Where to find the best heist truck in GTA 6. It is the Karin Contender. Players report one in a garage on Gloriana Key, east of Vice City. The area is restricted, so knock out the workers first. Inside is the truck, with a snorkel and a winch for ATM jobs. Clone the key, then register it at a Pay and Spray.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17997594516113615.mp4",
+   "game": "0,620,1080,1300"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 4,
+   "end": 7,
+   "until": "truck"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4640,
+    4940
+   ],
+   "until": "Vice City"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 36,
+   "until": "restricted"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 39,
+   "until": "workers"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 42,
+   "until": "truck,"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 46,
+   "until": "winch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 52,
+   "until": "Clone"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 55
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "BEST *HEIST TRUCK*",
+  "badge": "GLORIANA KEY"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/Dgd4l3tOCzM/"
+}
