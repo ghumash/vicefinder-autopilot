@@ -1,7 +1,7 @@
 {
  "hook": "Free *superbike* location",
  "title": "Where to Find the Carbon RS Bike in GTA 6 (Scoop Container)",
- "script": "Where to find the Ducati style superbike in GTA 6. Go east of Port Gellhorn to a yellow SCOOP container. Construction blocks it. Take the bulldozer behind it and push the barriers away. Inside is the Nagasaki Carbon RS. Players report it unlocks the Live Fast, Drive Faster vinyl for any vehicle.",
+ "script": "Where to find the Ducati style superbike in GTA 6. Go east of Port Gellhorn to a yellow SCOOP container. Construction blocks it. Take the bulldozer behind it and push the barriers away. Inside is the Nagasaki Carbon RS. It has no tracker. Players report it unlocks the Live Fast, Drive Faster vinyl for any vehicle. Ride away straight from the container.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -21,7 +21,7 @@
   {
    "src": "src/a.mp4",
    "start": 33,
-   "end": 35,
+   "end": 34.5,
    "until": "6"
   },
   {
@@ -47,14 +47,20 @@
   {
    "src": "src/a.mp4",
    "start": 29,
-   "end": 32,
+   "end": 31,
    "until": "RS"
   },
   {
    "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
    "start": 35,
-   "end": 37,
-   "until": "vehicle"
+   "end": 38,
+   "until": "container"
   }
  ],
  "music": "@/assets/music/hypnosis.mp3",
