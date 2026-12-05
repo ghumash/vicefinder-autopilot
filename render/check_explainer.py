@@ -14,10 +14,32 @@ import numpy as np
 from PIL import ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_explainer import FONT_FILE, H, SAFE_X0, SAFE_X1, SUB_Y, W  # noqa: E402
+from make_explainer import (FONT_FILE, H, HOOK_LINE, HOOK_TOP, SAFE_X0, SAFE_X1, SUB_Y, W, WM_TEXT, WM_Y,  # noqa: E402
+                            wm_box)
 
 HOOK_T = (0.15, 2.6)          # хук на экране (см. subtitles в make_explainer.py)
-HOOK_TOP, HOOK_FS, SUB_FS = 260, 112, 104
+HOOK_FS, SUB_FS = 112, 104
+
+
+def watermark_problems(ass: str, dur: float) -> list[str]:
+    """Тест 16: водяной знак ровно один, свой текст, с начала до конца, на месте и вне кнопок телефона."""
+    ev = [ln.split(",", 9) for ln in ass.splitlines() if ln.startswith("Dialogue:") and ln.split(",", 9)[3] == "WM"]
+    if len(ev) != 1:
+        return [f"16. водяной знак: событий {len(ev)}, нужно 1"]
+    t = lambda x: sum(float(v) * m for v, m in zip(x.split(":"), (3600, 60, 1)))
+    s, e, body = t(ev[0][1]), t(ev[0][2]), ev[0][9]
+    text = re.sub(r"\{.*?\}", "", body)
+    bad = []
+    if text != WM_TEXT:
+        bad.append(f"16. водяной знак «{text}», нужно {WM_TEXT}")
+    if s > 0.05 or e < dur - 0.15:
+        bad.append(f"16. водяной знак не весь ролик: {s:.2f}-{e:.2f} из {dur:.2f} с")
+    if rf"\pos({W // 2},{WM_Y})" not in body:
+        bad.append(f"16. водяной знак не на месте (нужно по центру, y {WM_Y})")
+    x0, y0, x1, y1 = wm_box()
+    if x0 < SAFE_X0 or x1 > SAFE_X1 or y0 < 0.13 * H or y1 > 0.55 * H or y0 < HOOK_TOP + 3 * HOOK_LINE:
+        bad.append(f"16. водяной знак под кнопками телефона или на хуке: {[x0, y0, x1, y1]}")
+    return bad
 
 
 def sh(cmd) -> str:
@@ -124,6 +146,8 @@ def main(folder: str) -> int:
             bad.add(f"субтитры на {t:.1f} с")
     if bad:
         err.append(f"4. метка карты наезжает: {sorted(bad)[:4]}")
+    if any(hits(box, wm_box()) for _, *box in tl["overlays"]):
+        warn.append("4. метка карты заходит на водяной знак - посмотреть story.jpg")
 
     # 5. порядок кадров: сначала сам объект, потом карта; смена плана каждые ~2 с
     shots = tl["shots"]
@@ -238,6 +262,10 @@ def main(folder: str) -> int:
     # 10. whoosh - только после карты и на отмеченных стыках (не на каждой склейке)
     if len(tl["whoosh"]) > 3:
         err.append(f"10. whoosh {len(tl['whoosh'])} раз - не больше 3")
+
+    # 16. водяной знак (Тигран 2026-12-05, как в семейном канале)
+    err += watermark_problems((d / "subs.ass").read_text(encoding="utf-8"), dur)
+    info["watermark"] = {"text": WM_TEXT, "box": wm_box()}
 
     report = {"ok": not err, "errors": err, "warnings": warn, "info": info}
     (d / "check.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")

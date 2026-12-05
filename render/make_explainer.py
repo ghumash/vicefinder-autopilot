@@ -54,6 +54,12 @@ TEAL, ORANGE, NIGHT = "00C4FC", "FF8A3D", "0B1026"   # акцент - голуб
 BLUE, NAVY = "0050FB", "06164A"                       # обводка субтитров - тёмно-синяя (в тон интро)
 SAFE_X0, SAFE_X1 = 110, 970                     # телефоны срезают края
 SUB_Y = {"full": 1380, "blur": 1530}
+HOOK_TOP, HOOK_LINE = 260, 128                  # хук и призыв сверху: верх строки и шаг строк (хук до 2 строк, призыв - 3)
+# Водяной знак (Тигран 2026-12-05: «как в семейном канале», только новые ролики - вышедшие не трогаем): ник канала,
+# белый 70 %, мягкая тень, заглавные 26 px (ASS 35), по центру под местом хука и призыва (3 строки) с зазором 1,2 %
+# высоты - ниже кнопок верха телефона (13 %), выше колонки справа (55 %), не задевает хук, призыв и субтитры.
+WM_TEXT, WM_FS, WM_OPACITY = "@VICEFINDER", 35, 0.70
+WM_Y = HOOK_TOP + 3 * HOOK_LINE + round(H * 0.012)   # призыв «Subscribe for daily GTA 6 guides» - 3 строки
 
 
 HAS_RUBBERBAND = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True,
@@ -395,6 +401,19 @@ def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
 
 
 # ---------- текст ----------
+def wm_box() -> list[int]:
+    """Рамка водяного знака [x0, y0, x1, y1] в пикселях кадра."""
+    w = font(WM_FS).getlength(WM_TEXT)
+    return [round(W / 2 - w / 2), WM_Y, round(W / 2 + w / 2), WM_Y + WM_FS]
+
+
+def wm_tags() -> str:
+    """ASS: по центру сверху на WM_Y; прозрачная обводка нужна, чтобы blur размыл только тень, не буквы."""
+    a = lambda o: f"&H{round(255 * (1 - o)):02X}&"
+    return (rf"\an8\pos({W // 2},{WM_Y})\1a{a(WM_OPACITY)}\bord2\3a&HFF&"
+            rf"\xshad2\yshad3\4a{a(WM_OPACITY * 170 / 255)}\blur3")
+
+
 def ass_color(hex_rgb: str) -> str:
     return f"&H00{hex_rgb[4:]}{hex_rgb[2:4]}{hex_rgb[:2]}"
 
@@ -414,9 +433,11 @@ def subtitles(cfg: dict, words: list[dict], folder: Path, dur: float) -> Path:
             f"Style: Sub,Luckiest Guy,104,&H00FFFFFF,&H00FFFFFF,{ass_color(NAVY)},&H64000000,0,0,0,0,100,100,1,0,1,9,4,5,"
             f"{SAFE_X0},{W - SAFE_X1},0,1\n"
             f"Style: Hook,Luckiest Guy,112,&H00FFFFFF,&H00FFFFFF,{ass_color(NAVY)},&H64000000,0,0,0,0,100,100,1,0,1,8,4,8,"
-            f"{SAFE_X0},{W - SAFE_X1},260,1\n\n[Events]\n"
+            f"{SAFE_X0},{W - SAFE_X1},{HOOK_TOP},1\n"
+            f"Style: WM,Luckiest Guy,{WM_FS},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,"
+            "0,0,0,1\n\n[Events]\n"
             "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    ev = []
+    ev = [f"Dialogue: 2,{ts(0)},{ts(dur)},WM,,0,0,0,,{{{wm_tags()}}}{WM_TEXT}"]   # водяной знак - весь ролик
     hook = re.sub(r"\*(.+?)\*", lambda m: "{\\c" + ass_color(TEAL) + "}" + m.group(1).upper() + "{\\c&H00FFFFFF&}",
                   cfg["hook"].upper())
     hook_end = min(2.6, dur)
