@@ -1,0 +1,22 @@
+{
+ "ok": false,
+ "errors": [
+  "1. длина 10.6 с, нужно 12-35 с"
+ ],
+ "warnings": [
+  "5. кусок исходника показан второй раз: ['10.1 с']"
+ ],
+ "info": {
+  "duration": 10.6,
+  "wps": 4.78,
+  "voice_tempo": 1.099,
+  "lufs": -14.1,
+  "true_peak": -1.3,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 82,
+   "contrast": 72,
+   "sharp": 502
+  }
+ }
+}
