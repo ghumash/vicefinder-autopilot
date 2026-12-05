@@ -61,3 +61,5 @@
 | vf_52_emerus | Where to Find a Free Hypercar in GTA 6 (Vespucci Mansion) | 2026-12-05 21:00 | youtube.com/shorts/eLUD-b7hTDo |
 | vf_53_contender | Where to Find the Best Heist Truck in GTA 6 (Karin Contender) | 2026-12-05 21:00 | youtube.com/shorts/d3uiLdfjMJ4 |
 | vf_54_schafter | Where to Find the Lagoon Schafter in GTA 6 (Ocean Beach) | 2026-12-06 11:00 | youtube.com/shorts/HZSYCuzBzs4 |
+| vf_55_bobcat | Where to Find the Applesauce Bobcat in GTA 6 (Garage Code) | 2026-12-06 16:00 | youtube.com/shorts/pTs5Pw45U8A |
+| vf_57_carbonrs | Where to Find the Carbon RS Bike in GTA 6 (Scoop Container) | 2026-12-06 16:00 | youtube.com/shorts/59Xq2kx8-IM |
