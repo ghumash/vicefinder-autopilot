@@ -1,0 +1,346 @@
+{
+ "key": "19bee7094767",
+ "tempo": 1.072,
+ "words": [
+  {
+   "word": "Randy's",
+   "start": 0,
+   "end": 0.28
+  },
+  {
+   "word": "wish",
+   "start": 0.28,
+   "end": 0.44
+  },
+  {
+   "word": "list",
+   "start": 0.44,
+   "end": 0.6
+  },
+  {
+   "word": "trick",
+   "start": 0.6,
+   "end": 0.82
+  },
+  {
+   "word": "in",
+   "start": 0.82,
+   "end": 0.94
+  },
+  {
+   "word": "GTA",
+   "start": 0.94,
+   "end": 1.38
+  },
+  {
+   "word": "6.",
+   "start": 1.38,
+   "end": 1.82
+  },
+  {
+   "word": "Find",
+   "start": 1.78,
+   "end": 2
+  },
+  {
+   "word": "a",
+   "start": 2,
+   "end": 2.12
+  },
+  {
+   "word": "wish",
+   "start": 2.12,
+   "end": 2.23
+  },
+  {
+   "word": "list",
+   "start": 2.23,
+   "end": 2.34
+  },
+  {
+   "word": "car",
+   "start": 2.34,
+   "end": 2.62
+  },
+  {
+   "word": "at",
+   "start": 2.62,
+   "end": 2.76
+  },
+  {
+   "word": "a",
+   "start": 2.76,
+   "end": 2.84
+  },
+  {
+   "word": "dealership.",
+   "start": 2.84,
+   "end": 3.2
+  },
+  {
+   "word": "Get",
+   "start": 3.18,
+   "end": 3.3
+  },
+  {
+   "word": "in",
+   "start": 3.3,
+   "end": 3.38
+  },
+  {
+   "word": "with",
+   "start": 3.38,
+   "end": 3.52
+  },
+  {
+   "word": "Jason",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "word": "and",
+   "start": 3.76,
+   "end": 3.98
+  },
+  {
+   "word": "Lucia,",
+   "start": 3.98,
+   "end": 4.18
+  },
+  {
+   "word": "then",
+   "start": 4.18,
+   "end": 4.36
+  },
+  {
+   "word": "tell",
+   "start": 4.36,
+   "end": 4.52
+  },
+  {
+   "word": "your",
+   "start": 4.52,
+   "end": 4.64
+  },
+  {
+   "word": "partner",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "word": "to",
+   "start": 4.88,
+   "end": 5.08
+  },
+  {
+   "word": "wait",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "word": "in",
+   "start": 5.2,
+   "end": 5.34
+  },
+  {
+   "word": "the",
+   "start": 5.34,
+   "end": 5.38
+  },
+  {
+   "word": "car.",
+   "start": 5.38,
+   "end": 5.76
+  },
+  {
+   "word": "Step",
+   "start": 5.72,
+   "end": 5.94
+  },
+  {
+   "word": "out",
+   "start": 5.94,
+   "end": 6.16
+  },
+  {
+   "word": "and",
+   "start": 6.16,
+   "end": 6.26
+  },
+  {
+   "word": "book",
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "word": "a",
+   "start": 6.36,
+   "end": 6.54
+  },
+  {
+   "word": "ride",
+   "start": 6.54,
+   "end": 6.62
+  },
+  {
+   "word": "to",
+   "start": 6.62,
+   "end": 6.76
+  },
+  {
+   "word": "Randy's",
+   "start": 6.76,
+   "end": 7.06
+  },
+  {
+   "word": "garage.",
+   "start": 7.06,
+   "end": 7.64
+  },
+  {
+   "word": "Once",
+   "start": 7.56,
+   "end": 7.74
+  },
+  {
+   "word": "you",
+   "start": 7.74,
+   "end": 7.82
+  },
+  {
+   "word": "arrive,",
+   "start": 7.82,
+   "end": 8.24
+  },
+  {
+   "word": "call",
+   "start": 8.24,
+   "end": 8.32
+  },
+  {
+   "word": "your",
+   "start": 8.32,
+   "end": 8.44
+  },
+  {
+   "word": "partner",
+   "start": 8.44,
+   "end": 8.68
+  },
+  {
+   "word": "over.",
+   "start": 8.68,
+   "end": 9.1
+  },
+  {
+   "word": "They",
+   "start": 9.02,
+   "end": 9.2
+  },
+  {
+   "word": "drive",
+   "start": 9.2,
+   "end": 9.46
+  },
+  {
+   "word": "the",
+   "start": 9.46,
+   "end": 9.58
+  },
+  {
+   "word": "stolen",
+   "start": 9.58,
+   "end": 9.8
+  },
+  {
+   "word": "car",
+   "start": 9.8,
+   "end": 10.08
+  },
+  {
+   "word": "straight",
+   "start": 10.08,
+   "end": 10.38
+  },
+  {
+   "word": "to",
+   "start": 10.38,
+   "end": 10.58
+  },
+  {
+   "word": "you.",
+   "start": 10.58,
+   "end": 10.78
+  },
+  {
+   "word": "Players",
+   "start": 10.76,
+   "end": 11.06
+  },
+  {
+   "word": "report",
+   "start": 11.06,
+   "end": 11.38
+  },
+  {
+   "word": "no",
+   "start": 11.38,
+   "end": 11.54
+  },
+  {
+   "word": "chase",
+   "start": 11.54,
+   "end": 11.82
+  },
+  {
+   "word": "this",
+   "start": 11.82,
+   "end": 12.04
+  },
+  {
+   "word": "way.",
+   "start": 12.04,
+   "end": 12.32
+  },
+  {
+   "word": "Pull",
+   "start": 12.24,
+   "end": 12.42
+  },
+  {
+   "word": "it",
+   "start": 12.42,
+   "end": 12.52
+  },
+  {
+   "word": "into",
+   "start": 12.52,
+   "end": 12.64
+  },
+  {
+   "word": "the",
+   "start": 12.64,
+   "end": 12.74
+  },
+  {
+   "word": "garage",
+   "start": 12.74,
+   "end": 12.96
+  },
+  {
+   "word": "and",
+   "start": 12.96,
+   "end": 13.18
+  },
+  {
+   "word": "get",
+   "start": 13.18,
+   "end": 13.32
+  },
+  {
+   "word": "paid.",
+   "start": 13.32,
+   "end": 14.06
+  }
+ ]
+}
