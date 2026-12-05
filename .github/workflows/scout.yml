@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main                 # свежий main, не коммит-сигнал: запуск из очереди concurrency брал старое состояние -> конфликт при сохранении (2026-12-05)
       - uses: denoland/setup-deno@v2                 # yt-dlp решает защиту YouTube через JS (без него «format is not available», 2026-12-03)
         with:
           deno-version: v2.x
