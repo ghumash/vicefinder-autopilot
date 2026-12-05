@@ -62,8 +62,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 250,
-   "end": 253,
+   "start": 230,
+   "end": 233,
    "x": 960,
    "until": "tracker"
   },
