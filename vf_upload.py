@@ -15,23 +15,21 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
+from vf_stock import DAY_CAP, ET, STOCK_DAYS, stock  # noqa: F401 - запас и лимит дня, общие с редактором
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 CHANNEL_ID = "UCx57HPsrdtz1URObrImkVGg"                       # Vice Finder (@ViceFinder), 2026-11-26
 SCOPES = ["https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"]
-ET = ZoneInfo("America/New_York")
 SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]
-DAY_CAP = 3                 # не больше 3 роликов в день: запас на 2-3 дня, а не всё в один день (Тигран 2026-12-04)
 LATER_HOURS = (11, 16, 21)  # следующие дни - ровно по дню (ET)
-STOCK_DAYS = 2              # расписание на 2+ дня вперёд (итого 2-3 дня) - редактор новые ролики не делает (health/stock.json)
 LEAD = timedelta(hours=3)   # грузим минимум за 3 ч до выхода: YouTube успевает обработать HD (Тигран 2026-11-27)
 TOKEN = Path(os.environ.get("VF_YT_TOKEN_FILE") or Path.home() / ".config" / "vicefinder" / "yt_token.json")
 QUEUE = HERE / "upload_queue.json"
@@ -117,16 +115,6 @@ def fast_slot(taken: list, now: datetime | None = None) -> datetime:
             return t
         t += timedelta(hours=1)
     return free_slot(taken, now + LEAD)
-
-
-def stock(taken: list, now: datetime | None = None) -> dict:
-    """Запас: сколько роликов ещё не вышло и на сколько дней их хватит (для редактора и Доктора)."""
-    now = now or datetime.now(timezone.utc)
-    ahead = sorted(x for x in taken if x > now)
-    days = round((ahead[-1] - now).total_seconds() / 86400, 1) if ahead else 0.0
-    return {"at": now.isoformat(timespec="seconds"), "ahead": len(ahead), "days": days,
-            "last": ahead[-1].astimezone(ET).strftime("%Y-%m-%d %H:%M ET") if ahead else None,
-            "full": days >= STOCK_DAYS, "day_cap": DAY_CAP}
 
 
 def credits(cfg: dict, folder: Path) -> list[str]:
