@@ -4,13 +4,13 @@
 # Тигран 2026-12-05), не больше 10 в сутки, между постами 80 мин, 9-23 ET -> jobs/<папка>/ig.json. Свой ключ: VF_IG_TOKEN, VF_IG_USER_ID (2026-12-04).
 name: instagram
 # Расписание GitHub для нового workflow не срабатывало (2026-12-04: ни одного запуска за 4 ч) - запасной запуск
-# после scout (каждые 2 ч) и publish; лишний запуск ничего не выкладывает (темп - can_post в vf_instagram.py).
+# после scout, publish, analytics и render; лишний запуск ничего не выкладывает (темп - can_post в vf_instagram.py).
 on:
   schedule:
     - cron: "41 * * * *"
     - cron: "11 * * * *"
   workflow_run:
-    workflows: [scout, publish, analytics]
+    workflows: [scout, publish, analytics, render]
     types: [completed]
   workflow_dispatch:
 permissions:

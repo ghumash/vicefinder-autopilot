@@ -7,6 +7,7 @@
 Порядок (Тигран 2026-12-05: «догнать YouTube, чтобы выходили вместе»): от старых к новым - сначала всё, что вышло
 на YouTube раньше, потом вчерашнее и сегодняшнее; когда догнали - каждый новый ролик идёт сразу после YouTube.
 Темп: не больше DAY_CAP в сутки, между постами не меньше GAP, только 9-23 ET. Один пост за запуск (запуск - каждый час).
+GitHub часто пропускает запуски: если по темпу отстали больше чем на пост, пауза CATCH_GAP (30 мин) - догоняем.
 Видео и обложка - из релиза «clips» (<папка>.mp4, <папка>_cover.jpg); файл грузится напрямую (resumable upload),
 обложка - cover_url на файл релиза. Итог - jobs/<папка>/ig.json.
 
@@ -35,6 +36,7 @@ JOBS = Path(os.environ.get("VF_JOBS") or "jobs")
 WORK = Path("work") / "ig"
 DAY_CAP = 10                     # постов за 24 ч (Тигран 2026-12-05: до 10 в день, догнать YouTube; лимит API - 50)
 GAP = timedelta(minutes=80)      # между постами: 10 постов в окне 9-23 ET
+CATCH_GAP = timedelta(minutes=30)  # отстали от темпа (GitHub пропускает запуски по расписанию: 2026-12-05 2 из 48) - чаще
 HOURS = range(9, 24)             # ET
 HASHTAGS = "#GTA6 #GTAVI #GTA6Guide #GTA6Tips #GTA6Secrets #gaming"
 
@@ -70,8 +72,13 @@ def can_post(posted: list[datetime], now: datetime) -> tuple[bool, str]:
     day = [t for t in posted if now - t < timedelta(hours=24)]
     if len(day) >= DAY_CAP:
         return False, f"за сутки уже {len(day)} (лимит {DAY_CAP})"
-    if posted and now - max(posted) < GAP:
-        return False, f"последний пост {max(posted):%H:%M} UTC, ждём {GAP}"
+    et = now.astimezone(ET)
+    start = et.replace(hour=HOURS.start, minute=0, second=0, microsecond=0)
+    due = min(DAY_CAP, int((et - start) / GAP) + 1)          # сколько постов уже должно быть сегодня по темпу
+    today = [t for t in posted if t.astimezone(ET) >= start]
+    gap = CATCH_GAP if len(today) < due - 1 else GAP           # отстали больше чем на пост - догоняем
+    if posted and now - max(posted) < gap:
+        return False, f"последний пост {max(posted):%H:%M} UTC, ждём {gap}"
     return True, "ok"
 
 
