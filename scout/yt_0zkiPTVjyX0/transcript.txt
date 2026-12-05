@@ -1,0 +1,160 @@
+[0.0] The cartel heist is done at the end of chapter 3 but
+[3.2] the outcome of the heist is fully dependent on the setup and
+[6.1] the execution.
+[7.1] If you've done this perfectly you can save Nicole from dying and
+[9.9] also get over 11 million which I almost got but made a
+[13.4] mistake that cost me one second right at the end missing the
+[16.4] 11 million but it is possible.
+[18.5] Let's take a look at how you can achieve it and all
+[20.7] the problems you'll face in doing it.
+[22.6] First the setup for the heist there are four main missions you
+[25.7] need to do and you need to do specific things in these
+[28.2] missions.
+[28.7] During company property you will receive the explosives and weapons from Pete
+[33.4] and defend the hull from the cops.
+[35.2] The important part of this mission is to make sure when you're
+[38.1] escaping that you don't lose any of the cargo.
+[40.1] So don't let any of the weapons fall off the vehicle.
+[43.4] If you do you will need to restart the checkpoint until it's
+[45.8] done.
+[46.0] During the safe ward where you steal the safe from the mansion
+[49.3] you need to practice with Nicole.
+[51.2] You need to keep doing it until when you're done she says
+[54.1] it was a perfect run.
+[58.2] The missing link capture and interrogate Monty for information about the cartels
+[69.6] bank, bond, safe, code and location.
+[72.4] Do not drop him in the water until Raoul is finished interrogating
+[76.1] him fully.
+[76.8] What you do with him after that isn't really important.
+[79.3] During hidden charges you have have to plant explosives at the base
+[84.3] of the three cell towers.
+[85.8] You have to make sure to agree to do this together with
+[88.0] Jason and Lucia and also make sure to plant all three explosives.
+[97.3] Alright so if you've done that you've set up the heist perfectly.
+[100.0] We can move on to doing the heist itself and there's quite
+[102.7] a few things here that you need to get right and it
+[105.1] can be a bit buggy.
+[106.4] But before you start going into the mission make sure that Jason
+[108.9] has at least one adrenaline shot on him, you may also want
+[111.8] to consider changing the setting that reduces damage taken as well, as
+[115.4] it will make it go a bit easier.
+[116.6] When you enter the bank, you can walk past Raul and immediately
+[119.8] knock out the guard.
+[141.7] Once this is done quickly get everyone into the centre of the
+[144.5] room.
+[144.8] There's three people in the conference room as well.
+[147.2] You need to knock the one guy out as he takes too
+[149.1] long to get into the center.
+[150.6] So you just have to knock him out.
+[152.1] Once done, Jason will mention everyone is in the center.
+[155.3] And you can go ahead and change to the Sia and wait
+[157.6] at the elevator.
+[180.8] Now Raoul has a bug here where he gets stuck on the
+[183.2] stairs, some of you will have him already at the elevator trying
+[186.4] to open it while you're getting people into the centre of the
+[188.9] room.
+[188.7] But if you're like me he gets stuck on the stairs and
+[191.5] he takes an extra minute to get down and open the elevator.
+[194.9] However this won't affect the end result so don't worry about it.
+[205.0] Another one that's tied by me?
+[207.1] Do you wanna fucking die?
+[211.1] Polia Negra.
+[212.1] They pay their debts.
+[214.7] Yeah, me too.
+[217.6] Hold them over there with the others.
+[219.3] The floor's yours.
+[221.2] Okay, let's go.
+[223.0] Get in the center with those other fuckholes.
+[225.9] Yeah, hands up.
+[227.1] Hands up!
+[227.5] You wanna end up on the fucking ground too?
+[230.5] Fuck.
+[231.2] I'm already dead.
+[247.5] Once out of the elevator with Lucia get the guard to let
+[250.0] the security van in and as soon as he's done you have
+[252.6] to knock him out and move to the vault next to Raul.
+[255.3] Oh, fuck.
+[256.7] Take him to the office.
+[258.4] Get that basement door open.
+[258.7] Need to let in our driver.
+[261.0] We're up!
+[261.1] Get up!
+[262.3] Security room!
+[263.8] Now!
+[264.3] Hey, there's Park.
+[265.9] Don't look at him.
+[267.1] Get on your computer.
+[268.3] Open up the basement door.
+[268.7] We're bringing in an armored car.
+[270.7] Pick up your feet.
+[273.2] Let's go.
+[272.8] Alright.
+[274.4] I don't know nothing about that room, though.
+[276.9] Uh-huh.
+[277.8] Just get him to log in and accept remote control.
+[282.1] Now!
+[282.1] Shit.
+[303.2] Next, Jason is being attacked by security.
+[305.5] You have to simply shoot the guards and go up the stairs
+[308.0] and wait by the elevator.
+[309.4] You can go inside.
+[325.0] Okay, I see where they're all coming from.
+[335.7] We just had a bunch of cartel security drop in on the
+[338.7] roof.
+[340.0] Yeah, most of them are just staying put.
+[341.6] A couple of them look like engineers.
+[343.6] Nicole, any help?
+[345.6] Shit, guys, there's an emergency service terminal up there.
+[348.8] It's got an OOB hookup to the main network.
+[350.8] Okay, that would have been nice to know.
+[353.1] Jay, you gotta get to the roof, Once on the roof you
+[375.1] really need to just run here and go past the guards which
+[377.5] is why you will need more health like an adrenaline shot to
+[380.5] survive.
+[381.1] You can make your way quickly up to the roof and you
+[383.1] need to take out all the guards who are up here.
+[424.6] Okay it's time to crack the safe and you need to get
+[426.7] this right without making mistakes.
+[428.6] The drilling part is easy, the hook is where you will go
+[431.2] wrong.
+[431.5] There seems to be two or three different versions of the hook
+[434.4] minigame so you can practice where to go.
+[436.8] If you take any wrong turns or stumble too much or get
+[439.8] stuck on a wall you can reload the checkpoint to make sure
+[443.4] that you get this done as perfectly as possible.
+[446.2] If you do it right you'll get the audio cue but it's
+[448.2] a perfect run.
+[475.0] Find the end of the cable.
+[476.7] Okay.
+[477.6] Nice and easy.
+[478.6] Don't hit anything.
+[479.8] I got it.
+[484.1] Slow and steady.
+[485.5] Shh.
+[486.1] Can you let me concentrate?
+[487.4] Damn.
+[488.4] Yeah, just...
+[488.8] Okay.
+[490.1] Perfect.
+[491.0] Hook onto that cable.
+[492.4] It's hooked.
+[496.4] You good?
+[498.2] Ready.
+[509.2] Don't let go of that fucking mess.
+[511.6] Kate...
+[511.9] Gotcha.
+[521.6] Nice.
+[522.1] Keep it talking to me.
+[523.0] Don't lose attention.
+[539.2] Lastly, in the vault you have to go as quick as possible,
+[541.4] the amount of cash you get is really dependent on how fast
+[544.0] you can move.
+[544.9] Spam the pickup button, run around clockwise starting from the middle and
+[548.4] once the middle is done you can get the cash from the
+[550.6] side tables.
+[565.0] I managed to do this one table but for some reason I
+[588.9] paused for a few seconds and then missed the second table by
+[592.0] a second but I could have easily have gotten some cash from
+[594.3] that table if I was faster.
+[596.1] There's at least 500k on this table and how much you can
+[599.0] get is really

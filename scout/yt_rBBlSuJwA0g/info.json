@@ -1,0 +1,16 @@
+{
+ "id": "yt_rBBlSuJwA0g",
+ "kind": "video",
+ "platform": "youtube",
+ "streamer": "MarleyThirteen",
+ "title": "I ESCAPED the \"IMPOSSIBLE\" 6 STAR WANTED LEVEL in GTA 6",
+ "views": 877390,
+ "duration_s": 672,
+ "url": "https://www.youtube.com/watch?v=rBBlSuJwA0g",
+ "query": "gta 6 how to escape 6 stars",
+ "topic": "escape 6 stars",
+ "via": "компьютер Тиграна (YouTube не пускает GitHub)",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-i', 'C:\\\\Users\\\\Tigran\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\64c765a9068326e2\\\\f38a1d94-31ab-4f7e-bbc5-2ae1139e38aa\\\\scratchpad\\\\vicefinder-autopilot\\\\work\\\\scout\\\\yt_rBBlSuJwA0g_raw.mp4', '-vf', 'scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:",
+ "found": "2026-12-05T02:27:04+00:00"
+}
