@@ -4,9 +4,8 @@
 пользователь «VF Publisher Bot» - секреты VF_IG_TOKEN и VF_IG_USER_ID (см. Доступы.md).
 
 Что выходит: каждый ролик, который уже вышел на YouTube (jobs/<папка>/published.json и его время прошло), один раз.
-Порядок (Тигран 2026-12-04: «все наши видео - в Instagram, не за раз, а по расписанию»; ролики - пока свежие):
-  1) свежие - вышедшие на YouTube за последние FRESH дней, новые первыми;
-  2) остальные (старые ролики канала) - по одному в свободные окна, от старых к новым.
+Порядок (Тигран 2026-12-05: «догнать YouTube, чтобы выходили вместе»): от старых к новым - сначала всё, что вышло
+на YouTube раньше, потом вчерашнее и сегодняшнее; когда догнали - каждый новый ролик идёт сразу после YouTube.
 Темп: не больше DAY_CAP в сутки, между постами не меньше GAP, только 9-23 ET. Один пост за запуск (запуск - каждый час).
 Видео и обложка - из релиза «clips» (<папка>.mp4, <папка>_cover.jpg); файл грузится напрямую (resumable upload),
 обложка - cover_url на файл релиза. Итог - jobs/<папка>/ig.json.
@@ -34,10 +33,9 @@ REPO = "ghumash/vicefinder-autopilot"
 RELEASE = "clips"
 JOBS = Path(os.environ.get("VF_JOBS") or "jobs")
 WORK = Path("work") / "ig"
-DAY_CAP = 4                      # постов за 24 ч (лимит API - 50, но аккаунт новый: ровный темп без спама)
-GAP = timedelta(hours=3)         # между постами
+DAY_CAP = 10                     # постов за 24 ч (Тигран 2026-12-05: до 10 в день, догнать YouTube; лимит API - 50)
+GAP = timedelta(minutes=80)      # между постами: 10 постов в окне 9-23 ET
 HOURS = range(9, 24)             # ET
-FRESH = timedelta(days=3)        # «свежий» ролик - вышел на YouTube не раньше 3 дней назад
 HASHTAGS = "#GTA6 #GTAVI #GTA6Guide #GTA6Tips #GTA6Secrets #gaming"
 
 
@@ -61,11 +59,9 @@ def load_jobs(jobs: Path = JOBS) -> list[dict]:
 
 
 def order(jobs: list[dict], now: datetime) -> list[dict]:
-    """Очередь Instagram: свежие (новые первыми), потом старые (от старых к новым). Только уже вышедшие на YouTube."""
+    """Очередь Instagram: от старых к новым (догоняем YouTube). Только уже вышедшие на YouTube."""
     todo = [j for j in jobs if not j["ig"] and j["yt_at"] and j["yt_at"] <= now]
-    fresh = sorted((j for j in todo if now - j["yt_at"] <= FRESH), key=lambda j: j["yt_at"], reverse=True)
-    old = sorted((j for j in todo if now - j["yt_at"] > FRESH), key=lambda j: j["yt_at"])
-    return fresh + old
+    return sorted(todo, key=lambda j: j["yt_at"])
 
 
 def can_post(posted: list[datetime], now: datetime) -> tuple[bool, str]:

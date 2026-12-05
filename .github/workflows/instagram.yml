@@ -1,13 +1,14 @@
 # Выкладка роликов ViceFinder в Instagram Reels @vicefinder (исходник - 03_Vice_Explained/pipeline/cloud/instagram.yml
 # в репозитории Claude; здесь - .github/workflows/instagram.yml в ghumash/vicefinder-autopilot). Скрипт - vf_instagram.py.
-# Каждый час: один ролик, который уже вышел на YouTube и ещё не в Instagram (свежие первыми, потом все старые),
-# не больше 4 в сутки, между постами 3 ч, 9-23 ET -> jobs/<папка>/ig.json. Свой ключ: VF_IG_TOKEN, VF_IG_USER_ID (2026-12-04).
+# Два раза в час: один ролик, который уже вышел на YouTube и ещё не в Instagram (от старых к новым - догоняем YouTube,
+# Тигран 2026-12-05), не больше 10 в сутки, между постами 80 мин, 9-23 ET -> jobs/<папка>/ig.json. Свой ключ: VF_IG_TOKEN, VF_IG_USER_ID (2026-12-04).
 name: instagram
 # Расписание GitHub для нового workflow не срабатывало (2026-12-04: ни одного запуска за 4 ч) - запасной запуск
 # после scout (каждые 2 ч) и publish; лишний запуск ничего не выкладывает (темп - can_post в vf_instagram.py).
 on:
   schedule:
     - cron: "41 * * * *"
+    - cron: "11 * * * *"
   workflow_run:
     workflows: [scout, publish, analytics]
     types: [completed]
