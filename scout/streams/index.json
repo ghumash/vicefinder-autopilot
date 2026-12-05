@@ -61,13 +61,23 @@
   "at": "2026-12-04T15:14:52+00:00"
  },
  "tw_2943959037": {
-  "until": 3600,
+  "until": 5400,
   "platform": "twitch",
   "streamer": "moistcr1tikal",
   "title": "Gta 6",
   "url": "https://www.twitch.tv/videos/2943959037",
   "page": "https://www.twitch.tv/videos/2943959037",
   "duration": 9021.0,
-  "at": "2026-12-05T06:03:54+00:00"
+  "at": "2026-12-05T07:21:40+00:00"
+ },
+ "tw_2942917301": {
+  "until": 1800,
+  "platform": "twitch",
+  "streamer": "moistcr1tikal",
+  "title": "Gta 6",
+  "url": "https://www.twitch.tv/videos/2942917301",
+  "page": "https://www.twitch.tv/videos/2942917301",
+  "duration": 14870.0,
+  "at": "2026-12-05T07:22:18+00:00"
  }
 }
