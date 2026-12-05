@@ -69,6 +69,8 @@ NOISE = re.compile(r"leak|release|trailer|when|price|preorder|pre-order|preload|
                    r"reaction|news|rumou?r|map size|pc requirements|ps5 pro", re.I)   # не how-to
 HOWTO = re.compile(r"how to|where (to|is|are)|location|find|get |getting|free|unlock|secret|hidden|rare|guide|tutorial"
                    r"|money|cash|million|\$\d|spawn|easter egg|\btips?\b|mission|\bbeat\b|complete", re.I)   # подпись how-to
+OTHER_GAME = re.compile(r"warzone|call of duty|cod|fortnite|apex|gta ?online|gta ?5|gta ?v|gtav|red dead|rdr ?2|"
+                        r"minecraft|roblox|cyberpunk", re.I)   # у одобренных авторов: подпись без «GTA 6», но про другую игру
 FUN = re.compile(r"funny|\blol\b|lmao|😂|🤣|meme|\bfails?\b|troll|prank|ragdoll|chaos|\bvs\b|reaction|\bedit\b", re.I)  # не how-to
 SUGGEST = "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&q="
 DEMAND_PREFIXES = ["gta 6 how to ", "gta 6 where to find ", "gta 6 where is ", "gta 6 how to get ",
@@ -234,6 +236,12 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
 
 
 # ---------- Reels-гайды Instagram (API Meta Business Discovery) ----------
+def gta6_caption(cap: str) -> bool:
+    """Reels одобренного автора - про GTA 6: «GTA 6» в подписи или подпись без другой игры (2026-12-05: у @xpzup
+    10 гайдов из 11 без слов «GTA 6» в подписи - «Bunker Code 3612» - и все отсеивались)."""
+    return bool(GTA6.search(cap)) or not OTHER_GAME.search(cap)
+
+
 def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[dict]:
     """Свежие Reels авторов из sources.json «instagram» и «instagram_howto» (у тех - только how-to по подписи)
     (только бизнес/авторские аккаунты - их читает API).
@@ -243,7 +251,7 @@ def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[di
         if not tok or not me:
             print("instagram: нет VF_IG_TOKEN / VF_IG_USER_ID - пропускаю")
             return []
-        fields = ("media.limit(8){id,caption,media_type,media_product_type,media_url,permalink,timestamp,"
+        fields = ("media.limit(15){id,caption,media_type,media_product_type,media_url,permalink,timestamp,"
                   "like_count,comments_count}")
 
         def fetch(u):
@@ -262,7 +270,7 @@ def ig_candidates(src: dict, seen: dict, known: set[str], fetch=None) -> list[di
             cid = f"ig_{m['id']}"
             ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
             if (cid in seen or m.get("media_type") != "VIDEO" or not m.get("media_url") or now - ts > IG_FRESH
-                    or m.get("permalink") in known or not GTA6.search(m.get("caption") or "")):
+                    or m.get("permalink") in known or not gta6_caption(m.get("caption") or "")):
                 continue
             cap = m.get("caption") or ""
             if u in mixed and (not HOWTO.search(cap) or FUN.search(cap) or NOISE.search(cap)):
@@ -663,7 +671,7 @@ def main():
     ap.add_argument("--index-min", type=float, default=60, help="сколько минут эфиров перевести в текст за запуск (Groq)")
     ap.add_argument("--wanted", type=int, default=0, help="сколько видео YouTube по теме (сервер GitHub YouTube не пускает)")
     ap.add_argument("--clips", type=int, default=2, help="сколько клипов подготовить за запуск")
-    ap.add_argument("--ig", type=int, default=3, help="сколько свежих Reels-гайдов Instagram подготовить за запуск")
+    ap.add_argument("--ig", type=int, default=8, help="сколько свежих Reels-гайдов Instagram подготовить за запуск")
     ap.add_argument("--vod", type=int, default=0, help="сколько эфиров (громкие моменты) разобрать за запуск")
     ap.add_argument("--resolve", action="store_true", help="решить конфликт сохранения (scout.yml, шаг save)")
     a = ap.parse_args()
