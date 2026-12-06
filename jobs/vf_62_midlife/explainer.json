@@ -82,8 +82,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 18.2,
-   "end": 19.8,
+   "start": 17,
+   "end": 19,
    "until": "leave"
   }
  ],
