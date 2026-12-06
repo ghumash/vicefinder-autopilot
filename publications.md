@@ -66,3 +66,4 @@
 | vf_56_corvette | Where to Find the Rusty Corvette in GTA 6 (La Perle) | 2026-12-07 11:00 | youtube.com/shorts/vm_JXz2SxGk |
 | vf_58_gauntlet | Where to Find a Free Muscle Car in GTA 6 (Frogswater Barn) | 2026-12-07 16:00 | youtube.com/shorts/0nVBkZvVdWQ |
 | vf_59_pinkdevanity | Where to Find the Pink Cadillac in GTA 6 (Cotton Candy Devanity) | 2026-12-07 16:00 | youtube.com/shorts/vVBZEZ8wkEM |
+| vf_60_cypher | Where to Find a Free BMW M2 Style Car in GTA 6 (Burning Cypher) | 2026-12-08 11:00 | youtube.com/shorts/9AdlOwGAxGo |
