@@ -1,5 +1,0 @@
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_60_cypher/game_clean.wav - голос стримера убран, музыка заглушена 4.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_60_cypher/clip.mp4 (13.6 с, слов 66, -14.0 LUFS)
-check vf_60_cypher: ОШИБКИ {'duration': 13.6, 'wps': 4.86, 'voice_tempo': 1.102, 'lufs': -14.0, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 146, 'contrast': 57, 'sharp': 7081}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
-  ✗ 6. голос ускорен в 1.102 раза - тембр меняется, Kokoro должен читать сам (speed)
-  ! 5. кусок исходника показан второй раз: ['11.5 с']
