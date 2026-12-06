@@ -14,8 +14,8 @@ import numpy as np
 from PIL import ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_explainer import (FONT_FILE, H, HOOK_LINE, HOOK_TOP, SAFE_X0, SAFE_X1, SUB_Y, W, WM_TEXT, WM_Y,  # noqa: E402
-                            wm_box)
+from make_explainer import (FONT_FILE, H, HOOK_LINE, HOOK_TOP, MAP_MIN, SAFE_X0, SAFE_X1, SUB_Y, W,  # noqa: E402
+                            WM_TEXT, WM_Y, wm_box)
 
 HOOK_T = (0.15, 2.6)          # хук на экране (см. subtitles в make_explainer.py)
 HOOK_FS, SUB_FS = 112, 104
@@ -79,6 +79,12 @@ def cover_quality(path) -> dict:
     st = ImageStat.Stat(im)
     return {"luma": round(st.mean[0]), "contrast": round(st.stddev[0]),
             "sharp": round(ImageStat.Stat(im.filter(ImageFilter.FIND_EDGES)).var[0])}
+
+
+def map_problems(shots: list[dict]) -> list[str]:
+    """17. Карта успевает (Тигран 2026-12-06: «чтобы человек успел посмотреть локацию на карте»): не короче MAP_MIN."""
+    return [f"17. карта на экране {s['len']:.1f} с - метка садится на 1,9 с, нужно не меньше {MAP_MIN} с"
+            for s in shots if s["kind"] == "map" and s["len"] < MAP_MIN - 0.05]
 
 
 def ending_problems(script: str, words: list, dur: float, voice_dur: float, tail_db: float,
@@ -147,7 +153,7 @@ def main(folder: str) -> int:
     if bad:
         err.append(f"4. метка карты наезжает: {sorted(bad)[:4]}")
     if any(hits(box, wm_box()) for _, *box in tl["overlays"]):
-        warn.append("4. метка карты заходит на водяной знак - посмотреть story.jpg")
+        err.append("4. метка карты заходит на водяной знак @VICEFINDER (map_fx pin_cy)")
 
     # 5. порядок кадров: сначала сам объект, потом карта; смена плана каждые ~2 с
     shots = tl["shots"]
@@ -236,6 +242,7 @@ def main(folder: str) -> int:
     for s in tl["shots"]:
         if s["kind"] == "map" and not str(s["src"]).endswith("leonida.jpg"):
             err.append(f"14. карта {s['src']} - не официальная карта Rockstar (assets/map/leonida.jpg + map_fx)")
+    err += map_problems(tl["shots"])
 
     # 8. картинка: нет чёрных кадров и зависаний
     bl = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", sh(

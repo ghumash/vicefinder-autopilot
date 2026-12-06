@@ -136,7 +136,7 @@ def credits(cfg: dict, folder: Path) -> list[str]:
 def meta(folder: Path) -> dict:
     cfg = json.loads((folder / "explainer.json").read_text(encoding="utf-8"))
     first = cfg["script"].split(". ")[0].rstrip(".") + "."
-    desc = "\n".join([first, "", *credits(cfg, folder), "", "ViceFinder - GTA 6 guides in 30 seconds. New Shorts every day, subscribe!",
+    desc = "\n".join([first, "", *credits(cfg, folder), "", "ViceFinder - quick GTA 6 guides. New Shorts every day, subscribe!",
                       "", "#GTA6 #GTAVI #GTA6Guide #GTA6Tips #Shorts"])
     title = cfg.get("title") or cfg["hook"].replace("*", "")
     return {"title": title[:100], "description": desc, "tags": TAGS}

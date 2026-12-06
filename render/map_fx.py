@@ -166,7 +166,8 @@ def render(s: dict, path: Path, length: float, out: Path, W: int, H: int, fps: i
                              "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000", "-ac", "2",
                              str(out)], stdin=subprocess.PIPE)
     pops, boxes = [], []
-    pin_cy = pin[1] + close_h * 0.08                       # метка выше центра: надпись карты под ней - выше субтитров
+    pin_cy = pin[1] - close_h * 0.01                       # метка у центра: рамка с кольцами под водяным знаком (2026-12-06,
+                                                           # при 0.08 знак @VICEFINDER ложился на метку), надпись карты - выше субтитров
 
     route = s.get("route") or []
     if style == "route":

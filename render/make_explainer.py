@@ -60,6 +60,10 @@ HOOK_TOP, HOOK_LINE = 260, 128                  # хук и призыв све�
 # высоты - ниже кнопок верха телефона (13 %), выше колонки справа (55 %), не задевает хук, призыв и субтитры.
 WM_TEXT, WM_FS, WM_OPACITY = "@VICEFINDER", 35, 0.70
 WM_Y = HOOK_TOP + 3 * HOOK_LINE + round(H * 0.012)   # призыв «Subscribe for daily GTA 6 guides» - 3 строки
+# Карта на экране не меньше MAP_MIN (Тигран 2026-12-06: «чтобы человек успел посмотреть локацию на карте, не торопились»;
+# у 30 из 31 вышедшего ролика карта была 0,9-2,8 с, метка садится на 1,9 с). Фраза под картой короче - голос ждёт
+# (тишина после неё, map_holds), ролик длиннее на 1-2 с; длина ролика по смыслу, не под 15 с.
+MAP_MIN = 3.6
 
 
 HAS_RUBBERBAND = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True,
@@ -341,8 +345,23 @@ def render_map(s: dict, folder: Path, length: float, out: Path) -> list[list[flo
     return boxes
 
 
-def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
-    """Шоты подряд под длину голоса -> 1080x1920; звук игры - дорожкой шотов."""
+def sentence_end(words: list[dict], t: float, limit: float = 3.0) -> float:
+    """Карта не уходит посреди фразы с названием места (2026-12-06: в вышедших роликах карта обрывалась на «Lento»,
+    «Capri», «Vice City»): секунда t -> начало следующего предложения, если оно не дальше limit с."""
+    k = next((n for n, w in enumerate(words) if w["start"] >= t - 0.01), None)
+    if k is None or k == 0 or words[k - 1]["word"][-1:] in ".!?":
+        return t
+    for n in range(k, len(words) - 1):
+        if words[n]["end"] > t + limit:
+            break
+        if words[n]["word"][-1:] in ".!?":
+            return words[n + 1]["start"]
+    return t
+
+
+def plan(cfg: dict, words: list[dict], dur: float) -> list[tuple]:
+    """Шоты под голос: (шот, от, до, длина по словам). Карта - до конца фразы с местом и не короче MAP_MIN (голос
+    ждёт её - map_holds); шот, чья склейка оказалась внутри карты, пропускается."""
     parts, have, i = [], 0.0, 0
     shots = cfg["shots"]
     while have < dur - 0.02:
@@ -350,12 +369,66 @@ def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
         want = s["end"] - s["start"] if "src" in s else s.get("len", 2.5)
         if s.get("until") and i < len(shots):
             t = word_time(words, s["until"], have)
+            if t is None and parts and "map" in parts[-1][0] and word_time(words, s["until"], -1) is not None:
+                i += 1                                    # его слова уже прозвучали под картой
+                continue
             if t is not None:
-                want = t - have
-        length = max(0.3, min(want, dur - have))
-        parts.append((s, s.get("start", 0), s.get("start", 0) + length))
+                want = (sentence_end(words, t) if "map" in s else t) - have
+        natural = max(0.3, min(want, dur - have))
+        length = max(natural, MAP_MIN) if "map" in s else natural
+        parts.append((s, s.get("start", 0), s.get("start", 0) + length, natural))
         have += length
         i += 1
+    return parts
+
+
+def map_holds(cfg: dict, words: list[dict], dur: float) -> tuple[list[dict], float, list[list[float]]]:
+    """Карта по словам короче MAP_MIN -> после неё пауза в голосе: слова дальше сдвигаются, ролик длиннее.
+    Возвращает слова, новую длину и паузы [[секунда ролика, длина], ...]."""
+    held, holds = set(), []
+    while True:
+        at = 0.0
+        for n, (s, a, b, natural) in enumerate(plan(cfg, words, dur)):
+            if "map" in s and n not in held and natural < MAP_MIN - 0.01:
+                t, pad = at + natural, MAP_MIN - natural
+                words = [{**w, "start": w["start"] + pad, "end": w["end"] + pad} if w["start"] >= t - 0.01 else w
+                         for w in words]
+                holds.append([round(t, 3), round(pad, 3)])
+                held.add(n)
+                dur += pad
+                break
+            at += b - a
+        else:
+            return words, dur, holds
+
+
+def hold_voice(wav: Path, holds: list[list[float]], out: Path) -> Path:
+    """Тишина в голос на местах пауз map_holds (секунды - уже со сдвигом от прошлых пауз)."""
+    if not holds:
+        return wav
+    cuts, shift = [], 0.0
+    for t, pad in holds:
+        cuts.append((t - shift, pad))
+        shift += pad
+    n = len(cuts) + 1
+    fc, prev = [f"[0:a]asplit={n}" + "".join(f"[p{k}]" for k in range(n))], 0.0
+    seq = ""
+    for k, (t, pad) in enumerate(cuts):
+        fc.append(f"[p{k}]atrim={prev:.3f}:{t:.3f},asetpts=PTS-STARTPTS[a{k}]")
+        fc.append(f"aevalsrc=0:d={pad:.3f}:s=48000:c=mono[z{k}]")
+        seq += f"[a{k}][z{k}]"
+        prev = t
+    fc.append(f"[p{n - 1}]atrim=start={prev:.3f},asetpts=PTS-STARTPTS[a{n - 1}]")
+    seq += f"[a{n - 1}]"
+    fc.append(f"{seq}concat=n={2 * n - 1}:v=0:a=1[out]")
+    run("ffmpeg", "-v", "error", "-y", "-i", wav, "-filter_complex", ";".join(fc), "-map", "[out]",
+        "-ar", "48000", "-ac", "1", out)
+    return out
+
+
+def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
+    """Шоты подряд под длину голоса -> 1080x1920; звук игры - дорожкой шотов."""
+    parts = [p[:3] for p in plan(cfg, words, dur)]
     segs, overlays = [], []
     starts = [sum(b - a for _, a, b in parts[:k]) for k in range(len(parts))]
     for n, (s, a, b) in enumerate(parts):
@@ -467,10 +540,10 @@ def subtitles(cfg: dict, words: list[dict], folder: Path, dur: float) -> Path:
     if cur:
         groups.append(cur)
     for gi, g in enumerate(groups):
-        g_end = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else min(g[-1]["end"] + 0.4, dur)
+        g_end = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else dur
         for wi, w in enumerate(g):
             a = w["start"]
-            b = g[wi + 1]["start"] if wi + 1 < len(g) else g_end
+            b = min(g[wi + 1]["start"] if wi + 1 < len(g) else g_end, w["end"] + 0.4)   # пауза под картой - без субтитра
             if b - a < 0.04:
                 continue
             txt = " ".join(("{\\c" + ass_color(TEAL) + "}" + x["word"].upper() + "{\\c&H00FFFFFF&}") if k == wi
@@ -618,8 +691,9 @@ def main():
     cfg_path = Path(sys.argv[1]).resolve()
     folder = cfg_path.parent
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
-    wav, words = voice(cfg, folder)
-    dur = ffprobe_dur(wav) + 0.4
+    wav, words = voice(cfg, folder)                       # voice.wav и words.json - чистый голос (кэш, тест 6)
+    words, dur, holds = map_holds(cfg, words, ffprobe_dur(wav) + 0.4)
+    wav = hold_voice(wav, holds, folder / "voice_hold.wav")
     video = build_video(cfg, folder, dur, words)
     ass = subtitles(cfg, words, folder, dur)
     audio = mix_audio(cfg, folder, video, wav, dur)
@@ -628,8 +702,9 @@ def main():
     frame = folder / "cover_src.jpg"
     if cfg["cover"].get("src"):
         frame = asset(folder, cfg["cover"]["src"])
-    elif cfg["cover"].get("t") is not None:
-        run("ffmpeg", "-v", "error", "-y", "-ss", f"{min(cfg['cover']['t'], dur - 0.5):.2f}", "-i", video,
+    elif cfg["cover"].get("t") is not None:                # cover.t - по голосу без пауз карты: сдвиг на них
+        ct = cfg["cover"]["t"] + sum(pad for at, pad in holds if at <= cfg["cover"]["t"] + 0.01)
+        run("ffmpeg", "-v", "error", "-y", "-ss", f"{min(ct, dur - 0.5):.2f}", "-i", video,
             "-frames:v", "1", "-q:v", "1", frame)
     else:
         best_cover_frame(folder, video, frame)
@@ -645,8 +720,8 @@ def main():
          "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
          "-ar", "48000", "-movflags", "+faststart", str(out)], check=True, cwd=folder)
     story(out, folder / "story.jpg", dur)
-    for p in list(folder.glob("seg*.mp4")) + [audio]:
-        p.unlink()
+    for p in list(folder.glob("seg*.mp4")) + [audio, folder / "voice_hold.wav"]:
+        p.unlink(missing_ok=True)
     print(f"ok: {out} ({dur:.1f} с, слов {len(words)}, {loudness(out):.1f} LUFS)")
     from check_explainer import main as check                # тесты - Документы/Тесты.md
     sys.exit(check(str(folder)))

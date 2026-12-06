@@ -98,7 +98,7 @@ def caption(folder: Path) -> str:
     lines = [title, "", first]
     if cfg.get("credit"):
         lines += ["", cfg["credit"]]
-    lines += ["", "ViceFinder - GTA 6 guides in 30 seconds. Follow for a new guide every day!", "", HASHTAGS]
+    lines += ["", "ViceFinder - quick GTA 6 guides. Follow for a new guide every day!", "", HASHTAGS]
     return "\n".join(lines)[:2200]
 
 
