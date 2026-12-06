@@ -67,3 +67,4 @@
 | vf_58_gauntlet | Where to Find a Free Muscle Car in GTA 6 (Frogswater Barn) | 2026-12-07 16:00 | youtube.com/shorts/0nVBkZvVdWQ |
 | vf_59_pinkdevanity | Where to Find the Pink Cadillac in GTA 6 (Cotton Candy Devanity) | 2026-12-07 16:00 | youtube.com/shorts/vVBZEZ8wkEM |
 | vf_60_cypher | Where to Find a Free BMW M2 Style Car in GTA 6 (Burning Cypher) | 2026-12-08 11:00 | youtube.com/shorts/9AdlOwGAxGo |
+| vf_61_hermes | Where to Find the Cuban Hermes in GTA 6 (Draper Island) | 2026-12-06 17:00 | youtube.com/shorts/mrZNIv-EIO0 |
