@@ -64,3 +64,5 @@
 | vf_55_bobcat | Where to Find the Applesauce Bobcat in GTA 6 (Garage Code) | 2026-12-06 16:00 | youtube.com/shorts/pTs5Pw45U8A |
 | vf_57_carbonrs | Where to Find the Carbon RS Bike in GTA 6 (Scoop Container) | 2026-12-06 16:00 | youtube.com/shorts/59Xq2kx8-IM |
 | vf_56_corvette | Where to Find the Rusty Corvette in GTA 6 (La Perle) | 2026-12-07 11:00 | youtube.com/shorts/vm_JXz2SxGk |
+| vf_58_gauntlet | Where to Find a Free Muscle Car in GTA 6 (Frogswater Barn) | 2026-12-07 16:00 | youtube.com/shorts/0nVBkZvVdWQ |
+| vf_59_pinkdevanity | Where to Find the Pink Cadillac in GTA 6 (Cotton Candy Devanity) | 2026-12-07 16:00 | youtube.com/shorts/vVBZEZ8wkEM |
