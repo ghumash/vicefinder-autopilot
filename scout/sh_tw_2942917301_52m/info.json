@@ -1,0 +1,27 @@
+{
+ "id": "sh_tw_2942917301_52m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "moistcr1tikal",
+ "title": "Gta 6",
+ "url": "https://www.twitch.tv/videos/2942917301",
+ "section": [
+  3102,
+  3282
+ ],
+ "hit_s": 3161.7,
+ "hit_text": "Wait, where'd the car go?",
+ "topic": "how to get more garages",
+ "keys": [
+  "garage"
+ ],
+ "query": "gta 6 how to get more garages location",
+ "duration_s": 180.0,
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "sh_tw_2942917301_52m.mp4",
+ "status": "new",
+ "found": "2026-12-06T08:52:00+00:00"
+}
