@@ -1,6 +1,6 @@
 {
- "key": "6ed6fcf6d20b",
- "tempo": 0.959,
+ "key": "61f2f67e1107",
+ "tempo": 1.097,
  "words": [
   {
    "word": "Where",
@@ -10,11 +10,11 @@
   {
    "word": "to",
    "start": 0.1,
-   "end": 0.16
+   "end": 0.14
   },
   {
    "word": "find",
-   "start": 0.16,
+   "start": 0.14,
    "end": 0.28
   },
   {
@@ -25,242 +25,337 @@
   {
    "word": "Patriarch",
    "start": 0.42,
-   "end": 0.76
+   "end": 0.74
   },
   {
    "word": "DRX",
-   "start": 0.76,
+   "start": 0.74,
    "end": 1.14
   },
   {
    "word": "pistol",
    "start": 1.14,
-   "end": 1.4
+   "end": 1.42
   },
   {
    "word": "in",
-   "start": 1.4,
-   "end": 1.58
+   "start": 1.42,
+   "end": 1.6
   },
   {
    "word": "GTA",
-   "start": 1.58,
-   "end": 1.92
+   "start": 1.6,
+   "end": 1.96
   },
   {
    "word": "6.",
-   "start": 1.92,
-   "end": 2.44
+   "start": 1.96,
+   "end": 2.46
   },
   {
    "word": "Go",
-   "start": 2.34,
+   "start": 2.36,
    "end": 2.54
   },
   {
    "word": "to",
    "start": 2.54,
-   "end": 2.68
+   "end": 2.66
   },
   {
    "word": "Kalaga",
-   "start": 2.68,
+   "start": 2.66,
    "end": 2.92
   },
   {
    "word": "Reservoir,",
    "start": 2.92,
-   "end": 3.34
+   "end": 3.4
   },
   {
    "word": "in",
-   "start": 3.34,
-   "end": 3.52
+   "start": 3.4,
+   "end": 3.56
   },
   {
    "word": "Mount",
-   "start": 3.52,
-   "end": 3.66
+   "start": 3.56,
+   "end": 3.8
   },
   {
    "word": "Kalaga",
-   "start": 3.66,
-   "end": 3.98
+   "start": 3.8,
+   "end": 4.04
   },
   {
    "word": "National",
-   "start": 3.98,
-   "end": 4.14
+   "start": 4.04,
+   "end": 4.2
   },
   {
    "word": "Park.",
-   "start": 4.14,
-   "end": 4.58
+   "start": 4.2,
+   "end": 4.62
+  },
+  {
+   "word": "On",
+   "start": 4.22,
+   "end": 4.74
+  },
+  {
+   "word": "the",
+   "start": 4.74,
+   "end": 4.8
+  },
+  {
+   "word": "shore,",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "word": "you",
+   "start": 5.04,
+   "end": 5.14
+  },
+  {
+   "word": "can",
+   "start": 5.14,
+   "end": 5.26
+  },
+  {
+   "word": "also",
+   "start": 5.26,
+   "end": 5.44
+  },
+  {
+   "word": "grab",
+   "start": 5.44,
+   "end": 5.58
+  },
+  {
+   "word": "a",
+   "start": 5.58,
+   "end": 5.72
+  },
+  {
+   "word": "rare",
+   "start": 5.72,
+   "end": 5.86
+  },
+  {
+   "word": "meteorite.",
+   "start": 5.86,
+   "end": 6.46
   },
   {
    "word": "Swim",
-   "start": 4.34,
-   "end": 4.86
+   "start": 6.46,
+   "end": 6.56
   },
   {
    "word": "out",
-   "start": 4.86,
-   "end": 4.98
+   "start": 6.56,
+   "end": 6.72
   },
   {
    "word": "to",
-   "start": 4.98,
-   "end": 5.08
+   "start": 6.72,
+   "end": 6.82
   },
   {
    "word": "the",
-   "start": 5.08,
-   "end": 5.18
+   "start": 6.82,
+   "end": 6.9
   },
   {
    "word": "water",
-   "start": 5.18,
-   "end": 5.36
+   "start": 6.9,
+   "end": 7.06
   },
   {
    "word": "at",
-   "start": 5.36,
-   "end": 5.5
-  },
-  {
-   "word": "the",
-   "start": 5.5,
-   "end": 5.6
-  },
-  {
-   "word": "southwest",
-   "start": 5.6,
-   "end": 5.92
-  },
-  {
-   "word": "end.",
-   "start": 5.92,
-   "end": 6.22
-  },
-  {
-   "word": "Dive",
-   "start": 6.04,
-   "end": 6.42
-  },
-  {
-   "word": "down",
-   "start": 6.42,
-   "end": 6.58
-  },
-  {
-   "word": "next",
-   "start": 6.58,
-   "end": 6.74
-  },
-  {
-   "word": "to",
-   "start": 6.74,
-   "end": 6.88
-  },
-  {
-   "word": "the",
-   "start": 6.88,
-   "end": 6.98
-  },
-  {
-   "word": "sunken",
-   "start": 6.98,
+   "start": 7.06,
    "end": 7.18
   },
   {
-   "word": "car.",
+   "word": "the",
    "start": 7.18,
-   "end": 7.54
+   "end": 7.28
   },
   {
-   "word": "The",
-   "start": 7.5,
-   "end": 7.72
+   "word": "southwest",
+   "start": 7.28,
+   "end": 7.48
   },
   {
-   "word": "legendary",
-   "start": 7.72,
+   "word": "end.",
+   "start": 7.48,
    "end": 7.9
   },
   {
-   "word": "pistol",
-   "start": 7.9,
-   "end": 8.16
+   "word": "Dive",
+   "start": 7.8,
+   "end": 8.08
   },
   {
-   "word": "is",
-   "start": 8.16,
-   "end": 8.32
+   "word": "down",
+   "start": 8.08,
+   "end": 8.24
   },
   {
-   "word": "on",
-   "start": 8.32,
-   "end": 8.4
+   "word": "next",
+   "start": 8.24,
+   "end": 8.36
+  },
+  {
+   "word": "to",
+   "start": 8.36,
+   "end": 8.48
   },
   {
    "word": "the",
-   "start": 8.4,
-   "end": 8.46
+   "start": 8.48,
+   "end": 8.58
+  },
+  {
+   "word": "sunken",
+   "start": 8.58,
+   "end": 8.8
+  },
+  {
+   "word": "car.",
+   "start": 8.8,
+   "end": 9.16
+  },
+  {
+   "word": "The",
+   "start": 9.12,
+   "end": 9.32
+  },
+  {
+   "word": "legendary",
+   "start": 9.32,
+   "end": 9.56
+  },
+  {
+   "word": "pistol",
+   "start": 9.56,
+   "end": 9.8
+  },
+  {
+   "word": "is",
+   "start": 9.8,
+   "end": 9.98
+  },
+  {
+   "word": "on",
+   "start": 9.98,
+   "end": 10.06
+  },
+  {
+   "word": "the",
+   "start": 10.06,
+   "end": 10.16
   },
   {
    "word": "bottom,",
-   "start": 8.46,
-   "end": 8.66
+   "start": 10.16,
+   "end": 10.38
   },
   {
    "word": "with",
-   "start": 8.66,
-   "end": 8.88
+   "start": 10.38,
+   "end": 10.56
   },
   {
    "word": "a",
-   "start": 8.88,
-   "end": 8.98
+   "start": 10.56,
+   "end": 10.64
   },
   {
    "word": "built-in",
-   "start": 8.98,
-   "end": 9.2
+   "start": 10.64,
+   "end": 10.9
   },
   {
    "word": "flashlight",
-   "start": 9.2,
-   "end": 9.52
+   "start": 10.9,
+   "end": 11.26
   },
   {
    "word": "and",
-   "start": 9.52,
-   "end": 9.74
+   "start": 11.26,
+   "end": 11.48
   },
   {
    "word": "a",
-   "start": 9.74,
-   "end": 9.84
+   "start": 11.48,
+   "end": 11.56
   },
   {
    "word": "red",
-   "start": 9.84,
-   "end": 9.94
+   "start": 11.56,
+   "end": 11.68
   },
   {
    "word": "dot.",
-   "start": 9.94,
-   "end": 10.2
+   "start": 11.68,
+   "end": 12.02
+  },
+  {
+   "word": "It",
+   "start": 11.7,
+   "end": 12.1
+  },
+  {
+   "word": "is",
+   "start": 12.1,
+   "end": 12.18
+  },
+  {
+   "word": "a",
+   "start": 12.18,
+   "end": 12.26
+  },
+  {
+   "word": "unique",
+   "start": 12.26,
+   "end": 12.5
+  },
+  {
+   "word": "variant",
+   "start": 12.5,
+   "end": 12.78
+  },
+  {
+   "word": "of",
+   "start": 12.78,
+   "end": 12.96
+  },
+  {
+   "word": "the",
+   "start": 12.96,
+   "end": 13.06
+  },
+  {
+   "word": "Schlamm",
+   "start": 13.06,
+   "end": 13.34
+  },
+  {
+   "word": "DRX.",
+   "start": 13.34,
+   "end": 13.88
   },
   {
    "word": "Grab",
-   "start": 10.2,
-   "end": 10.28
+   "start": 13.82,
+   "end": 14.08
   },
   {
    "word": "it.",
-   "start": 10.28,
-   "end": 10.7
+   "start": 14.08,
+   "end": 14.42
   }
  ]
 }
