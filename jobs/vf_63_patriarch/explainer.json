@@ -1,7 +1,7 @@
 {
  "hook": "Hidden *Patriarch DRX*",
  "title": "Patriarch DRX Location in GTA 6 (Legendary Pistol)",
- "script": "Where to find the Patriarch DRX pistol in GTA 6. Go to Kalaga Reservoir, in Mount Kalaga National Park. Swim out to the water at the southwest end. Dive down next to the sunken car. The legendary pistol is on the bottom, with a built-in flashlight and a red dot. Grab it.",
+ "script": "Where to find the Patriarch DRX pistol in GTA 6. Go to Kalaga Reservoir, in Mount Kalaga National Park. On the shore, you can also grab a rare meteorite. Swim out to the water at the southwest end. Dive down next to the sunken car. The legendary pistol is on the bottom, with a built-in flashlight and a red dot. It is a unique variant of the Schlamm DRX. Grab it.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -31,6 +31,12 @@
     1800
    ],
    "until": "Swim"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47.5,
+   "end": 49.3,
+   "until": "meteorite"
   },
   {
    "src": "src/a.mp4",
@@ -72,6 +78,12 @@
    "src": "src/a.mp4",
    "start": 55.5,
    "end": 57,
+   "until": "DRX."
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59.5,
+   "end": 61,
    "until": "it"
   }
  ],
