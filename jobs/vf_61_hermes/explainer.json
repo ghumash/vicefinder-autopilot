@@ -1,0 +1,25 @@
+{
+ "hook": "Free *Cuban Hermes*",
+ "title": "Where to Find the Cuban Hermes in GTA 6 (Draper Island)",
+ "script": "Where to find a free Albany Cuban Hermes in GTA 6. You need the cut-off tool from Chapter 3. Go to Draper Island, by Port Gellhorn. Find the yellow SCOOP container. A red container blocks it, so push it away with the loader. Cut the lock. Inside is the Cuban Hermes. Drive it away.",
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "sources": [
+  {"file": "src/a.mp4", "vf_asset": "ig_18085198259348457.mp4", "game": "0,640,1080,1280"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 11, "end": 13, "until": "Hermes"},
+  {"src": "src/a.mp4", "start": 34.5, "end": 36.5, "until": "Chapter"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [1350, 2460], "until": "Find"},
+  {"src": "src/a.mp4", "start": 0, "end": 2, "until": "container"},
+  {"src": "src/a.mp4", "start": 61, "end": 63, "until": "blocks"},
+  {"src": "src/a.mp4", "start": 63.5, "end": 65.5, "until": "loader"},
+  {"src": "src/a.mp4", "start": 66, "end": 67.5, "until": "lock"},
+  {"src": "src/a.mp4", "start": 67.5, "end": 69.5, "until": "Inside"},
+  {"src": "src/a.mp4", "start": 72, "end": 74, "until": "away"}
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {"text": "FREE *CUBAN HERMES*", "badge": "SCOOP CONTAINER"},
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DgcdMBII48U/"
+}
