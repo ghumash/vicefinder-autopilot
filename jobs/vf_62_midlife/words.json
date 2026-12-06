@@ -1,0 +1,306 @@
+{
+ "key": "3815824846d8",
+ "tempo": 1.092,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.16
+  },
+  {
+   "word": "find",
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "word": "the",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "word": "Midlife",
+   "start": 0.42,
+   "end": 0.62
+  },
+  {
+   "word": "Crisis",
+   "start": 0.62,
+   "end": 0.96
+  },
+  {
+   "word": "VF5",
+   "start": 0.96,
+   "end": 1.54
+  },
+  {
+   "word": "in",
+   "start": 1.54,
+   "end": 1.72
+  },
+  {
+   "word": "GTA",
+   "start": 1.72,
+   "end": 2.1
+  },
+  {
+   "word": "6.",
+   "start": 2.1,
+   "end": 2.56
+  },
+  {
+   "word": "Go",
+   "start": 2.52,
+   "end": 2.66
+  },
+  {
+   "word": "to",
+   "start": 2.66,
+   "end": 2.76
+  },
+  {
+   "word": "the",
+   "start": 2.76,
+   "end": 2.86
+  },
+  {
+   "word": "small",
+   "start": 2.86,
+   "end": 3.04
+  },
+  {
+   "word": "airstrip",
+   "start": 3.04,
+   "end": 3.38
+  },
+  {
+   "word": "in",
+   "start": 3.38,
+   "end": 3.56
+  },
+  {
+   "word": "North",
+   "start": 3.56,
+   "end": 3.7
+  },
+  {
+   "word": "Kelly",
+   "start": 3.7,
+   "end": 3.9
+  },
+  {
+   "word": "County,",
+   "start": 3.9,
+   "end": 4.16
+  },
+  {
+   "word": "at",
+   "start": 4.16,
+   "end": 4.38
+  },
+  {
+   "word": "night.",
+   "start": 4.38,
+   "end": 4.62
+  },
+  {
+   "word": "Wait",
+   "start": 4.58,
+   "end": 4.74
+  },
+  {
+   "word": "for",
+   "start": 4.74,
+   "end": 4.88
+  },
+  {
+   "word": "a",
+   "start": 4.88,
+   "end": 4.98
+  },
+  {
+   "word": "plane",
+   "start": 4.98,
+   "end": 5.1
+  },
+  {
+   "word": "to",
+   "start": 5.1,
+   "end": 5.26
+  },
+  {
+   "word": "land",
+   "start": 5.26,
+   "end": 5.48
+  },
+  {
+   "word": "and",
+   "start": 5.48,
+   "end": 5.66
+  },
+  {
+   "word": "a",
+   "start": 5.66,
+   "end": 5.76
+  },
+  {
+   "word": "drug",
+   "start": 5.76,
+   "end": 5.92
+  },
+  {
+   "word": "deal",
+   "start": 5.92,
+   "end": 6.1
+  },
+  {
+   "word": "to",
+   "start": 6.1,
+   "end": 6.26
+  },
+  {
+   "word": "start.",
+   "start": 6.26,
+   "end": 6.58
+  },
+  {
+   "word": "Take",
+   "start": 6.54,
+   "end": 6.72
+  },
+  {
+   "word": "out",
+   "start": 6.72,
+   "end": 6.84
+  },
+  {
+   "word": "the",
+   "start": 6.84,
+   "end": 6.98
+  },
+  {
+   "word": "dealers.",
+   "start": 6.98,
+   "end": 7.42
+  },
+  {
+   "word": "Check",
+   "start": 7.36,
+   "end": 7.54
+  },
+  {
+   "word": "the",
+   "start": 7.54,
+   "end": 7.68
+  },
+  {
+   "word": "back",
+   "start": 7.68,
+   "end": 7.76
+  },
+  {
+   "word": "of",
+   "start": 7.76,
+   "end": 7.9
+  },
+  {
+   "word": "the",
+   "start": 7.9,
+   "end": 7.98
+  },
+  {
+   "word": "van.",
+   "start": 7.98,
+   "end": 8.2
+  },
+  {
+   "word": "The",
+   "start": 8.22,
+   "end": 8.4
+  },
+  {
+   "word": "legendary",
+   "start": 8.4,
+   "end": 8.7
+  },
+  {
+   "word": "submachine",
+   "start": 8.7,
+   "end": 9.1
+  },
+  {
+   "word": "gun",
+   "start": 9.1,
+   "end": 9.38
+  },
+  {
+   "word": "is",
+   "start": 9.38,
+   "end": 9.56
+  },
+  {
+   "word": "inside,",
+   "start": 9.56,
+   "end": 9.86
+  },
+  {
+   "word": "with",
+   "start": 9.86,
+   "end": 10.12
+  },
+  {
+   "word": "a",
+   "start": 10.12,
+   "end": 10.2
+  },
+  {
+   "word": "built-in",
+   "start": 10.2,
+   "end": 10.44
+  },
+  {
+   "word": "scope",
+   "start": 10.44,
+   "end": 10.68
+  },
+  {
+   "word": "and",
+   "start": 10.68,
+   "end": 10.88
+  },
+  {
+   "word": "a",
+   "start": 10.88,
+   "end": 10.96
+  },
+  {
+   "word": "forty",
+   "start": 10.96,
+   "end": 11.16
+  },
+  {
+   "word": "round",
+   "start": 11.16,
+   "end": 11.36
+  },
+  {
+   "word": "mag.",
+   "start": 11.36,
+   "end": 12.02
+  },
+  {
+   "word": "Grab",
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "word": "it.",
+   "start": 11.88,
+   "end": 12.48
+  }
+ ]
+}
