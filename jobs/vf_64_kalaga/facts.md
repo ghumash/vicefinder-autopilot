@@ -1,0 +1,3 @@
+# vf_64_kalaga
+- Reel ig_18173123440417121 (@schlayerr): building by Kalaga Reservoir (Lummox County), jump fence, generator, roof hatch, console set to Low, pull lever, sleep ~7 days, lake dried (visible and spoken).
+- Sportskeeda "How to drain Kalaga Reservoir in GTA 6 (and get rare loot)": return after ~7 in-game days. Rare Thief "How to drain Kalaga Reservoir in GTA VI": control room at Dawson Dam, climb to roof, set console to Low, pull lever; says ~5 days. Timing differs -> script says "about a week". Patriarch DRX claim conflicts between sources - not in script. Map pin near the reservoir (Mount Kalaga NP).

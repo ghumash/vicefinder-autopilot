@@ -1,0 +1,91 @@
+{
+ "hook": "How to drain *Kalaga Reservoir*",
+ "title": "How to Drain Kalaga Reservoir in GTA 6 (Dam Lever)",
+ "script": "How to drain Kalaga Reservoir in GTA 6. Go here, to Mount Kalaga in Lummox County. Find the dam control building. Climb the generator onto the roof and drop through the hatch. Set the console to Low, then pull the lever. Come back in about a week. The lake is drained and rare loot is exposed.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18173123440417121.mp4",
+   "game": "0,690,1080,1230"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 85,
+   "end": 87,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3030,
+    1730
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "until": "building"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29.5,
+   "end": 31.5,
+   "until": "roof"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 34,
+   "until": "hatch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "until": "Low"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 45,
+   "end": 47,
+   "until": "lever"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 82,
+   "end": 84,
+   "until": "week"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 87,
+   "end": 89,
+   "until": "drained"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98,
+   "end": 100,
+   "until": "exposed"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "DRAIN *THE LAKE*",
+  "badge": "SECRET LEVER"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/DglklTHuZ_H/"
+}

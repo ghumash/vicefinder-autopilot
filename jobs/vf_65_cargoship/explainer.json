@@ -1,0 +1,77 @@
+{
+ "hook": "Rob a *cargo ship*",
+ "title": "How to Rob a Cargo Ship in GTA 6 (SCOOP Containers)",
+ "script": "How to rob a cargo ship in GTA 6. Land a helicopter on a cargo ship far out at sea. Open the yellow SCOOP container at the back, then run to the front for another one. You need the Cut-Off Tool from Chapter 3. Spam jump up the open container door to get back to your helicopter.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18134507677796096.mp4",
+   "game": "0,690,1080,1230"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "until": "6"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 41,
+   "until": "sea"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "until": "back"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "until": "front"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "until": "one"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 57,
+   "until": "3"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 70,
+   "end": 72,
+   "until": "door"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 75,
+   "end": 77,
+   "until": "helicopter"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "ROB *CARGO SHIPS*",
+  "badge": "SCOOP LOOT"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/Dgl2wJtuU_2/"
+}
