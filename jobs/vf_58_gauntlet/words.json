@@ -1,30 +1,30 @@
 {
- "key": "21bf3acc3a23",
- "tempo": 0.961,
+ "key": "9805f3ba21c1",
+ "tempo": 1.087,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.06
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.06,
-   "end": 0.14
+   "start": 0.1,
+   "end": 0.16
   },
   {
    "word": "find",
-   "start": 0.14,
-   "end": 0.26
+   "start": 0.16,
+   "end": 0.24
   },
   {
    "word": "a",
-   "start": 0.26,
-   "end": 0.4
+   "start": 0.24,
+   "end": 0.38
   },
   {
    "word": "free",
-   "start": 0.4,
+   "start": 0.38,
    "end": 0.5
   },
   {
@@ -45,21 +45,21 @@
   {
    "word": "GTA",
    "start": 1.08,
-   "end": 1.42
+   "end": 1.44
   },
   {
    "word": "6.",
-   "start": 1.42,
+   "start": 1.44,
    "end": 1.94
   },
   {
    "word": "Go",
-   "start": 1.62,
-   "end": 2.06
+   "start": 1.84,
+   "end": 2.02
   },
   {
    "word": "to",
-   "start": 2.06,
+   "start": 2.02,
    "end": 2.16
   },
   {
@@ -70,207 +70,252 @@
   {
    "word": "red",
    "start": 2.26,
-   "end": 2.36
+   "end": 2.34
   },
   {
    "word": "barn",
-   "start": 2.36,
-   "end": 2.5
+   "start": 2.34,
+   "end": 2.6
   },
   {
    "word": "in",
-   "start": 2.5,
-   "end": 2.7
+   "start": 2.6,
+   "end": 2.76
   },
   {
    "word": "Frogswater,",
-   "start": 2.7,
-   "end": 3.1
+   "start": 2.76,
+   "end": 3.22
   },
   {
    "word": "west",
-   "start": 3.1,
-   "end": 3.32
+   "start": 3.22,
+   "end": 3.42
   },
   {
    "word": "of",
-   "start": 3.32,
-   "end": 3.46
+   "start": 3.42,
+   "end": 3.6
   },
   {
    "word": "Ambrosia.",
-   "start": 3.46,
-   "end": 4.04
+   "start": 3.6,
+   "end": 4.14
   },
   {
    "word": "Walk",
-   "start": 3.92,
-   "end": 4.26
+   "start": 4.04,
+   "end": 4.3
   },
   {
    "word": "in",
-   "start": 4.26,
-   "end": 4.38
+   "start": 4.3,
+   "end": 4.44
   },
   {
    "word": "through",
-   "start": 4.38,
-   "end": 4.48
+   "start": 4.44,
+   "end": 4.56
   },
   {
    "word": "the",
-   "start": 4.48,
-   "end": 4.6
+   "start": 4.56,
+   "end": 4.66
   },
   {
    "word": "side",
-   "start": 4.6,
-   "end": 4.8
+   "start": 4.66,
+   "end": 4.88
   },
   {
    "word": "door",
-   "start": 4.8,
-   "end": 4.94
+   "start": 4.88,
+   "end": 5.06
   },
   {
    "word": "by",
-   "start": 4.94,
-   "end": 5.08
+   "start": 5.06,
+   "end": 5.22
   },
   {
    "word": "the",
-   "start": 5.08,
-   "end": 5.18
+   "start": 5.22,
+   "end": 5.32
   },
   {
    "word": "blue",
-   "start": 5.18,
-   "end": 5.3
+   "start": 5.32,
+   "end": 5.44
   },
   {
    "word": "container.",
-   "start": 5.3,
-   "end": 5.8
+   "start": 5.44,
+   "end": 6
   },
   {
    "word": "Inside",
-   "start": 5.7,
-   "end": 6.26
+   "start": 5.92,
+   "end": 6.28
   },
   {
    "word": "is",
-   "start": 6.26,
-   "end": 6.42
+   "start": 6.28,
+   "end": 6.46
   },
   {
    "word": "the",
-   "start": 6.42,
-   "end": 6.52
+   "start": 6.46,
+   "end": 6.58
   },
   {
    "word": "Revenant",
-   "start": 6.52,
-   "end": 6.72
+   "start": 6.58,
+   "end": 6.74
   },
   {
    "word": "Gauntlet,",
-   "start": 6.72,
-   "end": 7.2
+   "start": 6.74,
+   "end": 7.16
   },
   {
    "word": "a",
-   "start": 7.2,
-   "end": 7.24
+   "start": 7.16,
+   "end": 7.28
   },
   {
    "word": "classic",
-   "start": 7.22,
-   "end": 7.46
+   "start": 7.28,
+   "end": 7.54
   },
   {
    "word": "muscle",
-   "start": 7.46,
-   "end": 7.62
+   "start": 7.54,
+   "end": 7.72
   },
   {
-   "word": "car.",
-   "start": 7.62,
-   "end": 7.98
-  },
-  {
-   "word": "Drive",
-   "start": 7.7,
-   "end": 8.18
-  },
-  {
-   "word": "it",
-   "start": 8.18,
-   "end": 8.3
-  },
-  {
-   "word": "straight",
-   "start": 8.3,
-   "end": 8.4
-  },
-  {
-   "word": "out.",
-   "start": 8.4,
-   "end": 8.74
-  },
-  {
-   "word": "Upgrade",
-   "start": 8.74,
-   "end": 8.94
-  },
-  {
-   "word": "it",
-   "start": 8.94,
-   "end": 9.04
-  },
-  {
-   "word": "at",
-   "start": 9.04,
-   "end": 9.14
-  },
-  {
-   "word": "Capri",
-   "start": 9.14,
-   "end": 9.32
-  },
-  {
-   "word": "Classic",
-   "start": 9.32,
-   "end": 9.62
+   "word": "car",
+   "start": 7.72,
+   "end": 7.96
   },
   {
    "word": "with",
-   "start": 9.62,
-   "end": 9.78
+   "start": 7.96,
+   "end": 8.12
+  },
+  {
+   "word": "a",
+   "start": 8.12,
+   "end": 8.2
+  },
+  {
+   "word": "supercharger.",
+   "start": 8.2,
+   "end": 8.88
+  },
+  {
+   "word": "It",
+   "start": 8.78,
+   "end": 9
+  },
+  {
+   "word": "is",
+   "start": 9,
+   "end": 9.1
+  },
+  {
+   "word": "free",
+   "start": 9.1,
+   "end": 9.22
+  },
+  {
+   "word": "to",
+   "start": 9.22,
+   "end": 9.36
+  },
+  {
+   "word": "take.",
+   "start": 9.36,
+   "end": 9.64
+  },
+  {
+   "word": "Drive",
+   "start": 9.64,
+   "end": 9.86
+  },
+  {
+   "word": "it",
+   "start": 9.86,
+   "end": 9.98
+  },
+  {
+   "word": "straight",
+   "start": 9.98,
+   "end": 10.14
+  },
+  {
+   "word": "out.",
+   "start": 10.14,
+   "end": 10.46
+  },
+  {
+   "word": "Then",
+   "start": 10.46,
+   "end": 10.5
+  },
+  {
+   "word": "upgrade",
+   "start": 10.5,
+   "end": 10.74
+  },
+  {
+   "word": "it",
+   "start": 10.74,
+   "end": 10.92
+  },
+  {
+   "word": "at",
+   "start": 10.92,
+   "end": 11
+  },
+  {
+   "word": "Capri",
+   "start": 11,
+   "end": 11.16
+  },
+  {
+   "word": "Classic",
+   "start": 11.16,
+   "end": 11.44
+  },
+  {
+   "word": "with",
+   "start": 11.44,
+   "end": 11.62
   },
   {
    "word": "nitrous.",
-   "start": 9.78,
-   "end": 10.28
+   "start": 11.62,
+   "end": 12.08
   },
   {
    "word": "Do",
-   "start": 9.8,
-   "end": 10.38
+   "start": 11.64,
+   "end": 12.22
   },
   {
    "word": "not",
-   "start": 10.38,
-   "end": 10.52
+   "start": 12.22,
+   "end": 12.32
   },
   {
    "word": "miss",
-   "start": 10.52,
-   "end": 10.66
+   "start": 12.32,
+   "end": 12.46
   },
   {
    "word": "it.",
-   "start": 10.66,
-   "end": 11.12
+   "start": 12.46,
+   "end": 12.92
   }
  ]
 }

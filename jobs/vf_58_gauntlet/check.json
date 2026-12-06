@@ -1,23 +1,21 @@
 {
- "ok": false,
- "errors": [
-  "1. длина 11.2 с, нужно 12-35 с"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
   "4. метка карты заходит на водяной знак - посмотреть story.jpg",
-  "5. кусок исходника показан второй раз: ['3.5 с', '10.7 с']"
+  "5. кусок исходника показан второй раз: ['12.5 с']"
  ],
  "info": {
-  "duration": 11.2,
-  "wps": 4.86,
-  "voice_tempo": 0.961,
-  "lufs": -14.1,
-  "true_peak": -1.5,
+  "duration": 13.0,
+  "wps": 4.88,
+  "voice_tempo": 1.087,
+  "lufs": -14.0,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 137,
-   "contrast": 58,
-   "sharp": 8065
+   "luma": 131,
+   "contrast": 57,
+   "sharp": 8216
   },
   "watermark": {
    "text": "@VICEFINDER",

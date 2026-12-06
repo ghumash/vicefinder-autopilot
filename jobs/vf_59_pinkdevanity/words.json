@@ -1,15 +1,15 @@
 {
- "key": "6a0eb06216db",
- "tempo": 0.944,
+ "key": "b1ab66859b3d",
+ "tempo": 1.071,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.08
+   "end": 0.1
   },
   {
    "word": "to",
-   "start": 0.08,
+   "start": 0.1,
    "end": 0.14
   },
   {
@@ -20,277 +20,332 @@
   {
    "word": "the",
    "start": 0.28,
-   "end": 0.4
+   "end": 0.42
   },
   {
    "word": "pink",
-   "start": 0.4,
+   "start": 0.42,
    "end": 0.56
   },
   {
    "word": "Cadillac",
    "start": 0.56,
-   "end": 0.84
+   "end": 0.94
   },
   {
    "word": "in",
-   "start": 0.84,
-   "end": 0.98
+   "start": 0.94,
+   "end": 1.1
   },
   {
    "word": "GTA",
-   "start": 0.98,
-   "end": 1.28
+   "start": 1.1,
+   "end": 1.48
   },
   {
    "word": "6.",
-   "start": 1.28,
-   "end": 1.78
+   "start": 1.48,
+   "end": 1.94
   },
   {
    "word": "Go",
-   "start": 1.72,
-   "end": 1.9
-  },
-  {
-   "word": "to",
-   "start": 1.9,
+   "start": 1.86,
    "end": 2.04
   },
   {
-   "word": "Vinewood",
+   "word": "to",
    "start": 2.04,
    "end": 2.18
   },
   {
-   "word": "Beach",
+   "word": "Vinewood",
    "start": 2.18,
    "end": 2.36
   },
   {
-   "word": "on",
+   "word": "Beach",
    "start": 2.36,
    "end": 2.54
   },
   {
-   "word": "the",
+   "word": "on",
    "start": 2.54,
-   "end": 2.62
-  },
-  {
-   "word": "east",
-   "start": 2.62,
    "end": 2.68
   },
   {
-   "word": "coast.",
+   "word": "the",
    "start": 2.68,
-   "end": 3.14
+   "end": 2.78
+  },
+  {
+   "word": "east",
+   "start": 2.78,
+   "end": 2.88
+  },
+  {
+   "word": "coast.",
+   "start": 2.88,
+   "end": 3.3
   },
   {
    "word": "Find",
-   "start": 3.08,
-   "end": 3.26
+   "start": 3.2,
+   "end": 3.44
   },
   {
    "word": "the",
-   "start": 3.26,
-   "end": 3.38
+   "start": 3.44,
+   "end": 3.56
   },
   {
    "word": "pink",
-   "start": 3.38,
-   "end": 3.54
+   "start": 3.56,
+   "end": 3.7
   },
   {
    "word": "house",
-   "start": 3.54,
-   "end": 3.68
+   "start": 3.7,
+   "end": 3.84
   },
   {
    "word": "with",
-   "start": 3.68,
-   "end": 3.8
+   "start": 3.84,
+   "end": 4.04
   },
   {
    "word": "flamingos",
-   "start": 3.8,
-   "end": 4.18
+   "start": 4.04,
+   "end": 4.42
   },
   {
    "word": "and",
-   "start": 4.18,
-   "end": 4.34
+   "start": 4.42,
+   "end": 4.54
   },
   {
    "word": "hop",
-   "start": 4.34,
-   "end": 4.48
+   "start": 4.54,
+   "end": 4.7
   },
   {
    "word": "the",
-   "start": 4.48,
-   "end": 4.6
+   "start": 4.7,
+   "end": 4.84
   },
   {
-   "word": "gate.",
-   "start": 4.6,
-   "end": 4.88
+   "word": "checkered",
+   "start": 4.84,
+   "end": 5.1
   },
   {
-   "word": "Break",
-   "start": 4.8,
-   "end": 4.98
+   "word": "gate",
+   "start": 5.1,
+   "end": 5.28
   },
   {
-   "word": "into",
-   "start": 4.98,
-   "end": 5.12
+   "word": "by",
+   "start": 5.28,
+   "end": 5.44
   },
   {
    "word": "the",
-   "start": 5.12,
-   "end": 5.22
+   "start": 5.44,
+   "end": 5.56
   },
   {
-   "word": "garage.",
-   "start": 5.22,
-   "end": 5.72
+   "word": "pool.",
+   "start": 5.56,
+   "end": 5.88
   },
   {
-   "word": "Inside",
+   "word": "Walk",
    "start": 5.8,
    "end": 6.02
   },
   {
-   "word": "is",
+   "word": "to",
    "start": 6.02,
-   "end": 6.26
+   "end": 6.12
   },
   {
    "word": "the",
-   "start": 6.26,
-   "end": 6.36
+   "start": 6.12,
+   "end": 6.22
   },
   {
-   "word": "Cotton",
-   "start": 6.36,
-   "end": 6.6
+   "word": "garage",
+   "start": 6.22,
+   "end": 6.42
   },
   {
-   "word": "Candy",
-   "start": 6.6,
+   "word": "door",
+   "start": 6.42,
+   "end": 6.68
+  },
+  {
+   "word": "at",
+   "start": 6.68,
    "end": 6.82
   },
   {
-   "word": "Devanity.",
+   "word": "the",
    "start": 6.82,
-   "end": 7.22
+   "end": 6.88
   },
   {
-   "word": "Grab",
-   "start": 7.26,
-   "end": 7.44
+   "word": "side",
+   "start": 6.88,
+   "end": 7.06
+  },
+  {
+   "word": "and",
+   "start": 7.06,
+   "end": 7.2
+  },
+  {
+   "word": "break",
+   "start": 7.2,
+   "end": 7.36
+  },
+  {
+   "word": "in.",
+   "start": 7.36,
+   "end": 7.56
+  },
+  {
+   "word": "Inside",
+   "start": 7.52,
+   "end": 7.94
+  },
+  {
+   "word": "is",
+   "start": 7.94,
+   "end": 8.14
   },
   {
    "word": "the",
-   "start": 7.44,
-   "end": 7.58
+   "start": 8.14,
+   "end": 8.24
+  },
+  {
+   "word": "Cotton",
+   "start": 8.24,
+   "end": 8.48
+  },
+  {
+   "word": "Candy",
+   "start": 8.48,
+   "end": 8.76
+  },
+  {
+   "word": "Devanity.",
+   "start": 8.76,
+   "end": 9.24
+  },
+  {
+   "word": "Grab",
+   "start": 9.18,
+   "end": 9.4
+  },
+  {
+   "word": "the",
+   "start": 9.4,
+   "end": 9.54
   },
   {
    "word": "pink",
-   "start": 7.58,
-   "end": 7.72
+   "start": 9.54,
+   "end": 9.7
   },
   {
    "word": "card",
-   "start": 7.72,
-   "end": 7.9
+   "start": 9.7,
+   "end": 9.88
   },
   {
    "word": "behind",
-   "start": 7.9,
-   "end": 8.1
+   "start": 9.88,
+   "end": 10.1
   },
   {
    "word": "it.",
-   "start": 8.1,
-   "end": 8.3
+   "start": 10.1,
+   "end": 10.34
   },
   {
    "word": "Players",
-   "start": 8.32,
-   "end": 8.56
-  },
-  {
-   "word": "report",
-   "start": 8.56,
-   "end": 8.82
-  },
-  {
-   "word": "a",
-   "start": 8.82,
-   "end": 8.94
-  },
-  {
-   "word": "standard",
-   "start": 8.94,
-   "end": 9.14
-  },
-  {
-   "word": "tracker,",
-   "start": 9.14,
-   "end": 9.42
-  },
-  {
-   "word": "about",
-   "start": 9.42,
-   "end": 9.555
-  },
-  {
-   "word": "twenty",
-   "start": 9.555,
-   "end": 9.716
-  },
-  {
-   "word": "thousand",
-   "start": 9.716,
-   "end": 9.932
-  },
-  {
-   "word": "dollars",
-   "start": 9.932,
-   "end": 10.12
-  },
-  {
-   "word": "to",
-   "start": 10.12,
+   "start": 10.3,
    "end": 10.56
   },
   {
-   "word": "register.",
+   "word": "report",
    "start": 10.56,
-   "end": 10.88
+   "end": 10.86
+  },
+  {
+   "word": "a",
+   "start": 10.86,
+   "end": 10.98
+  },
+  {
+   "word": "standard",
+   "start": 10.98,
+   "end": 11.24
+  },
+  {
+   "word": "tracker,",
+   "start": 11.24,
+   "end": 11.52
+  },
+  {
+   "word": "about",
+   "start": 11.52,
+   "end": 11.678
+  },
+  {
+   "word": "twenty",
+   "start": 11.678,
+   "end": 11.867
+  },
+  {
+   "word": "thousand",
+   "start": 11.867,
+   "end": 12.119
+  },
+  {
+   "word": "dollars",
+   "start": 12.119,
+   "end": 12.34
+  },
+  {
+   "word": "to",
+   "start": 12.34,
+   "end": 12.78
+  },
+  {
+   "word": "register.",
+   "start": 12.78,
+   "end": 13.34
   },
   {
    "word": "Do",
-   "start": 11,
-   "end": 11.2
+   "start": 12.88,
+   "end": 13.4
   },
   {
    "word": "not",
-   "start": 11.2,
-   "end": 11.28
+   "start": 13.4,
+   "end": 13.52
   },
   {
    "word": "miss",
-   "start": 11.28,
-   "end": 11.44
+   "start": 13.52,
+   "end": 13.68
   },
   {
    "word": "it.",
-   "start": 11.44,
-   "end": 12.08
+   "start": 13.68,
+   "end": 14.1
   }
  ]
 }
