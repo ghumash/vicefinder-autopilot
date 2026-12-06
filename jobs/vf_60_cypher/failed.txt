@@ -1,0 +1,5 @@
+[0;93m2026-12-06 03:00:13.940065856 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_60_cypher/game_clean.wav - голос стримера убран, музыка заглушена 1.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_60_cypher/clip.mp4 (11.0 с, слов 53, -14.1 LUFS)
+check vf_60_cypher: ОШИБКИ {'duration': 11.0, 'wps': 4.78, 'voice_tempo': 0.981, 'lufs': -14.1, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 153, 'contrast': 58, 'sharp': 6444}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
+  ✗ 1. длина 11.0 с, нужно 12-35 с
