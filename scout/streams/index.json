@@ -102,13 +102,23 @@
   "at": "2026-12-06T15:08:02+00:00"
  },
  "tw_2951003196": {
-  "until": 1800,
+  "until": 3600,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "GTA 6 -> Guns of Eshaton -> DF (with Jonathan from POE2!) - !Beanie is BACK - !Emberville on Jan 7th!",
   "url": "https://www.twitch.tv/videos/2951003196",
   "page": "https://www.twitch.tv/videos/2951003196",
-  "duration": 6764.0,
-  "at": "2026-12-06T15:07:11+00:00"
+  "duration": 6965.0,
+  "at": "2026-12-06T18:04:41+00:00"
+ },
+ "tw_2951101643": {
+  "until": 1800,
+  "platform": "twitch",
+  "streamer": "cohhcarnage",
+  "title": "GTA 6 -> Guns of Eschaton -> DF (with Jonathan from POE2!) - !Beanie is BACK - !Emberville on Jan 7th!",
+  "url": "https://www.twitch.tv/videos/2951101643",
+  "page": "https://www.twitch.tv/videos/2951101643",
+  "duration": 8913.0,
+  "at": "2026-12-06T18:04:13+00:00"
  }
 }
