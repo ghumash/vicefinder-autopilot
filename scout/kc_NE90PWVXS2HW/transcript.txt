@@ -1,0 +1,13 @@
+[0.0] The end of the day is a long time ago.
+[1.5] The end of the day is a long time ago.
+[3.5] What?
+[5.5] What?
+[7.5] Why?
+[9.5] Why?
+[11.5] Why?
+[13.5] Why?
+[19.5] Why?
+[21.5] Why?
+[23.5] Why?
+[25.5] Why?
+[28.0] I'm going to go to the next one.
