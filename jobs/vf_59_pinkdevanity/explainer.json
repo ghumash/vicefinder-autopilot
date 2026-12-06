@@ -1,0 +1,85 @@
+{
+ "hook": "Pink *Cadillac* location",
+ "title": "Where to Find the Pink Cadillac in GTA 6 (Cotton Candy Devanity)",
+ "script": "Where to find the pink Cadillac in GTA 6. Go to Vinewood Beach on the east coast. Find the pink house with flamingos and hop the gate. Break into the garage. Inside is the Cotton Candy Devanity. Grab the pink card behind it. Players report a standard tracker, about twenty thousand dollars to register. Do not miss it.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18497496940110041.mp4",
+   "game": "0,440,1080,1100"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 14.5,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4440,
+    2650
+   ],
+   "until": "coast"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 6.5,
+   "until": "flamingos"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 6.5,
+   "end": 8.5,
+   "until": "gate"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "until": "garage"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "until": "Devanity"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20.5,
+   "until": "behind"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 16.5,
+   "until": "register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 58.5,
+   "until": "it"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *PINK CADDY*",
+  "badge": "HIDDEN GARAGE"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DgkloKso9FH/"
+}
