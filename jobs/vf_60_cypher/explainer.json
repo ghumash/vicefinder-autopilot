@@ -1,7 +1,7 @@
 {
  "hook": "Free *BMW M2* style car",
  "title": "Where to Find a Free BMW M2 Style Car in GTA 6 (Burning Cypher)",
- "script": "Where to find a free BMW M2 style car in GTA 6. You need the cut-off tool from Chapter 3. Go to the Port Gellhorn construction site across from Copperhead. Cut open the yellow SCOOP container. Inside is the Burning Cypher with a custom wrap. Drive it away. Register it to keep it.",
+ "script": "Where to find a free BMW M2 style car in GTA 6. You need the cut-off tool from Chapter 3. Go to the Port Gellhorn construction site across from Copperhead. Walk to the yellow SCOOP container and cut the lock. Inside is the Burning Cypher with a custom wrap. It is free to take. Drive it away. Register it to keep it. Do not miss it.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -54,7 +54,7 @@
    "src": "src/a.mp4",
    "start": 50,
    "end": 52,
-   "until": "yellow"
+   "until": "lock"
   },
   {
    "src": "src/a.mp4",

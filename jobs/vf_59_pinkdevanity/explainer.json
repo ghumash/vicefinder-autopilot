@@ -1,7 +1,7 @@
 {
  "hook": "Pink *Cadillac* location",
  "title": "Where to Find the Pink Cadillac in GTA 6 (Cotton Candy Devanity)",
- "script": "Where to find the pink Cadillac in GTA 6. Go to Vinewood Beach on the east coast. Find the pink house with flamingos and hop the gate. Break into the garage. Inside is the Cotton Candy Devanity. Grab the pink card behind it. Players report a standard tracker, about twenty thousand dollars to register. Do not miss it.",
+ "script": "Where to find the pink Cadillac in GTA 6. Go to Vinewood Beach on the east coast. Find the pink house with flamingos and hop the checkered gate by the pool. Walk to the garage door at the side and break in. Inside is the Cotton Candy Devanity. Grab the pink card behind it. Players report a standard tracker, about twenty thousand dollars to register. Do not miss it.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -47,12 +47,12 @@
   {
    "src": "src/a.mp4",
    "start": 9,
-   "end": 11,
-   "until": "garage"
+   "end": 10.8,
+   "until": "break"
   },
   {
    "src": "src/a.mp4",
-   "start": 11,
+   "start": 11.3,
    "end": 13,
    "until": "Devanity"
   },

@@ -1,7 +1,7 @@
 {
  "hook": "Free *muscle car* location",
  "title": "Where to Find a Free Muscle Car in GTA 6 (Frogswater Barn)",
- "script": "Where to find a free muscle car in GTA 6. Go to the red barn in Frogswater, west of Ambrosia. Walk in through the side door by the blue container. Inside is the Revenant Gauntlet, a classic muscle car. Drive it straight out. Upgrade it at Capri Classic with nitrous. Do not miss it.",
+ "script": "Where to find a free muscle car in GTA 6. Go to the red barn in Frogswater, west of Ambrosia. Walk in through the side door by the blue container. Inside is the Revenant Gauntlet, a classic muscle car with a supercharger. It is free to take. Drive it straight out. Then upgrade it at Capri Classic with nitrous. Do not miss it.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -20,7 +20,7 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 53,
+   "start": 53.2,
    "end": 54.5,
    "until": "6"
   },
@@ -34,8 +34,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 52,
-   "end": 53.5,
+   "start": 51.5,
+   "end": 52.9,
    "until": "container"
   },
   {
@@ -43,6 +43,12 @@
    "start": 56,
    "end": 58,
    "until": "Gauntlet"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 65.5,
+   "until": "supercharger"
   },
   {
    "src": "src/a.mp4",
@@ -58,14 +64,14 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 63,
-   "end": 65,
+   "start": 66,
+   "end": 68.5,
    "until": "nitrous"
   },
   {
    "src": "src/a.mp4",
-   "start": 66,
-   "end": 69,
+   "start": 68.5,
+   "end": 71,
    "until": "it"
   }
  ],
