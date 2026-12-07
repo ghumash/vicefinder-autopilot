@@ -1,0 +1,331 @@
+{
+ "key": "a27c8b2e1a1b",
+ "tempo": 1.086,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.04,
+   "end": 0.14
+  },
+  {
+   "word": "trigger",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "word": "a",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "word": "hurricane",
+   "start": 0.48,
+   "end": 0.74
+  },
+  {
+   "word": "in",
+   "start": 0.74,
+   "end": 0.96
+  },
+  {
+   "word": "GTA",
+   "start": 0.96,
+   "end": 1.32
+  },
+  {
+   "word": "6.",
+   "start": 1.32,
+   "end": 1.82
+  },
+  {
+   "word": "Go",
+   "start": 1.76,
+   "end": 1.88
+  },
+  {
+   "word": "to",
+   "start": 1.88,
+   "end": 2
+  },
+  {
+   "word": "Freddie's",
+   "start": 2,
+   "end": 2.22
+  },
+  {
+   "word": "bunker,",
+   "start": 2.22,
+   "end": 2.46
+  },
+  {
+   "word": "northwest",
+   "start": 2.46,
+   "end": 2.76
+  },
+  {
+   "word": "of",
+   "start": 2.76,
+   "end": 3
+  },
+  {
+   "word": "Lake",
+   "start": 3,
+   "end": 3.16
+  },
+  {
+   "word": "Leonida.",
+   "start": 3.16,
+   "end": 3.58
+  },
+  {
+   "word": "Bring",
+   "start": 3.58,
+   "end": 3.72
+  },
+  {
+   "word": "an",
+   "start": 3.72,
+   "end": 3.82
+  },
+  {
+   "word": "automatic",
+   "start": 3.82,
+   "end": 4.1
+  },
+  {
+   "word": "weapon.",
+   "start": 4.1,
+   "end": 4.62
+  },
+  {
+   "word": "Get",
+   "start": 4.54,
+   "end": 4.72
+  },
+  {
+   "word": "past",
+   "start": 4.72,
+   "end": 4.92
+  },
+  {
+   "word": "the",
+   "start": 4.92,
+   "end": 5.06
+  },
+  {
+   "word": "electric",
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "word": "fence,",
+   "start": 5.28,
+   "end": 5.54
+  },
+  {
+   "word": "then",
+   "start": 5.54,
+   "end": 5.7
+  },
+  {
+   "word": "shoot",
+   "start": 5.7,
+   "end": 5.86
+  },
+  {
+   "word": "the",
+   "start": 5.86,
+   "end": 5.98
+  },
+  {
+   "word": "landmines",
+   "start": 5.98,
+   "end": 6.3
+  },
+  {
+   "word": "and",
+   "start": 6.3,
+   "end": 6.46
+  },
+  {
+   "word": "drones.",
+   "start": 6.46,
+   "end": 6.92
+  },
+  {
+   "word": "Talk",
+   "start": 6.84,
+   "end": 7.02
+  },
+  {
+   "word": "to",
+   "start": 7.02,
+   "end": 7.16
+  },
+  {
+   "word": "Freddie,",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "word": "wait",
+   "start": 7.32,
+   "end": 7.48
+  },
+  {
+   "word": "a",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "word": "few",
+   "start": 7.64,
+   "end": 7.72
+  },
+  {
+   "word": "days,",
+   "start": 7.72,
+   "end": 7.9
+  },
+  {
+   "word": "and",
+   "start": 7.9,
+   "end": 8.08
+  },
+  {
+   "word": "he",
+   "start": 8.08,
+   "end": 8.18
+  },
+  {
+   "word": "texts",
+   "start": 8.18,
+   "end": 8.42
+  },
+  {
+   "word": "you",
+   "start": 8.42,
+   "end": 8.54
+  },
+  {
+   "word": "to",
+   "start": 8.54,
+   "end": 8.62
+  },
+  {
+   "word": "come",
+   "start": 8.62,
+   "end": 8.76
+  },
+  {
+   "word": "back.",
+   "start": 8.76,
+   "end": 9
+  },
+  {
+   "word": "Beat",
+   "start": 8.96,
+   "end": 9.1
+  },
+  {
+   "word": "the",
+   "start": 9.1,
+   "end": 9.26
+  },
+  {
+   "word": "defenses",
+   "start": 9.26,
+   "end": 9.44
+  },
+  {
+   "word": "again.",
+   "start": 9.44,
+   "end": 9.88
+  },
+  {
+   "word": "Then",
+   "start": 9.84,
+   "end": 10
+  },
+  {
+   "word": "a",
+   "start": 10,
+   "end": 10.04
+  },
+  {
+   "word": "hurricane",
+   "start": 10.04,
+   "end": 10.36
+  },
+  {
+   "word": "warning",
+   "start": 10.36,
+   "end": 10.66
+  },
+  {
+   "word": "pops",
+   "start": 10.66,
+   "end": 10.98
+  },
+  {
+   "word": "up",
+   "start": 10.98,
+   "end": 11.16
+  },
+  {
+   "word": "on",
+   "start": 11.16,
+   "end": 11.26
+  },
+  {
+   "word": "his",
+   "start": 11.26,
+   "end": 11.38
+  },
+  {
+   "word": "TV.",
+   "start": 11.38,
+   "end": 12.16
+  },
+  {
+   "word": "Take",
+   "start": 11.78,
+   "end": 11.98
+  },
+  {
+   "word": "his",
+   "start": 11.98,
+   "end": 12.1
+  },
+  {
+   "word": "car",
+   "start": 12.1,
+   "end": 12.28
+  },
+  {
+   "word": "out",
+   "start": 12.28,
+   "end": 12.46
+  },
+  {
+   "word": "into",
+   "start": 12.46,
+   "end": 12.6
+  },
+  {
+   "word": "the",
+   "start": 12.6,
+   "end": 12.74
+  },
+  {
+   "word": "storm.",
+   "start": 12.74,
+   "end": 13.48
+  }
+ ]
+}
