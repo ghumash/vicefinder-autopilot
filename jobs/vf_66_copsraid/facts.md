@@ -1,0 +1,3 @@
+# vf_66_copsraid
+- Reel ig_18071770547527242 (@schlayerr), also @millzaatv ig_18032617058879091 / ig_18460855888130215: grenade/sticky bomb into a criminal compound from hiding -> gang panics, cops called, no criminal profile; keep distance; cops sweep; leftover gang evacuate if they see you; loot after cops secure it.
+- Techjunkie_Aman on X (x.com/Techjunkie_Aman/status/2129440019995930998) and MMOExp "GTA 6 Criminal Activity Guide: How to Loot Gang Hideouts Without Fighting": same method; MMOExp notes success depends on timing/positioning, not guaranteed. Script avoids guarantees; no place-specific claims.

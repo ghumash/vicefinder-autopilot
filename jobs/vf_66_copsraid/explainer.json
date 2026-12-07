@@ -1,0 +1,83 @@
+{
+ "hook": "Rob hideouts *with cops*",
+ "title": "How to Rob Gang Hideouts With Cops in GTA 6 (No Fight)",
+ "script": "How to rob a gang hideout without a fight in GTA 6. Stay hidden and throw a grenade into the compound. The gang panics and someone calls the cops. Keep your distance, or you ruin it. Police sweep the place and clear it out. If someone stays inside, let them see you so they leave. Then sneak in the back and loot the cash, jewelry and safe.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18071770547527242.mp4",
+   "game": "0,690,1080,1230"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "6"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "until": "compound"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "until": "cops"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "it"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "until": "out"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 51,
+   "end": 53,
+   "until": "leave"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 77,
+   "end": 79,
+   "until": "back"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 81,
+   "end": 83,
+   "until": "cash"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 83,
+   "end": 85,
+   "until": "safe"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "ROB *HIDEOUTS*",
+  "badge": "LET COPS CLEAR IT"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/Dgn52v_uu-m/"
+}
