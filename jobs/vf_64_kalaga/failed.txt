@@ -1,6 +1,0 @@
-[0;93m2026-12-06 23:56:17.725425465 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_64_kalaga/game_clean.wav - голос стримера убран, музыка заглушена 8.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_64_kalaga/clip.mp4 (13.3 с, слов 56, -14.1 LUFS)
-check vf_64_kalaga: ОШИБКИ {'duration': 13.3, 'wps': 4.83, 'voice_tempo': 0.953, 'lufs': -14.1, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 152, 'contrast': 58, 'sharp': 6198}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
-  ✗ 3. хук в 3 строки - сократить до 2
-  ! 5. кусок исходника показан второй раз: ['12.4 с']

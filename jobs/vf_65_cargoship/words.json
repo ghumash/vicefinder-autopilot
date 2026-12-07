@@ -1,15 +1,15 @@
 {
- "key": "07c782d77898",
- "tempo": 1.004,
+ "key": "38107ce5e393",
+ "tempo": 1.073,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.12
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.12,
    "end": 0.18
   },
   {
@@ -20,272 +20,282 @@
   {
    "word": "a",
    "start": 0.24,
-   "end": 0.42
+   "end": 0.36
   },
   {
    "word": "cargo",
-   "start": 0.42,
+   "start": 0.36,
    "end": 0.58
   },
   {
    "word": "ship",
    "start": 0.58,
-   "end": 0.84
+   "end": 0.86
   },
   {
    "word": "in",
-   "start": 0.84,
-   "end": 1
+   "start": 0.86,
+   "end": 0.98
   },
   {
    "word": "GTA",
-   "start": 1,
+   "start": 0.98,
    "end": 1.36
   },
   {
    "word": "6.",
    "start": 1.36,
-   "end": 1.9
+   "end": 1.86
   },
   {
-   "word": "Land",
-   "start": 1.88,
+   "word": "Ships",
+   "start": 1.78,
    "end": 2.04
   },
   {
-   "word": "a",
+   "word": "only",
    "start": 2.04,
-   "end": 2.16
+   "end": 2.2
   },
   {
-   "word": "helicopter",
-   "start": 2.16,
-   "end": 2.52
-  },
-  {
-   "word": "on",
-   "start": 2.52,
-   "end": 2.68
-  },
-  {
-   "word": "a",
-   "start": 2.68,
-   "end": 2.76
-  },
-  {
-   "word": "cargo",
-   "start": 2.76,
-   "end": 2.98
-  },
-  {
-   "word": "ship",
-   "start": 2.98,
-   "end": 3.24
+   "word": "spawn",
+   "start": 2.2,
+   "end": 2.48
   },
   {
    "word": "far",
+   "start": 2.48,
+   "end": 2.66
+  },
+  {
+   "word": "out",
+   "start": 2.66,
+   "end": 2.88
+  },
+  {
+   "word": "at",
+   "start": 2.88,
+   "end": 3.02
+  },
+  {
+   "word": "sea.",
+   "start": 3.02,
+   "end": 3.32
+  },
+  {
+   "word": "Land",
    "start": 3.24,
    "end": 3.44
   },
   {
-   "word": "out",
+   "word": "a",
    "start": 3.44,
-   "end": 3.6
+   "end": 3.56
   },
   {
-   "word": "at",
-   "start": 3.6,
-   "end": 3.74
+   "word": "helicopter",
+   "start": 3.56,
+   "end": 3.94
   },
   {
-   "word": "sea.",
-   "start": 3.74,
-   "end": 3.98
+   "word": "on",
+   "start": 3.94,
+   "end": 4.16
+  },
+  {
+   "word": "the",
+   "start": 4.16,
+   "end": 4.26
+  },
+  {
+   "word": "deck.",
+   "start": 4.26,
+   "end": 4.54
   },
   {
    "word": "Open",
-   "start": 3.98,
-   "end": 4.24
+   "start": 4.48,
+   "end": 4.74
   },
   {
    "word": "the",
-   "start": 4.24,
-   "end": 4.38
+   "start": 4.74,
+   "end": 4.88
   },
   {
    "word": "yellow",
-   "start": 4.38,
-   "end": 4.52
-  },
-  {
-   "word": "SCOOP",
-   "start": 4.52,
-   "end": 4.7
-  },
-  {
-   "word": "container",
-   "start": 4.7,
+   "start": 4.88,
    "end": 5.04
   },
   {
-   "word": "at",
+   "word": "SCOOP",
    "start": 5.04,
-   "end": 5.22
-  },
-  {
-   "word": "the",
-   "start": 5.22,
-   "end": 5.34
-  },
-  {
-   "word": "back,",
-   "start": 5.34,
-   "end": 5.54
-  },
-  {
-   "word": "then",
-   "start": 5.54,
-   "end": 5.72
-  },
-  {
-   "word": "run",
-   "start": 5.72,
-   "end": 5.9
-  },
-  {
-   "word": "to",
-   "start": 5.9,
-   "end": 6.04
-  },
-  {
-   "word": "the",
-   "start": 6.04,
-   "end": 6.14
-  },
-  {
-   "word": "front",
-   "start": 6.14,
-   "end": 6.28
-  },
-  {
-   "word": "for",
-   "start": 6.28,
-   "end": 6.44
-  },
-  {
-   "word": "another",
-   "start": 6.44,
-   "end": 6.64
-  },
-  {
-   "word": "one.",
-   "start": 6.64,
-   "end": 6.96
-  },
-  {
-   "word": "You",
-   "start": 6.98,
-   "end": 7.14
-  },
-  {
-   "word": "need",
-   "start": 7.14,
-   "end": 7.26
-  },
-  {
-   "word": "the",
-   "start": 7.26,
-   "end": 7.4
-  },
-  {
-   "word": "Cut-Off",
-   "start": 7.4,
-   "end": 7.68
-  },
-  {
-   "word": "Tool",
-   "start": 7.68,
-   "end": 7.88
-  },
-  {
-   "word": "from",
-   "start": 7.88,
-   "end": 8.1
-  },
-  {
-   "word": "Chapter",
-   "start": 8.1,
-   "end": 8.36
-  },
-  {
-   "word": "3.",
-   "start": 8.36,
-   "end": 8.76
-  },
-  {
-   "word": "Spam",
-   "start": 8.84,
-   "end": 9.14
-  },
-  {
-   "word": "jump",
-   "start": 9.14,
-   "end": 9.32
-  },
-  {
-   "word": "up",
-   "start": 9.32,
-   "end": 9.44
-  },
-  {
-   "word": "the",
-   "start": 9.44,
-   "end": 9.54
-  },
-  {
-   "word": "open",
-   "start": 9.54,
-   "end": 9.74
+   "end": 5.28
   },
   {
    "word": "container",
-   "start": 9.74,
-   "end": 10.02
+   "start": 5.28,
+   "end": 5.66
+  },
+  {
+   "word": "at",
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "word": "the",
+   "start": 5.86,
+   "end": 5.96
+  },
+  {
+   "word": "back,",
+   "start": 5.96,
+   "end": 6.14
+  },
+  {
+   "word": "then",
+   "start": 6.14,
+   "end": 6.3
+  },
+  {
+   "word": "run",
+   "start": 6.3,
+   "end": 6.46
+  },
+  {
+   "word": "to",
+   "start": 6.46,
+   "end": 6.6
+  },
+  {
+   "word": "the",
+   "start": 6.6,
+   "end": 6.7
+  },
+  {
+   "word": "front",
+   "start": 6.7,
+   "end": 6.82
+  },
+  {
+   "word": "for",
+   "start": 6.82,
+   "end": 6.96
+  },
+  {
+   "word": "another",
+   "start": 6.96,
+   "end": 7.16
+  },
+  {
+   "word": "one.",
+   "start": 7.16,
+   "end": 7.52
+  },
+  {
+   "word": "You",
+   "start": 7.18,
+   "end": 7.64
+  },
+  {
+   "word": "need",
+   "start": 7.64,
+   "end": 7.74
+  },
+  {
+   "word": "the",
+   "start": 7.74,
+   "end": 7.88
+  },
+  {
+   "word": "Cut-Off",
+   "start": 7.88,
+   "end": 8.16
+  },
+  {
+   "word": "Tool",
+   "start": 8.16,
+   "end": 8.34
+  },
+  {
+   "word": "from",
+   "start": 8.34,
+   "end": 8.54
+  },
+  {
+   "word": "Chapter",
+   "start": 8.54,
+   "end": 8.76
+  },
+  {
+   "word": "3.",
+   "start": 8.76,
+   "end": 9.2
+  },
+  {
+   "word": "Spam",
+   "start": 9.14,
+   "end": 9.5
+  },
+  {
+   "word": "jump",
+   "start": 9.5,
+   "end": 9.68
+  },
+  {
+   "word": "up",
+   "start": 9.68,
+   "end": 9.8
+  },
+  {
+   "word": "the",
+   "start": 9.8,
+   "end": 9.9
+  },
+  {
+   "word": "open",
+   "start": 9.9,
+   "end": 10.12
+  },
+  {
+   "word": "container",
+   "start": 10.12,
+   "end": 10.48
   },
   {
    "word": "door",
-   "start": 10.02,
-   "end": 10.26
+   "start": 10.48,
+   "end": 10.68
   },
   {
    "word": "to",
-   "start": 10.26,
-   "end": 10.4
+   "start": 10.68,
+   "end": 10.84
   },
   {
    "word": "get",
-   "start": 10.4,
-   "end": 10.52
+   "start": 10.84,
+   "end": 10.94
   },
   {
    "word": "back",
-   "start": 10.52,
-   "end": 10.64
+   "start": 10.94,
+   "end": 11.08
   },
   {
    "word": "to",
-   "start": 10.64,
-   "end": 10.78
+   "start": 11.08,
+   "end": 11.2
   },
   {
    "word": "your",
-   "start": 10.78,
-   "end": 10.88
+   "start": 11.2,
+   "end": 11.32
   },
   {
    "word": "helicopter.",
-   "start": 10.88,
-   "end": 11.86
+   "start": 11.32,
+   "end": 12.28
   }
  ]
 }

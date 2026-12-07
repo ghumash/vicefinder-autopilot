@@ -5,11 +5,11 @@
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.06
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.06,
    "end": 0.14
   },
   {
@@ -30,11 +30,11 @@
   {
    "word": "in",
    "start": 1,
-   "end": 1.18
+   "end": 1.16
   },
   {
    "word": "GTA",
-   "start": 1.18,
+   "start": 1.16,
    "end": 1.48
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "word": "Go",
-   "start": 1.92,
+   "start": 1.96,
    "end": 2.1
   },
   {
@@ -55,46 +55,46 @@
   {
    "word": "to",
    "start": 2.28,
-   "end": 2.44
+   "end": 2.42
   },
   {
    "word": "Mount",
-   "start": 2.44,
-   "end": 2.6
+   "start": 2.42,
+   "end": 2.56
   },
   {
    "word": "Kalaga",
-   "start": 2.6,
+   "start": 2.56,
    "end": 2.92
   },
   {
    "word": "in",
    "start": 2.92,
-   "end": 3.08
+   "end": 3.1
   },
   {
    "word": "Lummox",
-   "start": 3.08,
-   "end": 3.24
+   "start": 3.1,
+   "end": 3.22
   },
   {
    "word": "County.",
-   "start": 3.24,
-   "end": 3.7
+   "start": 3.22,
+   "end": 3.72
   },
   {
    "word": "Find",
-   "start": 3.4,
+   "start": 3.64,
    "end": 3.88
   },
   {
    "word": "the",
    "start": 3.88,
-   "end": 4
+   "end": 4.02
   },
   {
    "word": "dam",
-   "start": 4,
+   "start": 4.02,
    "end": 4.14
   },
   {
@@ -105,11 +105,11 @@
   {
    "word": "building.",
    "start": 4.4,
-   "end": 4.82
+   "end": 4.86
   },
   {
    "word": "Climb",
-   "start": 4.42,
+   "start": 4.8,
    "end": 5.04
   },
   {
@@ -120,16 +120,16 @@
   {
    "word": "generator",
    "start": 5.14,
-   "end": 5.42
+   "end": 5.36
   },
   {
    "word": "onto",
-   "start": 5.42,
-   "end": 5.66
+   "start": 5.36,
+   "end": 5.64
   },
   {
    "word": "the",
-   "start": 5.66,
+   "start": 5.64,
    "end": 5.78
   },
   {
@@ -150,21 +150,21 @@
   {
    "word": "through",
    "start": 6.24,
-   "end": 6.4
+   "end": 6.42
   },
   {
    "word": "the",
-   "start": 6.4,
-   "end": 6.5
+   "start": 6.42,
+   "end": 6.52
   },
   {
    "word": "hatch.",
-   "start": 6.5,
-   "end": 6.9
+   "start": 6.52,
+   "end": 6.88
   },
   {
    "word": "Set",
-   "start": 6.72,
+   "start": 6.88,
    "end": 7.06
   },
   {
@@ -185,46 +185,46 @@
   {
    "word": "Low,",
    "start": 7.6,
-   "end": 7.9
+   "end": 7.86
   },
   {
    "word": "then",
-   "start": 7.9,
-   "end": 7.98
+   "start": 7.86,
+   "end": 7.96
   },
   {
    "word": "pull",
-   "start": 7.98,
+   "start": 7.96,
    "end": 8.08
   },
   {
    "word": "the",
    "start": 8.08,
-   "end": 8.22
+   "end": 8.2
   },
   {
    "word": "lever.",
-   "start": 8.22,
-   "end": 8.52
+   "start": 8.2,
+   "end": 8.5
   },
   {
    "word": "Come",
-   "start": 8.24,
+   "start": 8.5,
    "end": 8.68
   },
   {
    "word": "back",
    "start": 8.68,
-   "end": 8.84
+   "end": 8.82
   },
   {
    "word": "in",
-   "start": 8.84,
-   "end": 8.94
+   "start": 8.82,
+   "end": 8.92
   },
   {
    "word": "about",
-   "start": 8.94,
+   "start": 8.92,
    "end": 9.06
   },
   {
@@ -235,11 +235,11 @@
   {
    "word": "week.",
    "start": 9.16,
-   "end": 9.46
+   "end": 9.44
   },
   {
    "word": "The",
-   "start": 9.18,
+   "start": 9.42,
    "end": 9.58
   },
   {
@@ -255,32 +255,32 @@
   {
    "word": "drained",
    "start": 9.8,
-   "end": 10.1
+   "end": 10.08
   },
   {
    "word": "and",
-   "start": 10.1,
-   "end": 10.34
+   "start": 10.08,
+   "end": 10.32
   },
   {
    "word": "rare",
-   "start": 10.34,
-   "end": 10.5
+   "start": 10.32,
+   "end": 10.52
   },
   {
    "word": "loot",
-   "start": 10.5,
+   "start": 10.52,
    "end": 10.58
   },
   {
    "word": "is",
    "start": 10.58,
-   "end": 10.76
+   "end": 10.74
   },
   {
    "word": "exposed.",
-   "start": 10.76,
-   "end": 11.6
+   "start": 10.74,
+   "end": 11.68
   }
  ]
 }
