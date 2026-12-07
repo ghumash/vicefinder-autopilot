@@ -71,3 +71,4 @@
 | vf_62_midlife | Midlife Crisis VF5 Location in GTA 6 (Legendary SMG) | 2026-12-06 20:00 | youtube.com/shorts/IzhSGLBVR94 |
 | vf_65_cargoship | How to Rob a Cargo Ship in GTA 6 (SCOOP Containers) | 2026-12-06 23:00 | youtube.com/shorts/_vsl3vdoSdo |
 | vf_64_kalaga | How to Drain Kalaga Reservoir in GTA 6 (Dam Lever) | 2026-12-08 16:00 | youtube.com/shorts/bVBLXx-V1UU |
+| vf_66_copsraid | How to Rob Gang Hideouts With Cops in GTA 6 (No Fight) | 2026-12-08 21:00 | youtube.com/shorts/UD0hiRV718I |
