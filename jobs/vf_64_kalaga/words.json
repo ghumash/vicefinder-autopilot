@@ -1,0 +1,286 @@
+{
+ "key": "3beb5e83a4b3",
+ "tempo": 0.953,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "word": "drain",
+   "start": 0.14,
+   "end": 0.3
+  },
+  {
+   "word": "Kalaga",
+   "start": 0.3,
+   "end": 0.6
+  },
+  {
+   "word": "Reservoir",
+   "start": 0.6,
+   "end": 1
+  },
+  {
+   "word": "in",
+   "start": 1,
+   "end": 1.18
+  },
+  {
+   "word": "GTA",
+   "start": 1.18,
+   "end": 1.48
+  },
+  {
+   "word": "6.",
+   "start": 1.48,
+   "end": 2
+  },
+  {
+   "word": "Go",
+   "start": 1.92,
+   "end": 2.1
+  },
+  {
+   "word": "here,",
+   "start": 2.1,
+   "end": 2.28
+  },
+  {
+   "word": "to",
+   "start": 2.28,
+   "end": 2.44
+  },
+  {
+   "word": "Mount",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "word": "Kalaga",
+   "start": 2.6,
+   "end": 2.92
+  },
+  {
+   "word": "in",
+   "start": 2.92,
+   "end": 3.08
+  },
+  {
+   "word": "Lummox",
+   "start": 3.08,
+   "end": 3.24
+  },
+  {
+   "word": "County.",
+   "start": 3.24,
+   "end": 3.7
+  },
+  {
+   "word": "Find",
+   "start": 3.4,
+   "end": 3.88
+  },
+  {
+   "word": "the",
+   "start": 3.88,
+   "end": 4
+  },
+  {
+   "word": "dam",
+   "start": 4,
+   "end": 4.14
+  },
+  {
+   "word": "control",
+   "start": 4.14,
+   "end": 4.4
+  },
+  {
+   "word": "building.",
+   "start": 4.4,
+   "end": 4.82
+  },
+  {
+   "word": "Climb",
+   "start": 4.42,
+   "end": 5.04
+  },
+  {
+   "word": "the",
+   "start": 5.04,
+   "end": 5.14
+  },
+  {
+   "word": "generator",
+   "start": 5.14,
+   "end": 5.42
+  },
+  {
+   "word": "onto",
+   "start": 5.42,
+   "end": 5.66
+  },
+  {
+   "word": "the",
+   "start": 5.66,
+   "end": 5.78
+  },
+  {
+   "word": "roof",
+   "start": 5.78,
+   "end": 5.92
+  },
+  {
+   "word": "and",
+   "start": 5.92,
+   "end": 6.06
+  },
+  {
+   "word": "drop",
+   "start": 6.06,
+   "end": 6.24
+  },
+  {
+   "word": "through",
+   "start": 6.24,
+   "end": 6.4
+  },
+  {
+   "word": "the",
+   "start": 6.4,
+   "end": 6.5
+  },
+  {
+   "word": "hatch.",
+   "start": 6.5,
+   "end": 6.9
+  },
+  {
+   "word": "Set",
+   "start": 6.72,
+   "end": 7.06
+  },
+  {
+   "word": "the",
+   "start": 7.06,
+   "end": 7.16
+  },
+  {
+   "word": "console",
+   "start": 7.16,
+   "end": 7.4
+  },
+  {
+   "word": "to",
+   "start": 7.4,
+   "end": 7.6
+  },
+  {
+   "word": "Low,",
+   "start": 7.6,
+   "end": 7.9
+  },
+  {
+   "word": "then",
+   "start": 7.9,
+   "end": 7.98
+  },
+  {
+   "word": "pull",
+   "start": 7.98,
+   "end": 8.08
+  },
+  {
+   "word": "the",
+   "start": 8.08,
+   "end": 8.22
+  },
+  {
+   "word": "lever.",
+   "start": 8.22,
+   "end": 8.52
+  },
+  {
+   "word": "Come",
+   "start": 8.24,
+   "end": 8.68
+  },
+  {
+   "word": "back",
+   "start": 8.68,
+   "end": 8.84
+  },
+  {
+   "word": "in",
+   "start": 8.84,
+   "end": 8.94
+  },
+  {
+   "word": "about",
+   "start": 8.94,
+   "end": 9.06
+  },
+  {
+   "word": "a",
+   "start": 9.06,
+   "end": 9.16
+  },
+  {
+   "word": "week.",
+   "start": 9.16,
+   "end": 9.46
+  },
+  {
+   "word": "The",
+   "start": 9.18,
+   "end": 9.58
+  },
+  {
+   "word": "lake",
+   "start": 9.58,
+   "end": 9.7
+  },
+  {
+   "word": "is",
+   "start": 9.7,
+   "end": 9.8
+  },
+  {
+   "word": "drained",
+   "start": 9.8,
+   "end": 10.1
+  },
+  {
+   "word": "and",
+   "start": 10.1,
+   "end": 10.34
+  },
+  {
+   "word": "rare",
+   "start": 10.34,
+   "end": 10.5
+  },
+  {
+   "word": "loot",
+   "start": 10.5,
+   "end": 10.58
+  },
+  {
+   "word": "is",
+   "start": 10.58,
+   "end": 10.76
+  },
+  {
+   "word": "exposed.",
+   "start": 10.76,
+   "end": 11.6
+  }
+ ]
+}
