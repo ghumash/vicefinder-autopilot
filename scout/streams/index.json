@@ -132,13 +132,14 @@
   "at": "2026-12-07T15:12:45+00:00"
  },
  "tw_2951925522": {
-  "until": 0,
+  "until": 1800,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "GTA 6 (Chapter 4 - Main Story) - Enshrouded this afternoon! - GAME AWARDS this Thursday! - !Emberville (Jan 7th for EeeAah!)",
   "url": "https://www.twitch.tv/videos/2951925522",
   "page": "https://www.twitch.tv/videos/2951925522",
-  "duration": 8271.0,
-  "errors": 1
+  "duration": 19069.0,
+  "errors": 1,
+  "at": "2026-12-07T18:00:48+00:00"
  }
 }
