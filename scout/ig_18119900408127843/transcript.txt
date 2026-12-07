@@ -1,0 +1,8 @@
+[0.1] Hey, come on now.
+[2.7] Just get me back up.
+[4.2] Go, go, go.
+[6.8] I need you to settle, now.
+[19.3] Give me the fucking state code.
+[30.0] Oh, thanks.
+[60.0] I'm out.
+[90.0] Thank you.

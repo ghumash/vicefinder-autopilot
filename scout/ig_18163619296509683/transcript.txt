@@ -1,0 +1,9 @@
+[0.0] Oh I'm going to go.
+[67.3] Go to your head!
+[71.0] Go!
+[71.9] Out!
+[77.3] Go to your head!
+[84.4] Yes!
+[84.7] Now!
+[90.0] Oh, no!
+[90.5] Oh!
