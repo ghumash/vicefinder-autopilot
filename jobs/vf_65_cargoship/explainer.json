@@ -1,7 +1,7 @@
 {
  "hook": "Rob a *cargo ship*",
  "title": "How to Rob a Cargo Ship in GTA 6 (SCOOP Containers)",
- "script": "How to rob a cargo ship in GTA 6. Land a helicopter on a cargo ship far out at sea. Open the yellow SCOOP container at the back, then run to the front for another one. You need the Cut-Off Tool from Chapter 3. Spam jump up the open container door to get back to your helicopter.",
+ "script": "How to rob a cargo ship in GTA 6. Ships only spawn far out at sea. Land a helicopter on the deck. Open the yellow SCOOP container at the back, then run to the front for another one. You need the Cut-Off Tool from Chapter 3. Spam jump up the open container door to get back to your helicopter.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -26,9 +26,15 @@
   },
   {
    "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "until": "sea"
+  },
+  {
+   "src": "src/a.mp4",
    "start": 39,
    "end": 41,
-   "until": "sea"
+   "until": "deck"
   },
   {
    "src": "src/a.mp4",
