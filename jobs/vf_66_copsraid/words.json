@@ -1,0 +1,341 @@
+{
+ "key": "e6364eedc4d4",
+ "tempo": 1.067,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "word": "rob",
+   "start": 0.18,
+   "end": 0.26
+  },
+  {
+   "word": "a",
+   "start": 0.26,
+   "end": 0.4
+  },
+  {
+   "word": "gang",
+   "start": 0.4,
+   "end": 0.54
+  },
+  {
+   "word": "hideout",
+   "start": 0.54,
+   "end": 0.96
+  },
+  {
+   "word": "without",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "word": "a",
+   "start": 1.12,
+   "end": 1.28
+  },
+  {
+   "word": "fight",
+   "start": 1.28,
+   "end": 1.48
+  },
+  {
+   "word": "in",
+   "start": 1.48,
+   "end": 1.6
+  },
+  {
+   "word": "GTA",
+   "start": 1.6,
+   "end": 1.98
+  },
+  {
+   "word": "6.",
+   "start": 1.98,
+   "end": 2.44
+  },
+  {
+   "word": "Stay",
+   "start": 2.48,
+   "end": 2.7
+  },
+  {
+   "word": "hidden",
+   "start": 2.7,
+   "end": 2.98
+  },
+  {
+   "word": "and",
+   "start": 2.98,
+   "end": 3.12
+  },
+  {
+   "word": "throw",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "word": "a",
+   "start": 3.28,
+   "end": 3.4
+  },
+  {
+   "word": "grenade",
+   "start": 3.4,
+   "end": 3.66
+  },
+  {
+   "word": "into",
+   "start": 3.66,
+   "end": 3.9
+  },
+  {
+   "word": "the",
+   "start": 3.9,
+   "end": 4.02
+  },
+  {
+   "word": "compound.",
+   "start": 4.02,
+   "end": 4.56
+  },
+  {
+   "word": "The",
+   "start": 4.52,
+   "end": 4.66
+  },
+  {
+   "word": "gang",
+   "start": 4.66,
+   "end": 4.84
+  },
+  {
+   "word": "panics",
+   "start": 4.84,
+   "end": 5.2
+  },
+  {
+   "word": "and",
+   "start": 5.2,
+   "end": 5.34
+  },
+  {
+   "word": "someone",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "word": "calls",
+   "start": 5.52,
+   "end": 5.8
+  },
+  {
+   "word": "the",
+   "start": 5.8,
+   "end": 5.92
+  },
+  {
+   "word": "cops.",
+   "start": 5.92,
+   "end": 6.3
+  },
+  {
+   "word": "Keep",
+   "start": 6.3,
+   "end": 6.42
+  },
+  {
+   "word": "your",
+   "start": 6.42,
+   "end": 6.54
+  },
+  {
+   "word": "distance,",
+   "start": 6.54,
+   "end": 6.86
+  },
+  {
+   "word": "or",
+   "start": 6.86,
+   "end": 7.04
+  },
+  {
+   "word": "you",
+   "start": 7.04,
+   "end": 7.18
+  },
+  {
+   "word": "ruin",
+   "start": 7.18,
+   "end": 7.36
+  },
+  {
+   "word": "it.",
+   "start": 7.36,
+   "end": 7.6
+  },
+  {
+   "word": "Police",
+   "start": 7.52,
+   "end": 7.84
+  },
+  {
+   "word": "sweep",
+   "start": 7.84,
+   "end": 8.06
+  },
+  {
+   "word": "the",
+   "start": 8.06,
+   "end": 8.22
+  },
+  {
+   "word": "place",
+   "start": 8.22,
+   "end": 8.4
+  },
+  {
+   "word": "and",
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "word": "clear",
+   "start": 8.56,
+   "end": 8.76
+  },
+  {
+   "word": "it",
+   "start": 8.76,
+   "end": 8.9
+  },
+  {
+   "word": "out.",
+   "start": 8.9,
+   "end": 9.14
+  },
+  {
+   "word": "If",
+   "start": 9.04,
+   "end": 9.24
+  },
+  {
+   "word": "someone",
+   "start": 9.24,
+   "end": 9.4
+  },
+  {
+   "word": "stays",
+   "start": 9.4,
+   "end": 9.66
+  },
+  {
+   "word": "inside,",
+   "start": 9.66,
+   "end": 10.12
+  },
+  {
+   "word": "let",
+   "start": 10.12,
+   "end": 10.2
+  },
+  {
+   "word": "them",
+   "start": 10.2,
+   "end": 10.32
+  },
+  {
+   "word": "see",
+   "start": 10.32,
+   "end": 10.52
+  },
+  {
+   "word": "you",
+   "start": 10.52,
+   "end": 10.64
+  },
+  {
+   "word": "so",
+   "start": 10.64,
+   "end": 10.74
+  },
+  {
+   "word": "they",
+   "start": 10.74,
+   "end": 10.9
+  },
+  {
+   "word": "leave.",
+   "start": 10.9,
+   "end": 11.24
+  },
+  {
+   "word": "Then",
+   "start": 10.92,
+   "end": 11.32
+  },
+  {
+   "word": "sneak",
+   "start": 11.32,
+   "end": 11.52
+  },
+  {
+   "word": "in",
+   "start": 11.52,
+   "end": 11.72
+  },
+  {
+   "word": "the",
+   "start": 11.72,
+   "end": 11.76
+  },
+  {
+   "word": "back",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "word": "and",
+   "start": 11.92,
+   "end": 12.08
+  },
+  {
+   "word": "loot",
+   "start": 12.08,
+   "end": 12.2
+  },
+  {
+   "word": "the",
+   "start": 12.2,
+   "end": 12.36
+  },
+  {
+   "word": "cash,",
+   "start": 12.36,
+   "end": 12.7
+  },
+  {
+   "word": "jewelry",
+   "start": 12.7,
+   "end": 12.94
+  },
+  {
+   "word": "and",
+   "start": 12.94,
+   "end": 13.16
+  },
+  {
+   "word": "safe.",
+   "start": 13.16,
+   "end": 13.82
+  }
+ ]
+}
