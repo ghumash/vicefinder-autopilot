@@ -72,3 +72,6 @@
 | vf_65_cargoship | How to Rob a Cargo Ship in GTA 6 (SCOOP Containers) | 2026-12-06 23:00 | youtube.com/shorts/_vsl3vdoSdo |
 | vf_64_kalaga | How to Drain Kalaga Reservoir in GTA 6 (Dam Lever) | 2026-12-08 16:00 | youtube.com/shorts/bVBLXx-V1UU |
 | vf_66_copsraid | How to Rob Gang Hideouts With Cops in GTA 6 (No Fight) | 2026-12-08 21:00 | youtube.com/shorts/UD0hiRV718I |
+| vf_67_hurricane | How to Trigger a Hurricane in GTA 6 (Freddie's Bunker) | 2026-12-09 11:00 | youtube.com/shorts/5giSbWTbbWY |
+| vf_68_oneeyedwilly | Where to Find One-Eyed Willy's Mod Shop in GTA 6 | 2026-12-09 11:00 | youtube.com/shorts/Sj4HZKv4y24 |
+| vf_69_copperheads | Where to Find the Copperheads W-14 Rifle in GTA 6 (Millport) | 2026-12-09 11:00 | youtube.com/shorts/NJdTVVrS2T8 |
