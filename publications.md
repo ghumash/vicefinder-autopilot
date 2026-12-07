@@ -69,3 +69,4 @@
 | vf_60_cypher | Where to Find a Free BMW M2 Style Car in GTA 6 (Burning Cypher) | 2026-12-08 11:00 | youtube.com/shorts/9AdlOwGAxGo |
 | vf_61_hermes | Where to Find the Cuban Hermes in GTA 6 (Draper Island) | 2026-12-06 17:00 | youtube.com/shorts/mrZNIv-EIO0 |
 | vf_62_midlife | Midlife Crisis VF5 Location in GTA 6 (Legendary SMG) | 2026-12-06 20:00 | youtube.com/shorts/IzhSGLBVR94 |
+| vf_65_cargoship | How to Rob a Cargo Ship in GTA 6 (SCOOP Containers) | 2026-12-06 23:00 | youtube.com/shorts/_vsl3vdoSdo |
