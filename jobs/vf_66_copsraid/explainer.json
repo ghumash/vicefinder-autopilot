@@ -26,14 +26,14 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 24,
-   "end": 26,
+   "start": 25,
+   "end": 27,
    "until": "compound"
   },
   {
    "src": "src/a.mp4",
-   "start": 28,
-   "end": 30,
+   "start": 29,
+   "end": 31,
    "until": "cops"
   },
   {
@@ -62,14 +62,14 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 81,
-   "end": 83,
+   "start": 80,
+   "end": 82,
    "until": "cash"
   },
   {
    "src": "src/a.mp4",
-   "start": 83,
-   "end": 85,
+   "start": 84,
+   "end": 86,
    "until": "safe"
   }
  ],
