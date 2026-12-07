@@ -1,0 +1,85 @@
+{
+ "hook": "Suppressed *rifle* location",
+ "title": "Where to Find the Copperheads W-14 Rifle in GTA 6 (Millport)",
+ "script": "Where to find the Copperheads W-14 suppressed rifle in GTA 6. You need the cut-off tool from Chapter 3. Go to the shipyard at Millport. Jump the fence, climb the containers, then sprint across to the yellow SCOOP container. Open it with the tool. Inside is the legendary suppressed rifle with a Copperheads wrap. Do not miss it.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18135823567686499.mp4",
+   "game": "0,690,1080,1230"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "until": "rifle"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 45.5,
+   "until": "tool"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3900,
+    1790
+   ],
+   "until": "Jump"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 24.5,
+   "until": "fence"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24.5,
+   "end": 27,
+   "until": "containers"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27.5,
+   "end": 29,
+   "until": "across"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 31,
+   "until": "container"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "until": "rifle"
+  }
+ ],
+ "cover": {
+  "text": "SILENT *RIFLE* LOCATION",
+  "badge": "MILLPORT"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/DgbLspGuswG/",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17
+}

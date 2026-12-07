@@ -1,0 +1,92 @@
+{
+ "hook": "*One-Eyed Willy's* shop",
+ "title": "Where to Find One-Eyed Willy's Mod Shop in GTA 6",
+ "script": "Where to find One-Eyed Willy's off-road mod shop in GTA 6. Open the map. It is not in your mod shop list yet. Drive north of Lake Leonida, into North Leonard County. Once you reach the spot, the shop appears. Look for the purple graffiti print shop. Drive in with an undamaged car, or it asks for repair money.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_tb9FfBc86IU.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "x": 960,
+   "until": "shop"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "x": 960,
+   "until": "map"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "yet"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3500,
+    2120
+   ],
+   "until": "Once"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 960,
+   "until": "spot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "x": 960,
+   "until": "graffiti"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 58,
+   "end": 60,
+   "x": 960,
+   "until": "print"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 66,
+   "x": 960,
+   "until": "car"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76,
+   "end": 78,
+   "x": 960,
+   "until": "money"
+  }
+ ],
+ "cover": {
+  "text": "HIDDEN *MOD SHOP*",
+  "badge": "OFF-ROAD"
+ },
+ "credit": "Gameplay: How to Everything (YouTube) - https://www.youtube.com/watch?v=tb9FfBc86IU",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17
+}

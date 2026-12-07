@@ -1,0 +1,120 @@
+{
+ "hook": "Trigger a *hurricane*",
+ "title": "How to Trigger a Hurricane in GTA 6 (Freddie's Bunker)",
+ "script": "How to trigger a hurricane in GTA 6. Go to Freddie's bunker, northwest of Lake Leonida. Bring an automatic weapon. Get past the electric fence, then shoot the landmines and drones. Talk to Freddie, wait a few days, and he texts you to come back. Beat the defenses again. Then a hurricane warning pops up on his TV. Take his car out into the storm.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_8_NJKbabBM0.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 2,
+   "end": 4,
+   "x": 960,
+   "until": "hurricane"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "x": 960,
+   "until": "bunker"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3200,
+    2200
+   ],
+   "until": "Bring"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 136,
+   "end": 138,
+   "x": 960,
+   "until": "weapon"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "x": 960,
+   "until": "fence"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 118,
+   "end": 120,
+   "x": 960,
+   "until": "landmines"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 214,
+   "end": 216,
+   "x": 960,
+   "until": "drones"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 162,
+   "end": 164,
+   "x": 960,
+   "until": "Freddie"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 184,
+   "end": 186,
+   "x": 960,
+   "until": "days"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 190,
+   "end": 192,
+   "x": 960,
+   "until": "back"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 202,
+   "end": 204,
+   "x": 960,
+   "until": "defenses"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 226,
+   "end": 228,
+   "x": 960,
+   "until": "TV"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 230,
+   "end": 232,
+   "x": 960,
+   "until": "storm"
+  }
+ ],
+ "cover": {
+  "text": "TRIGGER A *HURRICANE*",
+  "badge": "FREDDIE'S BUNKER"
+ },
+ "credit": "Gameplay: IGN (YouTube) - https://www.youtube.com/watch?v=8_NJKbabBM0",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17
+}
