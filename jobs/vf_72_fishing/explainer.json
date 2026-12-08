@@ -1,0 +1,105 @@
+{
+ "hook": "How to *fish* fast",
+ "title": "How to Fish in GTA 6 (Dock Behind Jason's House)",
+ "script": "How to fish in GTA 6. Go to the dock behind Jason's house. Pick up a fishing rod. Press both sticks to focus on the water. Light circles mean fish. Cast into a circle. Slowly rotate the right stick to lure it. When it bites, hook it. Then reel in, and pull the opposite way while it splashes.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_iiquBKFyuwQ.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 124,
+   "end": 126,
+   "until": "GTA",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "until": "house",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 40,
+   "until": "rod",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "until": "water",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "until": "circles",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 58,
+   "end": 60,
+   "until": "circle",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 66,
+   "until": "stick",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 74,
+   "end": 76,
+   "until": "hook",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 78,
+   "end": 80,
+   "until": "reel",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 94,
+   "end": 96,
+   "until": "opposite",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98,
+   "end": 100,
+   "until": "splashes",
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "CATCH *BIG FISH*",
+  "badge": "HOW TO"
+ },
+ "credit": "Gameplay: GosuNoob (YouTube) - https://www.youtube.com/watch?v=iiquBKFyuwQ"
+}

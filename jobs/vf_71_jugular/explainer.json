@@ -1,0 +1,78 @@
+{
+ "hook": "Free *Jugular* location",
+ "title": "Where to Find the Ocelot Bloodless Jugular in GTA 6 (Belville)",
+ "script": "Where to find the Ocelot Bloodless Jugular in GTA 6. Head to Belville. Find the white villa on Chastity Avenue. The car waits in the detached garage. Break in, and the Jugular is inside. You need the key cloner. Then register it at a Pay N Spray to keep it.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_vvwMxJOQfjU.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 42,
+   "end": 44,
+   "until": "Jugular",
+   "x": 960
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3790,
+    3150
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "until": "Avenue",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 32,
+   "until": "garage",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "inside",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "until": "cloner",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "until": "it",
+   "x": 960
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *SEDAN* SPOT",
+  "badge": "BELVILLE"
+ },
+ "credit": "Gameplay: HarryNinetyFour (YouTube) - https://www.youtube.com/watch?v=vvwMxJOQfjU"
+}

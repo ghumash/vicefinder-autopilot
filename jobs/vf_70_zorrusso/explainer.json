@@ -1,0 +1,90 @@
+{
+ "hook": "Toughest *supercar* location",
+ "title": "Where to Find the Tsunami Zorrusso in GTA 6 (Peacock Estates)",
+ "script": "Where to find the Tsunami Zorrusso in GTA 6. It is a one-of-a-kind supercar. Go to Peacock Estates, south of Vice City. Climb the mansion gate, then crack the garage door. Inside sits the Zorrusso. You need the key cloner. It has an advanced tracker, so register it at a Pay N Spray. Registering costs about eighty-seven thousand dollars.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18149776930576573.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "Zorrusso"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "until": "supercar"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3820,
+    5230
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 31,
+   "until": "gate"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 34,
+   "until": "door"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "Zorrusso"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "until": "cloner"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 37,
+   "end": 39,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 63,
+   "until": "Spray"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "until": "dollars"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "ONE-OF-ONE *SUPERCAR*",
+  "badge": "PEACOCK ESTATES"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgqXR3hxu-k/"
+}
