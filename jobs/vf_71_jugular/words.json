@@ -65,7 +65,7 @@
   {
    "word": "Belville.",
    "start": 2.78,
-   "end": 3.16
+   "end": 3.14
   },
   {
    "word": "Find",
@@ -90,16 +90,16 @@
   {
    "word": "on",
    "start": 3.8,
-   "end": 4
+   "end": 3.96
   },
   {
    "word": "Chastity",
-   "start": 4,
-   "end": 4.28
+   "start": 3.96,
+   "end": 4.26
   },
   {
    "word": "Avenue.",
-   "start": 4.28,
+   "start": 4.26,
    "end": 4.68
   },
   {
@@ -135,16 +135,16 @@
   {
    "word": "garage.",
    "start": 5.62,
-   "end": 6.16
+   "end": 6.18
   },
   {
    "word": "Break",
    "start": 6.06,
-   "end": 6.32
+   "end": 6.34
   },
   {
    "word": "in,",
-   "start": 6.32,
+   "start": 6.34,
    "end": 6.46
   },
   {
@@ -160,11 +160,11 @@
   {
    "word": "Jugular",
    "start": 6.72,
-   "end": 6.98
+   "end": 7
   },
   {
    "word": "is",
-   "start": 6.98,
+   "start": 7,
    "end": 7.1
   },
   {
@@ -175,16 +175,16 @@
   {
    "word": "You",
    "start": 7.12,
-   "end": 7.74
+   "end": 7.72
   },
   {
    "word": "need",
-   "start": 7.74,
-   "end": 7.84
+   "start": 7.72,
+   "end": 7.86
   },
   {
    "word": "the",
-   "start": 7.84,
+   "start": 7.86,
    "end": 8
   },
   {
