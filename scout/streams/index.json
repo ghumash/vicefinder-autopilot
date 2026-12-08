@@ -132,7 +132,7 @@
   "at": "2026-12-07T15:12:45+00:00"
  },
  "tw_2951925522": {
-  "until": 12600,
+  "until": 14400,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "GTA 6 (Chapter 4 - Main Story) - Enshrouded this afternoon! - GAME AWARDS this Thursday! - !Emberville (Jan 7th for EeeAah!)",
@@ -140,16 +140,17 @@
   "page": "https://www.twitch.tv/videos/2951925522",
   "duration": 19544.0,
   "errors": 1,
-  "at": "2026-12-08T15:12:34+00:00"
+  "at": "2026-12-08T17:04:57+00:00"
  },
  "tw_2952849887": {
-  "until": 0,
+  "until": 1800,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "GTA 6 (Chapter 4 - Main Story) - GAME AWARDS this Thursday! - !Emberville (Jan 7th for EeeAah!)",
   "url": "https://www.twitch.tv/videos/2952849887",
   "page": "https://www.twitch.tv/videos/2952849887",
-  "duration": 6263.0,
-  "errors": 1
+  "duration": 9284.0,
+  "errors": 1,
+  "at": "2026-12-08T17:04:00+00:00"
  }
 }
