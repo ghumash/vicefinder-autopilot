@@ -1,0 +1,296 @@
+{
+ "key": "c2cb37449aa2",
+ "tempo": 1.076,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "word": "fish",
+   "start": 0.18,
+   "end": 0.3
+  },
+  {
+   "word": "in",
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "word": "GTA",
+   "start": 0.42,
+   "end": 0.78
+  },
+  {
+   "word": "6.",
+   "start": 0.78,
+   "end": 1.26
+  },
+  {
+   "word": "Go",
+   "start": 1.22,
+   "end": 1.36
+  },
+  {
+   "word": "to",
+   "start": 1.36,
+   "end": 1.48
+  },
+  {
+   "word": "the",
+   "start": 1.48,
+   "end": 1.56
+  },
+  {
+   "word": "dock",
+   "start": 1.56,
+   "end": 1.7
+  },
+  {
+   "word": "behind",
+   "start": 1.7,
+   "end": 1.98
+  },
+  {
+   "word": "Jason's",
+   "start": 1.98,
+   "end": 2.4
+  },
+  {
+   "word": "house.",
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "word": "Pick",
+   "start": 2.42,
+   "end": 2.8
+  },
+  {
+   "word": "up",
+   "start": 2.8,
+   "end": 2.9
+  },
+  {
+   "word": "a",
+   "start": 2.9,
+   "end": 3
+  },
+  {
+   "word": "fishing",
+   "start": 3,
+   "end": 3.12
+  },
+  {
+   "word": "rod.",
+   "start": 3.12,
+   "end": 3.56
+  },
+  {
+   "word": "Press",
+   "start": 3.4,
+   "end": 3.68
+  },
+  {
+   "word": "both",
+   "start": 3.68,
+   "end": 3.88
+  },
+  {
+   "word": "sticks",
+   "start": 3.88,
+   "end": 4.14
+  },
+  {
+   "word": "to",
+   "start": 4.14,
+   "end": 4.28
+  },
+  {
+   "word": "focus",
+   "start": 4.28,
+   "end": 4.52
+  },
+  {
+   "word": "on",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "word": "the",
+   "start": 4.7,
+   "end": 4.78
+  },
+  {
+   "word": "water.",
+   "start": 4.78,
+   "end": 5.1
+  },
+  {
+   "word": "Light",
+   "start": 4.8,
+   "end": 5.3
+  },
+  {
+   "word": "circles",
+   "start": 5.3,
+   "end": 5.6
+  },
+  {
+   "word": "mean",
+   "start": 5.6,
+   "end": 5.84
+  },
+  {
+   "word": "fish.",
+   "start": 5.84,
+   "end": 6.64
+  },
+  {
+   "word": "Cast",
+   "start": 5.86,
+   "end": 6.42
+  },
+  {
+   "word": "into",
+   "start": 6.42,
+   "end": 6.62
+  },
+  {
+   "word": "a",
+   "start": 6.62,
+   "end": 6.7
+  },
+  {
+   "word": "circle.",
+   "start": 6.7,
+   "end": 7.1
+  },
+  {
+   "word": "Slowly",
+   "start": 7.02,
+   "end": 7.42
+  },
+  {
+   "word": "rotate",
+   "start": 7.42,
+   "end": 7.78
+  },
+  {
+   "word": "the",
+   "start": 7.78,
+   "end": 7.9
+  },
+  {
+   "word": "right",
+   "start": 7.9,
+   "end": 8.06
+  },
+  {
+   "word": "stick",
+   "start": 8.06,
+   "end": 8.28
+  },
+  {
+   "word": "to",
+   "start": 8.28,
+   "end": 8.42
+  },
+  {
+   "word": "lure",
+   "start": 8.42,
+   "end": 8.56
+  },
+  {
+   "word": "it.",
+   "start": 8.56,
+   "end": 8.76
+  },
+  {
+   "word": "When",
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "word": "it",
+   "start": 8.86,
+   "end": 8.94
+  },
+  {
+   "word": "bites,",
+   "start": 8.94,
+   "end": 9.16
+  },
+  {
+   "word": "hook",
+   "start": 9.16,
+   "end": 9.34
+  },
+  {
+   "word": "it.",
+   "start": 9.34,
+   "end": 9.58
+  },
+  {
+   "word": "Then",
+   "start": 9.36,
+   "end": 9.68
+  },
+  {
+   "word": "reel",
+   "start": 9.68,
+   "end": 9.84
+  },
+  {
+   "word": "in,",
+   "start": 9.84,
+   "end": 10.02
+  },
+  {
+   "word": "and",
+   "start": 10.02,
+   "end": 10.1
+  },
+  {
+   "word": "pull",
+   "start": 10.1,
+   "end": 10.24
+  },
+  {
+   "word": "the",
+   "start": 10.24,
+   "end": 10.34
+  },
+  {
+   "word": "opposite",
+   "start": 10.34,
+   "end": 10.6
+  },
+  {
+   "word": "way",
+   "start": 10.6,
+   "end": 10.82
+  },
+  {
+   "word": "while",
+   "start": 10.82,
+   "end": 11
+  },
+  {
+   "word": "it",
+   "start": 11,
+   "end": 11.12
+  },
+  {
+   "word": "splashes.",
+   "start": 11.12,
+   "end": 12.08
+  }
+ ]
+}
