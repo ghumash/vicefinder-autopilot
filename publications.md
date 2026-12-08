@@ -75,3 +75,6 @@
 | vf_67_hurricane | How to Trigger a Hurricane in GTA 6 (Freddie's Bunker) | 2026-12-09 11:00 | youtube.com/shorts/5giSbWTbbWY |
 | vf_68_oneeyedwilly | Where to Find One-Eyed Willy's Mod Shop in GTA 6 | 2026-12-09 11:00 | youtube.com/shorts/Sj4HZKv4y24 |
 | vf_69_copperheads | Where to Find the Copperheads W-14 Rifle in GTA 6 (Millport) | 2026-12-09 11:00 | youtube.com/shorts/NJdTVVrS2T8 |
+| vf_70_zorrusso | Where to Find the Tsunami Zorrusso in GTA 6 (Peacock Estates) | 2026-12-10 11:00 | youtube.com/shorts/EL3mi2FQIuk |
+| vf_71_jugular | Where to Find the Ocelot Bloodless Jugular in GTA 6 (Belville) | 2026-12-10 11:00 | youtube.com/shorts/WTEX-YpEwiI |
+| vf_72_fishing | How to Fish in GTA 6 (Dock Behind Jason's House) | 2026-12-10 16:00 | youtube.com/shorts/XLOryMwNWTE |
