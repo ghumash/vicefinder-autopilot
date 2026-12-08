@@ -96,15 +96,15 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 108,
-   "end": 110,
+   "start": 106,
+   "end": 108,
    "until": "reeling",
    "x": 960
   },
   {
    "src": "src/a.mp4",
-   "start": 114,
-   "end": 116,
+   "start": 130,
+   "end": 132,
    "until": "fish",
    "x": 960
   }
@@ -113,7 +113,8 @@
  "music_gap": 17,
  "cover": {
   "text": "CATCH *BIG FISH*",
-  "badge": "HOW TO"
+  "badge": "HOW TO",
+  "t": 0.6
  },
  "credit": "Gameplay: GosuNoob (YouTube) - https://www.youtube.com/watch?v=iiquBKFyuwQ"
 }
