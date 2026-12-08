@@ -1,7 +1,7 @@
 {
  "hook": "How to *fish* fast",
  "title": "How to Fish in GTA 6 (Dock Behind Jason's House)",
- "script": "How to fish in GTA 6. Go to the dock behind Jason's house. Pick up a fishing rod. Press both sticks to focus on the water. Light circles mean fish. Cast into a circle. Slowly rotate the right stick to lure it. When it bites, hook it. Then reel in, and pull the opposite way while it splashes.",
+ "script": "How to fish in GTA 6. Go to the dock behind Jason's house. Pick up a fishing rod. Press both sticks to focus on the water. Light circles mean fish. Cast into a circle. Slowly rotate the right stick to lure it. When it bites, hook it. Then reel in, and pull the opposite way while it splashes. Once it tires out, keep reeling. That is how you land the fish.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -54,15 +54,15 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 58,
-   "end": 60,
+   "start": 62,
+   "end": 64,
    "until": "circle",
    "x": 960
   },
   {
    "src": "src/a.mp4",
-   "start": 64,
-   "end": 66,
+   "start": 66,
+   "end": 68,
    "until": "stick",
    "x": 960
   },
@@ -75,8 +75,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 78,
-   "end": 80,
+   "start": 80,
+   "end": 82,
    "until": "reel",
    "x": 960
   },
@@ -92,6 +92,20 @@
    "start": 98,
    "end": 100,
    "until": "splashes",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 108,
+   "end": 110,
+   "until": "reeling",
+   "x": 960
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 114,
+   "end": 116,
+   "until": "fish",
    "x": 960
   }
  ],
