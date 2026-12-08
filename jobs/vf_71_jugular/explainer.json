@@ -72,7 +72,8 @@
  "music_gap": 17,
  "cover": {
   "text": "FREE *SEDAN* SPOT",
-  "badge": "BELVILLE"
+  "badge": "BELVILLE",
+  "t": 10.5
  },
  "credit": "Gameplay: HarryNinetyFour (YouTube) - https://www.youtube.com/watch?v=vvwMxJOQfjU"
 }
