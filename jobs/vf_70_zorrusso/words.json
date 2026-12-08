@@ -1,6 +1,6 @@
 {
  "key": "ef2391f69c0c",
- "tempo": 0.968,
+ "tempo": 0.969,
  "words": [
   {
    "word": "Where",
@@ -30,11 +30,11 @@
   {
    "word": "Zorrusso",
    "start": 0.68,
-   "end": 0.88
+   "end": 0.86
   },
   {
    "word": "in",
-   "start": 0.88,
+   "start": 0.86,
    "end": 1.12
   },
   {
@@ -45,46 +45,46 @@
   {
    "word": "6.",
    "start": 1.4,
-   "end": 1.86
+   "end": 1.88
   },
   {
    "word": "It",
-   "start": 1.86,
-   "end": 1.9
+   "start": 1.88,
+   "end": 1.92
   },
   {
    "word": "is",
    "start": 1.9,
-   "end": 2
+   "end": 2.02
   },
   {
    "word": "a",
-   "start": 2,
-   "end": 2.08
+   "start": 2.02,
+   "end": 2.06
   },
   {
    "word": "one-of-a-kind",
-   "start": 2.08,
-   "end": 2.44
+   "start": 2.06,
+   "end": 2.42
   },
   {
    "word": "supercar.",
-   "start": 2.44,
+   "start": 2.42,
    "end": 2.98
   },
   {
    "word": "Go",
-   "start": 2.52,
+   "start": 2.78,
    "end": 3.06
   },
   {
    "word": "to",
    "start": 3.06,
-   "end": 3.18
+   "end": 3.16
   },
   {
    "word": "Peacock",
-   "start": 3.18,
+   "start": 3.16,
    "end": 3.4
   },
   {
@@ -114,7 +114,7 @@
   },
   {
    "word": "Climb",
-   "start": 4.32,
+   "start": 4.26,
    "end": 4.6
   },
   {
@@ -125,16 +125,16 @@
   {
    "word": "mansion",
    "start": 4.72,
-   "end": 4.94
+   "end": 4.92
   },
   {
    "word": "gate,",
-   "start": 4.94,
-   "end": 5.22
+   "start": 4.92,
+   "end": 5.2
   },
   {
    "word": "then",
-   "start": 5.22,
+   "start": 5.2,
    "end": 5.3
   },
   {
@@ -160,11 +160,11 @@
   {
    "word": "Inside",
    "start": 6.04,
-   "end": 6.4
+   "end": 6.42
   },
   {
    "word": "sits",
-   "start": 6.4,
+   "start": 6.42,
    "end": 6.64
   },
   {
@@ -180,31 +180,31 @@
   {
    "word": "You",
    "start": 7.16,
-   "end": 7.28
+   "end": 7.26
   },
   {
    "word": "need",
-   "start": 7.28,
-   "end": 7.4
+   "start": 7.26,
+   "end": 7.38
   },
   {
    "word": "the",
-   "start": 7.4,
+   "start": 7.38,
    "end": 7.54
   },
   {
    "word": "key",
    "start": 7.54,
-   "end": 7.64
+   "end": 7.62
   },
   {
    "word": "cloner.",
-   "start": 7.64,
-   "end": 7.98
+   "start": 7.62,
+   "end": 7.94
   },
   {
    "word": "It",
-   "start": 7.66,
+   "start": 7.64,
    "end": 8.1
   },
   {
@@ -230,31 +230,31 @@
   {
    "word": "so",
    "start": 8.9,
-   "end": 8.98
+   "end": 8.96
   },
   {
    "word": "register",
-   "start": 8.98,
-   "end": 9.18
+   "start": 8.96,
+   "end": 9.2
   },
   {
    "word": "it",
-   "start": 9.18,
-   "end": 9.36
+   "start": 9.2,
+   "end": 9.38
   },
   {
    "word": "at",
-   "start": 9.36,
-   "end": 9.46
+   "start": 9.38,
+   "end": 9.44
   },
   {
    "word": "a",
-   "start": 9.46,
-   "end": 9.5
+   "start": 9.44,
+   "end": 9.48
   },
   {
    "word": "Pay",
-   "start": 9.48,
+   "start": 9.46,
    "end": 9.66
   },
   {
@@ -265,7 +265,7 @@
   {
    "word": "Spray.",
    "start": 9.68,
-   "end": 10.06
+   "end": 10.02
   },
   {
    "word": "Registering",

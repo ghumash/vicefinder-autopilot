@@ -5,16 +5,16 @@
   "5. кусок исходника показан второй раз: ['13.3 с']"
  ],
  "info": {
-  "duration": 13.9,
+  "duration": 14.0,
   "wps": 4.98,
-  "voice_tempo": 0.968,
+  "voice_tempo": 0.969,
   "lufs": -14.1,
-  "true_peak": -1.1,
+  "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 68,
-   "contrast": 70,
-   "sharp": 1468
+   "luma": 66,
+   "contrast": 58,
+   "sharp": 527
   },
   "watermark": {
    "text": "@VICEFINDER",
