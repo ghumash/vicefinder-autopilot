@@ -1,6 +1,8 @@
 {
- "ok": true,
- "errors": [],
+ "ok": false,
+ "errors": [
+  "9. фон обложки тёмный или мыльный {'luma': 66, 'contrast': 57, 'sharp': 196} (нужно {'luma': 55, 'contrast': 35, 'sharp': 300}) - другой кадр, светлее и чётче"
+ ],
  "warnings": [
   "5. кусок исходника показан второй раз: ['12.4 с']"
  ],
@@ -9,12 +11,12 @@
   "wps": 4.82,
   "voice_tempo": 0.946,
   "lufs": -14.0,
-  "true_peak": -1.5,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 182,
-   "contrast": 48,
-   "sharp": 574
+   "luma": 66,
+   "contrast": 57,
+   "sharp": 196
   },
   "watermark": {
    "text": "@VICEFINDER",
