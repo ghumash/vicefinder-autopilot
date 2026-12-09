@@ -25,10 +25,9 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 27,
-   "end": 30,
-   "x": 540,
-   "until": "penthouse"
+   "start": 26,
+   "end": 29,
+   "x": 540
   },
   {
    "map": "@/assets/map/leonida.jpg",
