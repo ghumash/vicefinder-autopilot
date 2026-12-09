@@ -1,0 +1,101 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "*4x* money selling cars",
+ "title": "How to Make 4x Money Selling Supercars in GTA 6 (Randy)",
+ "script": "How to make four times the money selling supercars in GTA 6. You need access to Randy's garage. Go to the Nine One Nine club in Vice City. Four to eight supercars spawn outside. Call your partner, put them in the first car, and tell them to wait. Steal a second car and tell them to follow. Repair both at the gas station, because a clean car pays full price. Two cars per trip.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18121348865629493.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 3,
+   "end": 5,
+   "x": 960,
+   "until": "6"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10,
+   "x": 960,
+   "until": "garage"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3900,
+    4150
+   ],
+   "until": "Four"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 960,
+   "until": "outside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 19.5,
+   "x": 960,
+   "until": "partner,"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "x": 960,
+   "until": "wait"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23.5,
+   "end": 25.5,
+   "x": 960,
+   "until": "follow"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "x": 960,
+   "until": "station"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34.5,
+   "end": 36.5,
+   "x": 960,
+   "until": "price"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "x": 960,
+   "until": "trip"
+  }
+ ],
+ "cover": {
+  "text": "*4X* THE CASH",
+  "badge": "RANDY TRICK"
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DgrXxXLNpQn/"
+}

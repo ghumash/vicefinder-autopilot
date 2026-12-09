@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Free *truck* drives underwater",
+ "title": "Where to Find the Free Underwater Truck in GTA 6 (Port Gellhorn)",
+ "script": "Where to find a free truck that drives underwater in GTA 6. Go to Port Gellhorn. Look for the white fence with a boat in the garden. Jump over it. The teal truck is parked under the house. It has a standard tracker, so use the key cloner. Then register it at a Pay and Spray.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18353362663254043.mp4",
+   "game": "0,360,1080,1200"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2.5,
+   "x": 960,
+   "until": "truck"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7,
+   "x": 960,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1700,
+    2900
+   ],
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "x": 960,
+   "until": "fence"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 23.5,
+   "x": 960,
+   "until": "garden"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "it"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 28.5,
+   "x": 960,
+   "until": "house"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28.5,
+   "end": 30.5,
+   "x": 960,
+   "until": "cloner"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "x": 960,
+   "until": "Spray"
+  }
+ ],
+ "cover": {
+  "text": "FREE *TRUCK*",
+  "badge": "DRIVES UNDERWATER"
+ },
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/Dgn-YLwMU_d/"
+}

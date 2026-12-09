@@ -1,0 +1,2 @@
+# vf_82_sellfour
+- Randy's Wish List sells stolen supercars; a Randy's car sits opposite NINE1NINE (NE 7th St, Downtown Vice City): keengamer, gamesradar Randy cars guides. Two-cars-per-trip partner method (Follow Me, wait in car, repair at gas station for condition bonus) - visible and audible in the Reel itself (ig_18121348865629493); not confirmed in a second guide, so no payout numbers in script.
