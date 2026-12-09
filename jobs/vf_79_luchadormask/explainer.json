@@ -1,25 +1,115 @@
 {
  "hook": "Free *Luchador* mask",
  "title": "How to Get the Luchador Mask in GTA 6 (Hamlet Wrestler)",
- "script": "How to get the Luchador mask in GTA 6. Go here. Hamlet, the backyard ring just east of Boone Speedway. Throw a beer can at the trailer door, then knock. Beat the wrestler, the Gentrifier. Then walk into his trailer. The mask is waiting on a table inside.",
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "script": "How to get the Luchador mask in GTA 6. Go here. Hamlet, the backyard ring just east of Boone Speedway. Find the white and green trailer. Throw a beer can at the door, then knock. Don't shoot, gunfire ends the fight. Beat the wrestler, the Gentrifier, in the ring. Then walk into his trailer. The mask is waiting on a table inside. Grab it.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
  "sources": [
-  {"file": "src/a.mp4", "vf_asset": "ig_18133935553886680.mp4", "game": "0,600,1080,1320"}
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18133935553886680.mp4",
+   "game": "0,600,1080,1320"
+  }
  ],
  "shots": [
-  {"src": "src/a.mp4", "start": 1, "end": 3, "x": 960, "until": "mask"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [3250, 5420], "until": "Throw"},
-  {"src": "src/a.mp4", "start": 16, "end": 18, "x": 960, "until": "can"},
-  {"src": "src/a.mp4", "start": 32, "end": 34, "x": 960, "until": "knock"},
-  {"src": "src/a.mp4", "start": 41, "end": 43, "x": 960, "until": "wrestler"},
-  {"src": "src/a.mp4", "start": 50, "end": 52, "x": 960, "until": "Gentrifier"},
-  {"src": "src/a.mp4", "start": 69, "end": 71, "x": 960, "until": "trailer"},
-  {"src": "src/a.mp4", "start": 73, "end": 75, "x": 960, "until": "inside"}
+  {
+   "src": "src/a.mp4",
+   "start": 1,
+   "end": 3,
+   "x": 960,
+   "until": "mask"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3250,
+    5420
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "x": 960,
+   "until": "trailer"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "x": 960,
+   "until": "can"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 34,
+   "x": 960,
+   "until": "knock"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "Don't"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "shoot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "x": 960,
+   "until": "wrestler"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "Gentrifier"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 69,
+   "end": 71,
+   "x": 960,
+   "until": "trailer"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 73,
+   "end": 75,
+   "x": 960,
+   "until": "inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76,
+   "end": 78,
+   "x": 960,
+   "until": "Grab"
+  }
  ],
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
- "cover": {"text": "FREE *LUCHADOR* MASK", "badge": "HAMLET SECRET"},
+ "cover": {
+  "text": "FREE *LUCHADOR* MASK",
+  "badge": "HAMLET SECRET"
+ },
  "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DgrPlzWNdz8/",
  "cut_bottom": 0
 }
