@@ -1,0 +1,99 @@
+{
+ "hook": "*Mamba GT* wreck locations",
+ "title": "Where to Find the Mamba GT Wrecks in GTA 6 (Wyman's Cars)",
+ "script": "Where to find the Mamba GT in GTA 6. It's four wrecks for Wyman's classic cars, Ultimate Edition. Scan each one. One: half sunk in a pond near Bonanza. Two: a farmhouse garage north of the prison. Three: a garage in an Ambrosia alley. Four: the Thrillbilly Mud Club pond. Take the scans to Wyman, finish his Transgressor job first, and register your Endurance Mamba GT for a hundred dollars.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18004614438042882.mp4",
+   "game": "0,270,1080,1200"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 540,
+   "until": "GTA"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 6,
+   "end": 8,
+   "x": 540,
+   "until": "Edition"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 540,
+   "until": "each"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17,
+   "x": 540,
+   "until": "Bonanza"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "x": 540,
+   "until": "prison"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "x": 540,
+   "until": "alley"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "x": 540,
+   "until": "pond"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "x": 540,
+   "until": "Wyman"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "x": 540,
+   "until": "first"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 40,
+   "x": 540,
+   "until": "dollars"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "MAMBA GT *WRECKS*",
+  "badge": "ALL 4 LOCATIONS"
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/Dgt5A82hior/"
+}

@@ -1,0 +1,106 @@
+{
+ "hook": "Free *Testarossa* + garage",
+ "title": "How to Get the Free Testarossa in GTA 6 (1010 Garage Code)",
+ "script": "How to get the free Testarossa in GTA 6. It's the custom Grotti Cheetah, and the garage is free too. Scroll Snapmatic until you see the 1010 post. Open its comments. Photograph all five murals around Vice City. Then you get a text with a picture of a garage. Head there and type the code, 1010. The car and garage are yours forever.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18196298815405171.mp4",
+   "game": "0,0,1080,1400"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 3,
+   "end": 5,
+   "x": 540,
+   "until": "Testarossa"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "x": 540,
+   "until": "Cheetah"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 540,
+   "until": "too"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "x": 540,
+   "until": "post"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "x": 540,
+   "until": "comments"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25,
+   "x": 540,
+   "until": "murals"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "x": 540,
+   "until": "City"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64,
+   "x": 540,
+   "until": "garage"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65,
+   "end": 67,
+   "x": 540,
+   "until": "there"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 67,
+   "end": 69,
+   "x": 540,
+   "until": "1010"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 72,
+   "end": 74,
+   "x": 540,
+   "until": "forever"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "FREE *TESTAROSSA*",
+  "badge": "+ FREE GARAGE"
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/Dguh7Q_OtMb/"
+}

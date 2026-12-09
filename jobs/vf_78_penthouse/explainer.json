@@ -1,0 +1,93 @@
+{
+ "hook": "*Penthouse* watch location",
+ "title": "Where to Find a Luxury Watch in a Vice Beach Penthouse in GTA 6",
+ "script": "Free luxury watch in a Vice Beach penthouse in GTA 6. Go to this building in Vice Beach. Enter through the front gate and head left to the lift. Ride up to the penthouse. Take the door on your right. Go right again towards the sofas. The watch lies on the floor beside them.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17965547894998550.mp4",
+   "game": "0,240,1080,980"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "x": 540,
+   "until": "watch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "x": 540,
+   "until": "penthouse"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4900,
+    3900
+   ],
+   "until": "Enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "x": 540,
+   "until": "gate"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14,
+   "x": 540,
+   "until": "lift"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17,
+   "x": 540,
+   "until": "penthouse"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "x": 540,
+   "until": "right"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "x": 540,
+   "until": "sofas"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 540,
+   "until": "them"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "*PENTHOUSE* WATCH",
+  "badge": "VICE BEACH"
+ },
+ "credit": "Gameplay: @pixel_gta (Instagram) - https://www.instagram.com/reel/DgseTdyKb75/"
+}
