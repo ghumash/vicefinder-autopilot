@@ -1,0 +1,376 @@
+{
+ "key": "06100466c4d4",
+ "tempo": 1.081,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "word": "make",
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "word": "four",
+   "start": 0.26,
+   "end": 0.46
+  },
+  {
+   "word": "times",
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "word": "the",
+   "start": 0.72,
+   "end": 0.9
+  },
+  {
+   "word": "money",
+   "start": 0.9,
+   "end": 1
+  },
+  {
+   "word": "selling",
+   "start": 1,
+   "end": 1.26
+  },
+  {
+   "word": "supercars",
+   "start": 1.26,
+   "end": 1.8
+  },
+  {
+   "word": "in",
+   "start": 1.8,
+   "end": 1.96
+  },
+  {
+   "word": "GTA",
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "word": "6.",
+   "start": 2.32,
+   "end": 2.78
+  },
+  {
+   "word": "You",
+   "start": 2.74,
+   "end": 2.88
+  },
+  {
+   "word": "need",
+   "start": 2.88,
+   "end": 2.98
+  },
+  {
+   "word": "access",
+   "start": 2.98,
+   "end": 3.24
+  },
+  {
+   "word": "to",
+   "start": 3.24,
+   "end": 3.46
+  },
+  {
+   "word": "Randy's",
+   "start": 3.46,
+   "end": 3.68
+  },
+  {
+   "word": "garage.",
+   "start": 3.68,
+   "end": 4.2
+  },
+  {
+   "word": "Go",
+   "start": 4.12,
+   "end": 4.28
+  },
+  {
+   "word": "to",
+   "start": 4.28,
+   "end": 4.42
+  },
+  {
+   "word": "the",
+   "start": 4.42,
+   "end": 4.48
+  },
+  {
+   "word": "Nine",
+   "start": 4.48,
+   "end": 4.618
+  },
+  {
+   "word": "One",
+   "start": 4.618,
+   "end": 4.722
+  },
+  {
+   "word": "Nine",
+   "start": 4.722,
+   "end": 4.86
+  },
+  {
+   "word": "club",
+   "start": 4.86,
+   "end": 5.14
+  },
+  {
+   "word": "in",
+   "start": 5.14,
+   "end": 5.34
+  },
+  {
+   "word": "Vice",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "word": "City.",
+   "start": 5.52,
+   "end": 5.78
+  },
+  {
+   "word": "Four",
+   "start": 5.72,
+   "end": 5.94
+  },
+  {
+   "word": "to",
+   "start": 5.94,
+   "end": 6
+  },
+  {
+   "word": "eight",
+   "start": 6,
+   "end": 6.08
+  },
+  {
+   "word": "supercars",
+   "start": 6.08,
+   "end": 6.5
+  },
+  {
+   "word": "spawn",
+   "start": 6.5,
+   "end": 6.7
+  },
+  {
+   "word": "outside.",
+   "start": 6.7,
+   "end": 7.26
+  },
+  {
+   "word": "Call",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "word": "your",
+   "start": 7.32,
+   "end": 7.44
+  },
+  {
+   "word": "partner,",
+   "start": 7.44,
+   "end": 7.66
+  },
+  {
+   "word": "put",
+   "start": 7.66,
+   "end": 7.84
+  },
+  {
+   "word": "them",
+   "start": 7.84,
+   "end": 7.94
+  },
+  {
+   "word": "in",
+   "start": 7.94,
+   "end": 8.08
+  },
+  {
+   "word": "the",
+   "start": 8.08,
+   "end": 8.14
+  },
+  {
+   "word": "first",
+   "start": 8.14,
+   "end": 8.28
+  },
+  {
+   "word": "car,",
+   "start": 8.28,
+   "end": 8.5
+  },
+  {
+   "word": "and",
+   "start": 8.5,
+   "end": 8.68
+  },
+  {
+   "word": "tell",
+   "start": 8.68,
+   "end": 8.86
+  },
+  {
+   "word": "them",
+   "start": 8.86,
+   "end": 8.98
+  },
+  {
+   "word": "to",
+   "start": 8.98,
+   "end": 9.12
+  },
+  {
+   "word": "wait.",
+   "start": 9.12,
+   "end": 9.38
+  },
+  {
+   "word": "Steal",
+   "start": 9.4,
+   "end": 9.62
+  },
+  {
+   "word": "a",
+   "start": 9.62,
+   "end": 9.74
+  },
+  {
+   "word": "second",
+   "start": 9.74,
+   "end": 9.92
+  },
+  {
+   "word": "car",
+   "start": 9.92,
+   "end": 10.16
+  },
+  {
+   "word": "and",
+   "start": 10.16,
+   "end": 10.34
+  },
+  {
+   "word": "tell",
+   "start": 10.34,
+   "end": 10.5
+  },
+  {
+   "word": "them",
+   "start": 10.5,
+   "end": 10.64
+  },
+  {
+   "word": "to",
+   "start": 10.64,
+   "end": 10.74
+  },
+  {
+   "word": "follow.",
+   "start": 10.74,
+   "end": 11.12
+  },
+  {
+   "word": "Repair",
+   "start": 11.08,
+   "end": 11.4
+  },
+  {
+   "word": "both",
+   "start": 11.4,
+   "end": 11.58
+  },
+  {
+   "word": "at",
+   "start": 11.58,
+   "end": 11.72
+  },
+  {
+   "word": "the",
+   "start": 11.72,
+   "end": 11.8
+  },
+  {
+   "word": "gas",
+   "start": 11.8,
+   "end": 12.02
+  },
+  {
+   "word": "station,",
+   "start": 12.02,
+   "end": 12.3
+  },
+  {
+   "word": "because",
+   "start": 12.3,
+   "end": 12.52
+  },
+  {
+   "word": "a",
+   "start": 12.52,
+   "end": 12.68
+  },
+  {
+   "word": "clean",
+   "start": 12.68,
+   "end": 12.82
+  },
+  {
+   "word": "car",
+   "start": 12.82,
+   "end": 13.1
+  },
+  {
+   "word": "pays",
+   "start": 13.1,
+   "end": 13.38
+  },
+  {
+   "word": "full",
+   "start": 13.38,
+   "end": 13.58
+  },
+  {
+   "word": "price.",
+   "start": 13.58,
+   "end": 14.06
+  },
+  {
+   "word": "Two",
+   "start": 13.96,
+   "end": 14.18
+  },
+  {
+   "word": "cars",
+   "start": 14.18,
+   "end": 14.42
+  },
+  {
+   "word": "per",
+   "start": 14.42,
+   "end": 14.64
+  },
+  {
+   "word": "trip.",
+   "start": 14.64,
+   "end": 15.26
+  }
+ ]
+}

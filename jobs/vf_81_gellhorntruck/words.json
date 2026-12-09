@@ -1,0 +1,286 @@
+{
+ "key": "c12ae15d06da",
+ "tempo": 1.084,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.16
+  },
+  {
+   "word": "find",
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "word": "a",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "word": "free",
+   "start": 0.42,
+   "end": 0.5
+  },
+  {
+   "word": "truck",
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "word": "that",
+   "start": 0.74,
+   "end": 0.98
+  },
+  {
+   "word": "drives",
+   "start": 0.98,
+   "end": 1.26
+  },
+  {
+   "word": "underwater",
+   "start": 1.26,
+   "end": 1.66
+  },
+  {
+   "word": "in",
+   "start": 1.66,
+   "end": 1.98
+  },
+  {
+   "word": "GTA",
+   "start": 1.98,
+   "end": 2.36
+  },
+  {
+   "word": "6.",
+   "start": 2.36,
+   "end": 2.84
+  },
+  {
+   "word": "Go",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "to",
+   "start": 2.96,
+   "end": 3.06
+  },
+  {
+   "word": "Port",
+   "start": 3.06,
+   "end": 3.22
+  },
+  {
+   "word": "Gellhorn.",
+   "start": 3.22,
+   "end": 3.76
+  },
+  {
+   "word": "Look",
+   "start": 3.76,
+   "end": 3.88
+  },
+  {
+   "word": "for",
+   "start": 3.88,
+   "end": 4.02
+  },
+  {
+   "word": "the",
+   "start": 4.02,
+   "end": 4.1
+  },
+  {
+   "word": "white",
+   "start": 4.04,
+   "end": 4.28
+  },
+  {
+   "word": "fence",
+   "start": 4.28,
+   "end": 4.54
+  },
+  {
+   "word": "with",
+   "start": 4.54,
+   "end": 4.68
+  },
+  {
+   "word": "a",
+   "start": 4.68,
+   "end": 4.76
+  },
+  {
+   "word": "boat",
+   "start": 4.76,
+   "end": 4.92
+  },
+  {
+   "word": "in",
+   "start": 4.92,
+   "end": 5.06
+  },
+  {
+   "word": "the",
+   "start": 5.06,
+   "end": 5.12
+  },
+  {
+   "word": "garden.",
+   "start": 5.12,
+   "end": 5.52
+  },
+  {
+   "word": "Jump",
+   "start": 5.52,
+   "end": 5.7
+  },
+  {
+   "word": "over",
+   "start": 5.7,
+   "end": 5.94
+  },
+  {
+   "word": "it.",
+   "start": 5.94,
+   "end": 6.12
+  },
+  {
+   "word": "The",
+   "start": 5.96,
+   "end": 6.26
+  },
+  {
+   "word": "teal",
+   "start": 6.26,
+   "end": 6.42
+  },
+  {
+   "word": "truck",
+   "start": 6.42,
+   "end": 6.62
+  },
+  {
+   "word": "is",
+   "start": 6.62,
+   "end": 6.78
+  },
+  {
+   "word": "parked",
+   "start": 6.78,
+   "end": 7
+  },
+  {
+   "word": "under",
+   "start": 7,
+   "end": 7.2
+  },
+  {
+   "word": "the",
+   "start": 7.2,
+   "end": 7.3
+  },
+  {
+   "word": "house.",
+   "start": 7.3,
+   "end": 7.7
+  },
+  {
+   "word": "It",
+   "start": 7.32,
+   "end": 7.82
+  },
+  {
+   "word": "has",
+   "start": 7.82,
+   "end": 7.9
+  },
+  {
+   "word": "a",
+   "start": 7.9,
+   "end": 8
+  },
+  {
+   "word": "standard",
+   "start": 8,
+   "end": 8.28
+  },
+  {
+   "word": "tracker,",
+   "start": 8.28,
+   "end": 8.54
+  },
+  {
+   "word": "so",
+   "start": 8.54,
+   "end": 8.78
+  },
+  {
+   "word": "use",
+   "start": 8.78,
+   "end": 8.96
+  },
+  {
+   "word": "the",
+   "start": 8.96,
+   "end": 9.12
+  },
+  {
+   "word": "key",
+   "start": 9.12,
+   "end": 9.24
+  },
+  {
+   "word": "cloner.",
+   "start": 9.24,
+   "end": 9.76
+  },
+  {
+   "word": "Then",
+   "start": 9.76,
+   "end": 9.86
+  },
+  {
+   "word": "register",
+   "start": 9.86,
+   "end": 10.24
+  },
+  {
+   "word": "it",
+   "start": 10.24,
+   "end": 10.44
+  },
+  {
+   "word": "at",
+   "start": 10.44,
+   "end": 10.52
+  },
+  {
+   "word": "a",
+   "start": 10.52,
+   "end": 10.58
+  },
+  {
+   "word": "Pay",
+   "start": 10.58,
+   "end": 10.73
+  },
+  {
+   "word": "and",
+   "start": 10.73,
+   "end": 10.88
+  },
+  {
+   "word": "Spray.",
+   "start": 10.88,
+   "end": 11.5
+  }
+ ]
+}
