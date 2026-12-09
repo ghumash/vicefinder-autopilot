@@ -78,3 +78,4 @@
 | vf_70_zorrusso | Where to Find the Tsunami Zorrusso in GTA 6 (Peacock Estates) | 2026-12-10 11:00 | youtube.com/shorts/EL3mi2FQIuk |
 | vf_71_jugular | Where to Find the Ocelot Bloodless Jugular in GTA 6 (Belville) | 2026-12-10 11:00 | youtube.com/shorts/WTEX-YpEwiI |
 | vf_72_fishing | How to Fish in GTA 6 (Dock Behind Jason's House) | 2026-12-10 16:00 | youtube.com/shorts/XLOryMwNWTE |
+| vf_73_stallion | Where to Find the Bulletproof Stallion in GTA 6 (Ambrosia) | 2026-12-11 11:00 | youtube.com/shorts/Bia696EfGqM |
