@@ -14,21 +14,19 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_17965547894998550.mp4",
-   "game": "0,240,1080,980"
+   "box": [
+    0,
+    240,
+    1080,
+    980
+   ]
   }
  ],
  "shots": [
   {
    "src": "src/a.mp4",
    "start": 27,
-   "end": 29,
-   "x": 540,
-   "until": "watch"
-  },
-  {
-   "src": "src/a.mp4",
-   "start": 0,
-   "end": 2,
+   "end": 30,
    "x": 540,
    "until": "penthouse"
   },
@@ -89,5 +87,6 @@
   "text": "*PENTHOUSE* WATCH",
   "badge": "VICE BEACH"
  },
- "credit": "Gameplay: @pixel_gta (Instagram) - https://www.instagram.com/reel/DgseTdyKb75/"
+ "credit": "Gameplay: @pixel_gta (Instagram) - https://www.instagram.com/reel/DgseTdyKb75/",
+ "cut_bottom": 0
 }

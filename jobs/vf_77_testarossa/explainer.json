@@ -14,7 +14,12 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18196298815405171.mp4",
-   "game": "0,0,1080,1400"
+   "box": [
+    0,
+    0,
+    1080,
+    1400
+   ]
   }
  ],
  "shots": [
@@ -102,5 +107,6 @@
   "text": "FREE *TESTAROSSA*",
   "badge": "+ FREE GARAGE"
  },
- "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/Dguh7Q_OtMb/"
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/Dguh7Q_OtMb/",
+ "cut_bottom": 0
 }

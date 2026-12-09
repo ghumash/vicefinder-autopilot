@@ -14,7 +14,12 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18004614438042882.mp4",
-   "game": "0,270,1080,1200"
+   "box": [
+    0,
+    270,
+    1080,
+    1200
+   ]
   }
  ],
  "shots": [
@@ -95,5 +100,6 @@
   "text": "MAMBA GT *WRECKS*",
   "badge": "ALL 4 LOCATIONS"
  },
- "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/Dgt5A82hior/"
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/Dgt5A82hior/",
+ "cut_bottom": 0
 }
