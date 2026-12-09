@@ -1,246 +1,326 @@
 {
- "key": "457c0af49209",
- "tempo": 0.985,
+ "key": "635bab2d1069",
+ "tempo": 1.086,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.06
+   "end": 0.08
   },
   {
    "word": "to",
-   "start": 0.06,
-   "end": 0.14
+   "start": 0.08,
+   "end": 0.18
   },
   {
    "word": "get",
-   "start": 0.14,
+   "start": 0.18,
    "end": 0.22
   },
   {
    "word": "the",
-   "start": 0.22,
-   "end": 0.36
+   "start": 0.2,
+   "end": 0.34
   },
   {
    "word": "Luchador",
-   "start": 0.36,
-   "end": 0.56
+   "start": 0.34,
+   "end": 0.62
   },
   {
    "word": "mask",
-   "start": 0.56,
-   "end": 0.86
+   "start": 0.62,
+   "end": 0.94
   },
   {
    "word": "in",
-   "start": 0.86,
-   "end": 0.98
+   "start": 0.94,
+   "end": 1.06
   },
   {
    "word": "GTA",
-   "start": 0.98,
-   "end": 1.3
+   "start": 1.06,
+   "end": 1.42
   },
   {
    "word": "6.",
-   "start": 1.3,
-   "end": 1.8
+   "start": 1.42,
+   "end": 1.94
   },
   {
    "word": "Go",
-   "start": 1.74,
-   "end": 1.86
+   "start": 1.6,
+   "end": 2.02
   },
   {
    "word": "here.",
-   "start": 1.86,
-   "end": 2.16
+   "start": 2.02,
+   "end": 2.4
   },
   {
    "word": "Hamlet,",
-   "start": 2.3,
-   "end": 2.54
+   "start": 2.28,
+   "end": 2.64
   },
   {
    "word": "the",
-   "start": 2.54,
-   "end": 2.66
+   "start": 2.64,
+   "end": 2.74
   },
   {
    "word": "backyard",
-   "start": 2.66,
-   "end": 2.9
+   "start": 2.74,
+   "end": 3.02
   },
   {
    "word": "ring",
-   "start": 2.9,
-   "end": 3.12
+   "start": 3.02,
+   "end": 3.24
   },
   {
    "word": "just",
-   "start": 3.12,
-   "end": 3.3
-  },
-  {
-   "word": "east",
-   "start": 3.3,
+   "start": 3.24,
    "end": 3.44
   },
   {
-   "word": "of",
+   "word": "east",
    "start": 3.44,
-   "end": 3.54
+   "end": 3.56
+  },
+  {
+   "word": "of",
+   "start": 3.56,
+   "end": 3.74
   },
   {
    "word": "Boone",
-   "start": 3.54,
-   "end": 3.7
+   "start": 3.74,
+   "end": 3.88
   },
   {
    "word": "Speedway.",
-   "start": 3.7,
-   "end": 4.18
+   "start": 3.88,
+   "end": 4.32
   },
   {
-   "word": "Throw",
-   "start": 4.22,
-   "end": 4.4
-  },
-  {
-   "word": "a",
-   "start": 4.4,
-   "end": 4.52
-  },
-  {
-   "word": "beer",
-   "start": 4.52,
-   "end": 4.68
-  },
-  {
-   "word": "can",
-   "start": 4.68,
-   "end": 4.78
-  },
-  {
-   "word": "at",
-   "start": 4.78,
-   "end": 4.92
+   "word": "Find",
+   "start": 4.32,
+   "end": 4.56
   },
   {
    "word": "the",
-   "start": 4.92,
-   "end": 5.02
+   "start": 4.56,
+   "end": 4.66
   },
   {
-   "word": "trailer",
-   "start": 5.02,
+   "word": "white",
+   "start": 4.66,
+   "end": 4.86
+  },
+  {
+   "word": "and",
+   "start": 4.86,
+   "end": 4.96
+  },
+  {
+   "word": "green",
+   "start": 4.96,
    "end": 5.16
   },
   {
-   "word": "door,",
-   "start": 5.16,
-   "end": 5.38
-  },
-  {
-   "word": "then",
-   "start": 5.38,
-   "end": 5.56
-  },
-  {
-   "word": "knock.",
-   "start": 5.56,
-   "end": 5.98
-  },
-  {
-   "word": "Beat",
-   "start": 5.86,
-   "end": 6.1
-  },
-  {
-   "word": "the",
-   "start": 6.1,
-   "end": 6.26
-  },
-  {
-   "word": "wrestler,",
-   "start": 6.26,
-   "end": 6.42
-  },
-  {
-   "word": "the",
-   "start": 6.42,
-   "end": 6.62
-  },
-  {
-   "word": "Gentrifier.",
-   "start": 6.62,
-   "end": 7.2
-  },
-  {
-   "word": "Then",
-   "start": 7.16,
-   "end": 7.34
-  },
-  {
-   "word": "walk",
-   "start": 7.34,
-   "end": 7.48
-  },
-  {
-   "word": "into",
-   "start": 7.48,
-   "end": 7.62
-  },
-  {
-   "word": "his",
-   "start": 7.62,
-   "end": 7.76
-  },
-  {
    "word": "trailer.",
-   "start": 7.76,
-   "end": 8.2
+   "start": 5.16,
+   "end": 5.68
   },
   {
-   "word": "The",
-   "start": 8.24,
-   "end": 8.36
-  },
-  {
-   "word": "mask",
-   "start": 8.36,
-   "end": 8.52
-  },
-  {
-   "word": "is",
-   "start": 8.52,
-   "end": 8.66
-  },
-  {
-   "word": "waiting",
-   "start": 8.66,
-   "end": 8.8
-  },
-  {
-   "word": "on",
-   "start": 8.8,
-   "end": 8.96
+   "word": "Throw",
+   "start": 5.6,
+   "end": 5.8
   },
   {
    "word": "a",
-   "start": 8.96,
-   "end": 9.02
+   "start": 5.8,
+   "end": 5.94
+  },
+  {
+   "word": "beer",
+   "start": 5.94,
+   "end": 6.08
+  },
+  {
+   "word": "can",
+   "start": 6.08,
+   "end": 6.2
+  },
+  {
+   "word": "at",
+   "start": 6.2,
+   "end": 6.32
+  },
+  {
+   "word": "the",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "word": "door,",
+   "start": 6.4,
+   "end": 6.56
+  },
+  {
+   "word": "then",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "word": "knock.",
+   "start": 6.72,
+   "end": 7.04
+  },
+  {
+   "word": "Don't",
+   "start": 6.74,
+   "end": 7.14
+  },
+  {
+   "word": "shoot,",
+   "start": 7.14,
+   "end": 7.48
+  },
+  {
+   "word": "gunfire",
+   "start": 7.16,
+   "end": 7.76
+  },
+  {
+   "word": "ends",
+   "start": 7.76,
+   "end": 7.94
+  },
+  {
+   "word": "the",
+   "start": 7.94,
+   "end": 8.04
+  },
+  {
+   "word": "fight.",
+   "start": 8.04,
+   "end": 8.36
+  },
+  {
+   "word": "Beat",
+   "start": 8.06,
+   "end": 8.42
+  },
+  {
+   "word": "the",
+   "start": 8.42,
+   "end": 8.58
+  },
+  {
+   "word": "wrestler,",
+   "start": 8.58,
+   "end": 8.76
+  },
+  {
+   "word": "the",
+   "start": 8.76,
+   "end": 8.92
+  },
+  {
+   "word": "Gentrifier,",
+   "start": 8.92,
+   "end": 9.36
+  },
+  {
+   "word": "in",
+   "start": 9.36,
+   "end": 9.52
+  },
+  {
+   "word": "the",
+   "start": 9.52,
+   "end": 9.58
+  },
+  {
+   "word": "ring.",
+   "start": 9.58,
+   "end": 9.76
+  },
+  {
+   "word": "Then",
+   "start": 9.76,
+   "end": 9.94
+  },
+  {
+   "word": "walk",
+   "start": 9.94,
+   "end": 10.12
+  },
+  {
+   "word": "into",
+   "start": 10.12,
+   "end": 10.32
+  },
+  {
+   "word": "his",
+   "start": 10.32,
+   "end": 10.42
+  },
+  {
+   "word": "trailer.",
+   "start": 10.42,
+   "end": 10.9
+  },
+  {
+   "word": "The",
+   "start": 10.44,
+   "end": 10.98
+  },
+  {
+   "word": "mask",
+   "start": 10.98,
+   "end": 11.22
+  },
+  {
+   "word": "is",
+   "start": 11.22,
+   "end": 11.34
+  },
+  {
+   "word": "waiting",
+   "start": 11.34,
+   "end": 11.5
+  },
+  {
+   "word": "on",
+   "start": 11.5,
+   "end": 11.66
+  },
+  {
+   "word": "a",
+   "start": 11.66,
+   "end": 11.74
   },
   {
    "word": "table",
-   "start": 9.02,
-   "end": 9.18
+   "start": 11.74,
+   "end": 11.98
   },
   {
    "word": "inside.",
-   "start": 9.18,
-   "end": 10.08
+   "start": 11.98,
+   "end": 12.5
+  },
+  {
+   "word": "Grab",
+   "start": 12.0,
+   "end": 12.66
+  },
+  {
+   "word": "it.",
+   "start": 12.66,
+   "end": 13.18
   }
  ]
 }
