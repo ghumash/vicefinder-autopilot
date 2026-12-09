@@ -79,3 +79,6 @@
 | vf_71_jugular | Where to Find the Ocelot Bloodless Jugular in GTA 6 (Belville) | 2026-12-10 11:00 | youtube.com/shorts/WTEX-YpEwiI |
 | vf_72_fishing | How to Fish in GTA 6 (Dock Behind Jason's House) | 2026-12-10 16:00 | youtube.com/shorts/XLOryMwNWTE |
 | vf_73_stallion | Where to Find the Bulletproof Stallion in GTA 6 (Ambrosia) | 2026-12-11 11:00 | youtube.com/shorts/Bia696EfGqM |
+| vf_76_mambagt | Where to Find the Mamba GT Wrecks in GTA 6 (Wyman's Cars) | 2026-12-09 17:00 | youtube.com/shorts/tDUhplrOO6A |
+| vf_77_testarossa | How to Get the Free Testarossa in GTA 6 (1010 Garage Code) | 2026-12-09 17:00 | youtube.com/shorts/X7LvefdbLLE |
+| vf_78_penthouse | Where to Find a Penthouse Luxury Watch in GTA 6 (Vice Beach) | 2026-12-09 17:00 | youtube.com/shorts/hJaGGI51lR8 |
