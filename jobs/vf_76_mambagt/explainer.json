@@ -27,7 +27,7 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 6,
+   "start": 4,
    "end": 8,
    "x": 960,
    "until": "Edition"
@@ -93,7 +93,8 @@
  "music_gap": 17,
  "cover": {
   "text": "MAMBA GT *WRECKS*",
-  "badge": "ALL 4 LOCATIONS"
+  "badge": "ALL 4 LOCATIONS",
+  "t": 1.3
  },
  "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/Dgt5A82hior/",
  "cut_bottom": 0

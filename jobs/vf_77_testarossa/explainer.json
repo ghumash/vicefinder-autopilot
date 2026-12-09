@@ -14,7 +14,7 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18196298815405171.mp4",
-   "game": "0,0,1080,1400"
+   "game": "0,0,1080,1300"
   }
  ],
  "shots": [
@@ -27,14 +27,14 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 10,
+   "start": 13,
    "end": 12,
    "x": 960,
    "until": "Cheetah"
   },
   {
    "src": "src/a.mp4",
-   "start": 13,
+   "start": 15,
    "end": 15,
    "x": 960,
    "until": "too"
@@ -100,7 +100,8 @@
  "music_gap": 17,
  "cover": {
   "text": "FREE *TESTAROSSA*",
-  "badge": "+ FREE GARAGE"
+  "badge": "+ FREE GARAGE",
+  "t": 2.7
  },
  "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/Dguh7Q_OtMb/",
  "cut_bottom": 0
