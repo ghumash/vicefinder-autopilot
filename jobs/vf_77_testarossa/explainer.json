@@ -14,12 +14,7 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18196298815405171.mp4",
-   "box": [
-    0,
-    0,
-    1080,
-    1400
-   ]
+   "game": "0,0,1080,1400"
   }
  ],
  "shots": [
@@ -27,77 +22,77 @@
    "src": "src/a.mp4",
    "start": 3,
    "end": 5,
-   "x": 540,
+   "x": 960,
    "until": "Testarossa"
   },
   {
    "src": "src/a.mp4",
    "start": 10,
    "end": 12,
-   "x": 540,
+   "x": 960,
    "until": "Cheetah"
   },
   {
    "src": "src/a.mp4",
    "start": 13,
    "end": 15,
-   "x": 540,
+   "x": 960,
    "until": "too"
   },
   {
    "src": "src/a.mp4",
    "start": 16,
    "end": 18,
-   "x": 540,
+   "x": 960,
    "until": "post"
   },
   {
    "src": "src/a.mp4",
    "start": 20,
    "end": 22,
-   "x": 540,
+   "x": 960,
    "until": "comments"
   },
   {
    "src": "src/a.mp4",
    "start": 23,
    "end": 25,
-   "x": 540,
+   "x": 960,
    "until": "murals"
   },
   {
    "src": "src/a.mp4",
    "start": 33,
    "end": 35,
-   "x": 540,
+   "x": 960,
    "until": "City"
   },
   {
    "src": "src/a.mp4",
    "start": 62,
    "end": 64,
-   "x": 540,
+   "x": 960,
    "until": "garage"
   },
   {
    "src": "src/a.mp4",
    "start": 65,
    "end": 67,
-   "x": 540,
+   "x": 960,
    "until": "there"
   },
   {
    "src": "src/a.mp4",
    "start": 67,
    "end": 69,
-   "x": 540,
+   "x": 960,
    "until": "1010"
   },
   {
    "src": "src/a.mp4",
    "start": 72,
    "end": 74,
-   "x": 540,
+   "x": 960,
    "until": "forever"
   }
  ],

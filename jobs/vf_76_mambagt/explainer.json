@@ -14,12 +14,7 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18004614438042882.mp4",
-   "box": [
-    0,
-    270,
-    1080,
-    1200
-   ]
+   "game": "0,270,1080,1200"
   }
  ],
  "shots": [
@@ -27,70 +22,70 @@
    "src": "src/a.mp4",
    "start": 36,
    "end": 38,
-   "x": 540,
+   "x": 960,
    "until": "GTA"
   },
   {
    "src": "src/a.mp4",
    "start": 6,
    "end": 8,
-   "x": 540,
+   "x": 960,
    "until": "Edition"
   },
   {
    "src": "src/a.mp4",
    "start": 11,
    "end": 13,
-   "x": 540,
+   "x": 960,
    "until": "each"
   },
   {
    "src": "src/a.mp4",
    "start": 15,
    "end": 17,
-   "x": 540,
+   "x": 960,
    "until": "Bonanza"
   },
   {
    "src": "src/a.mp4",
    "start": 22,
    "end": 24,
-   "x": 540,
+   "x": 960,
    "until": "prison"
   },
   {
    "src": "src/a.mp4",
    "start": 25,
    "end": 27,
-   "x": 540,
+   "x": 960,
    "until": "alley"
   },
   {
    "src": "src/a.mp4",
    "start": 27,
    "end": 29,
-   "x": 540,
+   "x": 960,
    "until": "pond"
   },
   {
    "src": "src/a.mp4",
    "start": 31,
    "end": 33,
-   "x": 540,
+   "x": 960,
    "until": "Wyman"
   },
   {
    "src": "src/a.mp4",
    "start": 33,
    "end": 35,
-   "x": 540,
+   "x": 960,
    "until": "first"
   },
   {
    "src": "src/a.mp4",
    "start": 38,
    "end": 40,
-   "x": 540,
+   "x": 960,
    "until": "dollars"
   }
  ],

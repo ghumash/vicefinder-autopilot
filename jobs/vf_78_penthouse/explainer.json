@@ -14,12 +14,7 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_17965547894998550.mp4",
-   "box": [
-    0,
-    240,
-    1080,
-    980
-   ]
+   "game": "0,240,1080,980"
   }
  ],
  "shots": [
@@ -27,7 +22,7 @@
    "src": "src/a.mp4",
    "start": 26,
    "end": 29,
-   "x": 540
+   "x": 960
   },
   {
    "map": "@/assets/map/leonida.jpg",
@@ -41,42 +36,42 @@
    "src": "src/a.mp4",
    "start": 10,
    "end": 12,
-   "x": 540,
+   "x": 960,
    "until": "gate"
   },
   {
    "src": "src/a.mp4",
    "start": 12,
    "end": 14,
-   "x": 540,
+   "x": 960,
    "until": "lift"
   },
   {
    "src": "src/a.mp4",
    "start": 15,
    "end": 17,
-   "x": 540,
+   "x": 960,
    "until": "penthouse"
   },
   {
    "src": "src/a.mp4",
    "start": 19,
    "end": 21,
-   "x": 540,
+   "x": 960,
    "until": "right"
   },
   {
    "src": "src/a.mp4",
    "start": 22,
    "end": 24,
-   "x": 540,
+   "x": 960,
    "until": "sofas"
   },
   {
    "src": "src/a.mp4",
    "start": 24,
    "end": 26,
-   "x": 540,
+   "x": 960,
    "until": "them"
   }
  ],
