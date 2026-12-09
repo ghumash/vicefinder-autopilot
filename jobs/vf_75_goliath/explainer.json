@@ -1,0 +1,85 @@
+{
+ "hook": "Instant *relationship* boost",
+ "title": "How to Boost Your Relationship in GTA 6 (Old Goliath Tree)",
+ "script": "How to boost your relationship in GTA 6. Bring Lucia along and carry a knife. Go to the Old Goliath tree in West Ambrosia. Scan it, it counts as a landmark. Inspect the old carvings. Then walk up and choose carve. Jason carves your initials into a heart. Your relationship goes up, closer to Hot Together.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18454718332132147.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 42,
+   "end": 44,
+   "until": "relationship"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "until": "knife"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3020,
+    2700
+   ],
+   "until": "Scan"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "until": "landmark"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "until": "carvings"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "until": "carve"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "heart"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "until": "up"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 42,
+   "end": 44,
+   "until": "Together"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "INSTANT *LOVE BOOST*",
+  "badge": "OLD GOLIATH",
+  "t": 37
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgkYZZbNuAe/"
+}

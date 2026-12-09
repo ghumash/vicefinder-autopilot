@@ -1,0 +1,97 @@
+{
+ "hook": "Free *jumpsuit* easter egg",
+ "title": "How to Get the Scared Shit Jumpsuit in GTA 6 (Big House Storage)",
+ "script": "How to unlock the Scared Shit jumpsuit in GTA 6. Go to Big House Storage in Crosstown, Vice City. Play solo as Jason or Lucia, not both together. Find the blue unit with the red sticker by the keypad. Lift the shutter. Walk in and drink the cup on the stand. You wake up skydiving. Pull your parachute and land safely. You keep the red jumpsuit.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18129345025809966.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 51,
+   "end": 53,
+   "until": "Shit"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4010,
+    3960
+   ],
+   "until": "Play"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14,
+   "until": "both"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "until": "keypad"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "until": "shutter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "until": "cup"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 31,
+   "until": "stand"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "skydiving"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "until": "parachute"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "until": "safely"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55,
+   "until": "jumpsuit"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "SECRET *JUMPSUIT*",
+  "badge": "EASTER EGG",
+  "t": 52
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgkMxt0RjbY/"
+}

@@ -1,0 +1,103 @@
+{
+ "hook": "Easiest *bulletproof* car",
+ "title": "Where to Find the Bulletproof Stallion in GTA 6 (Ambrosia)",
+ "script": "Where to find the bulletproof Stallion in GTA 6. Go to Ambrosia, just west of town. Find the barn and the garage behind it. Sneak past the guards with focus mode. Enter the code one two zero one one three. Inside is the Emancipator Stallion, with bulletproof windows, bulletproof tires and nitro. It has no tracker, so register it at a Pay N Spray. Do not change the wheels, tint or body kit, or you lose the armor.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18128613008288621.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 7,
+   "end": 9,
+   "until": "Stallion"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2900,
+    2720
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "it"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "until": "mode"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 41,
+   "until": "three"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "until": "Stallion"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17,
+   "until": "tires"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "until": "nitro"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 48,
+   "end": 50,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59,
+   "end": 61,
+   "until": "Spray"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76,
+   "end": 78,
+   "until": "tint"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 79,
+   "end": 81,
+   "until": "armor"
+  }
+ ],
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cover": {
+  "text": "BULLETPROOF *MUSCLE CAR*",
+  "badge": "AMBROSIA",
+  "t": 8
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgtRg_kIXqJ/"
+}
