@@ -1,0 +1,321 @@
+{
+ "key": "36eb845efe79",
+ "tempo": 0.946,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.02,
+   "end": 0.12
+  },
+  {
+   "word": "get",
+   "start": 0.12,
+   "end": 0.2
+  },
+  {
+   "word": "the",
+   "start": 0.2,
+   "end": 0.34
+  },
+  {
+   "word": "free",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": "Testarossa",
+   "start": 0.48,
+   "end": 0.88
+  },
+  {
+   "word": "in",
+   "start": 0.88,
+   "end": 1.08
+  },
+  {
+   "word": "GTA",
+   "start": 1.08,
+   "end": 1.38
+  },
+  {
+   "word": "6.",
+   "start": 1.38,
+   "end": 1.88
+  },
+  {
+   "word": "It's",
+   "start": 1.82,
+   "end": 1.98
+  },
+  {
+   "word": "the",
+   "start": 1.98,
+   "end": 2.12
+  },
+  {
+   "word": "custom",
+   "start": 2.12,
+   "end": 2.22
+  },
+  {
+   "word": "Grotti",
+   "start": 2.22,
+   "end": 2.44
+  },
+  {
+   "word": "Cheetah,",
+   "start": 2.44,
+   "end": 2.68
+  },
+  {
+   "word": "and",
+   "start": 2.68,
+   "end": 2.88
+  },
+  {
+   "word": "the",
+   "start": 2.88,
+   "end": 3
+  },
+  {
+   "word": "garage",
+   "start": 3,
+   "end": 3.18
+  },
+  {
+   "word": "is",
+   "start": 3.18,
+   "end": 3.38
+  },
+  {
+   "word": "free",
+   "start": 3.38,
+   "end": 3.46
+  },
+  {
+   "word": "too.",
+   "start": 3.46,
+   "end": 3.74
+  },
+  {
+   "word": "Scroll",
+   "start": 3.76,
+   "end": 4.02
+  },
+  {
+   "word": "Snapmatic",
+   "start": 4.02,
+   "end": 4.36
+  },
+  {
+   "word": "until",
+   "start": 4.36,
+   "end": 4.6
+  },
+  {
+   "word": "you",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "word": "see",
+   "start": 4.72,
+   "end": 4.84
+  },
+  {
+   "word": "the",
+   "start": 4.84,
+   "end": 4.96
+  },
+  {
+   "word": "1010",
+   "start": 4.96,
+   "end": 5.44
+  },
+  {
+   "word": "post.",
+   "start": 5.44,
+   "end": 5.76
+  },
+  {
+   "word": "Open",
+   "start": 5.74,
+   "end": 5.96
+  },
+  {
+   "word": "its",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "word": "comments.",
+   "start": 6.08,
+   "end": 6.46
+  },
+  {
+   "word": "Photograph",
+   "start": 6.42,
+   "end": 6.76
+  },
+  {
+   "word": "all",
+   "start": 6.76,
+   "end": 6.94
+  },
+  {
+   "word": "five",
+   "start": 6.94,
+   "end": 7.1
+  },
+  {
+   "word": "murals",
+   "start": 7.1,
+   "end": 7.38
+  },
+  {
+   "word": "around",
+   "start": 7.38,
+   "end": 7.6
+  },
+  {
+   "word": "Vice",
+   "start": 7.6,
+   "end": 7.78
+  },
+  {
+   "word": "City.",
+   "start": 7.78,
+   "end": 8.06
+  },
+  {
+   "word": "Then",
+   "start": 8,
+   "end": 8.2
+  },
+  {
+   "word": "you",
+   "start": 8.2,
+   "end": 8.28
+  },
+  {
+   "word": "get",
+   "start": 8.28,
+   "end": 8.4
+  },
+  {
+   "word": "a",
+   "start": 8.4,
+   "end": 8.52
+  },
+  {
+   "word": "text",
+   "start": 8.52,
+   "end": 8.66
+  },
+  {
+   "word": "with",
+   "start": 8.66,
+   "end": 8.8
+  },
+  {
+   "word": "a",
+   "start": 8.8,
+   "end": 8.88
+  },
+  {
+   "word": "picture",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "word": "of",
+   "start": 9.04,
+   "end": 9.18
+  },
+  {
+   "word": "a",
+   "start": 9.18,
+   "end": 9.26
+  },
+  {
+   "word": "garage.",
+   "start": 9.26,
+   "end": 9.72
+  },
+  {
+   "word": "Head",
+   "start": 9.52,
+   "end": 9.78
+  },
+  {
+   "word": "there",
+   "start": 9.78,
+   "end": 9.9
+  },
+  {
+   "word": "and",
+   "start": 9.9,
+   "end": 10.06
+  },
+  {
+   "word": "type",
+   "start": 10.06,
+   "end": 10.2
+  },
+  {
+   "word": "the",
+   "start": 10.2,
+   "end": 10.3
+  },
+  {
+   "word": "code,",
+   "start": 10.3,
+   "end": 10.5
+  },
+  {
+   "word": "1010.",
+   "start": 10.5,
+   "end": 11.32
+  },
+  {
+   "word": "The",
+   "start": 11.26,
+   "end": 11.46
+  },
+  {
+   "word": "car",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "and",
+   "start": 11.64,
+   "end": 11.78
+  },
+  {
+   "word": "garage",
+   "start": 11.78,
+   "end": 12.04
+  },
+  {
+   "word": "are",
+   "start": 12.04,
+   "end": 12.22
+  },
+  {
+   "word": "yours",
+   "start": 12.22,
+   "end": 12.42
+  },
+  {
+   "word": "forever.",
+   "start": 12.42,
+   "end": 13.08
+  }
+ ]
+}
