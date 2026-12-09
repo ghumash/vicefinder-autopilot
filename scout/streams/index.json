@@ -164,7 +164,7 @@
   "at": "2026-12-09T08:53:47+00:00"
  },
  "tw_2953769801": {
-  "until": 1800,
+  "until": 3600,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "New Machine, New Me (Help) - GTA 6 (Chapter 4)! - Enshrouded this afternoon! - !Beanie is BACK - !Emberville (Jan 7th!)",
@@ -172,16 +172,17 @@
   "page": "https://www.twitch.tv/videos/2953769801",
   "duration": 14308.0,
   "errors": 1,
-  "at": "2026-12-09T19:13:13+00:00"
+  "at": "2026-12-09T21:05:41+00:00"
  },
  "tw_2953997145": {
-  "until": 0,
+  "until": 1800,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "ENSHROUDED! - GTA6 continues TOMORROW! - !Beanie is BACK - !Emberville (Jan 7th!)",
   "url": "https://www.twitch.tv/videos/2953997145",
   "page": "https://www.twitch.tv/videos/2953997145",
-  "duration": 2059.0,
-  "errors": 1
+  "duration": 5087.0,
+  "errors": 1,
+  "at": "2026-12-09T21:06:47+00:00"
  }
 }
