@@ -1,0 +1,29 @@
+{
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Lucia's *secret* outfit",
+ "title": "How to Get Lucia's Secret Bunny Pajamas in GTA 6 (Freddie's Bunker)",
+ "script": "How to get Lucia's secret bunny pajamas in GTA 6. Play as Lucia and go to Freddie's bunker, northwest of Lake Leonida. Talk to him at the door. Sleep a few days until he texts you. Fly back and beat his defenses. When the hurricane warning shows up, choose to stay. The pajamas are yours.",
+ "sources": [
+  {"file": "src/a.mp4", "vf_asset": "ig_18112472489195488.mp4", "game": "0,0,1080,1260"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 2, "end": 4.5, "x": 960, "until": "pajamas"},
+  {"src": "src/a.mp4", "start": 86, "end": 88, "x": 960, "until": "6"},
+  {"src": "src/a.mp4", "start": 15, "end": 17.5, "x": 960, "until": "Lucia"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [3150, 2150], "until": "Talk"},
+  {"src": "src/a.mp4", "start": 30, "end": 32.5, "x": 960, "until": "door"},
+  {"src": "src/a.mp4", "start": 38, "end": 40.5, "x": 960, "until": "days"},
+  {"src": "src/a.mp4", "start": 42, "end": 44.5, "x": 960, "until": "you"},
+  {"src": "src/a.mp4", "start": 50, "end": 52.5, "x": 960, "until": "back"},
+  {"src": "src/a.mp4", "start": 53, "end": 55.5, "x": 960, "until": "defenses"},
+  {"src": "src/a.mp4", "start": 59, "end": 61, "x": 960, "until": "up"},
+  {"src": "src/a.mp4", "start": 61.5, "end": 63.5, "x": 960, "until": "stay"},
+  {"src": "src/a.mp4", "start": 88, "end": 90.5, "x": 960, "until": "yours"}
+ ],
+ "cover": {"text": "LUCIA'S *SECRET* OUTFIT", "badge": "BUNNY PAJAMAS"},
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DgtDp35gDGe/"
+}

@@ -1,0 +1,22 @@
+{
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Brian's *Fast & Furious* car",
+ "title": "Where to Find Brian's Fast and Furious Car in GTA 6 (Vespucci)",
+ "script": "Where to find Brian's Fast and Furious car in GTA 6. Go to Vespucci Island. Find the house near the middle of the island. Take the side door into the garage. The green Penumbra FF is yours.",
+ "sources": [
+  {"file": "src/a.mp4", "vf_asset": "ig_18101541464466416.mp4", "game": "0,350,1080,880"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 0, "end": 1.3, "x": 960, "until": "Furious"},
+  {"src": "src/a.mp4", "start": 10, "end": 12, "x": 960, "until": "6"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [4475, 3800], "until": "Find"},
+  {"src": "src/a.mp4", "start": 8.6, "end": 9.9, "x": 960, "until": "garage"},
+  {"src": "src/a.mp4", "start": 12.2, "end": 13.9, "x": 960, "until": "yours"}
+ ],
+ "cover": {"text": "BRIAN'S *CAR*", "badge": "FAST & FURIOUS"},
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DgrZtbQtE0q/"
+}
