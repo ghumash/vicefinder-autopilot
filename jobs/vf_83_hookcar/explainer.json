@@ -11,8 +11,8 @@
   {"file": "src/a.mp4", "vf_asset": "ig_17913668007670377.mp4", "game": "0,660,1080,1260"}
  ],
  "shots": [
-  {"src": "src/a.mp4", "start": 0, "end": 2.5, "x": 960, "until": "Cloner"},
-  {"src": "src/a.mp4", "start": 5, "end": 7, "x": 960, "until": "6"},
+  {"src": "src/a.mp4", "start": 29, "end": 31, "x": 960, "until": "Cloner"},
+  {"src": "src/a.mp4", "start": 31.5, "end": 33, "x": 960, "until": "6"},
   {"src": "src/a.mp4", "start": 9, "end": 11.5, "x": 960, "until": "hook"},
   {"src": "src/a.mp4", "start": 13, "end": 15.5, "x": 960, "until": "on"},
   {"src": "src/a.mp4", "start": 16, "end": 18, "x": 960, "until": "Walk"},
