@@ -1,356 +1,281 @@
 {
- "key": "5f146dd84b2d",
- "tempo": 1.103,
+ "key": "9f4612dbdecb",
+ "tempo": 0.968,
  "words": [
   {
    "word": "Where",
-   "start": 0,
-   "end": 0.1
+   "start": 0.0,
+   "end": 0.04
   },
   {
    "word": "to",
-   "start": 0.1,
-   "end": 0.14
+   "start": 0.02,
+   "end": 0.06
   },
   {
    "word": "find",
-   "start": 0.14,
-   "end": 0.26
+   "start": 0.04,
+   "end": 0.22
   },
   {
    "word": "the",
-   "start": 0.26,
-   "end": 0.42
+   "start": 0.22,
+   "end": 0.4
   },
   {
    "word": "bulletproof",
-   "start": 0.42,
-   "end": 0.76
-  },
-  {
-   "word": "Devil's",
-   "start": 0.76,
-   "end": 1.12
-  },
-  {
-   "word": "Rope",
-   "start": 1.12,
-   "end": 1.28
+   "start": 0.4,
+   "end": 0.72
   },
   {
    "word": "Gauntlet",
-   "start": 1.28,
-   "end": 1.58
+   "start": 0.72,
+   "end": 0.96
   },
   {
    "word": "in",
-   "start": 1.58,
-   "end": 1.7
+   "start": 0.96,
+   "end": 1.12
   },
   {
    "word": "GTA",
-   "start": 1.7,
-   "end": 2.06
+   "start": 1.12,
+   "end": 1.38
   },
   {
    "word": "6.",
-   "start": 2.06,
-   "end": 2.5
+   "start": 1.38,
+   "end": 1.84
   },
   {
    "word": "Go",
-   "start": 2.22,
-   "end": 2.58
+   "start": 1.76,
+   "end": 1.92
   },
   {
    "word": "to",
+   "start": 1.92,
+   "end": 2.04
+  },
+  {
+   "word": "Ambrosia.",
+   "start": 2.04,
+   "end": 2.52
+  },
+  {
+   "word": "The",
    "start": 2.58,
    "end": 2.7
   },
   {
-   "word": "Ambrosia.",
-   "start": 2.7,
-   "end": 3.16
-  },
-  {
-   "word": "The",
-   "start": 3.16,
-   "end": 3.3
-  },
-  {
    "word": "Hog",
-   "start": 3.3,
-   "end": 3.427
+   "start": 2.7,
+   "end": 2.82
   },
   {
    "word": "Stars",
-   "start": 3.427,
-   "end": 3.64
+   "start": 2.82,
+   "end": 3.02
   },
   {
    "word": "garage",
-   "start": 3.64,
-   "end": 3.84
+   "start": 3.02,
+   "end": 3.22
   },
   {
    "word": "is",
-   "start": 3.84,
-   "end": 4.06
+   "start": 3.22,
+   "end": 3.46
   },
   {
    "word": "a",
-   "start": 4.06,
-   "end": 4.12
+   "start": 3.46,
+   "end": 3.56
   },
   {
    "word": "gang",
-   "start": 4.12,
-   "end": 4.26
+   "start": 3.56,
+   "end": 3.64
   },
   {
    "word": "hideout,",
-   "start": 4.26,
-   "end": 4.58
+   "start": 3.64,
+   "end": 3.98
   },
   {
    "word": "so",
-   "start": 4.58,
-   "end": 4.72
+   "start": 3.98,
+   "end": 4.08
   },
   {
    "word": "come",
-   "start": 4.72,
-   "end": 4.86
+   "start": 4.08,
+   "end": 4.24
   },
   {
    "word": "armed.",
-   "start": 4.86,
-   "end": 5.16
+   "start": 4.24,
+   "end": 4.54
   },
   {
    "word": "Clear",
-   "start": 5.14,
-   "end": 5.34
-  },
-  {
-   "word": "the",
-   "start": 5.34,
-   "end": 5.5
-  },
-  {
-   "word": "garage",
-   "start": 5.5,
-   "end": 5.7
-  },
-  {
-   "word": "and",
-   "start": 5.7,
-   "end": 5.88
-  },
-  {
-   "word": "the",
-   "start": 5.88,
-   "end": 5.96
-  },
-  {
-   "word": "office",
-   "start": 5.96,
-   "end": 6.22
-  },
-  {
-   "word": "inside.",
-   "start": 6.22,
-   "end": 6.5
-  },
-  {
-   "word": "You",
-   "start": 6.66,
-   "end": 6.78
-  },
-  {
-   "word": "also",
-   "start": 6.78,
-   "end": 6.96
-  },
-  {
-   "word": "get",
-   "start": 6.96,
-   "end": 7.08
-  },
-  {
-   "word": "a",
-   "start": 7.08,
-   "end": 7.2
-  },
-  {
-   "word": "legendary",
-   "start": 7.2,
-   "end": 7.4
-  },
-  {
-   "word": "shotgun.",
-   "start": 7.4,
-   "end": 7.98
-  },
-  {
-   "word": "Hop",
-   "start": 7.9,
-   "end": 8.06
-  },
-  {
-   "word": "in",
-   "start": 8.06,
-   "end": 8.22
-  },
-  {
-   "word": "the",
-   "start": 8.22,
-   "end": 8.3
-  },
-  {
-   "word": "Gauntlet",
-   "start": 8.3,
-   "end": 8.52
-  },
-  {
-   "word": "and",
-   "start": 8.52,
-   "end": 8.66
-  },
-  {
-   "word": "drive",
-   "start": 8.66,
-   "end": 8.84
-  },
-  {
-   "word": "to",
-   "start": 8.84,
-   "end": 9
-  },
-  {
-   "word": "the",
-   "start": 9,
-   "end": 9.1
-  },
-  {
-   "word": "Pay",
-   "start": 9.1,
-   "end": 9.22
-  },
-  {
-   "word": "and",
-   "start": 9.22,
-   "end": 9.34
-  },
-  {
-   "word": "Spray",
-   "start": 9.34,
-   "end": 9.56
-  },
-  {
-   "word": "down",
-   "start": 9.56,
-   "end": 9.72
-  },
-  {
-   "word": "the",
-   "start": 9.72,
-   "end": 9.84
-  },
-  {
-   "word": "road.",
-   "start": 9.84,
-   "end": 10.1
-  },
-  {
-   "word": "Register",
-   "start": 10.08,
-   "end": 10.38
+   "start": 4.6,
+   "end": 4.78
   },
   {
    "word": "it",
-   "start": 10.38,
-   "end": 10.54
+   "start": 4.78,
+   "end": 4.9
+  },
+  {
+   "word": "out",
+   "start": 4.9,
+   "end": 5
+  },
+  {
+   "word": "and",
+   "start": 5,
+   "end": 5.1
+  },
+  {
+   "word": "grab",
+   "start": 5.1,
+   "end": 5.3
+  },
+  {
+   "word": "the",
+   "start": 5.3,
+   "end": 5.46
+  },
+  {
+   "word": "legendary",
+   "start": 5.46,
+   "end": 5.66
+  },
+  {
+   "word": "shotgun.",
+   "start": 5.66,
+   "end": 6.18
+  },
+  {
+   "word": "Drive",
+   "start": 6.18,
+   "end": 6.38
+  },
+  {
+   "word": "the",
+   "start": 6.38,
+   "end": 6.56
+  },
+  {
+   "word": "Gauntlet",
+   "start": 6.56,
+   "end": 6.74
+  },
+  {
+   "word": "to",
+   "start": 6.74,
+   "end": 6.86
+  },
+  {
+   "word": "the",
+   "start": 6.86,
+   "end": 6.96
+  },
+  {
+   "word": "Pay",
+   "start": 6.96,
+   "end": 7.06
+  },
+  {
+   "word": "and",
+   "start": 7.06,
+   "end": 7.18
+  },
+  {
+   "word": "Spray",
+   "start": 7.18,
+   "end": 7.4
+  },
+  {
+   "word": "down",
+   "start": 7.4,
+   "end": 7.56
+  },
+  {
+   "word": "the",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "road.",
+   "start": 7.68,
+   "end": 7.96
+  },
+  {
+   "word": "Register",
+   "start": 7.94,
+   "end": 8.22
+  },
+  {
+   "word": "it",
+   "start": 8.22,
+   "end": 8.38
   },
   {
    "word": "for",
-   "start": 10.54,
-   "end": 10.795
+   "start": 8.38,
+   "end": 8.624
   },
   {
    "word": "8,500",
-   "start": 10.795,
-   "end": 11.22
+   "start": 8.624,
+   "end": 9.03
   },
   {
    "word": "dollars.",
-   "start": 11.22,
-   "end": 11.9
+   "start": 9.03,
+   "end": 9.68
   },
   {
-   "word": "Don't",
-   "start": 11.96,
-   "end": 12.1
+   "word": "Never",
+   "start": 9.72,
+   "end": 9.88
   },
   {
    "word": "touch",
-   "start": 12.1,
-   "end": 12.28
+   "start": 9.88,
+   "end": 10.02
   },
   {
    "word": "the",
-   "start": 12.28,
-   "end": 12.4
+   "start": 10.02,
+   "end": 10.16
   },
   {
    "word": "windows",
-   "start": 12.4,
-   "end": 12.62
+   "start": 10.16,
+   "end": 10.38
   },
   {
    "word": "at",
-   "start": 12.62,
-   "end": 12.8
+   "start": 10.38,
+   "end": 10.56
   },
   {
    "word": "the",
-   "start": 12.8,
-   "end": 12.9
+   "start": 10.56,
+   "end": 10.64
   },
   {
    "word": "mod",
-   "start": 12.9,
-   "end": 13.02
+   "start": 10.64,
+   "end": 10.76
   },
   {
-   "word": "shop,",
-   "start": 13.02,
-   "end": 13.26
-  },
-  {
-   "word": "or",
-   "start": 13.26,
-   "end": 13.46
-  },
-  {
-   "word": "you",
-   "start": 13.46,
-   "end": 13.58
-  },
-  {
-   "word": "lose",
-   "start": 13.58,
-   "end": 13.68
-  },
-  {
-   "word": "the",
-   "start": 13.68,
-   "end": 13.84
-  },
-  {
-   "word": "armor.",
-   "start": 13.84,
-   "end": 14.46
+   "word": "shop.",
+   "start": 10.76,
+   "end": 11.48
   }
  ]
 }
