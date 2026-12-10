@@ -1,0 +1,28 @@
+{
+ "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Any car, *no cloner*",
+ "title": "How to Get Any Car Without a Key Cloner in GTA 6 (Tow Hook)",
+ "script": "How to get any car without a Key Cloner in GTA 6. Find a pickup with a tow hook. Reverse into the car until it hooks on. Do not unhook it. Walk to the car and open the door. Drive away. Heads up, it has an advanced tracker, so pick a standard tracker car. No hook truck? Go to Little Cuba. Yasmani's pickup is parked behind his shop.",
+ "sources": [
+  {"file": "src/a.mp4", "vf_asset": "ig_17913668007670377.mp4", "game": "0,600,1080,1320"}
+ ],
+ "shots": [
+  {"src": "src/a.mp4", "start": 0, "end": 2.5, "x": 960, "until": "Cloner"},
+  {"src": "src/a.mp4", "start": 5, "end": 7, "x": 960, "until": "6"},
+  {"src": "src/a.mp4", "start": 9, "end": 11.5, "x": 960, "until": "hook"},
+  {"src": "src/a.mp4", "start": 13, "end": 15.5, "x": 960, "until": "on"},
+  {"src": "src/a.mp4", "start": 16, "end": 18, "x": 960, "until": "Walk"},
+  {"src": "src/a.mp4", "start": 21, "end": 23.5, "x": 960, "until": "door"},
+  {"src": "src/a.mp4", "start": 26, "end": 28, "x": 960, "until": "Heads"},
+  {"src": "src/a.mp4", "start": 33, "end": 36, "x": 960, "until": "No"},
+  {"map": "@/assets/map/leonida.jpg", "pin": [3810, 4200], "until": "Yasmani's"},
+  {"src": "src/a.mp4", "start": 40, "end": 42.5, "x": 960, "until": "behind"},
+  {"src": "src/a.mp4", "start": 44, "end": 46.5, "x": 960, "until": "shop"}
+ ],
+ "cover": {"text": "NO *CLONER* NEEDED", "badge": "TOW HOOK TRICK"},
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/Dgvj5XDRi62/"
+}
