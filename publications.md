@@ -87,3 +87,5 @@
 | vf_82_sellfour | How to Make 4x Money Selling Supercars in GTA 6 (Randy) | 2026-12-09 23:00 | youtube.com/shorts/ykgtEOfjFek |
 | vf_80_hogstars | Where to Find the Bulletproof Gauntlet in GTA 6 (Hog Stars Garage) | 2026-12-11 21:00 | youtube.com/shorts/Ia_vWKE6Ez8 |
 | vf_83_hookcar | How to Get Any Car Without a Key Cloner in GTA 6 (Tow Hook) | 2026-12-12 11:00 | youtube.com/shorts/E7w4vIZahT0 |
+| vf_84_bunnypj | How to Get Lucia's Secret Bunny Pajamas in GTA 6 (Freddie's Bunker) | 2026-12-10 17:00 | youtube.com/shorts/Lx0C0kPdlp8 |
+| vf_85_goldguns | How to Get Fully Gold Guns in GTA 6 (Woodhatch, Capri) | 2026-12-10 17:00 | youtube.com/shorts/fpjjquW8J1E |
