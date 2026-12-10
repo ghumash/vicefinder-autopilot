@@ -85,3 +85,4 @@
 | vf_79_luchadormask | How to Get the Luchador Mask in GTA 6 (Hamlet Wrestler) | 2026-12-11 16:00 | youtube.com/shorts/e7PLPb6gn-c |
 | vf_81_gellhorntruck | Where to Find the Free Underwater Truck in GTA 6 (Port Gellhorn) | 2026-12-09 23:00 | youtube.com/shorts/JS29nAMPyX4 |
 | vf_82_sellfour | How to Make 4x Money Selling Supercars in GTA 6 (Randy) | 2026-12-09 23:00 | youtube.com/shorts/ykgtEOfjFek |
+| vf_80_hogstars | Where to Find the Bulletproof Gauntlet in GTA 6 (Hog Stars Garage) | 2026-12-11 21:00 | youtube.com/shorts/Ia_vWKE6Ez8 |
