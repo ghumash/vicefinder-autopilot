@@ -8,7 +8,7 @@
  "title": "How to Get Any Car Without a Key Cloner in GTA 6 (Tow Hook)",
  "script": "How to get any car without a Key Cloner in GTA 6. Find a pickup with a tow hook. Reverse into the car until it hooks on. Do not unhook it. Walk to the car and open the door. Drive away. Heads up, it has an advanced tracker, so pick a standard tracker car. No hook truck? Go to Little Cuba. Yasmani's pickup is parked behind his shop.",
  "sources": [
-  {"file": "src/a.mp4", "vf_asset": "ig_17913668007670377.mp4", "game": "0,600,1080,1320"}
+  {"file": "src/a.mp4", "vf_asset": "ig_17913668007670377.mp4", "game": "0,660,1080,1260"}
  ],
  "shots": [
   {"src": "src/a.mp4", "start": 0, "end": 2.5, "x": 960, "until": "Cloner"},
