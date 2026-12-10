@@ -1,0 +1,36 @@
+[0.5] It is good?
+[1.2] For sure.
+[12.9] Go!
+[13.6] Forget your gimmick area there!
+[18.7] Stop!
+[19.3] Turn around!
+[20.0] The whole area is off-limits!
+[23.7] Don't come any closer!
+[32.6] Not another step!
+[36.3] Mr.
+[36.6] McKittrick, we're here from the U10.
+[38.3] We're here now.
+[40.0] What do you want me to say, please?
+[41.9] Mr.
+[42.2] McKittrick.
+[46.5] Take them down, Peter.
+[48.4] They're standing strong again.
+[50.5] Take them down.
+[56.0] Take them down.
+[60.0] I'm going to go to the next one.
+[68.0] Oh, wow.
+[76.4] Oh, wow.
+[77.9] Oh, wow.
+[82.5] Oh, wow.
+[85.4] Oh, wow.
+[89.5] Hey, you okay, buddy?
+[95.9] Okay, buddy.
+[100.1] Okay.
+[102.9] Buddy.
+[104.9] Look, big guy.
+[106.5] You need to wait.
+[107.9] I'm gonna come looking for you.
+[111.3] Buddy.
+[125.9] Look for me.
+[132.0] Here.
+[133.2] Okay.

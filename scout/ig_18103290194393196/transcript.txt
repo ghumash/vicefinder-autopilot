@@ -1,0 +1,33 @@
+[0.4] Is this good?
+[1.1] For sure.
+[10.9] Don't forget your gear!
+[15.7] Stop!
+[16.3] Turn around!
+[16.7] All areas!
+[17.3] Off limits!
+[19.7] Don't come any closer!
+[27.1] Not another step!
+[30.3] Mr.
+[30.5] McKittred, we're airborne in 10.
+[32.3] We're going to have.
+[33.3] We're going to have to change the needs.
+[34.9] Mr.
+[35.2] McKittred.
+[38.7] Take him down.
+[40.3] Take him down.
+[42.1] Take him down.
+[60.0] Thank you.
+[55.8] Oh, my God.
+[78.1] Hey.
+[79.6] You okay, buddy?
+[79.8] Yes.
+[83.3] Okay.
+[85.8] Buddy.
+[85.5] Buddy.
+[87.4] Look, you got me the leash.
+[89.9] I'm gonna come looking for you.
+[91.4] Buddy?
+[105.4] Look for me.
+[110.0] Here.
+[110.8] Okay.
+[113.9] Thank you.

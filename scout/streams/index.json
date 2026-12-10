@@ -186,13 +186,14 @@
   "at": "2026-12-10T02:54:30+00:00"
  },
  "tw_2954681106": {
-  "until": 0,
+  "until": 1800,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "GRAND THEFT AUTO 6! Last Chapter! - !Beanie is BACK - !Emberville (Jan 7th!)",
   "url": "https://www.twitch.tv/videos/2954681106",
   "page": "https://www.twitch.tv/videos/2954681106",
-  "duration": 17962.0,
-  "errors": 2
+  "duration": 21429.0,
+  "errors": 2,
+  "at": "2026-12-10T20:54:27+00:00"
  }
 }
