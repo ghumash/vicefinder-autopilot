@@ -12,7 +12,7 @@
  "cut_bottom": 0,
  "hook": "Bulletproof *Gauntlet*",
  "title": "Where to Find the Bulletproof Gauntlet in GTA 6 (Hog Stars Garage)",
- "script": "Where to find the bulletproof Devil's Rope Gauntlet in GTA 6. Go to Ambrosia. The Hog Stars garage is a gang hideout, so come armed. Clear the garage and the office inside. You also get a legendary shotgun. Hop in the Gauntlet and drive to the Pay and Spray down the road. Register it for 8,500 dollars. Don't touch the windows at the mod shop, or you lose the armor.",
+ "script": "Where to find the bulletproof Gauntlet in GTA 6. Go to Ambrosia. The Hog Stars garage is a gang hideout, so come armed. Clear it out and grab the legendary shotgun. Drive the Gauntlet to the Pay and Spray down the road. Register it for 8,500 dollars. Never touch the windows at the mod shop.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -48,7 +48,7 @@
    "start": 30,
    "end": 32,
    "x": 960,
-   "until": "inside"
+   "until": "out"
   },
   {
    "src": "src/a.mp4",
@@ -73,10 +73,10 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 47,
-   "end": 49.5,
+   "start": 47.5,
+   "end": 50,
    "x": 960,
-   "until": "armor"
+   "until": "shop"
   }
  ],
  "cover": {
