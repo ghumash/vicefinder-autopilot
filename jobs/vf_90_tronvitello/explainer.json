@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Glowing *Tron* car",
+ "title": "How to Get the Tron Vitello in GTA 6 (Cyberlines Livery)",
+ "script": "How to get the glowing Tron Vitello in GTA 6. Go to north Gellhorn Raceway in the daytime. Find the car meet with two Vitellos. Take either one. Register it at a spray shop if you want to keep it. Then go to Euroform Automotive in downtown Vice City. Open customizable liveries and pick Cyberlines. Choose your glow color.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18120817055520491.mp4",
+   "game": "0,0,1080,1100"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 4,
+   "end": 6.5,
+   "x": 960,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1740,
+    3330
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "x": 960,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42.5,
+   "x": 960,
+   "until": "pick"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 960,
+   "until": "Choose"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51.5,
+   "x": 960,
+   "until": "end"
+  }
+ ],
+ "cover": {
+  "text": "GLOWING *TRON* CAR",
+  "badge": "VITELLO"
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/DgrwKNphNyH/"
+}

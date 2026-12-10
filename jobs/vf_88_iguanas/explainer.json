@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Permanent *Focus* boost",
+ "title": "How to Get Max Focus in GTA 6 (Iguana Contest, Port Gellhorn)",
+ "script": "How to get a permanent Focus boost in GTA 6. Go to the woods east of Port Gellhorn. Come by day. Follow the gunshots to three ecologists. Accept the wager. Shoot more iguanas than they do. Use focus mode to aim. Win, and you get your money back plus max Focus.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17886394224534652.mp4",
+   "game": "0,100,1080,1250"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 4,
+   "end": 5.9,
+   "x": 960,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2100,
+    2950
+   ],
+   "until": "Come"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 960,
+   "until": "Follow"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18.5,
+   "end": 20.5,
+   "x": 960,
+   "until": "Accept"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 36.8,
+   "x": 960,
+   "until": "Shoot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 37,
+   "end": 39,
+   "x": 960,
+   "until": "Use"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "Win"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "x": 960,
+   "until": "plus"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56.5,
+   "x": 960,
+   "until": "end"
+  }
+ ],
+ "cover": {
+  "text": "MAX *FOCUS* BOOST",
+  "badge": "PORT GELLHORN"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgxVbENxiv7/"
+}

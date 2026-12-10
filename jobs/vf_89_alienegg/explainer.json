@@ -1,0 +1,108 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "cut_bottom": 0,
+ "hook": "Max *stats* forever",
+ "title": "How to Max Your Stats in GTA 6 (Alien Easter Egg)",
+ "script": "How to max your stats in GTA 6. Bring Lucia. Drive to the abandoned radio tower in Grassrivers, before the bridge to the Keys. Break through the fence and enter the side door. Try the four digit codes on the steel door. Press the buttons until the lights turn blue, pull the lever, then put milk from the tank into the chamber. Carry the alien outside for permanent Health, Stamina and Focus.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17870546742675094.mp4",
+   "game": "0,0,1080,1350"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 66,
+   "x": 960,
+   "until": "6"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 7,
+   "end": 9,
+   "x": 960,
+   "until": "Drive"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2600,
+    5200
+   ],
+   "until": "Break"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "x": 960,
+   "until": "enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "x": 960,
+   "until": "Try"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27.5,
+   "x": 960,
+   "until": "Press"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "x": 960,
+   "until": "pull"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 42.5,
+   "end": 44.5,
+   "x": 960,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48.5,
+   "x": 960,
+   "until": "Carry"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 57.5,
+   "x": 960,
+   "until": "for"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 67,
+   "x": 960,
+   "until": "end"
+  }
+ ],
+ "cover": {
+  "text": "MAX ALL *STATS*",
+  "badge": "ALIEN EGG"
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DgtAegCNBZc/"
+}
