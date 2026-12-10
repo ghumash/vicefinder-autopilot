@@ -1,0 +1,291 @@
+{
+ "key": "e8b8f6adb618",
+ "tempo": 0.948,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.04
+  },
+  {
+   "word": "to",
+   "start": 0.02,
+   "end": 0.14
+  },
+  {
+   "word": "get",
+   "start": 0.14,
+   "end": 0.24
+  },
+  {
+   "word": "fully",
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "word": "gold",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "word": "guns",
+   "start": 0.6,
+   "end": 0.88
+  },
+  {
+   "word": "in",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "word": "GTA",
+   "start": 1.04,
+   "end": 1.38
+  },
+  {
+   "word": "6.",
+   "start": 1.38,
+   "end": 1.9
+  },
+  {
+   "word": "Go",
+   "start": 1.86,
+   "end": 2
+  },
+  {
+   "word": "to",
+   "start": 2,
+   "end": 2.12
+  },
+  {
+   "word": "Woodhatch",
+   "start": 2.12,
+   "end": 2.44
+  },
+  {
+   "word": "in",
+   "start": 2.44,
+   "end": 2.56
+  },
+  {
+   "word": "Capri.",
+   "start": 2.56,
+   "end": 3
+  },
+  {
+   "word": "Talk",
+   "start": 2.98,
+   "end": 3.14
+  },
+  {
+   "word": "to",
+   "start": 3.14,
+   "end": 3.28
+  },
+  {
+   "word": "the",
+   "start": 3.28,
+   "end": 3.4
+  },
+  {
+   "word": "clerk,",
+   "start": 3.4,
+   "end": 3.76
+  },
+  {
+   "word": "open",
+   "start": 3.76,
+   "end": 3.86
+  },
+  {
+   "word": "the",
+   "start": 3.86,
+   "end": 3.98
+  },
+  {
+   "word": "menu",
+   "start": 3.98,
+   "end": 4.28
+  },
+  {
+   "word": "and",
+   "start": 4.28,
+   "end": 4.4
+  },
+  {
+   "word": "pick",
+   "start": 4.4,
+   "end": 4.54
+  },
+  {
+   "word": "your",
+   "start": 4.54,
+   "end": 4.66
+  },
+  {
+   "word": "gun.",
+   "start": 4.66,
+   "end": 4.92
+  },
+  {
+   "word": "Go",
+   "start": 4.96,
+   "end": 5.14
+  },
+  {
+   "word": "to",
+   "start": 5.14,
+   "end": 5.24
+  },
+  {
+   "word": "Colors,",
+   "start": 5.24,
+   "end": 5.64
+  },
+  {
+   "word": "then",
+   "start": 5.64,
+   "end": 5.72
+  },
+  {
+   "word": "the",
+   "start": 5.72,
+   "end": 5.84
+  },
+  {
+   "word": "Exclusive",
+   "start": 5.84,
+   "end": 6.18
+  },
+  {
+   "word": "tab.",
+   "start": 6.18,
+   "end": 6.64
+  },
+  {
+   "word": "Buy",
+   "start": 6.64,
+   "end": 6.74
+  },
+  {
+   "word": "gold",
+   "start": 6.74,
+   "end": 6.94
+  },
+  {
+   "word": "plating",
+   "start": 6.94,
+   "end": 7.16
+  },
+  {
+   "word": "for",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "word": "every",
+   "start": 7.32,
+   "end": 7.52
+  },
+  {
+   "word": "part",
+   "start": 7.52,
+   "end": 7.68
+  },
+  {
+   "word": "of",
+   "start": 7.68,
+   "end": 7.82
+  },
+  {
+   "word": "the",
+   "start": 7.82,
+   "end": 7.88
+  },
+  {
+   "word": "gun.",
+   "start": 7.88,
+   "end": 8.12
+  },
+  {
+   "word": "Some",
+   "start": 8.24,
+   "end": 8.4
+  },
+  {
+   "word": "guides",
+   "start": 8.4,
+   "end": 8.58
+  },
+  {
+   "word": "say",
+   "start": 8.58,
+   "end": 8.76
+  },
+  {
+   "word": "you",
+   "start": 8.76,
+   "end": 8.88
+  },
+  {
+   "word": "may",
+   "start": 8.88,
+   "end": 9.02
+  },
+  {
+   "word": "need",
+   "start": 9.02,
+   "end": 9.16
+  },
+  {
+   "word": "range",
+   "start": 9.16,
+   "end": 9.38
+  },
+  {
+   "word": "medals",
+   "start": 9.38,
+   "end": 9.56
+  },
+  {
+   "word": "first.",
+   "start": 9.56,
+   "end": 10.02
+  },
+  {
+   "word": "Other",
+   "start": 10,
+   "end": 10.164
+  },
+  {
+   "word": "stores",
+   "start": 10.164,
+   "end": 10.36
+  },
+  {
+   "word": "sell",
+   "start": 10.36,
+   "end": 10.54
+  },
+  {
+   "word": "pink",
+   "start": 10.54,
+   "end": 10.82
+  },
+  {
+   "word": "and",
+   "start": 10.82,
+   "end": 10.98
+  },
+  {
+   "word": "leopard",
+   "start": 10.98,
+   "end": 11.16
+  },
+  {
+   "word": "print.",
+   "start": 11.16,
+   "end": 11.88
+  }
+ ]
+}
