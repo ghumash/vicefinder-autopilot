@@ -89,3 +89,4 @@
 | vf_83_hookcar | How to Get Any Car Without a Key Cloner in GTA 6 (Tow Hook) | 2026-12-12 11:00 | youtube.com/shorts/E7w4vIZahT0 |
 | vf_84_bunnypj | How to Get Lucia's Secret Bunny Pajamas in GTA 6 (Freddie's Bunker) | 2026-12-10 17:00 | youtube.com/shorts/Lx0C0kPdlp8 |
 | vf_85_goldguns | How to Get Fully Gold Guns in GTA 6 (Woodhatch, Capri) | 2026-12-10 17:00 | youtube.com/shorts/fpjjquW8J1E |
+| vf_87_pinkgrowler | Where to Find Vanessa's Pink Growler in GTA 6 (La Perle) | 2026-12-10 20:00 | youtube.com/shorts/zDIAHeYdewQ |
