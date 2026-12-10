@@ -1,22 +1,20 @@
 {
- "ok": false,
- "errors": [
-  "15. голос обрывается на звуке (последние 50 мс -30 дБ при речи -21) - слово срезано"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
-  "5. кусок исходника показан второй раз: ['13.1 с']"
+  "5. кусок исходника показан второй раз: ['13.6 с']"
  ],
  "info": {
-  "duration": 13.8,
-  "wps": 4.87,
-  "voice_tempo": 1.084,
-  "lufs": -14.0,
-  "true_peak": -1.4,
+  "duration": 14.4,
+  "wps": 4.86,
+  "voice_tempo": 1.089,
+  "lufs": -14.1,
+  "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
    "luma": 136,
    "contrast": 81,
-   "sharp": 1013
+   "sharp": 1010
   },
   "watermark": {
    "text": "@VICEFINDER",

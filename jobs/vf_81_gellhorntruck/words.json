@@ -1,15 +1,15 @@
 {
- "key": "c12ae15d06da",
- "tempo": 1.084,
+ "key": "ae60e448c5b9",
+ "tempo": 1.089,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.1
+   "end": 0.04
   },
   {
    "word": "to",
-   "start": 0.1,
+   "start": 0.04,
    "end": 0.16
   },
   {
@@ -20,267 +20,282 @@
   {
    "word": "a",
    "start": 0.28,
-   "end": 0.42
+   "end": 0.4
   },
   {
    "word": "free",
-   "start": 0.42,
+   "start": 0.4,
    "end": 0.5
   },
   {
    "word": "truck",
    "start": 0.5,
-   "end": 0.74
+   "end": 0.72
   },
   {
    "word": "that",
-   "start": 0.74,
-   "end": 0.98
+   "start": 0.72,
+   "end": 0.94
   },
   {
    "word": "drives",
-   "start": 0.98,
-   "end": 1.26
+   "start": 0.94,
+   "end": 1.24
   },
   {
    "word": "underwater",
-   "start": 1.26,
-   "end": 1.66
+   "start": 1.24,
+   "end": 1.68
   },
   {
    "word": "in",
-   "start": 1.66,
-   "end": 1.98
+   "start": 1.68,
+   "end": 1.96
   },
   {
    "word": "GTA",
-   "start": 1.98,
-   "end": 2.36
+   "start": 1.96,
+   "end": 2.34
   },
   {
    "word": "6.",
-   "start": 2.36,
+   "start": 2.34,
    "end": 2.84
   },
   {
    "word": "Go",
    "start": 2.84,
-   "end": 2.96
+   "end": 2.92
   },
   {
    "word": "to",
-   "start": 2.96,
-   "end": 3.06
+   "start": 2.92,
+   "end": 3.04
   },
   {
    "word": "Port",
-   "start": 3.06,
-   "end": 3.22
+   "start": 3.04,
+   "end": 3.2
   },
   {
    "word": "Gellhorn.",
-   "start": 3.22,
-   "end": 3.76
+   "start": 3.2,
+   "end": 3.72
   },
   {
    "word": "Look",
-   "start": 3.76,
-   "end": 3.88
+   "start": 3.72,
+   "end": 3.84
   },
   {
    "word": "for",
-   "start": 3.88,
-   "end": 4.02
+   "start": 3.84,
+   "end": 3.98
   },
   {
    "word": "the",
-   "start": 4.02,
-   "end": 4.1
+   "start": 3.98,
+   "end": 4.06
   },
   {
    "word": "white",
-   "start": 4.04,
-   "end": 4.28
+   "start": 4.0,
+   "end": 4.26
   },
   {
    "word": "fence",
-   "start": 4.28,
-   "end": 4.54
+   "start": 4.26,
+   "end": 4.48
   },
   {
    "word": "with",
-   "start": 4.54,
-   "end": 4.68
+   "start": 4.48,
+   "end": 4.66
   },
   {
    "word": "a",
-   "start": 4.68,
-   "end": 4.76
+   "start": 4.66,
+   "end": 4.72
   },
   {
    "word": "boat",
-   "start": 4.76,
-   "end": 4.92
+   "start": 4.72,
+   "end": 4.88
   },
   {
    "word": "in",
-   "start": 4.92,
-   "end": 5.06
+   "start": 4.88,
+   "end": 5.02
   },
   {
    "word": "the",
-   "start": 5.06,
-   "end": 5.12
+   "start": 5.02,
+   "end": 5.08
   },
   {
    "word": "garden.",
-   "start": 5.12,
-   "end": 5.52
+   "start": 5.08,
+   "end": 5.5
   },
   {
    "word": "Jump",
-   "start": 5.52,
-   "end": 5.7
+   "start": 5.5,
+   "end": 5.66
   },
   {
    "word": "over",
-   "start": 5.7,
-   "end": 5.94
+   "start": 5.66,
+   "end": 5.9
   },
   {
    "word": "it.",
-   "start": 5.94,
-   "end": 6.12
+   "start": 5.9,
+   "end": 6.06
   },
   {
    "word": "The",
-   "start": 5.96,
-   "end": 6.26
+   "start": 6.04,
+   "end": 6.2
   },
   {
    "word": "teal",
-   "start": 6.26,
-   "end": 6.42
+   "start": 6.2,
+   "end": 6.36
   },
   {
    "word": "truck",
-   "start": 6.42,
-   "end": 6.62
+   "start": 6.36,
+   "end": 6.56
   },
   {
    "word": "is",
-   "start": 6.62,
-   "end": 6.78
+   "start": 6.56,
+   "end": 6.72
   },
   {
    "word": "parked",
-   "start": 6.78,
-   "end": 7
+   "start": 6.72,
+   "end": 6.94
   },
   {
    "word": "under",
-   "start": 7,
-   "end": 7.2
+   "start": 6.94,
+   "end": 7.14
   },
   {
    "word": "the",
-   "start": 7.2,
-   "end": 7.3
+   "start": 7.14,
+   "end": 7.24
   },
   {
    "word": "house.",
-   "start": 7.3,
-   "end": 7.7
+   "start": 7.24,
+   "end": 7.68
   },
   {
    "word": "It",
-   "start": 7.32,
-   "end": 7.82
+   "start": 7.56,
+   "end": 7.74
   },
   {
    "word": "has",
-   "start": 7.82,
-   "end": 7.9
+   "start": 7.74,
+   "end": 7.84
   },
   {
    "word": "a",
-   "start": 7.9,
-   "end": 8
+   "start": 7.84,
+   "end": 7.94
   },
   {
    "word": "standard",
-   "start": 8,
-   "end": 8.28
+   "start": 7.94,
+   "end": 8.2
   },
   {
    "word": "tracker,",
-   "start": 8.28,
-   "end": 8.54
+   "start": 8.2,
+   "end": 8.52
   },
   {
    "word": "so",
-   "start": 8.54,
-   "end": 8.78
+   "start": 8.52,
+   "end": 8.7
   },
   {
    "word": "use",
-   "start": 8.78,
-   "end": 8.96
+   "start": 8.7,
+   "end": 8.86
   },
   {
    "word": "the",
-   "start": 8.96,
-   "end": 9.12
+   "start": 8.86,
+   "end": 9.02
   },
   {
    "word": "key",
-   "start": 9.12,
-   "end": 9.24
+   "start": 9.02,
+   "end": 9.14
   },
   {
    "word": "cloner.",
-   "start": 9.24,
-   "end": 9.76
+   "start": 9.14,
+   "end": 9.64
   },
   {
    "word": "Then",
-   "start": 9.76,
-   "end": 9.86
+   "start": 9.64,
+   "end": 9.74
   },
   {
    "word": "register",
-   "start": 9.86,
-   "end": 10.24
+   "start": 9.74,
+   "end": 10.08
   },
   {
    "word": "it",
-   "start": 10.24,
-   "end": 10.44
+   "start": 10.08,
+   "end": 10.3
   },
   {
    "word": "at",
-   "start": 10.44,
-   "end": 10.52
+   "start": 10.3,
+   "end": 10.38
   },
   {
    "word": "a",
-   "start": 10.52,
-   "end": 10.58
+   "start": 10.38,
+   "end": 10.42
   },
   {
    "word": "Pay",
-   "start": 10.58,
-   "end": 10.73
+   "start": 10.42,
+   "end": 10.57
   },
   {
    "word": "and",
-   "start": 10.73,
-   "end": 10.88
+   "start": 10.57,
+   "end": 10.72
   },
   {
    "word": "Spray.",
-   "start": 10.88,
-   "end": 11.5
+   "start": 10.72,
+   "end": 11.12
+  },
+  {
+   "word": "It",
+   "start": 11.12,
+   "end": 11.24
+  },
+  {
+   "word": "is",
+   "start": 11.24,
+   "end": 11.36
+  },
+  {
+   "word": "yours.",
+   "start": 11.36,
+   "end": 12.14
   }
  ]
 }
