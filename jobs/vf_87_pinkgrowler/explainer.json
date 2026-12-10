@@ -1,30 +1,110 @@
 {
- "voice": {"engine": "kokoro", "id": "am_puck", "wps": 5.0, "bass": 7, "max_pause": 0.08},
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
  "layout": "full",
  "music": "@/assets/music/hypnosis.mp3",
  "music_gap": 17,
  "cut_bottom": 0,
  "hook": "Free *pink* Growler",
  "title": "Where to Find Vanessa's Pink Growler in GTA 6 (La Perle)",
- "script": "How to get Vanessa's pink Growler in GTA 6. In your apartment, find the dog photo named Muffins. Then a drawing with a crown, and flip it: class of 15. On the laptop, enter Muffins, Queen, 15. The unknown email gives the garage code. Go to La Perle. Find Auntie's Place, across from a tattoo shop. Enter 92665 at the keypad under the pink bow. Inside, a free pink Growler. Claim it before Chapter 3 ends.",
+ "script": "How to get Vanessa's pink Growler in GTA 6. In your apartment, find the dog photo named Muffins. Flip the dog drawing: class of 15. On the laptop, enter Muffins, Queen, 15. The email gives the garage code. Go to La Perle. Find Auntie's Place, by a tattoo shop. Enter 92665 at the keypad under the pink bow. Inside, a free pink Growler. Claim it before Chapter 3 ends.",
  "sources": [
-  {"file": "src/a.mp4", "vf_asset": "ig_17946536454389389.mp4", "game": "0,440,1080,1100"}
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17946536454389389.mp4",
+   "game": "0,440,1080,1100"
+  }
  ],
  "shots": [
-  {"src": "src/a.mp4", "start": 0, "end": 2, "until": "6"},
-  {"src": "src/a.mp4", "start": 2.5, "end": 4.5, "until": "Muffins"},
-  {"src": "src/a.mp4", "start": 10, "end": 12, "until": "flip"},
-  {"src": "src/a.mp4", "start": 15, "end": 17.5, "until": "laptop"},
-  {"src": "src/a.mp4", "start": 22, "end": 24, "until": "unknown"},
-  {"src": "src/a.mp4", "start": 29, "end": 31, "until": "Go"},
-  {"map": "@/assets/map/leonida.jpg", "pin": [3925, 3668], "until": "Find"},
-  {"src": "src/a.mp4", "start": 43, "end": 45, "until": "across"},
-  {"src": "src/a.mp4", "start": 45.5, "end": 47.5, "until": "Enter"},
-  {"src": "src/a.mp4", "start": 52, "end": 53.8, "until": "keypad"},
-  {"src": "src/a.mp4", "start": 49, "end": 50.8, "until": "Inside"},
-  {"src": "src/a.mp4", "start": 55, "end": 57.5, "until": "Claim"},
-  {"src": "src/a.mp4", "start": 58, "end": 60, "until": "ends"}
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "6"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 2.5,
+   "end": 4.5,
+   "until": "Flip"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "until": "class"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17.5,
+   "until": "On"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 31,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3925,
+    3668
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "until": "across"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 45.5,
+   "end": 47.5,
+   "until": "Enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 53.8,
+   "until": "keypad"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 50.8,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 57.5,
+   "until": "Claim"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 58,
+   "end": 59.8,
+   "until": "ends"
+  }
  ],
- "cover": {"text": "FREE *PINK* PORSCHE", "badge": "LA PERLE"},
+ "cover": {
+  "text": "FREE *PINK* PORSCHE",
+  "badge": "LA PERLE"
+ },
  "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DgvDVj3IcEa/"
 }
