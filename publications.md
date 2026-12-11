@@ -90,3 +90,6 @@
 | vf_84_bunnypj | How to Get Lucia's Secret Bunny Pajamas in GTA 6 (Freddie's Bunker) | 2026-12-10 17:00 | youtube.com/shorts/Lx0C0kPdlp8 |
 | vf_85_goldguns | How to Get Fully Gold Guns in GTA 6 (Woodhatch, Capri) | 2026-12-10 17:00 | youtube.com/shorts/fpjjquW8J1E |
 | vf_87_pinkgrowler | Where to Find Vanessa's Pink Growler in GTA 6 (La Perle) | 2026-12-10 20:00 | youtube.com/shorts/zDIAHeYdewQ |
+| vf_88_iguanas | How to Get Max Focus in GTA 6 (Iguana Contest, Port Gellhorn) | 2026-12-10 23:00 | youtube.com/shorts/rZ-PRhHw84Y |
+| vf_89_alienegg | How to Max Your Stats in GTA 6 (Alien Easter Egg) | 2026-12-10 23:00 | youtube.com/shorts/8gyDYQ-vqsU |
+| vf_90_tronvitello | How to Get the Tron Vitello in GTA 6 (Cyberlines Livery) | 2026-12-10 23:00 | youtube.com/shorts/Abka6CsRFwM |
