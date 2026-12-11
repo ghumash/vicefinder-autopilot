@@ -4,10 +4,19 @@
   "youtube": {
    "subscriberCount": 17,
    "viewCount": 86414,
-   "videoCount": 86
+   "videoCount": 87
   }
  },
  "youtube": [
+  {
+   "id": "e7PLPb6gn-c",
+   "title": "How to Get the Luchador Mask in GTA 6 (Hamlet Wrestler)",
+   "published": "2026-12-11T21:00:16Z",
+   "privacy": "public",
+   "views_public": 57,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Bia696EfGqM",
    "title": "Where to Find the Bulletproof Stallion in GTA 6 (Ambrosia)",
@@ -94,7 +103,7 @@
    "title": "Where to Find Vanessa's Pink Growler in GTA 6 (La Perle)",
    "published": "2026-12-11T01:00:04Z",
    "privacy": "public",
-   "views_public": 1132,
+   "views_public": 1114,
    "likes": 4,
    "comments": 0
   },
@@ -193,8 +202,8 @@
    "title": "Where to Find a Penthouse Luxury Watch in GTA 6 (Vice Beach)",
    "published": "2026-12-09T22:00:33Z",
    "privacy": "public",
-   "views_public": 839,
-   "likes": 12,
+   "views_public": 847,
+   "likes": 13,
    "comments": 0
   },
   {
@@ -204,15 +213,6 @@
    "privacy": "public",
    "views_public": 417,
    "likes": 5,
-   "comments": 0
-  },
-  {
-   "id": "e7PLPb6gn-c",
-   "title": "How to Get the Luchador Mask in GTA 6 (Hamlet Wrestler)",
-   "published": "2026-12-11T21:00:00Z",
-   "privacy": "private",
-   "views_public": 0,
-   "likes": 0,
    "comments": 0
   },
   {
@@ -508,8 +508,8 @@
    "title": "How to Meet Randy in GTA 6 (Car Service, Chapter 3)",
    "published": "2026-12-01T19:00:25Z",
    "privacy": "public",
-   "views_public": 5273,
-   "likes": 38,
+   "views_public": 5320,
+   "likes": 39,
    "comments": 0
   },
   {
@@ -857,15 +857,24 @@
  ],
  "instagram_account": {
   "followers_count": 7,
-  "media_count": 68
+  "media_count": 69
  },
  "instagram": [
+  {
+   "id": "17903033850397322",
+   "url": "https://www.instagram.com/reel/Dg0pCfRMoR0/",
+   "folder": "vf_67_hurricane",
+   "published": "2026-12-11T20:58:58+0000",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "18136411325510507",
    "url": "https://www.instagram.com/reel/Dg0frgnpiYw/",
    "folder": "vf_66_copsraid",
    "published": "2026-12-11T19:37:01+0000",
-   "views": 0,
+   "views": 160,
    "likes": 0,
    "comments": 0
   },
@@ -874,8 +883,8 @@
    "url": "https://www.instagram.com/reel/Dg0WZOgpKjH/",
    "folder": "vf_64_kalaga",
    "published": "2026-12-11T18:15:54+0000",
-   "views": 1100,
-   "likes": 20,
+   "views": 1420,
+   "likes": 25,
    "comments": 0
   },
   {
@@ -883,8 +892,8 @@
    "url": "https://www.instagram.com/reel/Dg0NANXOGSF/",
    "folder": "vf_60_cypher",
    "published": "2026-12-11T16:53:46+0000",
-   "views": 552,
-   "likes": 20,
+   "views": 625,
+   "likes": 21,
    "comments": 0
   },
   {
@@ -892,8 +901,8 @@
    "url": "https://www.instagram.com/reel/Dg0DmKMBYPg/",
    "folder": "vf_59_pinkdevanity",
    "published": "2026-12-11T15:31:37+0000",
-   "views": 1011,
-   "likes": 16,
+   "views": 1202,
+   "likes": 18,
    "comments": 0
   },
   {
@@ -928,7 +937,7 @@
    "url": "https://www.instagram.com/reel/DgyeDCvpsGb/",
    "folder": "vf_62_midlife",
    "published": "2026-12-11T00:44:18+0000",
-   "views": 1700,
+   "views": 1702,
    "likes": 32,
    "comments": 0
   },
@@ -964,7 +973,7 @@
    "url": "https://www.instagram.com/reel/DgxxYUWzbYw/",
    "folder": "vf_54_schafter",
    "published": "2026-12-10T18:13:57+0000",
-   "views": 1530,
+   "views": 1532,
    "likes": 33,
    "comments": 0
   },
@@ -973,7 +982,7 @@
    "url": "https://www.instagram.com/reel/Dgxn_C8vKl9/",
    "folder": "vf_53_contender",
    "published": "2026-12-10T16:51:52+0000",
-   "views": 1483,
+   "views": 1491,
    "likes": 36,
    "comments": 0
   },
@@ -1009,7 +1018,7 @@
    "url": "https://www.instagram.com/reel/DgwCQRQobkp/",
    "folder": "vf_47_bunkertank",
    "published": "2026-12-10T02:02:57+0000",
-   "views": 142,
+   "views": 145,
    "likes": 0,
    "comments": 0
   },
@@ -1018,7 +1027,7 @@
    "url": "https://www.instagram.com/reel/Dgv5IAyhOYk/",
    "folder": "vf_46_gloves",
    "published": "2026-12-10T00:43:11+0000",
-   "views": 2698,
+   "views": 2700,
    "likes": 40,
    "comments": 0
   },
@@ -1135,7 +1144,7 @@
    "url": "https://www.instagram.com/reel/DgswsZtArYa/",
    "folder": "vf_30_snapuse",
    "published": "2026-12-08T19:31:44+0000",
-   "views": 1548,
+   "views": 1549,
    "likes": 8,
    "comments": 0
   },
@@ -1180,7 +1189,7 @@
    "url": "https://www.instagram.com/reel/Dgq7RW2hRDA/",
    "folder": "vf_26_bankbackdoor",
    "published": "2026-12-08T02:25:46+0000",
-   "views": 1476,
+   "views": 1477,
    "likes": 8,
    "comments": 0
   },
@@ -1207,7 +1216,7 @@
    "url": "https://www.instagram.com/reel/Dgqeb_1h4n3/",
    "folder": "vf_23_thraxgate",
    "published": "2026-12-07T22:13:45+0000",
-   "views": 1588,
+   "views": 1592,
    "likes": 16,
    "comments": 0
   },
@@ -1225,7 +1234,7 @@
    "url": "https://www.instagram.com/reel/DgqLtu7NZZy/",
    "folder": "vf_21_noflushertags",
    "published": "2026-12-07T19:30:10+0000",
-   "views": 1735,
+   "views": 1737,
    "likes": 17,
    "comments": 0
   },
@@ -1279,7 +1288,7 @@
    "url": "https://www.instagram.com/reel/DgoL45aBKes/",
    "folder": "vf_15_sneakthief",
    "published": "2026-12-07T00:53:13+0000",
-   "views": 2149,
+   "views": 2150,
    "likes": 20,
    "comments": 0
   },
@@ -1288,7 +1297,7 @@
    "url": "https://www.instagram.com/reel/DgoCmwkhAjl/",
    "folder": "vf_14_noflusher",
    "published": "2026-12-06T23:32:05+0000",
-   "views": 3719,
+   "views": 3726,
    "likes": 46,
    "comments": 0
   },
@@ -1351,7 +1360,7 @@
    "url": "https://www.instagram.com/reel/DgnBcpKh4Vv/",
    "folder": "vf_05_ferrari",
    "published": "2026-12-06T14:02:43+0000",
-   "views": 2373,
+   "views": 2376,
    "likes": 37,
    "comments": 0
   },
@@ -1450,7 +1459,7 @@
    "url": "https://www.instagram.com/reel/DgjMS8wpwLf/",
    "folder": "vf_49_scuba",
    "published": "2026-12-05T02:20:34+0000",
-   "views": 2312,
+   "views": 2321,
    "likes": 10,
    "comments": 0
   },
