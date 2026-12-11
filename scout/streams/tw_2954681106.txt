@@ -3300,3 +3300,450 @@
 [14395.5] Suspect is carrying a handgun.
 [14398.0] Copy.
 [14398.4] Only has to be advised to be able to get the gun.
+[14400.0] We're looking for a...
+[14400.9] ...Ocean Beach.
+[14402.9] Suspect has taken a left off Thompson Avenue.
+[14406.0] Suspect currently approaching Gazzmina Boulevard.
+[14410.4] Suspects have multiple bags.
+[14412.7] Contents unclear.
+[14418.4] Wait, wait, wait.
+[14420.3] We might have the momentum.
+[14420.6] We're looking for a...
+[14422.6] ...just out of here.
+[14427.4] One suspect spotted in Ocean.
+[14430.0] I'm on the beach, new sign of additional suspect.
+[14432.7] Dispatch, we are airborne.
+[14434.9] Okay, that's where you're supporting us.
+[14438.4] Man, I went through the worst frickin' areas, dude.
+[14440.5] I went to the worst areas!
+[14442.4] I went to like dead ends and construction shit and just like...
+[14444.5] Okay, next time, plan an escape route.
+[14447.6] For the love of God, plan an escape route.
+[14449.5] I don't even know where I'm going!
+[14452.4] I'm like stuck in Vice City.
+[14453.9] Okay.
+[14454.6] Jesus.
+[14461.9] Is that a highway?
+[14464.0] No.
+[14463.9] Here, let's do this.
+[14464.2] Let's do this.
+[14464.5] Let's do this.
+[14465.4] Let's do this.
+[14466.1] Go over there.
+[14467.2] There we go.
+[14468.5] Great.
+[14468.5] Great.
+[14468.8] There it is.
+[14470.3] Maybe too late.
+[14470.4] Fire!
+[14474.6] God, this would have been so perfect if I actually knew where
+[14476.6] I was going.
+[14478.6] And actually, probably should use a bike next time, too.
+[14482.9] Use a bike next time.
+[14484.7] All right.
+[14484.5] We're good.
+[14485.6] What do we got?
+[14485.5] Maybe.
+[14486.3] Let's go.
+[14490.0] This car is pretty impressive.
+[14504.8] What the hell is going on up there?
+[14508.0] Was it spike strips?
+[14508.8] What was that?
+[14510.3] Suspect approaching at all drive.
+[14525.3] Get the suspect.
+[14526.3] Hold on, Freddy.
+[14526.8] Dude, look at our engine.
+[14529.6] What are you doing?
+[14532.2] Air 2 is running slow.
+[14532.8] You've got to head back to the fleet.
+[14535.3] Air 4, down for a reason.
+[14540.3] Let's go.
+[14566.6] I can't get out.
+[14571.9] I literally can't get out.
+[14579.2] I was hitting triangle.
+[14580.7] I couldn't get out.
+[14581.7] It would not let me leave the car.
+[14591.3] Wow.
+[14592.4] We've got a lot of bugs today.
+[14594.3] I guess the doors are too, I don't know, maybe the doors
+[14595.8] are too damaged or something.
+[14597.4] Like, I don't know, but that was weird, man.
+[14600.1] That didn't feel good.
+[14601.5] Did they steal our stuff?
+[14603.6] Is it somewhere?
+[14604.5] or did I just lose all that shit?
+[14608.7] Is it still in the car?
+[14613.8] No, they impounded it.
+[14616.5] Goddamn.
+[14617.2] We just lost like 40 grand because of that shit.
+[14623.1] I wasn't even aware that could happen.
+[14625.8] I would have gotten out of the car much earlier if I
+[14628.0] even knew that was a thing.
+[14629.8] Goddamn it.
+[14631.3] More like 100K?
+[14631.4] No, I think Jason took most of it.
+[14634.2] Jason took most of it.
+[14635.0] So we got like 40-ish K, I think.
+[14639.5] God damn it, dude.
+[14644.1] Very frustrating.
+[14644.9] Okay, so next time we need to not, we need to get
+[14647.1] out of the car before it gets destroyed.
+[14649.9] I'm sure it would have let me get out before it was
+[14651.9] destroyed.
+[14652.7] Like, there's no way you just get stuck in a car permanently.
+[14654.8] So it had to have been that there was enough damage and
+[14657.9] the car was flagged as you are dead.
+[14661.3] Yeah, bummer.
+[14661.6] Okay.
+[14664.6] Live and learn.
+[14667.4] I'm going to do a lot of that lately in this game.
+[14670.2] Okay, let's do this.
+[14674.8] What's up?
+[14678.0] Hey, babe.
+[14679.0] Where you at?
+[14680.0] Want to hang out?
+[14681.0] I'm there, baby.
+[14683.7] They also just started us right next to this place.
+[14685.0] We're going to rob this place real quick.
+[14687.6] Because we can't.
+[14690.1] Yeah.
+[14695.2] I'm feeling Robbie.
+[14720.0] God damn it.
+[14723.4] Had to be a hero, didn't you?
+[14725.5] You had to be a hero!
+[14734.9] Oh Jason, hi.
+[14736.2] Perfect.
+[14755.4] Oh Oh, whoa.
+[14769.3] Oh, you got a big seat here.
+[14772.5] Oh, crap.
+[14773.3] What the hell?
+[14774.1] Where's the safe?
+[14784.6] Did I miss a room in the back?
+[14786.0] Must have missed a room in the back.
+[14796.0] Not this safe.
+[14798.7] Not this safe.
+[14808.2] Not really good.
+[14811.3] That was weird.
+[14814.5] It didn't work at all.
+[14816.8] The safe is in the lobby with the man with you?
+[14845.9] What's this?
+[14853.8] What's this?
+[14860.6] Damnit!
+[14861.5] Dispatch, I lost visual.
+[14863.6] Copy, no visual.
+[14865.0] I'm oh responding units be on the lookout oh it's the helicopter
+[14925.1] Wait, did that work?
+[14927.2] Did we just get them before they called us in?
+[14929.6] Is that a thing?
+[14939.6] Okay, this has been hilarious.
+[14951.5] A golf ball.
+[14952.2] Pick up a golf ball.
+[14954.5] 412, come in.
+[14955.5] Are you there?
+[14963.6] An officer in the area has gone silent.
+[14968.4] Do I have a...
+[14971.5] 412 is unresponsive.
+[14975.8] No!
+[14976.6] No!
+[14977.3] No!
+[14979.0] Oh, I love that so much.
+[14988.8] I love that so much.
+[14994.6] Okay.
+[14994.8] Okay, let's do this.
+[14997.4] Oh, cardio workout window open.
+[14998.4] Nice.
+[15000.8] always fun.
+[15003.2] There was a ladder you walked past?
+[15004.3] Well, that wouldn't have been nearly as fun, though, would it?
+[15006.8] Yeah.
+[15011.7] Okay.
+[15015.0] Let's see.
+[15018.5] Let's get all this cleared.
+[15023.6] Ah, nice.
+[15026.7] Okay.
+[15027.6] Now we're going to do this.
+[15030.0] Hello?
+[15031.5] Hey, Gasmani.
+[15034.9] I got some time right now.
+[15035.8] Anything you recommend I do with it?
+[15037.6] Sorry, Papo.
+[15040.2] Nothing right now.
+[15039.8] No.
+[15041.5] Good enough.
+[15043.5] Put your leg down on the trouble.
+[15045.6] So the car is going to be fine.
+[15047.5] I'm going to go to the car.
+[15049.5] I'm going to go to the car.
+[15051.5] I'm going to go to the car.
+[15053.7] I'm going to go to the car.
+[15057.2] I'm going to go to the car.
+[15058.0] Put your leg down on the trouble, Solar.
+[15065.5] You're good to go.
+[15066.8] I'll get you next time, though.
+[15069.5] Oh, thanks.
+[15071.1] I'll get you next time, though.
+[15072.1] Okay.
+[15074.2] Jeez.
+[15077.2] Okay.
+[15080.4] Gonna bring you.
+[15086.0] Hold on, matey.
+[15089.2] I'll get you next time, Gadget.
+[15094.0] Thanks for your loyalty or whatever.
+[15098.8] Thanks for your loyalty or whatever.
+[15100.6] Did he really put on the top?
+[15101.4] No.
+[15101.1] Okay.
+[15101.2] There we go.
+[15105.8] Not Dr.
+[15106.7] Claw.
+[15108.4] Whoa.
+[15114.4] Cool.
+[15119.4] That's pretty fly.
+[15120.4] There's a lot of cool art in this game What a throwback
+[15124.9] co?
+[15125.1] Oh, I was just reading something someone said in chat that was
+[15128.1] chat gets that one Okay So what is the let's go do
+[15138.0] a robbery?
+[15138.8] I can't do a bank robbery right now So what are I
+[15142.1] want to I want to do one get like a good successful
+[15144.3] robbery so what's a good place we could do we could hit
+[15149.6] a bank and just do the non-vault stuff.
+[15156.0] Let's do that.
+[15160.0] We're going to go down to this vault, and we'll just get
+[15162.5] the tellers and stuff.
+[15163.6] That'll still be like 30, 40K, right?
+[15167.0] Pretty good.
+[15167.8] And we'll wait until Yosemite has another...
+[15170.4] Oh, question.
+[15172.3] can the truck still be driving around even if yasmani doesn't have
+[15175.8] a tip for us like could i could i like drive around
+[15180.5] and find one i can i thought that was one for a
+[15187.0] second i was like no way that's cool okay so when you
+[15191.1] find one does it do the same like you're tailing it to
+[15196.5] the bank mini game kind of thing yeah it does awesome okay
+[15203.4] well that's freaking cool great well in that case what we'll do
+[15210.5] is we get hit by that car real quick great justice plan
+[15213.7] all right now what we're gonna do is we're gonna uh yeah
+[15219.8] keep going from there Oh, this way, cool.
+[15236.8] Watching the Game Wars today?
+[15237.1] Oh, yes.
+[15238.2] Oh, the reason GTA Magic is gone for me is the characters
+[15245.0] used to seem like mythical bad guys that were essentially fantasy, and
+[15247.8] now the characters all just seem like degenerates.
+[15249.0] I avoid IRL.
+[15251.2] I mean, you know, they do have a much more realistic approach,
+[15254.6] especially with Jason and some of the main characters.
+[15257.4] I still find the characters pretty over the top I do I
+[15262.8] mean I'm still like Donnie was not a Trevor but he was
+[15269.1] pretty crazy I love Cal I love KG he's great like a
+[15273.4] lot of the characters have just been awesome Raul's been great Brian
+[15277.6] is great oh dude who's that goofy guy we did the plane
+[15281.7] quest with he was awesome like just lots and lots of really,
+[15286.5] really good stuff in this game that I would put on par
+[15291.1] with GTA V for sure.
+[15292.2] I will say this though, all of that being said the main
+[15296.4] characters in this game are different than in 5.
+[15303.9] I find Jason is better.
+[15305.6] Whoa, is that the truck?
+[15307.6] Bro, are you kidding?
+[15317.4] What just happened?
+[15318.8] Anyway, Jason is...
+[15320.2] Okay, what exactly do you want me to do to you?
+[15325.0] That's my fuck up.
+[15326.2] No, no.
+[15327.1] I won't be letting you go.
+[15330.3] Come on.
+[15330.9] You're making a scene here.
+[15331.7] I have much tougher toys I'd rather play with.
+[15337.1] You lucky, bitch.
+[15338.5] Fine, fine.
+[15339.6] Anyway.
+[15340.7] Um.
+[15342.2] Okay.
+[15350.0] Ready.
+[15357.2] All right, chat.
+[15360.6] RNGs has blessed us with another attempt.
+[15363.6] There ya.
+[15371.6] Yo.
+[15380.3] Yo.
+[15381.0] Oh, shit.
+[15405.4] I forgot about that.
+[15411.0] Yeah!
+[15423.0] Gotta be a code somewhere.
+[15431.0] Anything the safe code's written down somewhere.
+[15439.0] Okay, let's see.
+[15441.0] Um...
+[15449.0] So the vault is probably there through this door.
+[15452.5] What is this room back here?
+[15455.6] Or just a bathroom?
+[15456.5] In the bathroom?
+[15463.6] Okay.
+[15464.1] Let's check the security place.
+[15465.1] It's a little bit earlier in the area.
+[15472.2] I wish I could tell Lou to like, wait.
+[15481.6] Oh, she never took this guy out.
+[15486.0] I thought Lou went after the people we targeted.
+[15488.9] Damn, I guess not.
+[15501.7] Alright, where was the security room?
+[15503.5] Was that over here?
+[15506.5] It only marks if you mark two guys and you take one
+[15510.5] of them out.
+[15511.1] 0-4-0-5-4-1.
+[15513.5] Bro, you're messing with me.
+[15516.7] Almost, almost the magic number.
+[15517.8] Okay.
+[15537.4] We're gonna need to go here in just a second.
+[15559.1] Hell yeah.
+[15559.1] Hell yeah.
+[15568.2] Me?
+[15569.3] Who you calling now?
+[15570.4] Security!
+[15572.2] Me again.
+[15572.8] Don't cry.
+[15573.8] Let me see some money and valuables.
+[15576.4] Damn.
+[15580.5] Okay.
+[15589.0] Oh.
+[15600.0] All units, please be approached.
+[15604.1] Get your course of us.
+[15606.0] We property at Fleece and Bank on West Royale Street.
+[15609.9] Possible shots fired at Fleece and Bank on West Royale Street.
+[15615.4] You see your hands?
+[15619.4] Guys, chill.
+[15621.5] What?
+[15622.4] What?
+[15624.9] I just went hardened.
+[15632.2] Shit.
+[15632.8] I can't tell her to go to the car?
+[15647.1] Why can't I tell her to go to the car?
+[15648.8] Is it because I have the motorcycle?
+[15651.3] There are civilians with GSWs and other injuries on the scene.
+[15658.5] Get him, Lou.
+[15661.9] Yeah, I brought my bike.
+[15670.8] You got this.
+[15681.3] So the kind of big thing there is I thought I could
+[15708.5] send her to my bike.
+[15711.7] I don't understand why I couldn't.
+[15715.8] It only works with a car.
+[15718.6] Okay, so you can't...
+[15719.1] Okay.
+[15720.6] Well, mistakes were made.
+[15722.2] All right, good to know.
+[15723.3] Thank you.
+[15728.9] We're learning, chat.
+[15729.5] We're learning.
+[15736.8] And just like that, chat.
+[15739.2] He's gone.
+[15741.3] All units be on the lookout.
+[15745.0] Okay.
+[15757.3] Okay.
+[15757.2] Okay.
+[15763.5] Okay.
+[15770.2] Okay.
+[15770.2] Okay, we're going.
+[15772.8] Must have been the wind.
+[15779.7] Hey, hey.
+[15780.8] So I've got like 50 grand from a bank in the bushes.
+[15784.7] Can you bring my car over real quick?
+[15789.3] Thanks.
+[15811.9] Oh, you love to see it.
+[15818.7] All right, that could have been smoother, but was pretty smooth.
+[15826.3] Yeah.
+[15833.4] The stakes were made, though, with the send-a-car thing.
+[15837.5] That would have made it a lot smoother.
+[15839.5] We need to pack the car.
+[15840.4] Like, I wonder if there's like, how far away can you park
+[15845.0] the car and still send blue to?
+[15848.5] Because, I mean, if we could park it really far away, that
+[15851.0] could be awesome.
+[15876.1] Love it.
+[15885.9] Okay.
+[15891.5] Sell.
+[15896.9] $61,000 and $10,000.
+[15900.4] $10.
+[15902.3] Awesome.
+[15902.9] You got your ear to the ground.
+[15904.8] You heard anything that made you think of us?
+[15906.8] Well, you like the security vans?
+[15909.8] I got another route for you.
+[15911.5] If you can make it worth my while.
+[15915.0] Sure.
+[15915.6] Sure.
+[15915.6] I'll buy into that.
+[15917.1] Good.
+[15918.0] I'll send you the new route to your phone.
+[15920.3] Take care, man.
+[15924.3] Hell yeah.
+[15940.2] So the problem is, if I want to play Enshrouded today, I
+[15944.4] got to go like now and then come back and I can
+[15948.5] play like an hour of Enshrouded.
+[15951.9] or I could just play this for like another hour and a
+[15955.9] half and call it and do enshrouded tomorrow well we're not going
+[15960.0] to have time for enshrouded tomorrow hmm nah it's not ripping shrouded
+[15965.8] we're definitely going to play we're definitely going to finish enshrouded no
+[15967.8] question but yeah I think we're just going to keep doing this
+[15973.9] today alright hold on I'm sorry enshrouded people's timing is just a
+[15979.2] thing oh i didn't actually put in my title okay i don't
+[15982.3] feel quite as bad not quite as bad um okay so we'll
+[15987.7] we'll do that so we're gonna we're gonna play tga for the
+[15991.7] next hour hour and a half and then we're gonna watch gta
+[15994.9] this evening at seven is that how that works or maybe that's
+[15997.5] backwards one of the one of the yeah okay great one of
+[16000.4] those awesome okay good plan good talk Um, let's go to...
+[16012.5] Let's do this.
+[16013.7] Let's do this heist.
+[16017.2] Why did that just pop up on my phone?
+[16020.3] Oh, nice.
+[16022.5] Okay.
+[16025.2] One sec, chat.
+[16027.8] Great.
+[16028.9] Okay.
+[16034.5] Let's do it.
+[16039.5] So many people asking me to eat their private parts in this
+[16053.9] game.
+[16055.5] So weird.
+[16055.7] Pardon me.
+[16075.0] I don't know where this bank is or this thing is going
+[16094.1] it's not actually near a bank right now so I guess I
+[16100.3] want you to come to me Yeah, come to me.
+[16106.7] Go right here.
+[16108.2] Oh, my God.
+[16108.7] Psych semblance.
+[16109.2] That's awesome.
+[16110.7] Super chat.
+[16111.9] Fun tip.
+[16112.8] If you wear scuba gear during a heist and take it off
+[16115.4] before the cops see you, it cures all appearances wrong.
+[16123.1] That's cool.
+[16125.5] What is your problem?
+[16125.9] What is your problem?
+[16126.6] Good man.
+[16128.3] What?
+[16128.3] This is a fucking...
+[16130.3] You're a freak.
+[16131.2] Damn you.
+[16132.1] I'd say anything.
+[16136.1] Come on, Lou.
+[16142.3] Seriously, gonna leave me here?
+[16144.3] I'm waiting for you.
+[16147.1] Bam.
+[16156.6] Don't you suck your teeth at me.
+[16159.1] Don't you suck your teeth at me.
+[16160.6] There.
+[16163.0] The truck.
+[16163.1] Hey, you alright?
+[16164.1] I'm good.
+[16167.5] Yeah, it's fucking me now, asshole.
+[16168.2] Not gonna fucking happen.
+[16171.4] Ah, bro!
+[16173.4] Are you alone?
+[16174.3] Not so tough now, are you?
+[16176.1] I'm following the road.
+[16178.2] I'm following the road.
+[16180.1] I'm following the road.
+[16182.1] I'm following the road.
+[16186.2] I'm following the road.
+[16186.1] I'm following the road.
+[16189.3] I'm following the roadside.
+[16190.6] Oh, oh well.
+[16195.9] Do that later.
