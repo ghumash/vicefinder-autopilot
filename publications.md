@@ -93,3 +93,4 @@
 | vf_88_iguanas | How to Get Max Focus in GTA 6 (Iguana Contest, Port Gellhorn) | 2026-12-10 23:00 | youtube.com/shorts/rZ-PRhHw84Y |
 | vf_89_alienegg | How to Max Your Stats in GTA 6 (Alien Easter Egg) | 2026-12-10 23:00 | youtube.com/shorts/8gyDYQ-vqsU |
 | vf_90_tronvitello | How to Get the Tron Vitello in GTA 6 (Cyberlines Livery) | 2026-12-10 23:00 | youtube.com/shorts/Abka6CsRFwM |
+| vf_91_dominatorgt | Where to Find the Dominator GT in GTA 6 (Catalan Key Garage) | 2026-12-12 16:00 | youtube.com/shorts/qePJVIjnh3Y |
