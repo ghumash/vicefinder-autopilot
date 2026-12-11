@@ -11,7 +11,7 @@
  "music_gap": 17,
  "hook": "Fix Your *Getaway Car*",
  "title": "Best Getaway Car Tune in GTA 6 (Off-Road Build)",
- "script": "Your getaway car in GTA 6 is tuned wrong. Here is the off-road build. Muscle wheels at Capri Classic. Extreme mud tyres at Wasteland Off-Road in Port Gellhorn. A roll cage at Euroform. Then a wing, exhaust, full engine and nitrous. Off-road rating triples.",
+ "script": "Your getaway car in GTA 6 is tuned wrong. Here is the off-road build that works anywhere. First, muscle wheels at Capri Classic. Next, extreme mud tyres at Wasteland Off-Road in Port Gellhorn. They add two point seven off-road. Then a roll cage at Euroform. Finish with a wing, exhaust, full engine and nitrous. The off-road rating triples, and it works on any car.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -31,42 +31,56 @@
    "start": 60,
    "end": 62,
    "x": 960,
-   "until": "Muscle"
+   "until": "First"
   },
   {
    "src": "src/a.mp4",
    "start": 19,
    "end": 21,
    "x": 960,
-   "until": "Extreme"
+   "until": "Next"
   },
   {
    "src": "src/a.mp4",
-   "start": 32,
-   "end": 34,
+   "start": 29,
+   "end": 31,
    "x": 960,
-   "until": "A"
+   "until": "They"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "x": 960,
+   "until": "Then"
   },
   {
    "src": "src/a.mp4",
    "start": 43,
    "end": 45,
    "x": 960,
-   "until": "Then"
+   "until": "Finish"
   },
   {
    "src": "src/a.mp4",
    "start": 50,
    "end": 52,
    "x": 960,
-   "until": "Off-road"
+   "until": "The"
   },
   {
    "src": "src/a.mp4",
    "start": 65,
    "end": 67,
    "x": 960,
-   "until": "triples"
+   "until": "and"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 75,
+   "end": 77,
+   "x": 960,
+   "until": "car"
   }
  ],
  "cover": {
