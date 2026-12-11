@@ -94,3 +94,4 @@
 | vf_89_alienegg | How to Max Your Stats in GTA 6 (Alien Easter Egg) | 2026-12-10 23:00 | youtube.com/shorts/8gyDYQ-vqsU |
 | vf_90_tronvitello | How to Get the Tron Vitello in GTA 6 (Cyberlines Livery) | 2026-12-10 23:00 | youtube.com/shorts/Abka6CsRFwM |
 | vf_91_dominatorgt | Where to Find the Dominator GT in GTA 6 (Catalan Key Garage) | 2026-12-12 16:00 | youtube.com/shorts/qePJVIjnh3Y |
+| vf_92_getawaytune | Best Getaway Car Tune in GTA 6 (Off-Road Build) | 2026-12-12 21:00 | youtube.com/shorts/XnhjKxIlZWM |
