@@ -1,0 +1,43 @@
+[0.0] I have seen the one.
+[5.8] I have seen the one.
+[10.1] Hello.
+[13.5] Hello.
+[14.4] I am going to go.
+[16.1] If you will do something to kill me.
+[19.8] I am going to go.
+[20.1] I am going to go.
+[23.4] Say it.
+[24.9] What are you doing?
+[26.6] I'm going to stop.
+[29.1] Oh shit.
+[30.9] Are you coming in the village or something in 20 minutes?
+[33.9] No, man.
+[37.0] Down, down, down.
+[37.3] Samrock down, Samrock down, Samrock down, Samrock down, Samrock down.
+[42.1] Where?
+[42.5] Where?
+[43.1] Go ahead.
+[43.7] Go ahead.
+[44.5] Go ahead.
+[47.8] How many people?
+[48.5] Tell me about the situation.
+[48.9] Four.
+[49.7] Four people.
+[50.2] Four people.
+[50.9] I'm coming.
+[51.7] Four people.
+[51.7] Five people.
+[52.5] Go ahead.
+[53.2] Where is the location?
+[54.6] Vinewood.
+[55.4] Don't let me go.
+[58.8] I'm coming.
+[59.4] Where is Vinewood?
+[61.0] Tell me the road.
+[61.9] She's seen it.
+[63.0] How did this happen?
+[64.5] Okay, it was knocked out.
+[65.1] It was knocked out.
+[65.7] It was right.
+[66.7] Let me go.
+[68.0] My love, he's running a gun.
