@@ -95,3 +95,6 @@
 | vf_90_tronvitello | How to Get the Tron Vitello in GTA 6 (Cyberlines Livery) | 2026-12-10 23:00 | youtube.com/shorts/Abka6CsRFwM |
 | vf_91_dominatorgt | Where to Find the Dominator GT in GTA 6 (Catalan Key Garage) | 2026-12-12 16:00 | youtube.com/shorts/qePJVIjnh3Y |
 | vf_92_getawaytune | Best Getaway Car Tune in GTA 6 (Off-Road Build) | 2026-12-12 21:00 | youtube.com/shorts/XnhjKxIlZWM |
+| vf_93_blackwidow | Black Widow Emerus Location in GTA 6 (Port Vice City) | 2026-12-13 11:00 | youtube.com/shorts/IoNmlQ83AO8 |
+| vf_94_chameleonelegy | Chameleon Elegy Location in GTA 6 (Ocean Beach, Midnight) | 2026-12-13 11:00 | youtube.com/shorts/Px9P7n_JO9M |
+| vf_95_mallrob | How to Rob the Ocean Beach Mall in GTA 6 (Cops Ignore You) | 2026-12-13 11:00 | youtube.com/shorts/kg4Ynr1Kcv4 |
