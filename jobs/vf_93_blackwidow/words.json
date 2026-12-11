@@ -1,0 +1,291 @@
+{
+ "key": "3cac1e30fc3d",
+ "tempo": 0.926,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.071
+  },
+  {
+   "word": "to",
+   "start": 0.071,
+   "end": 0.111
+  },
+  {
+   "word": "find",
+   "start": 0.1,
+   "end": 0.28
+  },
+  {
+   "word": "the",
+   "start": 0.28,
+   "end": 0.44
+  },
+  {
+   "word": "Black",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "word": "Widow",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "word": "Emerus",
+   "start": 0.8,
+   "end": 1.18
+  },
+  {
+   "word": "in",
+   "start": 1.18,
+   "end": 1.32
+  },
+  {
+   "word": "GTA",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": "6.",
+   "start": 1.6,
+   "end": 2.06
+  },
+  {
+   "word": "Go",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "word": "here,",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "word": "to",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "word": "Port",
+   "start": 2.56,
+   "end": 2.74
+  },
+  {
+   "word": "Vice",
+   "start": 2.74,
+   "end": 2.9
+  },
+  {
+   "word": "City.",
+   "start": 2.9,
+   "end": 3.26
+  },
+  {
+   "word": "Swim",
+   "start": 3.34,
+   "end": 3.5
+  },
+  {
+   "word": "over",
+   "start": 3.5,
+   "end": 3.68
+  },
+  {
+   "word": "from",
+   "start": 3.68,
+   "end": 3.86
+  },
+  {
+   "word": "Ocean",
+   "start": 3.86,
+   "end": 4.04
+  },
+  {
+   "word": "Beach",
+   "start": 4.04,
+   "end": 4.22
+  },
+  {
+   "word": "Marina",
+   "start": 4.22,
+   "end": 4.44
+  },
+  {
+   "word": "and",
+   "start": 4.44,
+   "end": 4.66
+  },
+  {
+   "word": "climb",
+   "start": 4.66,
+   "end": 4.84
+  },
+  {
+   "word": "the",
+   "start": 4.84,
+   "end": 5
+  },
+  {
+   "word": "ladder.",
+   "start": 5,
+   "end": 5.36
+  },
+  {
+   "word": "Head",
+   "start": 5.26,
+   "end": 5.44
+  },
+  {
+   "word": "to",
+   "start": 5.44,
+   "end": 5.54
+  },
+  {
+   "word": "the",
+   "start": 5.54,
+   "end": 5.66
+  },
+  {
+   "word": "right",
+   "start": 5.66,
+   "end": 5.76
+  },
+  {
+   "word": "side",
+   "start": 5.76,
+   "end": 5.94
+  },
+  {
+   "word": "of",
+   "start": 5.94,
+   "end": 6.06
+  },
+  {
+   "word": "the",
+   "start": 6.06,
+   "end": 6.12
+  },
+  {
+   "word": "port.",
+   "start": 6.12,
+   "end": 6.38
+  },
+  {
+   "word": "A",
+   "start": 6.38,
+   "end": 6.46
+  },
+  {
+   "word": "security",
+   "start": 6.46,
+   "end": 6.74
+  },
+  {
+   "word": "car",
+   "start": 6.74,
+   "end": 6.96
+  },
+  {
+   "word": "guards",
+   "start": 6.96,
+   "end": 7.2
+  },
+  {
+   "word": "the",
+   "start": 7.2,
+   "end": 7.34
+  },
+  {
+   "word": "container.",
+   "start": 7.34,
+   "end": 7.74
+  },
+  {
+   "word": "Open",
+   "start": 7.82,
+   "end": 8
+  },
+  {
+   "word": "it",
+   "start": 8,
+   "end": 8.06
+  },
+  {
+   "word": "with",
+   "start": 8.06,
+   "end": 8.2
+  },
+  {
+   "word": "the",
+   "start": 8.2,
+   "end": 8.32
+  },
+  {
+   "word": "Cut-Off",
+   "start": 8.32,
+   "end": 8.52
+  },
+  {
+   "word": "Tool",
+   "start": 8.52,
+   "end": 8.66
+  },
+  {
+   "word": "from",
+   "start": 8.66,
+   "end": 8.84
+  },
+  {
+   "word": "Chapter",
+   "start": 8.84,
+   "end": 9.06
+  },
+  {
+   "word": "3.",
+   "start": 9.06,
+   "end": 9.44
+  },
+  {
+   "word": "No",
+   "start": 9.54,
+   "end": 9.68
+  },
+  {
+   "word": "Key",
+   "start": 9.68,
+   "end": 9.84
+  },
+  {
+   "word": "Cloner",
+   "start": 9.84,
+   "end": 9.96
+  },
+  {
+   "word": "needed.",
+   "start": 9.96,
+   "end": 10.38
+  },
+  {
+   "word": "Players",
+   "start": 10.34,
+   "end": 10.58
+  },
+  {
+   "word": "report",
+   "start": 10.58,
+   "end": 10.88
+  },
+  {
+   "word": "no",
+   "start": 10.88,
+   "end": 11.04
+  },
+  {
+   "word": "tracker.",
+   "start": 11.04,
+   "end": 11.42
+  }
+ ]
+}
