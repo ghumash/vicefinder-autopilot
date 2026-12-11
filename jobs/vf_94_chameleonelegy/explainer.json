@@ -1,0 +1,78 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Night-Only *Elegy*",
+ "title": "Chameleon Elegy Location in GTA 6 (Ocean Beach, Midnight)",
+ "script": "Where to find the Chameleon Elegy in GTA 6. Go here, to Ocean Beach. Look in the car park behind the condos. Come between midnight and two a.m., when it spawns. The car is locked and alarmed, so use a Slim Jim. It has purple underglow and race tuning, plus nitrous. Players report a standard tracker.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18097763279164361.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4950,
+    4110
+   ],
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 34,
+   "x": 960,
+   "until": "Come"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 36.9,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 40,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "x": 960,
+   "until": "Players"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 51.9,
+   "x": 960,
+   "until": "tracker"
+  }
+ ],
+ "cover": {
+  "text": "NIGHT-ONLY *ELEGY*",
+  "badge": "SPAWNS 12-2 AM"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/Dgcl3IKtz6l/"
+}

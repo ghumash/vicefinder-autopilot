@@ -1,0 +1,92 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Rob the *Mall*",
+ "title": "How to Rob the Ocean Beach Mall in GTA 6 (Cops Ignore You)",
+ "script": "How to rob the Ocean Beach mall in GTA 6 and walk away from the cops. Go here, to Sixth and Harper Mall. Climb to the top floor and hold up the Endzone store. Grab a throwaway outfit from the rail. Then rob the jewelry store one floor down. Before you leave, take the outfit off in your items menu. Players report the cops lose you, so drive off and sell the jewelry.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17948739015090599.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4960,
+    4150
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14,
+   "x": 960,
+   "until": "hold"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 24.9,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 34,
+   "x": 960,
+   "until": "Before"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "Players"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "sell"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 56.9,
+   "x": 960,
+   "until": "jewelry"
+  }
+ ],
+ "cover": {
+  "text": "MALL *HEIST*",
+  "badge": "COPS LOSE YOU"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgqRI-9Ro8v/"
+}

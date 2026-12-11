@@ -1,0 +1,92 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Black Widow *Emerus*",
+ "title": "Black Widow Emerus Location in GTA 6 (Port Vice City)",
+ "script": "Where to find the Black Widow Emerus in GTA 6. Go here, to Port Vice City. Swim over from Ocean Beach Marina and climb the ladder. Head to the right side of the port. A security car guards the container. Open it with the Cut-Off Tool from Chapter 3. No Key Cloner needed. Players report no tracker.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18092187209275435.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 89,
+   "end": 90.9,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4660,
+    4290
+   ],
+   "until": "Swim"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65.5,
+   "end": 67.3,
+   "x": 960,
+   "until": "climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 70,
+   "end": 72,
+   "x": 960,
+   "until": "Head"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76,
+   "end": 78,
+   "x": 960,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 78.5,
+   "end": 80.5,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 85.5,
+   "end": 87.5,
+   "x": 960,
+   "until": "No"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 91,
+   "end": 93,
+   "x": 960,
+   "until": "Players"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 94,
+   "end": 95.9,
+   "x": 960,
+   "until": "tracker"
+  }
+ ],
+ "cover": {
+  "text": "SECRET *EMERUS*",
+  "badge": "SCOOP CONTAINER"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgkJPj8N4zW/"
+}
