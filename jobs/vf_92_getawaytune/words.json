@@ -1,6 +1,6 @@
 {
- "key": "b5d7b36cffcd",
- "tempo": 1.097,
+ "key": "b795189b9851",
+ "tempo": 0.941,
  "words": [
   {
    "word": "Your",
@@ -15,212 +15,312 @@
   {
    "word": "car",
    "start": 0.16,
-   "end": 0.36
+   "end": 0.38
   },
   {
    "word": "in",
-   "start": 0.36,
-   "end": 0.5
+   "start": 0.38,
+   "end": 0.54
   },
   {
    "word": "GTA",
-   "start": 0.5,
-   "end": 0.7
+   "start": 0.54,
+   "end": 0.76
   },
   {
    "word": "6",
-   "start": 0.7,
-   "end": 0.9
+   "start": 0.76,
+   "end": 0.96
   },
   {
    "word": "is",
-   "start": 0.9,
-   "end": 1.06
+   "start": 0.96,
+   "end": 1.12
   },
   {
    "word": "tuned",
-   "start": 1.06,
-   "end": 1.2
+   "start": 1.12,
+   "end": 1.26
   },
   {
    "word": "wrong.",
-   "start": 1.2,
-   "end": 1.58
+   "start": 1.26,
+   "end": 1.62
   },
   {
    "word": "Here",
-   "start": 1.22,
-   "end": 1.547
+   "start": 1.54,
+   "end": 1.713
   },
   {
    "word": "is",
-   "start": 1.547,
-   "end": 1.78
+   "start": 1.713,
+   "end": 1.8
   },
   {
    "word": "the",
-   "start": 1.78,
+   "start": 1.8,
    "end": 1.9
   },
   {
    "word": "off-road",
    "start": 1.9,
-   "end": 2.1
+   "end": 2.14
   },
   {
-   "word": "build.",
-   "start": 2.1,
+   "word": "build",
+   "start": 2.14,
    "end": 2.38
   },
   {
-   "word": "Muscle",
-   "start": 2.36,
-   "end": 2.62
+   "word": "that",
+   "start": 2.38,
+   "end": 2.52
   },
   {
-   "word": "wheels",
-   "start": 2.62,
-   "end": 2.78
+   "word": "works",
+   "start": 2.52,
+   "end": 2.7
   },
   {
-   "word": "at",
-   "start": 2.78,
-   "end": 2.92
-  },
-  {
-   "word": "Capri",
-   "start": 2.92,
+   "word": "anywhere.",
+   "start": 2.7,
    "end": 3.06
   },
   {
-   "word": "Classic.",
-   "start": 3.06,
-   "end": 3.5
+   "word": "First,",
+   "start": 3.02,
+   "end": 3.32
   },
   {
-   "word": "Extreme",
-   "start": 3.42,
+   "word": "muscle",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "word": "wheels",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "word": "at",
+   "start": 3.6,
    "end": 3.76
   },
   {
-   "word": "mud",
+   "word": "Capri",
    "start": 3.76,
-   "end": 3.9
+   "end": 3.92
   },
   {
-   "word": "tyres",
-   "start": 3.9,
-   "end": 4.1
+   "word": "Classic.",
+   "start": 3.92,
+   "end": 4.4
   },
   {
-   "word": "at",
-   "start": 4.1,
-   "end": 4.26
+   "word": "Next,",
+   "start": 4.36,
+   "end": 4.72
   },
   {
-   "word": "Wasteland",
-   "start": 4.26,
-   "end": 4.44
-  },
-  {
-   "word": "Off-Road",
-   "start": 4.44,
-   "end": 4.76
-  },
-  {
-   "word": "in",
-   "start": 4.76,
+   "word": "extreme",
+   "start": 4.72,
    "end": 4.9
   },
   {
-   "word": "Port",
+   "word": "mud",
    "start": 4.9,
-   "end": 5.06
+   "end": 5.04
   },
   {
-   "word": "Gellhorn.",
-   "start": 5.06,
-   "end": 5.4
-  },
-  {
-   "word": "A",
-   "start": 5.08,
-   "end": 5.52
-  },
-  {
-   "word": "roll",
-   "start": 5.52,
-   "end": 5.6
-  },
-  {
-   "word": "cage",
-   "start": 5.6,
-   "end": 5.8
+   "word": "tyres",
+   "start": 5.04,
+   "end": 5.24
   },
   {
    "word": "at",
-   "start": 5.8,
-   "end": 6
+   "start": 5.24,
+   "end": 5.4
   },
   {
-   "word": "Euroform.",
-   "start": 6,
-   "end": 6.44
+   "word": "Wasteland",
+   "start": 5.4,
+   "end": 5.6
   },
   {
-   "word": "Then",
-   "start": 6.02,
-   "end": 6.54
+   "word": "Off-Road",
+   "start": 5.6,
+   "end": 5.96
   },
   {
-   "word": "a",
-   "start": 6.54,
+   "word": "in",
+   "start": 5.96,
+   "end": 6.1
+  },
+  {
+   "word": "Port",
+   "start": 6.1,
+   "end": 6.26
+  },
+  {
+   "word": "Gellhorn.",
+   "start": 6.26,
    "end": 6.62
   },
   {
-   "word": "wing,",
-   "start": 6.62,
-   "end": 6.78
+   "word": "They",
+   "start": 6.6,
+   "end": 6.74
   },
   {
-   "word": "exhaust,",
-   "start": 6.78,
-   "end": 7.18
+   "word": "add",
+   "start": 6.74,
+   "end": 6.86
   },
   {
-   "word": "full",
-   "start": 7.18,
-   "end": 7.3
+   "word": "two",
+   "start": 6.86,
+   "end": 6.971
   },
   {
-   "word": "engine",
-   "start": 7.3,
-   "end": 7.44
+   "word": "point",
+   "start": 6.971,
+   "end": 7.155
   },
   {
-   "word": "and",
-   "start": 7.44,
-   "end": 7.58
+   "word": "seven",
+   "start": 7.155,
+   "end": 7.34
   },
   {
-   "word": "nitrous.",
-   "start": 7.58,
-   "end": 8
+   "word": "off-road.",
+   "start": 7.34,
+   "end": 7.86
   },
   {
-   "word": "Off-road",
-   "start": 7.62,
-   "end": 8.3
+   "word": "Then",
+   "start": 7.86,
+   "end": 7.92
   },
   {
-   "word": "rating",
-   "start": 8.3,
+   "word": "a",
+   "start": 7.92,
+   "end": 8.04
+  },
+  {
+   "word": "roll",
+   "start": 8.04,
+   "end": 8.16
+  },
+  {
+   "word": "cage",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "word": "at",
+   "start": 8.32,
    "end": 8.5
   },
   {
-   "word": "triples.",
+   "word": "Euroform.",
    "start": 8.5,
-   "end": 9.28
+   "end": 8.98
+  },
+  {
+   "word": "Finish",
+   "start": 8.94,
+   "end": 9.1
+  },
+  {
+   "word": "with",
+   "start": 9.1,
+   "end": 9.26
+  },
+  {
+   "word": "a",
+   "start": 9.26,
+   "end": 9.34
+  },
+  {
+   "word": "wing,",
+   "start": 9.34,
+   "end": 9.56
+  },
+  {
+   "word": "exhaust,",
+   "start": 9.56,
+   "end": 10.04
+  },
+  {
+   "word": "full",
+   "start": 10.04,
+   "end": 10.18
+  },
+  {
+   "word": "engine",
+   "start": 10.18,
+   "end": 10.42
+  },
+  {
+   "word": "and",
+   "start": 10.42,
+   "end": 10.52
+  },
+  {
+   "word": "nitrous.",
+   "start": 10.52,
+   "end": 10.96
+  },
+  {
+   "word": "The",
+   "start": 10.94,
+   "end": 11.12
+  },
+  {
+   "word": "off-road",
+   "start": 11.12,
+   "end": 11.36
+  },
+  {
+   "word": "rating",
+   "start": 11.36,
+   "end": 11.6
+  },
+  {
+   "word": "triples,",
+   "start": 11.6,
+   "end": 12.06
+  },
+  {
+   "word": "and",
+   "start": 12.06,
+   "end": 12.1
+  },
+  {
+   "word": "it",
+   "start": 12.1,
+   "end": 12.2
+  },
+  {
+   "word": "works",
+   "start": 12.2,
+   "end": 12.36
+  },
+  {
+   "word": "on",
+   "start": 12.36,
+   "end": 12.5
+  },
+  {
+   "word": "any",
+   "start": 12.5,
+   "end": 12.66
+  },
+  {
+   "word": "car.",
+   "start": 12.66,
+   "end": 13.28
   }
  ]
 }
