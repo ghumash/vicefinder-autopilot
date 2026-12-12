@@ -1,0 +1,93 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Hunt the *Mutated Crab*",
+ "title": "How to Hunt the Mutated Crab in GTA 6 ($20K From Bret)",
+ "script": "How to hunt the Mutated Crab in GTA 6 for twenty thousand dollars. Go here, to Wetman Bay in Mariana County. Do the giant crab event first, and keep Bret's hunting rifle. Take a boat to the island. Switch to focus and hit the red weak point. Photograph the carcass and send it to Bret. A clean kill pays over twenty thousand.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17971140819238488.mp4",
+   "game": "0,620,1080,1080"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2650,
+    5920
+   ],
+   "until": "Do"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "x": 960,
+   "until": "and"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "Switch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "x": 960,
+   "until": "Photograph"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "x": 960,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64,
+   "x": 960,
+   "until": "clean"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 77,
+   "end": 79.5,
+   "x": 960,
+   "until": "twenty"
+  }
+ ],
+ "cover": {
+  "text": "CRAB *$20K*",
+  "badge": "HUNT IT"
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/Dg0yb9-u27p/"
+}
