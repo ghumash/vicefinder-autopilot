@@ -1,0 +1,4 @@
+[0.0] Hello.
+[30.0] Hmm.
+[60.3] Oh, okay, I'm going to throw up.
+[61.4] Oh, good dog, Tony.
