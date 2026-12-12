@@ -1,316 +1,286 @@
 {
- "key": "d562d5bb18ee",
- "tempo": 1.105,
+ "key": "c148baee7659",
+ "tempo": 0.939,
  "words": [
   {
    "word": "How",
    "start": 0,
-   "end": 0.1
+   "end": 0.12
   },
   {
    "word": "to",
-   "start": 0.1,
-   "end": 0.14
+   "start": 0.12,
+   "end": 0.16
   },
   {
    "word": "hunt",
-   "start": 0.12,
-   "end": 0.22
+   "start": 0.14,
+   "end": 0.26
   },
   {
    "word": "the",
-   "start": 0.22,
-   "end": 0.36
+   "start": 0.26,
+   "end": 0.4
   },
   {
    "word": "Mutated",
-   "start": 0.36,
-   "end": 0.62
+   "start": 0.4,
+   "end": 0.66
   },
   {
    "word": "Crab",
-   "start": 0.62,
-   "end": 0.82
+   "start": 0.66,
+   "end": 0.86
   },
   {
    "word": "in",
-   "start": 0.82,
-   "end": 0.98
+   "start": 0.86,
+   "end": 1.02
   },
   {
    "word": "GTA",
-   "start": 0.98,
-   "end": 1.32
+   "start": 1.02,
+   "end": 1.34
   },
   {
    "word": "6",
-   "start": 1.32,
+   "start": 1.34,
    "end": 1.56
   },
   {
    "word": "for",
    "start": 1.56,
-   "end": 1.709
+   "end": 1.694
   },
   {
    "word": "twenty",
-   "start": 1.709,
-   "end": 2.006
+   "start": 1.694,
+   "end": 1.963
   },
   {
    "word": "thousand",
-   "start": 2.006,
-   "end": 2.403
+   "start": 1.963,
+   "end": 2.322
   },
   {
    "word": "dollars.",
-   "start": 2.403,
-   "end": 2.8
+   "start": 2.322,
+   "end": 2.68
   },
   {
    "word": "Go",
-   "start": 2.72,
-   "end": 2.88
+   "start": 2.7,
+   "end": 2.9
   },
   {
    "word": "here,",
-   "start": 2.88,
-   "end": 3.1
+   "start": 2.9,
+   "end": 3.08
   },
   {
    "word": "to",
-   "start": 3.1,
+   "start": 3.08,
    "end": 3.24
   },
   {
    "word": "Wetman",
    "start": 3.24,
-   "end": 3.46
+   "end": 3.4
   },
   {
    "word": "Bay",
-   "start": 3.46,
-   "end": 3.64
+   "start": 3.4,
+   "end": 3.58
   },
   {
    "word": "in",
-   "start": 3.64,
-   "end": 3.78
+   "start": 3.58,
+   "end": 3.76
   },
   {
    "word": "Mariana",
-   "start": 3.78,
-   "end": 4.02
+   "start": 3.76,
+   "end": 3.98
   },
   {
    "word": "County.",
-   "start": 4.02,
-   "end": 4.58
+   "start": 3.98,
+   "end": 4.5
   },
   {
-   "word": "Do",
-   "start": 4.52,
+   "word": "Finish",
+   "start": 4.44,
    "end": 4.66
   },
   {
    "word": "the",
    "start": 4.66,
-   "end": 4.76
+   "end": 4.8
   },
   {
    "word": "giant",
-   "start": 4.76,
-   "end": 4.98
+   "start": 4.8,
+   "end": 5.02
   },
   {
    "word": "crab",
-   "start": 4.98,
-   "end": 5.2
+   "start": 5.02,
+   "end": 5.24
   },
   {
    "word": "event",
-   "start": 5.2,
+   "start": 5.24,
    "end": 5.4
   },
   {
-   "word": "first,",
+   "word": "first.",
    "start": 5.4,
-   "end": 5.64
-  },
-  {
-   "word": "and",
-   "start": 5.64,
-   "end": 5.82
-  },
-  {
-   "word": "keep",
-   "start": 5.82,
-   "end": 6
-  },
-  {
-   "word": "Bret's",
-   "start": 6,
-   "end": 6.24
-  },
-  {
-   "word": "hunting",
-   "start": 6.24,
-   "end": 6.42
-  },
-  {
-   "word": "rifle.",
-   "start": 6.42,
-   "end": 6.92
+   "end": 5.88
   },
   {
    "word": "Take",
-   "start": 6.84,
-   "end": 7.04
+   "start": 5.48,
+   "end": 6.02
   },
   {
    "word": "a",
-   "start": 7.04,
-   "end": 7.16
+   "start": 6.02,
+   "end": 6.14
   },
   {
    "word": "boat",
-   "start": 7.16,
-   "end": 7.28
+   "start": 6.14,
+   "end": 6.22
   },
   {
    "word": "to",
-   "start": 7.28,
-   "end": 7.4
+   "start": 6.22,
+   "end": 6.34
   },
   {
    "word": "the",
-   "start": 7.4,
-   "end": 7.52
+   "start": 6.34,
+   "end": 6.42
   },
   {
    "word": "island.",
-   "start": 7.52,
-   "end": 7.88
+   "start": 6.42,
+   "end": 6.84
   },
   {
-   "word": "Switch",
-   "start": 7.86,
-   "end": 8.08
+   "word": "Aim",
+   "start": 6.44,
+   "end": 7.02
   },
   {
-   "word": "to",
-   "start": 8.08,
-   "end": 8.22
+   "word": "with",
+   "start": 7.02,
+   "end": 7.16
   },
   {
    "word": "focus",
-   "start": 8.22,
-   "end": 8.42
+   "start": 7.16,
+   "end": 7.4
   },
   {
-   "word": "and",
-   "start": 8.42,
-   "end": 8.6
-  },
-  {
-   "word": "hit",
-   "start": 8.6,
-   "end": 8.68
+   "word": "at",
+   "start": 7.4,
+   "end": 7.58
   },
   {
    "word": "the",
-   "start": 8.68,
-   "end": 8.8
+   "start": 7.58,
+   "end": 7.64
   },
   {
    "word": "red",
-   "start": 8.8,
-   "end": 8.96
+   "start": 7.64,
+   "end": 7.8
   },
   {
    "word": "weak",
-   "start": 8.96,
-   "end": 9.12
+   "start": 7.8,
+   "end": 7.92
   },
   {
    "word": "point.",
-   "start": 9.12,
-   "end": 9.48
+   "start": 7.92,
+   "end": 8.26
   },
   {
    "word": "Photograph",
-   "start": 9.44,
-   "end": 9.68
+   "start": 8.18,
+   "end": 8.5
   },
   {
    "word": "the",
-   "start": 9.68,
-   "end": 9.82
+   "start": 8.5,
+   "end": 8.62
   },
   {
    "word": "carcass",
-   "start": 9.82,
-   "end": 10.12
+   "start": 8.62,
+   "end": 8.94
   },
   {
    "word": "and",
-   "start": 10.12,
-   "end": 10.3
+   "start": 8.94,
+   "end": 9.12
   },
   {
    "word": "send",
-   "start": 10.3,
-   "end": 10.44
+   "start": 9.12,
+   "end": 9.24
   },
   {
    "word": "it",
-   "start": 10.44,
-   "end": 10.52
+   "start": 9.24,
+   "end": 9.36
   },
   {
    "word": "to",
-   "start": 10.52,
-   "end": 10.66
+   "start": 9.36,
+   "end": 9.48
   },
   {
    "word": "Bret.",
-   "start": 10.66,
-   "end": 10.86
+   "start": 9.48,
+   "end": 9.68
   },
   {
    "word": "A",
-   "start": 10.84,
-   "end": 10.98
+   "start": 9.5,
+   "end": 9.8
   },
   {
    "word": "clean",
-   "start": 10.98,
-   "end": 11.16
+   "start": 9.8,
+   "end": 9.96
   },
   {
    "word": "kill",
-   "start": 11.16,
-   "end": 11.38
+   "start": 9.96,
+   "end": 10.18
   },
   {
    "word": "pays",
-   "start": 11.38,
-   "end": 11.6
+   "start": 10.18,
+   "end": 10.36
   },
   {
    "word": "over",
-   "start": 11.6,
-   "end": 11.857
+   "start": 10.36,
+   "end": 10.596
   },
   {
    "word": "twenty",
-   "start": 11.857,
-   "end": 12.242
+   "start": 10.596,
+   "end": 10.949
   },
   {
    "word": "thousand.",
-   "start": 12.242,
-   "end": 12.82
+   "start": 10.949,
+   "end": 11.48
   }
  ]
 }
