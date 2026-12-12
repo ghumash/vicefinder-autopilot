@@ -397,5 +397,34 @@
   "keys": [
    "starfish island"
   ]
+ },
+ {
+  "q": "gta 6 get your car out of impound",
+  "topic": "Impound: get your car back",
+  "keys": [
+   "impound"
+  ]
+ },
+ {
+  "q": "gta 6 bravado banshee location",
+  "topic": "Bravado Banshee location",
+  "keys": [
+   "banshee"
+  ]
+ },
+ {
+  "q": "gta 6 zorrusso location",
+  "topic": "Zorrusso",
+  "keys": [
+   "zorrusso"
+  ]
+ },
+ {
+  "q": "gta 6 mandy's house location",
+  "topic": "Mandy's house",
+  "keys": [
+   "mandy's house",
+   "mandy"
+  ]
  }
 ]
