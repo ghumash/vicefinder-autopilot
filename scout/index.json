@@ -3543,5 +3543,35 @@
   "status": "new",
   "found": "2026-12-12T08:52:10+00:00",
   "url": "https://kick.com/hannys/clips/clip_01M9KKJ8MTTEFWQMSFBRM6AN1V"
+ },
+ "sh_tw_2951925522_77m": {
+  "status": "new",
+  "found": "2026-12-12T11:52:47+00:00",
+  "url": "https://www.twitch.tv/videos/2951925522"
+ },
+ "sh_tw_2949851855_124m": {
+  "status": "error",
+  "found": "2026-12-12T11:52:47+00:00",
+  "url": "https://www.twitch.tv/videos/2949851855"
+ },
+ "sh_tw_2934476444_172m": {
+  "status": "new",
+  "found": "2026-12-12T11:52:47+00:00",
+  "url": "https://www.twitch.tv/videos/2934476444"
+ },
+ "ig_18151687717674531": {
+  "status": "new",
+  "found": "2026-12-12T11:52:47+00:00",
+  "url": "https://www.instagram.com/reel/Dg2AX-8hDFQ/"
+ },
+ "kc_AHH8SZPQN2KT": {
+  "status": "new",
+  "found": "2026-12-12T11:52:47+00:00",
+  "url": "https://kick.com/thezeusgames/clips/clip_01M9MRN40TNSCHAHH8SZPQN2KT"
+ },
+ "kc_G2NT36MJJAEZ": {
+  "status": "new",
+  "found": "2026-12-12T11:52:47+00:00",
+  "url": "https://kick.com/vargastream/clips/clip_01M9K049CZMHETG2NT36MJJAEZ"
  }
 }

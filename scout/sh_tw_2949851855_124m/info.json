@@ -1,0 +1,23 @@
+{
+ "id": "sh_tw_2949851855_124m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "cohhcarnage",
+ "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
+ "url": "https://www.twitch.tv/videos/2949851855",
+ "section": [
+  7409,
+  7589
+ ],
+ "hit_s": 7469.3,
+ "hit_text": "Let's see if Randy calls back, because his missions will make us",
+ "topic": "Mandy's house",
+ "keys": [
+  "mandy's house",
+  "mandy"
+ ],
+ "query": "gta 6 mandy's house location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*7409-7589', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2949851855_124m_raw.m",
+ "found": "2026-12-12T11:52:47+00:00"
+}

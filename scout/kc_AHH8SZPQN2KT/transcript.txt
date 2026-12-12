@@ -1,0 +1,13 @@
+[0.4] Do you want to go home?
+[3.6] Aha, a typer, you're standing.
+[5.5] Where do you come from?
+[6.9] I'm out of your house.
+[7.5] Sorry, I wanted to go to the house.
+[10.9] If you don't hurry up, get out of here!
+[11.7] I'll go to the house.
+[17.5] I'll go to the house.
+[19.5] What do you do?
+[23.4] What do you do?
+[23.5] Why do you have to go to the house?
+[25.5] I'm out of your house.
+[30.4] You bet.
