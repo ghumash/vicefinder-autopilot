@@ -1,0 +1,27 @@
+{
+ "id": "sh_tw_2953997145_20m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "cohhcarnage",
+ "title": "ENSHROUDED! - GTA6 continues TOMORROW! - !Beanie is BACK - !Emberville (Jan 7th!)",
+ "url": "https://www.twitch.tv/videos/2953997145",
+ "section": [
+  1174,
+  1354
+ ],
+ "hit_s": 1234.2,
+ "hit_text": "Artificer Constantia.",
+ "topic": "gloves",
+ "keys": [
+  "gloves"
+ ],
+ "query": "gta 6 gloves location",
+ "duration_s": 180.0,
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "sh_tw_2953997145_20m.mp4",
+ "status": "new",
+ "found": "2026-12-12T17:52:19+00:00"
+}
