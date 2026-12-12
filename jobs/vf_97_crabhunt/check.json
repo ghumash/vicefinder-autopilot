@@ -1,12 +1,14 @@
 {
  "ok": true,
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "5. кусок исходника показан второй раз: ['12.5 с']"
+ ],
  "info": {
-  "duration": 12.7,
+  "duration": 13.5,
   "wps": 4.88,
   "voice_tempo": 0.939,
-  "lufs": -14.0,
+  "lufs": -14.1,
   "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
