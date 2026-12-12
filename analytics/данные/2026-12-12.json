@@ -40,7 +40,7 @@
    "title": "Where to Find the Gold Comet in GTA 6 (Capri Mansion Garage)",
    "published": "2026-12-12T03:00:12Z",
    "privacy": "public",
-   "views_public": 1,
+   "views_public": 0,
    "likes": 0,
    "comments": 0
   },
@@ -58,7 +58,7 @@
    "title": "How to Get the Luchador Mask in GTA 6 (Hamlet Wrestler)",
    "published": "2026-12-11T21:00:16Z",
    "privacy": "public",
-   "views_public": 954,
+   "views_public": 955,
    "likes": 7,
    "comments": 0
   },
@@ -148,7 +148,7 @@
    "title": "Where to Find Vanessa's Pink Growler in GTA 6 (La Perle)",
    "published": "2026-12-11T01:00:04Z",
    "privacy": "public",
-   "views_public": 1291,
+   "views_public": 1301,
    "likes": 7,
    "comments": 0
   },
@@ -166,7 +166,7 @@
    "title": "How to Get Lucia's Secret Bunny Pajamas in GTA 6 (Freddie's Bunker)",
    "published": "2026-12-10T22:00:13Z",
    "privacy": "public",
-   "views_public": 5,
+   "views_public": 8,
    "likes": 0,
    "comments": 0
   },
@@ -229,7 +229,7 @@
    "title": "Where to Find a Penthouse Luxury Watch in GTA 6 (Vice Beach)",
    "published": "2026-12-09T22:00:33Z",
    "privacy": "public",
-   "views_public": 979,
+   "views_public": 991,
    "likes": 14,
    "comments": 0
   },
@@ -238,7 +238,7 @@
    "title": "How to Get the Free Testarossa in GTA 6 (1010 Garage Code)",
    "published": "2026-12-09T22:00:27Z",
    "privacy": "public",
-   "views_public": 440,
+   "views_public": 438,
    "likes": 5,
    "comments": 0
   },
@@ -445,7 +445,7 @@
    "title": "How to Get Gloves in GTA 6 (Mall Rats Trick)",
    "published": "2026-12-04T19:00:06Z",
    "privacy": "public",
-   "views_public": 1220,
+   "views_public": 1221,
    "likes": 5,
    "comments": 0
   },
@@ -535,7 +535,7 @@
    "title": "How to Meet Randy in GTA 6 (Car Service, Chapter 3)",
    "published": "2026-12-01T19:00:25Z",
    "privacy": "public",
-   "views_public": 5513,
+   "views_public": 5530,
    "likes": 40,
    "comments": 0
   },
@@ -553,7 +553,7 @@
    "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
    "published": "2026-12-01T17:00:00Z",
    "privacy": "public",
-   "views_public": 4856,
+   "views_public": 4855,
    "likes": 43,
    "comments": 1
   },
@@ -571,7 +571,7 @@
    "title": "How to Use the Snap Gun in GTA 6 (Lockpick Doors)",
    "published": "2026-12-01T15:00:23Z",
    "privacy": "public",
-   "views_public": 3783,
+   "views_public": 3784,
    "likes": 19,
    "comments": 1
   },
@@ -661,7 +661,7 @@
    "title": "Where to Find No Flusher Tags in GTA 6 (Ocean Beach)",
    "published": "2026-11-30T01:00:05Z",
    "privacy": "public",
-   "views_public": 1435,
+   "views_public": 1436,
    "likes": 16,
    "comments": 0
   },
@@ -724,7 +724,7 @@
    "title": "GTA 6 Thrax Garage Code (No Flusher Tags Quest)",
    "published": "2026-11-29T14:00:19Z",
    "privacy": "public",
-   "views_public": 1517,
+   "views_public": 1519,
    "likes": 16,
    "comments": 0
   },
@@ -733,7 +733,7 @@
    "title": "How to Unlock the Key Cloner in GTA 6 (Randy's Mission)",
    "published": "2026-11-29T04:00:29Z",
    "privacy": "public",
-   "views_public": 2677,
+   "views_public": 2687,
    "likes": 22,
    "comments": 0
   },
@@ -884,15 +884,24 @@
  ],
  "instagram_account": {
   "followers_count": 10,
-  "media_count": 77
+  "media_count": 78
  },
  "instagram": [
+  {
+   "id": "18118342232522329",
+   "url": "https://www.instagram.com/reel/Dg3ErjOBbMc/",
+   "folder": "vf_71_jugular",
+   "published": "2026-12-12T19:38:50+0000",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "17925265047531988",
    "url": "https://www.instagram.com/reel/Dg27ZRxhMpi/",
    "folder": "vf_70_zorrusso",
    "published": "2026-12-12T18:17:41+0000",
-   "views": 0,
+   "views": 149,
    "likes": 0,
    "comments": 0
   },
@@ -901,7 +910,7 @@
    "url": "https://www.instagram.com/reel/Dg2yACRhLpk/",
    "folder": "vf_82_sellfour",
    "published": "2026-12-12T16:55:34+0000",
-   "views": 188,
+   "views": 226,
    "likes": 0,
    "comments": 0
   },
@@ -910,7 +919,7 @@
    "url": "https://www.instagram.com/reel/Dg2omZquB0e/",
    "folder": "vf_81_gellhorntruck",
    "published": "2026-12-12T15:33:27+0000",
-   "views": 1639,
+   "views": 1676,
    "likes": 24,
    "comments": 0
   },
@@ -946,7 +955,7 @@
    "url": "https://www.instagram.com/reel/Dg1DE-Fsku5/",
    "folder": "vf_69_copperheads",
    "published": "2026-12-12T00:46:29+0000",
-   "views": 1371,
+   "views": 1374,
    "likes": 31,
    "comments": 0
   },
@@ -955,7 +964,7 @@
    "url": "https://www.instagram.com/reel/Dg0-7kkMyls/",
    "folder": "vf_68_oneeyedwilly",
    "published": "2026-12-12T00:10:15+0000",
-   "views": 1476,
+   "views": 1479,
    "likes": 21,
    "comments": 0
   },
@@ -973,8 +982,8 @@
    "url": "https://www.instagram.com/reel/Dg0frgnpiYw/",
    "folder": "vf_66_copsraid",
    "published": "2026-12-11T19:37:01+0000",
-   "views": 169,
-   "likes": 0,
+   "views": 170,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -982,7 +991,7 @@
    "url": "https://www.instagram.com/reel/Dg0WZOgpKjH/",
    "folder": "vf_64_kalaga",
    "published": "2026-12-11T18:15:54+0000",
-   "views": 1472,
+   "views": 1478,
    "likes": 25,
    "comments": 0
   },
@@ -1036,7 +1045,7 @@
    "url": "https://www.instagram.com/reel/DgyeDCvpsGb/",
    "folder": "vf_62_midlife",
    "published": "2026-12-11T00:44:18+0000",
-   "views": 1720,
+   "views": 1724,
    "likes": 32,
    "comments": 0
   },
@@ -1081,7 +1090,7 @@
    "url": "https://www.instagram.com/reel/Dgxn_C8vKl9/",
    "folder": "vf_53_contender",
    "published": "2026-12-10T16:51:52+0000",
-   "views": 1507,
+   "views": 1508,
    "likes": 36,
    "comments": 0
   },
@@ -1126,7 +1135,7 @@
    "url": "https://www.instagram.com/reel/Dgv5IAyhOYk/",
    "folder": "vf_46_gloves",
    "published": "2026-12-10T00:43:11+0000",
-   "views": 2731,
+   "views": 2734,
    "likes": 40,
    "comments": 0
   },
@@ -1171,7 +1180,7 @@
    "url": "https://www.instagram.com/reel/DgvDDjdNi7V/",
    "folder": "vf_40_parachute",
    "published": "2026-12-09T16:50:41+0000",
-   "views": 283,
+   "views": 284,
    "likes": 2,
    "comments": 0
   },
@@ -1189,7 +1198,7 @@
    "url": "https://www.instagram.com/reel/DguwTbbN91V/",
    "folder": "vf_38_invitepartner",
    "published": "2026-12-09T14:06:50+0000",
-   "views": 1568,
+   "views": 1570,
    "likes": 8,
    "comments": 1
   },
@@ -1243,7 +1252,7 @@
    "url": "https://www.instagram.com/reel/DgswsZtArYa/",
    "folder": "vf_30_snapuse",
    "published": "2026-12-08T19:31:44+0000",
-   "views": 1556,
+   "views": 1559,
    "likes": 8,
    "comments": 0
   },
@@ -1333,7 +1342,7 @@
    "url": "https://www.instagram.com/reel/DgqLtu7NZZy/",
    "folder": "vf_21_noflushertags",
    "published": "2026-12-07T19:30:10+0000",
-   "views": 1768,
+   "views": 1769,
    "likes": 17,
    "comments": 0
   },
@@ -1387,7 +1396,7 @@
    "url": "https://www.instagram.com/reel/DgoL45aBKes/",
    "folder": "vf_15_sneakthief",
    "published": "2026-12-07T00:53:13+0000",
-   "views": 2158,
+   "views": 2161,
    "likes": 20,
    "comments": 0
   },
@@ -1396,7 +1405,7 @@
    "url": "https://www.instagram.com/reel/DgoCmwkhAjl/",
    "folder": "vf_14_noflusher",
    "published": "2026-12-06T23:32:05+0000",
-   "views": 3747,
+   "views": 3750,
    "likes": 46,
    "comments": 0
   },
@@ -1414,7 +1423,7 @@
    "url": "https://www.instagram.com/reel/DgnwDI6hRpL/",
    "folder": "vf_12_snapgun",
    "published": "2026-12-06T20:49:46+0000",
-   "views": 3804,
+   "views": 3805,
    "likes": 50,
    "comments": 0
   },
@@ -1558,7 +1567,7 @@
    "url": "https://www.instagram.com/reel/DgjMS8wpwLf/",
    "folder": "vf_49_scuba",
    "published": "2026-12-05T02:20:34+0000",
-   "views": 2437,
+   "views": 2452,
    "likes": 10,
    "comments": 0
   },
