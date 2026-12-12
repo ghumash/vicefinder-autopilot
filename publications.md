@@ -99,3 +99,4 @@
 | vf_94_chameleonelegy | Chameleon Elegy Location in GTA 6 (Ocean Beach, Midnight) | 2026-12-13 11:00 | youtube.com/shorts/Px9P7n_JO9M |
 | vf_95_mallrob | How to Rob the Ocean Beach Mall in GTA 6 (Cops Ignore You) | 2026-12-13 11:00 | youtube.com/shorts/kg4Ynr1Kcv4 |
 | vf_96_buttermilkcomet | Where to Find the Gold Comet in GTA 6 (Capri Mansion Garage) | 2026-12-11 22:00 | youtube.com/shorts/8Xop1KX1pQI |
+| vf_98_glorianadog | Where to Find a Free Luxury Watch in GTA 6 (Vice Beach Dog) | 2026-12-14 11:00 | youtube.com/shorts/yXbedD6GrUk |
