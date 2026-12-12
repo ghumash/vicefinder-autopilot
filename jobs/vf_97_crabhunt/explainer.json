@@ -33,28 +33,21 @@
     2650,
     5920
    ],
-   "until": "Do"
+   "until": "Finish"
   },
   {
    "src": "src/a.mp4",
    "start": 9,
    "end": 11,
    "x": 960,
-   "until": "and"
+   "until": "Take"
   },
   {
    "src": "src/a.mp4",
    "start": 41,
    "end": 43,
    "x": 960,
-   "until": "Take"
-  },
-  {
-   "src": "src/a.mp4",
-   "start": 43,
-   "end": 45,
-   "x": 960,
-   "until": "Switch"
+   "until": "Aim"
   },
   {
    "src": "src/a.mp4",
@@ -68,14 +61,14 @@
    "start": 54,
    "end": 56,
    "x": 960,
-   "until": "A"
+   "until": "and"
   },
   {
    "src": "src/a.mp4",
    "start": 62,
    "end": 64,
    "x": 960,
-   "until": "clean"
+   "until": "A"
   },
   {
    "src": "src/a.mp4",
