@@ -1,0 +1,13 @@
+[0.0] This bag?
+[0.6] Show us what's in the bag.
+[2.0] This bag?
+[2.8] There's no bronze?
+[3.7] Just my gift from Annabelle.
+[7.3] My darling, it is too much.
+[10.3] I saw you admiring it.
+[13.0] Isn't that delicious?
+[15.1] What is that?
+[15.5] Now, who are you exactly?
+[20.7] Can we have a sec?
+[22.0] What is that?
+[25.0] One moment, my dear.

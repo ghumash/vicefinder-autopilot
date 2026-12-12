@@ -1,0 +1,26 @@
+[0.0] Stop playing GTA 6 on default settings, because four of them are
+[3.8] making your aim feel slow!
+[5.7] Open the pause menu, go to settings, then controller, and look at
+[9.4] the two dead zone sliders, because both of them sit at 4
+[12.4] out of the box.
+[13.5] Pull the left stick down to 2, and the right stick all
+[16.1] the way down to 0, and the crosshair starts moving the moment
+[19.1] your thumb does.
+[20.2] Now this is where most people stop, and that's why it still
+[23.1] feels wrong, because the game keeps smoothing your aim on a curve
+[26.3] you never picked.
+[28.6] In that same menu, switch Aim Response Curve to Aggressive, so small
+[32.4] stick movements stay small and a full push whips the camera around
+[35.8] fast.
+[36.4] Then go to Camera, open Comfort, turn Camera Shake off and drop
+[40.9] Camera Bob from 10 to 5, so the screen stops bouncing every
+[44.3] time you sprint.
+[45.0] So remember it as Left 2, Right 0, Curve Aggressive, Shake Off
+[49.7] and Bob 5.
+[50.7] And the one setting I would not touch is Motion Blur, which
+[54.0] stays at 3 even though every other video tells you to turn
+[56.7] it off, because without it, driving at full speed looks like a
+[59.6] slideshow.
+[60.6] Left 2, right 0, aggressive, shake off, bob 5.
+[64.3] So try it for one mission and tell me if I'm wrong
+[66.8] about the blur.
