@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Free *Nancy's Crawler*",
+ "title": "Where to Find Nancy's Crawler in GTA 6 (Garage Code)",
+ "script": "Where to find Nancy's Crawler in GTA 6. Go here, on the shore northeast of Grayson. Find the locked garage. The code is six one five six. Players report it is on a monitor in the cell tower hut in Manifest Canyon. Inside is her white Canis Crawler. Free to take.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17978499507011214.mp4",
+   "game": "0,120,1080,1130"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 48,
+   "end": 50,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2350,
+    1600
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "x": 960,
+   "until": "code"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "Free"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 960,
+   "until": "take"
+  }
+ ],
+ "cover": {
+  "text": "NANCY'S *CRAWLER*",
+  "badge": "CODE 6156"
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DgzGFxDtcl-/"
+}

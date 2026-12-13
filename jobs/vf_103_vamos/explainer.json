@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Free *'74 Vamos*",
+ "title": "Where to Find the '74 Vamos in GTA 6 (Grayson Code)",
+ "script": "Where to find the Declasse Vamos in GTA 6. Go here, near Grayson. Find the garage by the trailer. The code is two seven two seven. The number is on the signs inside the house next door. Inside is the seventy four Vamos. It is the car Moses wants stolen. Deliver it to his shop in Port Gellhorn.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17978499507011214.mp4",
+   "game": "0,120,1080,1130"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 29.5,
+   "end": 31.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2200,
+    1722
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "code"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "x": 960,
+   "until": "number"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33.5,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 29.5,
+   "x": 960,
+   "until": "It"
+  }
+ ],
+ "cover": {
+  "text": "FREE *VAMOS*",
+  "badge": "CODE 2727"
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DgzGFxDtcl-/"
+}
