@@ -11,7 +11,7 @@
  "music_gap": 17,
  "hook": "Secret *Armory*",
  "title": "Where to Find the Secret Armory in GTA 6 (Jason & Lucia Door)",
- "script": "Where to find the secret armory in GTA 6. Go here. Between the airport and Hamlet, a locked warehouse. Switch between Jason and Lucia in front of the door. Keep switching until it opens. Inside are rifles, a Desert Eagle, a P90 and body armor.",
+ "script": "Where to find the secret armory in GTA 6. Go here. Between the airport and Hamlet, a locked warehouse. The doors stay shut at first. Switch between Jason and Lucia in front of the door. Keep switching until it opens. Inside are rifles, a Desert Eagle, a P90 and body armor. Plus Zombix and Adrenaline. Everything is free to take.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -33,6 +33,13 @@
     3350,
     5150
    ],
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "x": 960,
    "until": "Switch"
   },
   {
@@ -68,7 +75,14 @@
    "start": 51,
    "end": 53,
    "x": 960,
-   "until": "body"
+   "until": "Plus"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55,
+   "x": 960,
+   "until": "free"
   }
  ],
  "cover": {
