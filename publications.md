@@ -103,3 +103,4 @@
 | vf_97_crabhunt | How to Hunt the Mutated Crab in GTA 6 ($20K From Bret) | 2026-12-14 16:00 | youtube.com/shorts/a5ZmDJD2C2g |
 | vf_100_sultan | How to Get the Emperor Sultan in GTA 6 (Moses, Chapter 2) | 2026-12-14 21:00 | youtube.com/shorts/hCRWCNG_SI4 |
 | vf_99_touristcamera | How to Get the Tourist's Camera in GTA 6 (Ocean Beach Docks) | 2026-12-14 21:00 | youtube.com/shorts/ZHalQsPrVAI |
+| vf_101_armory | Where to Find the Secret Armory in GTA 6 (Jason & Lucia Door) | 2026-12-15 11:00 | youtube.com/shorts/rg4yTp6A7ho |
