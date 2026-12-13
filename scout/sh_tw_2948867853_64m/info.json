@@ -1,0 +1,22 @@
+{
+ "id": "sh_tw_2948867853_64m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "cohhcarnage",
+ "title": "A Great Day for GTA (6)! - Subnautica 2 (with Barry!) at 10am ET! - !Beanie is BACK - !Emberville on Jan 7th!",
+ "url": "https://www.twitch.tv/videos/2948867853",
+ "section": [
+  3819,
+  3999
+ ],
+ "hit_s": 3878.7,
+ "hit_text": "Well, can't say he doesn't deserve it.",
+ "topic": "where is Mattia",
+ "keys": [
+  "mattia"
+ ],
+ "query": "gta 6 where is mattia",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*3819-3999', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2948867853_64m_raw.mp",
+ "found": "2026-12-13T08:52:28+00:00"
+}
