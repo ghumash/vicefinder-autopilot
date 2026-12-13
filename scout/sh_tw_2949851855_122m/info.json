@@ -1,0 +1,22 @@
+{
+ "id": "sh_tw_2949851855_122m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "cohhcarnage",
+ "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
+ "url": "https://www.twitch.tv/videos/2949851855",
+ "section": [
+  7283,
+  7463
+ ],
+ "hit_s": 7342.9,
+ "hit_text": "Oh.",
+ "topic": "how to unlock Randy",
+ "keys": [
+  "randy"
+ ],
+ "query": "gta 6 how to unlock randy",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*7283-7463', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2949851855_122m_raw.m",
+ "found": "2026-12-13T05:52:49+00:00"
+}
