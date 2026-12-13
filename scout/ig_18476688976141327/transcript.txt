@@ -1,0 +1,33 @@
+[0.1] Your GTA 6 drives like ice?
+[3.0] Change these four settings and your car finally does what you want.
+[6.7] It's not the game and it's not the car.
+[8.8] It's the defaults.
+[10.1] Save this before your next drive.
+[12.1] Number one, trigger resistance.
+[14.1] This one is PS5 only.
+[15.9] It's on by default and the trigger pushes back against your finger.
+[19.2] Turn it off.
+[20.3] Now you control the gas, not the controller.
+[23.0] Number two, left stick dead zone.
+[25.2] The default is four.
+[26.6] If your steering feels twitchy, go up to seven.
+[29.1] If it feels slow after that, come back down one step at
+[31.8] a time until it fits you.
+[33.3] An older controller needs a little more.
+[35.1] A new one needs less.
+[36.8] Number three, motion blur.
+[38.6] Set it to zero.
+[39.9] Watch this corner right here.
+[41.2] With blur, the road smears.
+[43.1] Without it, the road stays sharp and you see where the car
+[45.8] is going.
+[46.8] Number four, camera shake.
+[48.4] Turn it off.
+[49.4] The picture stops jumping every time you touch a curb.
+[52.4] Now watch the same car on the same corner at the same
+[55.2] speed.
+[55.9] This is before.
+[57.0] And this is after.
+[58.7] Same car, same physics, but now you're the one driving it.
+[62.5] All four are in settings under controller, display, and camera.
+[64.8] It takes you one minute and you only do it once.
