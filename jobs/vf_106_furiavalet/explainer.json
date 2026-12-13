@@ -1,0 +1,71 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Free *Dragon Gate Furia*",
+ "title": "Where to Find the Dragon Gate Furia in GTA 6 (Free Car)",
+ "script": "Where to find the Dragon Gate Furia in GTA 6. Go here, the Y Hotel in Ocean Beach. In chapter four, wait at the valet drop-off. A guest pulls up and walks away. The keys are inside. Hop in and drive off. It has an advanced tracker, so keep moving. Then register it at a Pay N Spray.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17916070191573555.mp4",
+   "game": "0,0,1080,1400"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 1,
+   "end": 2.8,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4950,
+    4180
+   ],
+   "until": "In"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 7.5,
+   "end": 9.5,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 11.8,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 13.8,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14.4,
+   "end": 16.4,
+   "x": 960
+  }
+ ],
+ "cover": {
+  "text": "FREE *SUPERCAR*",
+  "badge": "KEYS LEFT INSIDE"
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/Dghrkh4hFjD/"
+}
