@@ -101,3 +101,5 @@
 | vf_96_buttermilkcomet | Where to Find the Gold Comet in GTA 6 (Capri Mansion Garage) | 2026-12-11 22:00 | youtube.com/shorts/8Xop1KX1pQI |
 | vf_98_glorianadog | Where to Find a Free Luxury Watch in GTA 6 (Vice Beach Dog) | 2026-12-14 11:00 | youtube.com/shorts/yXbedD6GrUk |
 | vf_97_crabhunt | How to Hunt the Mutated Crab in GTA 6 ($20K From Bret) | 2026-12-14 16:00 | youtube.com/shorts/a5ZmDJD2C2g |
+| vf_100_sultan | How to Get the Emperor Sultan in GTA 6 (Moses, Chapter 2) | 2026-12-14 21:00 | youtube.com/shorts/hCRWCNG_SI4 |
+| vf_99_touristcamera | How to Get the Tourist's Camera in GTA 6 (Ocean Beach Docks) | 2026-12-14 21:00 | youtube.com/shorts/ZHalQsPrVAI |
