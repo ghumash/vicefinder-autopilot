@@ -104,3 +104,6 @@
 | vf_100_sultan | How to Get the Emperor Sultan in GTA 6 (Moses, Chapter 2) | 2026-12-14 21:00 | youtube.com/shorts/hCRWCNG_SI4 |
 | vf_99_touristcamera | How to Get the Tourist's Camera in GTA 6 (Ocean Beach Docks) | 2026-12-14 21:00 | youtube.com/shorts/ZHalQsPrVAI |
 | vf_101_armory | Where to Find the Secret Armory in GTA 6 (Jason & Lucia Door) | 2026-12-15 11:00 | youtube.com/shorts/rg4yTp6A7ho |
+| vf_102_coquette | Spiderweb Coquette Location in GTA 6 (Key Lento Code) | 2026-12-13 17:00 | youtube.com/shorts/KkgFiljMhnA |
+| vf_103_vamos | Where to Find the '74 Vamos in GTA 6 (Grayson Code) | 2026-12-13 17:00 | youtube.com/shorts/h0knvnhTtH4 |
+| vf_104_nancycrawler | Where to Find Nancy's Crawler in GTA 6 (Garage Code) | 2026-12-13 17:00 | youtube.com/shorts/IX7JgIDvwXA |
