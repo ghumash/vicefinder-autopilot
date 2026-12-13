@@ -1,0 +1,31 @@
+[0.0] Change these five settings in GTA 6 before you play another minute!
+[4.3] The game ships with defaults that make you slow and make you
+[7.0] miss, and most players never touch them.
+[9.5] Save this, you'll want the list open in the menu.
+[12.0] Number 1, aim assist strength.
+[14.3] Open settings, go to gameplay, and push it all the way up.
+[17.6] This is the one that pulls your aim onto enemies.
+[20.1] Look at the crosshair, right here.
+[22.0] Number 2, look sensitivity.
+[24.2] Horizontal and vertical on 8, so you turn fast and still stay
+[27.6] in control.
+[28.5] Look acceleration goes up to 8 as well.
+[30.7] Leave aim sensitivity on 7.
+[32.7] Number 3.
+[33.7] Movement speed and combat movement speed.
+[36.0] Set both to the fastest option.
+[38.0] By default, Jason walks way too slow and you feel it in
+[41.5] every single fight.
+[42.9] Number 4.
+[43.8] The compass.
+[44.8] It starts off.
+[45.8] Turn it on and you stop opening the map every 10 seconds.
+[49.3] Number 5.
+[50.3] Simplified mini games.
+[51.7] If hot wiring a car or the workouts drive you crazy, turn
+[55.0] this on.
+[55.0] And one more because it's right there in the same menu.
+[58.3] Minimap blip size.
+[59.6] Take the big one and you stop missing pickups on the map.
+[62.6] That's two minutes in the menu and the whole game feels different.
+[65.4] Do it now before your next mission!
