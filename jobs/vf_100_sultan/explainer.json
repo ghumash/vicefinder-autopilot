@@ -1,0 +1,86 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Free *Emperor Sultan*",
+ "title": "How to Get the Emperor Sultan in GTA 6 (Moses, Chapter 2)",
+ "script": "How to get the Emperor Sultan in GTA 6. Go here. Port Gellhorn, Moses' shop. Finish his Chapter 2 car jobs. Then open the small garage next to the main bay. Moses' Sultan waits inside. Register it for sixteen hundred dollars to keep it. Then tune it at Vice Auto Customs.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18155231890561165.mp4",
+   "game": "0,430,1080,1250"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1770,
+    2770
+   ],
+   "until": "Finish"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 3,
+   "end": 5,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7,
+   "x": 960,
+   "until": "Moses'"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14,
+   "x": 960,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "x": 960,
+   "until": "Vice"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 960,
+   "until": "Customs"
+  }
+ ],
+ "cover": {
+  "text": "FREE *SULTAN*",
+  "badge": "MOSES REWARD"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dg2loT_IVW2/"
+}

@@ -1,0 +1,86 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Keep a *Tourist's Camera*",
+ "title": "How to Get the Tourist's Camera in GTA 6 (Ocean Beach Docks)",
+ "script": "How to keep a tourist's camera in GTA 6. Go here. Ocean Beach docks. Find a tourist taking photos by the water. Wait until the camera is raised. Sprint into him toward the water. The camera drops and lands in the water. Loot it. It stays on your weapon wheel for good.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18123455615080399.mp4",
+   "game": "0,430,1080,1250"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4800,
+    4320
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10,
+   "x": 960,
+   "until": "Wait"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17,
+   "x": 960,
+   "until": "Sprint"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 960,
+   "until": "Loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 45,
+   "end": 47,
+   "x": 960,
+   "until": "good"
+  }
+ ],
+ "cover": {
+  "text": "KEEP THE *CAMERA*",
+  "badge": "TOURIST TRICK"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dgz4QhDIMkT/"
+}
