@@ -1,0 +1,25 @@
+[0.0] Yeah, I'll do it.
+[1.5] Yeah, I'll do it.
+[3.6] Stop.
+[5.5] You know, buddy.
+[8.3] You know, Pops is actually my Pops.
+[9.5] Take your ass work somewhere.
+[12.4] Yeah, just keep walking.
+[30.0] Hey!
+[36.5] Stop it!
+[44.7] Stop it!
+[45.5] Stop it!
+[46.5] Hey!
+[47.9] Security!
+[48.5] Open it!
+[49.5] Okay!
+[50.5] We're getting held up!
+[51.5] That's right!
+[53.6] That's right!
+[60.0] .
+[78.8] Good.
+[78.0] Good.
+[88.0] Good.
+[90.0] Good.
+[96.0] Good.
+[106.6] Oh Thank you.
