@@ -208,13 +208,23 @@
   "at": "2026-12-12T11:53:09+00:00"
  },
  "tw_2957145229": {
-  "until": 7200,
+  "until": 9000,
   "platform": "twitch",
   "streamer": "cohhcarnage",
   "title": "PAHT OF EXILE 2 1.0! The CYCLONINING! - !POEBuild - GTA6 Finale (LAST MISSION) Tomorrow (8am ET)!- !Beanie is BACK - !Emberville (Jan 7th)",
   "url": "https://www.twitch.tv/videos/2957145229",
   "page": "https://www.twitch.tv/videos/2957145229",
   "duration": 9296.0,
-  "at": "2026-12-13T11:53:42+00:00"
+  "at": "2026-12-13T14:56:12+00:00"
+ },
+ "tw_2957593628": {
+  "until": 1800,
+  "platform": "twitch",
+  "streamer": "cohhcarnage",
+  "title": "GTA6 Finale (LAST MISSION) RIGHT NOW! - POE 2 & Exodus Demo later! - !Beanie is BACK - !Emberville (Jan 7th)",
+  "url": "https://www.twitch.tv/videos/2957593628",
+  "page": "https://www.twitch.tv/videos/2957593628",
+  "duration": 6721.0,
+  "at": "2026-12-13T14:55:26+00:00"
  }
 }
