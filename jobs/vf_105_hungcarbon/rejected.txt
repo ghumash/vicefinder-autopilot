@@ -1,0 +1,1 @@
+2026-12-13: footage asset missing from release finds (Reel older than the 3-day window was pruned); topic is valid, retake when a fresh Reel/stream clip shows it
