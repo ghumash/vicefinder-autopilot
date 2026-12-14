@@ -1,0 +1,65 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Find the *White Alligator*",
+ "title": "Where to Find the White Alligator in GTA 6 (Leaf Links Golf Course)",
+ "script": "Where to find the white alligator in GTA 6. Go here. Leaf Links golf course. Look near the fourth hole. First get Bret's clue. Shoot it for up to twenty five thousand dollars.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18135264451762652.mp4",
+   "game": "0,350,1080,1010"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 126,
+   "end": 127.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4480,
+    3300
+   ],
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 115,
+   "end": 117,
+   "x": 960,
+   "until": "First"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "x": 960,
+   "until": "Shoot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 125,
+   "end": 126,
+   "x": 960,
+   "until": "dollars"
+  }
+ ],
+ "cover": {
+  "text": "WHITE *GATOR*",
+  "badge": "$25,000"
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/Dg5F5ZftSyI/"
+}

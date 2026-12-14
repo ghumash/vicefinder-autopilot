@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Rob a store with *Manure*",
+ "title": "How to Rob a Jewelry Store With Manure in GTA 6 (No Cops)",
+ "script": "How to rob a jewelry store with manure in GTA 6. Go here. North of Belville. Hook a tractor to the manure spreader. Open the weapon wheel and pick manure spray. Spray the shop, then open the doors. Guards and clerks run out, and no cops are called.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18121579037605848.mp4",
+   "game": "0,240,1080,1440"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4000,
+    2900
+   ],
+   "until": "Hook"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "x": 960,
+   "until": "Spray"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "Guards"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51,
+   "x": 960,
+   "until": "called"
+  }
+ ],
+ "cover": {
+  "text": "ROB WITH *MANURE*",
+  "badge": "NO COPS TRICK"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dg5f0kMIOrE/"
+}

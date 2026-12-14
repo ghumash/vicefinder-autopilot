@@ -1,0 +1,79 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Loot the *Country Club*",
+ "title": "Mount Hailes Club Safe Code in GTA 6 ($10,000 Cash)",
+ "script": "How to loot Mount Hailes Country Club in GTA 6. Go here. North Waning Sands. Enter through the back door. Inspect the framed signatures. Every one shows eighteen. Enter 1818 on the safe. Inside is ten thousand dollars in cash.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17963159700319306.mp4",
+   "game": "0,240,1080,1440"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3830,
+    2133
+   ],
+   "until": "Enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "x": 960,
+   "until": "Inspect"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "Every"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "x": 960,
+   "until": "Enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "x": 960,
+   "until": "cash"
+  }
+ ],
+ "cover": {
+  "text": "FREE *$10,000* SAFE",
+  "badge": "CODE 1818"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dg6D323IGRR/"
+}
