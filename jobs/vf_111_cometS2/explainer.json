@@ -1,0 +1,93 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Hidden *Porsche* in GTA 6",
+ "title": "Hardtop Comet S2 in GTA 6 (Porsche GT3 RS Location)",
+ "script": "Hardtop Comet S2 in GTA 6, a Porsche 911 GT3 RS lookalike. Go here. Gellhorn Raceway. Talk to Beau, then finish the first four races. Do the off-road and superbike races next. Supercar races unlock the Comet S2 in the paddock. Climb onto the car to get in. Then register it at Pay 'n' Spray.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18096316955292094.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1740,
+    3330
+   ],
+   "until": "Talk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "x": 960,
+   "until": "finish"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "x": 960,
+   "until": "Do"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "x": 960,
+   "until": "superbike"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 960,
+   "until": "Supercar"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51,
+   "x": 960,
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "x": 960,
+   "until": "Spray"
+  }
+ ],
+ "cover": {
+  "text": "HIDDEN *PORSCHE*",
+  "badge": "COMET S2 HARDTOP"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/Dg7rPobtmee/"
+}

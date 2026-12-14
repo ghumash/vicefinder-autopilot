@@ -1,0 +1,79 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "9.9 speed car in *GTA 6*",
+ "title": "9.9 Speed Car in GTA 6 (Fathom FR36 Location)",
+ "script": "Fathom FR36, the nine point nine speed car in GTA 6. Go here. Gellhorn Raceway, at the drag strip. Look for the FR36 among the lined up cars. Not there? Save and reload. Steal it, then drive to Stockyard Speedshop in Vice City. Pick Hot Rod Build Elite. Top speed hits nine point nine.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18123610658591009.mp4",
+   "game": "0,720,1080,1200"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1740,
+    3330
+   ],
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "x": 960,
+   "until": "Not"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "x": 960,
+   "until": "Steal"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "Pick"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 57,
+   "x": 960,
+   "until": "Top"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 63,
+   "x": 960,
+   "until": "nine"
+  }
+ ],
+ "cover": {
+  "text": "9.9 SPEED *CAR*",
+  "badge": "FATHOM FR36"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/Dg5WHKmOb6_/"
+}
