@@ -1,0 +1,7 @@
+[1.1] Head to this location.
+[2.5] You'll find a dog digging in the sand.
+[5.1] Follow him to discover the items he's found, a watch and some
+[9.4] cash.
+[10.1] Make sure to collect them before leaving.
+[31.9] Look girl, you really know what you're doing don't you?
+[35.8] I've got something for you.

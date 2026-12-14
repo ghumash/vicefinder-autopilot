@@ -1,0 +1,7 @@
+[0.0] so I'm going to go.
+[60.0] I'm out.
+[90.0] Thank you.
+[80.5] I'm going to go.
+[110.5] Okay.
+[140.5] I'm going to go.
+[170.5] Thank you.
