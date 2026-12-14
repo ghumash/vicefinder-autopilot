@@ -107,3 +107,4 @@
 | vf_102_coquette | Spiderweb Coquette Location in GTA 6 (Key Lento Code) | 2026-12-13 17:00 | youtube.com/shorts/KkgFiljMhnA |
 | vf_103_vamos | Where to Find the '74 Vamos in GTA 6 (Grayson Code) | 2026-12-13 17:00 | youtube.com/shorts/h0knvnhTtH4 |
 | vf_104_nancycrawler | Where to Find Nancy's Crawler in GTA 6 (Garage Code) | 2026-12-13 17:00 | youtube.com/shorts/IX7JgIDvwXA |
+| vf_107_manure | How to Rob a Jewelry Store With Manure in GTA 6 (No Cops) | 2026-12-15 16:00 | youtube.com/shorts/NP6v4Tqh_N8 |
