@@ -1,6 +1,6 @@
 {
- "key": "3abe758af734",
- "tempo": 1.126,
+ "key": "681c49a2bbd5",
+ "tempo": 0.964,
  "words": [
   {
    "word": "How",
@@ -10,197 +10,282 @@
   {
    "word": "to",
    "start": 0.1,
-   "end": 0.16
+   "end": 0.14
   },
   {
    "word": "loot",
-   "start": 0.16,
-   "end": 0.24
+   "start": 0.12,
+   "end": 0.22
   },
   {
    "word": "Mount",
-   "start": 0.24,
+   "start": 0.22,
    "end": 0.38
   },
   {
    "word": "Hailes",
    "start": 0.38,
-   "end": 0.66
+   "end": 0.58
   },
   {
    "word": "Country",
-   "start": 0.66,
-   "end": 0.72
+   "start": 0.58,
+   "end": 0.78
   },
   {
    "word": "Club",
-   "start": 0.72,
-   "end": 0.9
+   "start": 0.78,
+   "end": 0.96
   },
   {
    "word": "in",
-   "start": 0.9,
-   "end": 1.04
+   "start": 0.96,
+   "end": 1.08
   },
   {
    "word": "GTA",
-   "start": 1.04,
-   "end": 1.24
+   "start": 1.08,
+   "end": 1.38
   },
   {
    "word": "6.",
-   "start": 1.24,
-   "end": 1.7
+   "start": 1.38,
+   "end": 1.8
   },
   {
    "word": "Go",
-   "start": 1.26,
-   "end": 1.74
+   "start": 1.72,
+   "end": 1.86
   },
   {
    "word": "here.",
-   "start": 1.74,
-   "end": 2.02
+   "start": 1.86,
+   "end": 2.04
   },
   {
    "word": "North",
-   "start": 1.98,
-   "end": 2.2
+   "start": 2.08,
+   "end": 2.3
   },
   {
    "word": "Waning",
-   "start": 2.2,
-   "end": 2.36
+   "start": 2.3,
+   "end": 2.46
   },
   {
    "word": "Sands.",
-   "start": 2.36,
-   "end": 3.14
+   "start": 2.46,
+   "end": 3.22
   },
   {
-   "word": "Enter",
-   "start": 2.68,
-   "end": 2.84
-  },
-  {
-   "word": "through",
-   "start": 2.84,
+   "word": "Sneak",
+   "start": 2.8,
    "end": 2.98
   },
   {
-   "word": "the",
+   "word": "in",
    "start": 2.98,
-   "end": 3.06
+   "end": 3.14
+  },
+  {
+   "word": "through",
+   "start": 3.14,
+   "end": 3.24
+  },
+  {
+   "word": "the",
+   "start": 3.24,
+   "end": 3.34
   },
   {
    "word": "back",
-   "start": 3.06,
-   "end": 3.18
+   "start": 3.34,
+   "end": 3.48
   },
   {
-   "word": "door.",
-   "start": 3.18,
-   "end": 3.44
+   "word": "door",
+   "start": 3.48,
+   "end": 3.62
   },
   {
-   "word": "Inspect",
-   "start": 3.44,
-   "end": 3.66
+   "word": "and",
+   "start": 3.62,
+   "end": 3.76
+  },
+  {
+   "word": "crouch",
+   "start": 3.76,
+   "end": 3.92
+  },
+  {
+   "word": "into",
+   "start": 3.92,
+   "end": 4.1
   },
   {
    "word": "the",
-   "start": 3.66,
-   "end": 3.82
+   "start": 4.1,
+   "end": 4.22
   },
   {
-   "word": "framed",
-   "start": 3.82,
-   "end": 3.98
+   "word": "office.",
+   "start": 4.22,
+   "end": 4.56
   },
   {
-   "word": "signatures.",
-   "start": 3.98,
-   "end": 4.3
-  },
-  {
-   "word": "Every",
-   "start": 4.44,
-   "end": 4.578
-  },
-  {
-   "word": "one",
-   "start": 4.578,
+   "word": "Take",
+   "start": 4.48,
    "end": 4.66
   },
   {
-   "word": "shows",
+   "word": "down",
    "start": 4.66,
-   "end": 4.88
-  },
-  {
-   "word": "eighteen.",
-   "start": 4.88,
-   "end": 5.22
-  },
-  {
-   "word": "Enter",
-   "start": 5.24,
-   "end": 5.38
-  },
-  {
-   "word": "1818",
-   "start": 5.38,
-   "end": 6.06
-  },
-  {
-   "word": "on",
-   "start": 6.06,
-   "end": 6.3
+   "end": 4.8
   },
   {
    "word": "the",
-   "start": 6.3,
-   "end": 6.4
+   "start": 4.8,
+   "end": 4.94
   },
   {
-   "word": "safe.",
-   "start": 6.4,
-   "end": 6.64
+   "word": "guard",
+   "start": 4.94,
+   "end": 5.06
   },
   {
-   "word": "Inside",
+   "word": "quietly.",
+   "start": 5.06,
+   "end": 5.84
+  },
+  {
+   "word": "Inspect",
+   "start": 5.56,
+   "end": 5.7
+  },
+  {
+   "word": "the",
+   "start": 5.7,
+   "end": 5.9
+  },
+  {
+   "word": "framed",
+   "start": 5.9,
+   "end": 6.06
+  },
+  {
+   "word": "signatures",
+   "start": 6.06,
+   "end": 6.38
+  },
+  {
+   "word": "on",
+   "start": 6.38,
+   "end": 6.58
+  },
+  {
+   "word": "the",
    "start": 6.58,
-   "end": 6.86
+   "end": 6.62
   },
   {
-   "word": "is",
-   "start": 6.86,
-   "end": 6.912
+   "word": "wall.",
+   "start": 6.62,
+   "end": 6.9
   },
   {
-   "word": "ten",
-   "start": 6.912,
-   "end": 6.99
+   "word": "Every",
+   "start": 6.82,
+   "end": 7.02
   },
   {
-   "word": "thousand",
-   "start": 6.99,
-   "end": 7.198
+   "word": "single",
+   "start": 7.02,
+   "end": 7.24
   },
   {
-   "word": "dollars",
-   "start": 7.198,
+   "word": "one",
+   "start": 7.24,
    "end": 7.38
   },
   {
-   "word": "in",
+   "word": "shows",
    "start": 7.38,
+   "end": 7.54
+  },
+  {
+   "word": "the",
+   "start": 7.54,
    "end": 7.7
   },
   {
-   "word": "cash.",
+   "word": "number",
    "start": 7.7,
-   "end": 8.48
+   "end": 7.86
+  },
+  {
+   "word": "eighteen.",
+   "start": 7.86,
+   "end": 8.28
+  },
+  {
+   "word": "Enter",
+   "start": 8.28,
+   "end": 8.4
+  },
+  {
+   "word": "1818",
+   "start": 8.4,
+   "end": 9.26
+  },
+  {
+   "word": "on",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "word": "the",
+   "start": 9.46,
+   "end": 9.56
+  },
+  {
+   "word": "safe.",
+   "start": 9.56,
+   "end": 9.82
+  },
+  {
+   "word": "Inside",
+   "start": 9.78,
+   "end": 10.08
+  },
+  {
+   "word": "is",
+   "start": 10.08,
+   "end": 10.142
+  },
+  {
+   "word": "ten",
+   "start": 10.142,
+   "end": 10.235
+  },
+  {
+   "word": "thousand",
+   "start": 10.235,
+   "end": 10.483
+  },
+  {
+   "word": "dollars",
+   "start": 10.483,
+   "end": 10.7
+  },
+  {
+   "word": "in",
+   "start": 10.7,
+   "end": 11.08
+  },
+  {
+   "word": "cash.",
+   "start": 11.08,
+   "end": 11.88
   }
  ]
 }
