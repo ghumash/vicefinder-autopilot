@@ -22,8 +22,8 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 125.0,
-   "end": 125.9,
+   "start": 125,
+   "end": 126.9,
    "x": 960,
    "until": "Go"
   },
@@ -38,21 +38,14 @@
   {
    "src": "src/a.mp4",
    "start": 115.7,
-   "end": 117,
+   "end": 117.5,
    "x": 960,
    "until": "You"
   },
   {
    "src": "src/a.mp4",
-   "start": 119,
-   "end": 120.5,
-   "x": 960,
-   "until": "Do"
-  },
-  {
-   "src": "src/a.mp4",
    "start": 122,
-   "end": 124,
+   "end": 123.5,
    "x": 960,
    "until": "First"
   },
@@ -65,8 +58,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 126.0,
-   "end": 126.9,
+   "start": 118,
+   "end": 119.9,
    "x": 960,
    "until": "dollars"
   }
