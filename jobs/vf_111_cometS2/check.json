@@ -9,12 +9,12 @@
   "wps": 4.84,
   "voice_tempo": 0.993,
   "lufs": -14.1,
-  "true_peak": -1.2,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 85,
-   "contrast": 74,
-   "sharp": 1736
+   "luma": 77,
+   "contrast": 70,
+   "sharp": 1355
   },
   "watermark": {
    "text": "@VICEFINDER",
