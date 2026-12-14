@@ -22,8 +22,8 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 125,
-   "end": 126.9,
+   "start": 125.2,
+   "end": 126.5,
    "x": 960,
    "until": "Go"
   },
@@ -58,8 +58,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 118,
-   "end": 119.9,
+   "start": 119.8,
+   "end": 120.9,
    "x": 960,
    "until": "dollars"
   }
