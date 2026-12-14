@@ -1,18 +1,26 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "подсказки поиска YouTube (suggestqueries, ds=yt)",
  "queries": [
   {
-   "q": "gta 6 how to get key cloner",
-   "score": 38
-  },
-  {
    "q": "gta 6 how to get gloves",
-   "score": 34
+   "score": 32
   },
   {
-   "q": "gta 6 how to unlock vaults",
-   "score": 33
+   "q": "gta 6 how to get key cloner",
+   "score": 32
+  },
+  {
+   "q": "gta 6 how to get good ending",
+   "score": 31
+  },
+  {
+   "q": "gta 6 how to get into vaults",
+   "score": 30
+  },
+  {
+   "q": "gta 6 how to unlock hurricane",
+   "score": 30
   },
   {
    "q": "gta 6 secret locations",
@@ -21,18 +29,6 @@
   {
    "q": "gta 6 how to get quick money",
    "score": 29
-  },
-  {
-   "q": "gta 6 how to unlock randy",
-   "score": 28
-  },
-  {
-   "q": "gta 6 how to get good ending",
-   "score": 27
-  },
-  {
-   "q": "gta 6 how to get into vaults",
-   "score": 27
   },
   {
    "q": "gta 6 how to get bugatti",
@@ -47,23 +43,23 @@
    "score": 24
   },
   {
-   "q": "gta 6 how to unlock hurricane",
+   "q": "gta 6 how to unlock randy",
    "score": 24
-  },
-  {
-   "q": "gta 6 how to get snap gun",
-   "score": 22
   },
   {
    "q": "gta 6 how to get 60fps xbox",
    "score": 21
   },
   {
-   "q": "gta 6 how to get your car back",
+   "q": "gta 6 how to unlock lucia",
+   "score": 21
+  },
+  {
+   "q": "gta 6 how to get snap gun",
    "score": 20
   },
   {
-   "q": "gta 6 how to unlock lucia",
+   "q": "gta 6 how to get your car back",
    "score": 20
   },
   {
@@ -75,19 +71,15 @@
    "score": 20
   },
   {
-   "q": "gta 6 secret cars",
-   "score": 20
-  },
-  {
    "q": "gta 6 where is charles",
    "score": 20
   },
   {
-   "q": "gta 6 where to find thrax",
+   "q": "gta 6 where to find ocelot jugular",
    "score": 20
   },
   {
-   "q": "gta 6 how to get fursuit",
+   "q": "gta 6 how to unlock key cloner",
    "score": 19
   },
   {
@@ -95,8 +87,16 @@
    "score": 19
   },
   {
-   "q": "gta 6 where to find ocelot jugular",
+   "q": "gta 6 secret cars",
    "score": 19
+  },
+  {
+   "q": "gta 6 where to find thrax",
+   "score": 19
+  },
+  {
+   "q": "gta 6 how to get money fast",
+   "score": 18
   },
   {
    "q": "gta 6 how to get zorrusso",
@@ -107,7 +107,7 @@
    "score": 18
   },
   {
-   "q": "gta 6 how to unlock advanced tracker",
+   "q": "gta 6 how to save nicole",
    "score": 18
   },
   {
@@ -123,6 +123,10 @@
    "score": 18
   },
   {
+   "q": "gta 6 secret video",
+   "score": 18
+  },
+  {
    "q": "gta 6 where is mandy's house",
    "score": 18
   },
@@ -131,7 +135,7 @@
    "score": 18
   },
   {
-   "q": "gta 6 where to find gallivanter baller st-d",
+   "q": "gta 6 where to find buckingham jubilee",
    "score": 18
   },
   {
@@ -139,15 +143,15 @@
    "score": 18
   },
   {
-   "q": "gta 6 how to save nicole",
+   "q": "gta 6 how to fish",
    "score": 17
   },
   {
-   "q": "gta 6 secret video",
+   "q": "gta 6 mission failed",
    "score": 17
   },
   {
-   "q": "gta 6 secret weapons",
+   "q": "gta 6 secret ending",
    "score": 17
   },
   {
@@ -155,7 +159,7 @@
    "score": 17
   },
   {
-   "q": "gta 6 where to find bravado banshee",
+   "q": "gta 6 where to find money",
    "score": 17
   },
   {
@@ -167,7 +171,7 @@
    "score": 16
   },
   {
-   "q": "gta 6 how to get money fast",
+   "q": "gta 6 how to get thrax",
    "score": 16
   },
   {
@@ -175,15 +179,7 @@
    "score": 16
   },
   {
-   "q": "gta 6 how to unlock key cloner",
-   "score": 16
-  },
-  {
-   "q": "gta 6 mission failed",
-   "score": 16
-  },
-  {
-   "q": "gta 6 secret bunker",
+   "q": "gta 6 secret weapons",
    "score": 16
   },
   {
@@ -193,18 +189,6 @@
   {
    "q": "gta 6 where is the hood",
    "score": 16
-  },
-  {
-   "q": "gta 6 where to find money",
-   "score": 16
-  },
-  {
-   "q": "gta 6 how to call your car",
-   "score": 15
-  },
-  {
-   "q": "gta 6 how to get impounded car",
-   "score": 15
   },
   {
    "q": "gta 6 how to get jacked",
@@ -223,6 +207,10 @@
    "score": 15
   },
   {
+   "q": "gta 6 how to unlock rolling coal",
+   "score": 15
+  },
+  {
    "q": "gta 6 location of ocelot jugular",
    "score": 15
   },
@@ -231,11 +219,7 @@
    "score": 15
   },
   {
-   "q": "gta 6 secret mission",
-   "score": 15
-  },
-  {
-   "q": "gta 6 secret outfits",
+   "q": "gta 6 mission gameplay",
    "score": 15
   },
   {
@@ -243,16 +227,12 @@
    "score": 15
   },
   {
-   "q": "gta 6 where to find cars",
+   "q": "gta 6 where to find bravado banshee",
    "score": 15
   },
   {
-   "q": "gta 6 how to fish",
-   "score": 14
-  },
-  {
-   "q": "gta 6 how to get a bank account",
-   "score": 14
+   "q": "gta 6 where to find cars",
+   "score": 15
   },
   {
    "q": "gta 6 how to get explosives",
@@ -260,6 +240,14 @@
   },
   {
    "q": "gta 6 how to get first person xbox",
+   "score": 14
+  },
+  {
+   "q": "gta 6 how to get fursuit",
+   "score": 14
+  },
+  {
+   "q": "gta 6 how to get impounded car",
    "score": 14
   },
   {
@@ -271,7 +259,27 @@
    "score": 14
   },
   {
-   "q": "gta 6 secret ending",
+   "q": "gta 6 how to get professional criminal profile",
+   "score": 14
+  },
+  {
+   "q": "gta 6 how to unlock guns",
+   "score": 14
+  },
+  {
+   "q": "gta 6 how to unlock key clone",
+   "score": 14
+  },
+  {
+   "q": "gta 6 mission soundtrack",
+   "score": 14
+  },
+  {
+   "q": "gta 6 secret bunker",
+   "score": 14
+  },
+  {
+   "q": "gta 6 secret car locations",
    "score": 14
   },
   {
@@ -283,19 +291,27 @@
    "score": 14
   },
   {
+   "q": "gta 6 how to call your car",
+   "score": 13
+  },
+  {
    "q": "gta 6 how to get dr quan dubsta",
    "score": 13
   },
   {
-   "q": "gta 6 how to get professional",
+   "q": "gta 6 how to get with mandy",
    "score": 13
   },
   {
-   "q": "gta 6 how to get zombie deer tattoo",
+   "q": "gta 6 how to open bank vault",
    "score": 13
   },
   {
-   "q": "gta 6 how to unlock rolling coal",
+   "q": "gta 6 how to unlock vault",
+   "score": 13
+  },
+  {
+   "q": "gta 6 secret outfits",
    "score": 13
   },
   {
@@ -307,27 +323,31 @@
    "score": 13
   },
   {
+   "q": "gta 6 how to get a bank account",
+   "score": 12
+  },
+  {
    "q": "gta 6 how to get eclipse",
    "score": 12
   },
   {
-   "q": "gta 6 how to get professional criminal profile",
+   "q": "gta 6 how to get professional",
    "score": 12
   },
   {
-   "q": "gta 6 how to get tommy vercetti shirt",
+   "q": "gta 6 how to get ratman costume",
    "score": 12
   },
   {
-   "q": "gta 6 how to get with mandy",
+   "q": "gta 6 how to get zip ties",
    "score": 12
   },
   {
-   "q": "gta 6 how to unlock guns",
+   "q": "gta 6 how to get zorro",
    "score": 12
   },
   {
-   "q": "gta 6 how to unlock key clone",
+   "q": "gta 6 how to unlock tyrone",
    "score": 12
   },
   {
@@ -336,14 +356,6 @@
   },
   {
    "q": "gta 6 mission list",
-   "score": 12
-  },
-  {
-   "q": "gta 6 mission passed sound",
-   "score": 12
-  },
-  {
-   "q": "gta 6 secret car locations",
    "score": 12
   },
   {
@@ -359,11 +371,11 @@
    "score": 12
   },
   {
-   "q": "gta 6 how to get dre quans car",
-   "score": 11
+   "q": "how to get zorrusso gta 6",
+   "score": 12
   },
   {
-   "q": "gta 6 how to get in bank vault",
+   "q": "gta 6 how to get dre quans car",
    "score": 11
   },
   {
@@ -391,11 +403,11 @@
    "score": 11
   },
   {
-   "q": "gta 6 how to rob bank vaults",
+   "q": "gta 6 how to play as any character",
    "score": 11
   },
   {
-   "q": "gta 6 how to unlock tyrone",
+   "q": "gta 6 how to unlock underglow",
    "score": 11
   },
   {
@@ -415,6 +427,10 @@
    "score": 11
   },
   {
+   "q": "gta 6 secret loot spots",
+   "score": 11
+  },
+  {
    "q": "gta 6 secret society",
    "score": 11
   },
@@ -427,7 +443,7 @@
    "score": 11
   },
   {
-   "q": "how to get zorrusso gta 6",
+   "q": "gta 6 where to find paul walker's car",
    "score": 11
   },
   {
@@ -451,15 +467,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to escape cops",
+   "q": "gta 6 how to escape 6 stars",
    "score": 10
   },
   {
    "q": "gta 6 how to fight xbox",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to get car out of impound",
    "score": 10
   },
   {
@@ -475,7 +487,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to get lucia out of jail",
+   "q": "gta 6 how to get in bank vault",
+   "score": 10
+  },
+  {
+   "q": "gta 6 how to get lucia",
    "score": 10
   },
   {
@@ -487,23 +503,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to get rich",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to get subwoofers",
-   "score": 10
-  },
-  {
    "q": "gta 6 how to get urus",
    "score": 10
   },
   {
    "q": "gta 6 how to get vault",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to get widebody porsche",
    "score": 10
   },
   {
@@ -515,19 +519,7 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to get zip ties",
-   "score": 10
-  },
-  {
    "q": "gta 6 how to get zombie",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to get zorro",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to hit vaults",
    "score": 10
   },
   {
@@ -555,14 +547,6 @@
    "score": 10
   },
   {
-   "q": "gta 6 how to open bank vault",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to play",
-   "score": 10
-  },
-  {
    "q": "gta 6 how to quit game",
    "score": 10
   },
@@ -571,11 +555,15 @@
    "score": 10
   },
   {
+   "q": "gta 6 how to unlock advanced tracker removal",
+   "score": 10
+  },
+  {
    "q": "gta 6 how to unlock bank vaults",
    "score": 10
   },
   {
-   "q": "gta 6 how to unlock coal roll",
+   "q": "gta 6 how to unlock cheats",
    "score": 10
   },
   {
@@ -612,10 +600,6 @@
   },
   {
    "q": "gta 6 how to unlock snap gun",
-   "score": 10
-  },
-  {
-   "q": "gta 6 how to unlock underglow",
    "score": 10
   },
   {
@@ -739,10 +723,6 @@
    "score": 10
   },
   {
-   "q": "gta 6 mission gameplay",
-   "score": 10
-  },
-  {
    "q": "gta 6 mission home sweet home",
    "score": 10
   },
@@ -772,10 +752,6 @@
   },
   {
    "q": "gta 6 mission replay",
-   "score": 10
-  },
-  {
-   "q": "gta 6 mission safe word",
    "score": 10
   },
   {
@@ -827,11 +803,11 @@
    "score": 10
   },
   {
-   "q": "gta 6 secret guns",
+   "q": "gta 6 secret garage",
    "score": 10
   },
   {
-   "q": "gta 6 secret house",
+   "q": "gta 6 secret hairstyles",
    "score": 10
   },
   {
@@ -847,10 +823,6 @@
    "score": 10
   },
   {
-   "q": "gta 6 secret loot",
-   "score": 10
-  },
-  {
    "q": "gta 6 secret npc",
    "score": 10
   },
@@ -863,7 +835,7 @@
    "score": 10
   },
   {
-   "q": "gta 6 secret radio",
+   "q": "gta 6 secret radio station",
    "score": 10
   },
   {
@@ -999,10 +971,6 @@
    "score": 10
   },
   {
-   "q": "gta 6 where to find pegassi toros",
-   "score": 10
-  },
-  {
    "q": "gta 6 where to find randy's cars",
    "score": 10
   },
@@ -1063,11 +1031,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to be professional",
+   "q": "gta 6 how to break into vaults",
    "score": 9
   },
   {
-   "q": "gta 6 how to catch fish",
+   "q": "gta 6 how to change character to kodak",
    "score": 9
   },
   {
@@ -1075,7 +1043,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to escape 6 stars",
+   "q": "gta 6 how to escape cops",
    "score": 9
   },
   {
@@ -1095,6 +1063,10 @@
    "score": 9
   },
   {
+   "q": "gta 6 how to get cars",
+   "score": 9
+  },
+  {
    "q": "gta 6 how to get dye pack jammer",
    "score": 9
   },
@@ -1107,7 +1079,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to get in vault",
+   "q": "gta 6 how to get into bank vaults",
    "score": 9
   },
   {
@@ -1115,11 +1087,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to get lock pick",
+   "q": "gta 6 how to get lucia out of jail",
    "score": 9
   },
   {
-   "q": "gta 6 how to get money",
+   "q": "gta 6 how to get more garages",
    "score": 9
   },
   {
@@ -1139,15 +1111,15 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to get paul walker's car",
-   "score": 9
-  },
-  {
    "q": "gta 6 how to get quick cash",
    "score": 9
   },
   {
-   "q": "gta 6 how to get rid of trackers",
+   "q": "gta 6 how to get rich",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to get subwoofers",
    "score": 9
   },
   {
@@ -1159,7 +1131,23 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to increase bank limit",
+   "q": "gta 6 how to get watches",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to get winch",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to het cool cars",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to hit vaults",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to improve criminal profile",
    "score": 9
   },
   {
@@ -1187,7 +1175,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to play early",
+   "q": "gta 6 how to play",
    "score": 9
   },
   {
@@ -1195,7 +1183,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to save cars",
+   "q": "gta 6 how to swap plates",
    "score": 9
   },
   {
@@ -1203,15 +1191,15 @@
    "score": 9
   },
   {
-   "q": "gta 6 how to unlock advanced tracker removal",
+   "q": "gta 6 how to unlock all guns",
    "score": 9
   },
   {
-   "q": "gta 6 how to unlock brass knuckles",
+   "q": "gta 6 how to unlock banks",
    "score": 9
   },
   {
-   "q": "gta 6 how to unlock clone key",
+   "q": "gta 6 how to unlock coal roll",
    "score": 9
   },
   {
@@ -1280,6 +1268,10 @@
   },
   {
    "q": "gta 6 how to unlock yasmine",
+   "score": 9
+  },
+  {
+   "q": "gta 6 how to use save garage",
    "score": 9
   },
   {
@@ -1431,11 +1423,15 @@
    "score": 9
   },
   {
+   "q": "gta 6 mission passed sound",
+   "score": 9
+  },
+  {
    "q": "gta 6 mission run away with me",
    "score": 9
   },
   {
-   "q": "gta 6 mission song",
+   "q": "gta 6 mission safe word",
    "score": 9
   },
   {
@@ -1491,7 +1487,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 secret bike",
+   "q": "gta 6 secret bunker location",
    "score": 9
   },
   {
@@ -1507,11 +1503,11 @@
    "score": 9
   },
   {
-   "q": "gta 6 secret garage",
+   "q": "gta 6 secret guns",
    "score": 9
   },
   {
-   "q": "gta 6 secret hats",
+   "q": "gta 6 secret house",
    "score": 9
   },
   {
@@ -1524,10 +1520,6 @@
   },
   {
    "q": "gta 6 secret killer",
-   "score": 9
-  },
-  {
-   "q": "gta 6 secret loot spots",
    "score": 9
   },
   {
@@ -1551,7 +1543,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 secret radio stations",
+   "q": "gta 6 secret radio message",
    "score": 9
   },
   {
@@ -1564,10 +1556,6 @@
   },
   {
    "q": "gta 6 secret upgrades",
-   "score": 9
-  },
-  {
-   "q": "gta 6 secret vehicle locations",
    "score": 9
   },
   {
@@ -1663,10 +1651,6 @@
    "score": 9
   },
   {
-   "q": "gta 6 where to find buckingham jubilee",
-   "score": 9
-  },
-  {
    "q": "gta 6 where to find dominator",
    "score": 9
   },
@@ -1676,6 +1660,10 @@
   },
   {
    "q": "gta 6 where to find fast and furious car",
+   "score": 9
+  },
+  {
+   "q": "gta 6 where to find guns",
    "score": 9
   },
   {
@@ -1699,7 +1687,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 where to find masks",
+   "q": "gta 6 where to find mask",
    "score": 9
   },
   {
@@ -1711,7 +1699,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 where to find paul walker's car",
+   "q": "gta 6 where to find pegassi toros",
    "score": 9
   },
   {
@@ -1723,7 +1711,7 @@
    "score": 9
   },
   {
-   "q": "gta 6 where to find thrax for randy",
+   "q": "gta 6 where to find truffade thrax",
    "score": 9
   },
   {
@@ -1783,15 +1771,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to buy a house",
+   "q": "gta 6 how to buy garage",
    "score": 8
   },
   {
-   "q": "gta 6 how to change plates",
-   "score": 8
-  },
-  {
-   "q": "gta 6 how to date mandy",
+   "q": "gta 6 how to change character",
    "score": 8
   },
   {
@@ -1807,7 +1791,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to get cars",
+   "q": "gta 6 how to get car out of impound",
    "score": 8
   },
   {
@@ -1831,7 +1815,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to get hot together",
+   "q": "gta 6 how to get hellcat",
+   "score": 8
+  },
+  {
+   "q": "gta 6 how to get in vault",
    "score": 8
   },
   {
@@ -1839,11 +1827,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to get lamborghini",
+   "q": "gta 6 how to get lock pick",
    "score": 8
   },
   {
-   "q": "gta 6 how to get mask",
+   "q": "gta 6 how to get money",
    "score": 8
   },
   {
@@ -1859,19 +1847,23 @@
    "score": 8
   },
   {
+   "q": "gta 6 how to get paul walker's car",
+   "score": 8
+  },
+  {
    "q": "gta 6 how to get pink porsche",
    "score": 8
   },
   {
-   "q": "gta 6 how to get rid of advanced tracker",
+   "q": "gta 6 how to get rid of trackers",
    "score": 8
   },
   {
-   "q": "gta 6 how to get switch",
+   "q": "gta 6 how to get skull mask",
    "score": 8
   },
   {
-   "q": "gta 6 how to get thrax",
+   "q": "gta 6 how to get the key cloner",
    "score": 8
   },
   {
@@ -1883,19 +1875,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to get watches",
+   "q": "gta 6 how to get wicks",
    "score": 8
   },
   {
-   "q": "gta 6 how to get winch",
-   "score": 8
-  },
-  {
-   "q": "gta 6 how to hold more money",
-   "score": 8
-  },
-  {
-   "q": "gta 6 how to increase relationship",
+   "q": "gta 6 how to increase bank limit",
    "score": 8
   },
   {
@@ -1915,7 +1899,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to meditate",
+   "q": "gta 6 how to mod your save",
    "score": 8
   },
   {
@@ -1927,11 +1911,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to play xbox",
+   "q": "gta 6 how to play early",
    "score": 8
   },
   {
-   "q": "gta 6 how to push car",
+   "q": "gta 6 how to play xbox",
    "score": 8
   },
   {
@@ -1943,23 +1927,23 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to sell cars",
+   "q": "gta 6 how to save cars",
    "score": 8
   },
   {
-   "q": "gta 6 how to tow a car",
+   "q": "gta 6 how to tag enemies",
    "score": 8
   },
   {
-   "q": "gta 6 how to unlock all guns",
+   "q": "gta 6 how to unlock all hairstyles",
    "score": 8
   },
   {
-   "q": "gta 6 how to unlock banks",
+   "q": "gta 6 how to unlock bank account",
    "score": 8
   },
   {
-   "q": "gta 6 how to unlock cars",
+   "q": "gta 6 how to unlock clone key",
    "score": 8
   },
   {
@@ -2031,7 +2015,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to use save garage",
+   "q": "gta 6 how to upgrade buck me",
    "score": 8
   },
   {
@@ -2039,7 +2023,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 how to wear fursuit",
+   "q": "gta 6 how to workout",
    "score": 8
   },
   {
@@ -2195,7 +2179,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 mission soundtrack",
+   "q": "gta 6 mission song",
    "score": 8
   },
   {
@@ -2239,7 +2223,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 secret boss",
+   "q": "gta 6 secret boss guide",
    "score": 8
   },
   {
@@ -2263,7 +2247,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 secret happy ending",
+   "q": "gta 6 secret hats",
    "score": 8
   },
   {
@@ -2279,7 +2263,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 secret mechanics",
+   "q": "gta 6 secret loot",
+   "score": 8
+  },
+  {
+   "q": "gta 6 secret mask",
    "score": 8
   },
   {
@@ -2303,7 +2291,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 secret rewards",
+   "q": "gta 6 secret radio",
    "score": 8
   },
   {
@@ -2319,7 +2307,11 @@
    "score": 8
   },
   {
-   "q": "gta 6 secret underground bunker",
+   "q": "gta 6 secret underwater",
+   "score": 8
+  },
+  {
+   "q": "gta 6 secret vehicle guide",
    "score": 8
   },
   {
@@ -2423,7 +2415,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 where to find guns",
+   "q": "gta 6 where to find gtr",
    "score": 8
   },
   {
@@ -2479,7 +2471,7 @@
    "score": 8
   },
   {
-   "q": "gta 6 where to find windsor drop",
+   "q": "gta 6 where to find wyman",
    "score": 8
   },
   {
@@ -2511,6 +2503,10 @@
    "score": 7
   },
   {
+   "q": "gta 6 cop ai",
+   "score": 7
+  },
+  {
    "q": "gta 6 draco location",
    "score": 7
   },
@@ -2539,7 +2535,15 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to buy jewelry",
+   "q": "gta 6 how to buy a house",
+   "score": 7
+  },
+  {
+   "q": "gta 6 how to catch fish",
+   "score": 7
+  },
+  {
+   "q": "gta 6 how to date mandy",
    "score": 7
   },
   {
@@ -2547,11 +2551,11 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to find armored truck",
+   "q": "gta 6 how to flip car",
    "score": 7
   },
   {
-   "q": "gta 6 how to get advanced tracker",
+   "q": "gta 6 how to get a key cloner",
    "score": 7
   },
   {
@@ -2563,7 +2567,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to get chrome wheels",
+   "q": "gta 6 how to get chrome rims",
    "score": 7
   },
   {
@@ -2579,7 +2583,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to get hellcat",
+   "q": "gta 6 how to get health",
    "score": 7
   },
   {
@@ -2595,11 +2599,11 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to get lucia thick",
+   "q": "gta 6 how to get lamborghini",
    "score": 7
   },
   {
-   "q": "gta 6 how to get money in chapter 2",
+   "q": "gta 6 how to get mask",
    "score": 7
   },
   {
@@ -2615,15 +2619,19 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to get randy",
+   "q": "gta 6 how to get rid of advanced tracker",
    "score": 7
   },
   {
-   "q": "gta 6 how to get steroids",
+   "q": "gta 6 how to get switch",
    "score": 7
   },
   {
-   "q": "gta 6 how to get the key cloner",
+   "q": "gta 6 how to get to zoo",
+   "score": 7
+  },
+  {
+   "q": "gta 6 how to get tommy vercetti shirt",
    "score": 7
   },
   {
@@ -2631,19 +2639,15 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to get wicks",
-   "score": 7
-  },
-  {
    "q": "gta 6 how to get yasmani",
    "score": 7
   },
   {
-   "q": "gta 6 how to heal",
+   "q": "gta 6 how to hold more money",
    "score": 7
   },
   {
-   "q": "gta 6 how to install vodka",
+   "q": "gta 6 how to increase buck me",
    "score": 7
   },
   {
@@ -2655,7 +2659,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to lose 6 star wanted level",
+   "q": "gta 6 how to lower criminal",
    "score": 7
   },
   {
@@ -2663,7 +2667,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to mod your save",
+   "q": "gta 6 how to meditate",
    "score": 7
   },
   {
@@ -2675,7 +2679,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to play as lucia",
+   "q": "gta 6 how to play as raymond",
    "score": 7
   },
   {
@@ -2687,23 +2691,27 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to switch characters",
+   "q": "gta 6 how to rob bank vaults",
    "score": 7
   },
   {
-   "q": "gta 6 how to throw people",
+   "q": "gta 6 how to sell cars",
    "score": 7
   },
   {
-   "q": "gta 6 how to unlock all garages",
+   "q": "gta 6 how to tow a car",
    "score": 7
   },
   {
-   "q": "gta 6 how to unlock bank account",
+   "q": "gta 6 how to unlock all cheats",
    "score": 7
   },
   {
-   "q": "gta 6 how to unlock chapter 2",
+   "q": "gta 6 how to unlock brass knuckles",
+   "score": 7
+  },
+  {
+   "q": "gta 6 how to unlock cars",
    "score": 7
   },
   {
@@ -2775,7 +2783,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to upgrade buck me",
+   "q": "gta 6 how to use vodka",
    "score": 7
   },
   {
@@ -2783,7 +2791,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 how to workout",
+   "q": "gta 6 how to workout in chapter 2",
    "score": 7
   },
   {
@@ -2871,10 +2879,6 @@
    "score": 7
   },
   {
-   "q": "gta 6 mission 3",
-   "score": 7
-  },
-  {
    "q": "gta 6 mission after tourist trap",
    "score": 7
   },
@@ -2899,7 +2903,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 mission feng shui",
+   "q": "gta 6 mission failed cutscenes",
    "score": 7
   },
   {
@@ -2971,7 +2975,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 secret boss fight",
+   "q": "gta 6 secret bike",
    "score": 7
   },
   {
@@ -2995,11 +2999,11 @@
    "score": 7
   },
   {
-   "q": "gta 6 secret hideouts",
+   "q": "gta 6 secret happy ending",
    "score": 7
   },
   {
-   "q": "gta 6 secret item locations",
+   "q": "gta 6 secret items chapter 1",
    "score": 7
   },
   {
@@ -3011,11 +3015,11 @@
    "score": 7
   },
   {
-   "q": "gta 6 secret loot locations",
+   "q": "gta 6 secret locations chapter 1",
    "score": 7
   },
   {
-   "q": "gta 6 secret money",
+   "q": "gta 6 secret mechanics",
    "score": 7
   },
   {
@@ -3031,11 +3035,11 @@
    "score": 7
   },
   {
-   "q": "gta 6 secret romance guide",
+   "q": "gta 6 secret rewards",
    "score": 7
   },
   {
-   "q": "gta 6 secret stash",
+   "q": "gta 6 secret side missions",
    "score": 7
   },
   {
@@ -3043,7 +3047,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 secret underwater locations",
+   "q": "gta 6 secret underground bunker",
    "score": 7
   },
   {
@@ -3127,7 +3131,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 where to find buckingham windsor drop",
+   "q": "gta 6 where to find bugatti",
    "score": 7
   },
   {
@@ -3147,7 +3151,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 where to find gtr",
+   "q": "gta 6 where to find glock with switch",
    "score": 7
   },
   {
@@ -3171,7 +3175,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 where to find mustang",
+   "q": "gta 6 where to find muscle cars",
    "score": 7
   },
   {
@@ -3179,7 +3183,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 where to find ocelot jugular for randy",
+   "q": "gta 6 where to find obey animus",
    "score": 7
   },
   {
@@ -3195,6 +3199,10 @@
    "score": 7
   },
   {
+   "q": "gta 6 where to find the furry",
+   "score": 7
+  },
+  {
    "q": "gta 6 where to find ultimate edition",
    "score": 7
   },
@@ -3207,7 +3215,7 @@
    "score": 7
   },
   {
-   "q": "gta 6 where to find wyman",
+   "q": "gta 6 where to find winch vehicle",
    "score": 7
   },
   {
@@ -3259,10 +3267,6 @@
    "score": 6
   },
   {
-   "q": "gta 6 cop ai",
-   "score": 6
-  },
-  {
    "q": "gta 6 drag queen location",
    "score": 6
   },
@@ -3283,19 +3287,19 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to break into vaults",
+   "q": "gta 6 how to buy jewelry",
    "score": 6
   },
   {
-   "q": "gta 6 how to crack lucia",
+   "q": "gta 6 how to change plates",
    "score": 6
   },
   {
-   "q": "gta 6 how to disable alarm",
+   "q": "gta 6 how to duplicate stash bags",
    "score": 6
   },
   {
-   "q": "gta 6 how to enter airport",
+   "q": "gta 6 how to everything",
    "score": 6
   },
   {
@@ -3303,7 +3307,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to get a key cloner",
+   "q": "gta 6 how to get a switch",
    "score": 6
   },
   {
@@ -3335,11 +3339,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to get health",
-   "score": 6
-  },
-  {
-   "q": "gta 6 how to get into bank vault",
+   "q": "gta 6 how to get helicopter",
    "score": 6
   },
   {
@@ -3347,27 +3347,27 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to get large lure",
+   "q": "gta 6 how to get lucia thick",
    "score": 6
   },
   {
-   "q": "gta 6 how to get max stats",
+   "q": "gta 6 how to get money in chapter 2",
    "score": 6
   },
   {
-   "q": "gta 6 how to get pegassi infernus",
+   "q": "gta 6 how to get perfect cartel heist",
    "score": 6
   },
   {
-   "q": "gta 6 how to get rid of bonus vehicles",
+   "q": "gta 6 how to get randy",
    "score": 6
   },
   {
-   "q": "gta 6 how to get scuba gear",
+   "q": "gta 6 how to get sticky bombs",
    "score": 6
   },
   {
-   "q": "gta 6 how to get the fursuit",
+   "q": "gta 6 how to get the bugatti",
    "score": 6
   },
   {
@@ -3379,11 +3379,19 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to hide gun",
+   "q": "gta 6 how to get weapons",
    "score": 6
   },
   {
-   "q": "gta 6 how to improve relationship",
+   "q": "gta 6 how to get weather",
+   "score": 6
+  },
+  {
+   "q": "gta 6 how to heal",
+   "score": 6
+  },
+  {
+   "q": "gta 6 how to increase criminal profile",
    "score": 6
   },
   {
@@ -3395,7 +3403,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to lower criminal",
+   "q": "gta 6 how to lower car",
    "score": 6
   },
   {
@@ -3411,7 +3419,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to play golf",
+   "q": "gta 6 how to play as mandy",
    "score": 6
   },
   {
@@ -3419,19 +3427,19 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to rob big banks",
+   "q": "gta 6 how to rob jewelry store",
    "score": 6
   },
   {
-   "q": "gta 6 how to save guns",
+   "q": "gta 6 how to switch to lucia",
    "score": 6
   },
   {
-   "q": "gta 6 how to turn off alarms",
+   "q": "gta 6 how to throw people",
    "score": 6
   },
   {
-   "q": "gta 6 how to unlock all hairstyles",
+   "q": "gta 6 how to unlock all garages",
    "score": 6
   },
   {
@@ -3439,7 +3447,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 how to unlock chapter 3",
+   "q": "gta 6 how to unlock chapter 2",
    "score": 6
   },
   {
@@ -3511,11 +3519,15 @@
    "score": 6
   },
   {
+   "q": "gta 6 how to use different characters",
+   "score": 6
+  },
+  {
    "q": "gta 6 how to vape",
    "score": 6
   },
   {
-   "q": "gta 6 how to workout in chapter 2",
+   "q": "gta 6 how to wrestle",
    "score": 6
   },
   {
@@ -3595,6 +3607,10 @@
    "score": 6
   },
   {
+   "q": "gta 6 mission 3",
+   "score": 6
+  },
+  {
    "q": "gta 6 mission airport",
    "score": 6
   },
@@ -3615,7 +3631,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 mission fresh evidence",
+   "q": "gta 6 mission feng shui",
    "score": 6
   },
   {
@@ -3703,7 +3719,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 secret base",
+   "q": "gta 6 secret boss",
    "score": 6
   },
   {
@@ -3727,11 +3743,11 @@
    "score": 6
   },
   {
-   "q": "gta 6 secret hair",
+   "q": "gta 6 secret hideouts",
    "score": 6
   },
   {
-   "q": "gta 6 secret items chapter 1",
+   "q": "gta 6 secret island locations",
    "score": 6
   },
   {
@@ -3747,11 +3763,15 @@
    "score": 6
   },
   {
-   "q": "gta 6 secret locations chapter 1",
+   "q": "gta 6 secret lab location",
    "score": 6
   },
   {
-   "q": "gta 6 secret mask",
+   "q": "gta 6 secret mission",
+   "score": 6
+  },
+  {
+   "q": "gta 6 secret money",
    "score": 6
   },
   {
@@ -3771,7 +3791,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 secret side missions",
+   "q": "gta 6 secret stash",
    "score": 6
   },
   {
@@ -3779,7 +3799,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 secret underground",
+   "q": "gta 6 secret underwater locations",
    "score": 6
   },
   {
@@ -3879,15 +3899,15 @@
    "score": 6
   },
   {
-   "q": "gta 6 where to find bugatti",
+   "q": "gta 6 where to find benefactor dubsta",
    "score": 6
   },
   {
-   "q": "gta 6 where to find chains",
+   "q": "gta 6 where to find cowboy hat",
    "score": 6
   },
   {
-   "q": "gta 6 where to find durango",
+   "q": "gta 6 where to find draco",
    "score": 6
   },
   {
@@ -3899,7 +3919,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 where to find glock with switch",
+   "q": "gta 6 where to find gym",
    "score": 6
   },
   {
@@ -3923,7 +3943,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 where to find motorcycles",
+   "q": "gta 6 where to find mustang",
    "score": 6
   },
   {
@@ -3931,7 +3951,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 where to find obey animus",
+   "q": "gta 6 where to find one eyed willy",
    "score": 6
   },
   {
@@ -3947,10 +3967,6 @@
    "score": 6
   },
   {
-   "q": "gta 6 where to find transgression",
-   "score": 6
-  },
-  {
    "q": "gta 6 where to find ultimate edition cars",
    "score": 6
   },
@@ -3959,7 +3975,7 @@
    "score": 6
   },
   {
-   "q": "gta 6 where to find winch vehicle",
+   "q": "gta 6 where to find wrestling",
    "score": 6
   },
   {
@@ -4031,23 +4047,19 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to catch a bigger fish",
+   "q": "gta 6 how to disable alarm",
    "score": 5
   },
   {
-   "q": "gta 6 how to drill safe",
+   "q": "gta 6 how to enter cheats",
    "score": 5
   },
   {
-   "q": "gta 6 how to everything",
+   "q": "gta 6 how to find armored truck",
    "score": 5
   },
   {
-   "q": "gta 6 how to fix criminal profile",
-   "score": 5
-  },
-  {
-   "q": "gta 6 how to get a switch",
+   "q": "gta 6 how to get advanced tracker",
    "score": 5
   },
   {
@@ -4055,7 +4067,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to get cheetah",
+   "q": "gta 6 how to get car from impound",
    "score": 5
   },
   {
@@ -4075,7 +4087,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to get helicopter",
+   "q": "gta 6 how to get happily ever after",
    "score": 5
   },
   {
@@ -4091,6 +4103,10 @@
    "score": 5
   },
   {
+   "q": "gta 6 how to get into mile zero air station",
+   "score": 5
+  },
+  {
    "q": "gta 6 how to get into military base",
    "score": 5
   },
@@ -4099,11 +4115,11 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to get lambo",
+   "q": "gta 6 how to get large lure",
    "score": 5
   },
   {
-   "q": "gta 6 how to get matching tattoos",
+   "q": "gta 6 how to get max stats",
    "score": 5
   },
   {
@@ -4115,19 +4131,15 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to get professional criminal profile fast",
+   "q": "gta 6 how to get pegassi infernus",
    "score": 5
   },
   {
-   "q": "gta 6 how to get randy mission",
+   "q": "gta 6 how to get rid of bonus vehicles",
    "score": 5
   },
   {
-   "q": "gta 6 how to get slim jim",
-   "score": 5
-  },
-  {
-   "q": "gta 6 how to get to zoo",
+   "q": "gta 6 how to get steroids",
    "score": 5
   },
   {
@@ -4143,23 +4155,19 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to get weapons",
-   "score": 5
-  },
-  {
-   "q": "gta 6 how to get weather",
-   "score": 5
-  },
-  {
    "q": "gta 6 how to get your car delivered",
    "score": 5
   },
   {
-   "q": "gta 6 how to hotwire a car",
+   "q": "gta 6 how to get zombix and adrenaline",
    "score": 5
   },
   {
-   "q": "gta 6 how to increase buck me",
+   "q": "gta 6 how to hide gun",
+   "score": 5
+  },
+  {
+   "q": "gta 6 how to improve focus",
    "score": 5
   },
   {
@@ -4171,7 +4179,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to lower car",
+   "q": "gta 6 how to lose muscle",
    "score": 5
   },
   {
@@ -4191,7 +4199,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to play early ps5",
+   "q": "gta 6 how to play as lucia",
    "score": 5
   },
   {
@@ -4203,19 +4211,19 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to register mammoth 92a patriot",
+   "q": "gta 6 how to rob big banks",
    "score": 5
   },
   {
-   "q": "gta 6 how to store cars",
+   "q": "gta 6 how to switch characters",
    "score": 5
   },
   {
-   "q": "gta 6 how to take lucia on a date",
+   "q": "gta 6 how to turn off alarms",
    "score": 5
   },
   {
-   "q": "gta 6 how to unlock all cheats",
+   "q": "gta 6 how to unlock all radio stations",
    "score": 5
   },
   {
@@ -4223,7 +4231,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to unlock cheat codes",
+   "q": "gta 6 how to unlock chapter 3",
    "score": 5
   },
   {
@@ -4287,15 +4295,11 @@
    "score": 5
   },
   {
-   "q": "gta 6 how to use cheats",
-   "score": 5
-  },
-  {
    "q": "gta 6 how to vice city",
    "score": 5
   },
   {
-   "q": "gta 6 how to wrestle",
+   "q": "gta 6 how to winch atm",
    "score": 5
   },
   {
@@ -4379,10 +4383,6 @@
    "score": 5
   },
   {
-   "q": "gta 6 mission 16",
-   "score": 5
-  },
-  {
    "q": "gta 6 mission after donnie dies",
    "score": 5
   },
@@ -4403,7 +4403,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 mission full",
+   "q": "gta 6 mission fresh evidence",
    "score": 5
   },
   {
@@ -4499,7 +4499,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 secret buffs",
+   "q": "gta 6 secret boss fight",
    "score": 5
   },
   {
@@ -4523,11 +4523,11 @@
    "score": 5
   },
   {
-   "q": "gta 6 secret haircuts",
+   "q": "gta 6 secret hair",
    "score": 5
   },
   {
-   "q": "gta 6 secret island locations",
+   "q": "gta 6 secret island bunker",
    "score": 5
   },
   {
@@ -4535,11 +4535,11 @@
    "score": 5
   },
   {
-   "q": "gta 6 secret lab location",
+   "q": "gta 6 secret locations money",
    "score": 5
   },
   {
-   "q": "gta 6 secret money spots",
+   "q": "gta 6 secret map locations",
    "score": 5
   },
   {
@@ -4563,7 +4563,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 secret underwater",
+   "q": "gta 6 secret underground",
    "score": 5
   },
   {
@@ -4635,15 +4635,15 @@
    "score": 5
   },
   {
-   "q": "gta 6 where to find benefactor dubsta",
+   "q": "gta 6 where to find best cars",
    "score": 5
   },
   {
-   "q": "gta 6 where to find charles",
+   "q": "gta 6 where to find chains",
    "score": 5
   },
   {
-   "q": "gta 6 where to find draco",
+   "q": "gta 6 where to find dom's car",
    "score": 5
   },
   {
@@ -4655,7 +4655,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 where to find gym",
+   "q": "gta 6 where to find gloves",
    "score": 5
   },
   {
@@ -4679,7 +4679,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 where to find mandy",
+   "q": "gta 6 where to find motorcycles",
    "score": 5
   },
   {
@@ -4687,7 +4687,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 where to find one eyed willy",
+   "q": "gta 6 where to find old truck",
    "score": 5
   },
   {
@@ -4703,7 +4703,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 where to find the alien",
+   "q": "gta 6 where to find thrax for randy",
    "score": 5
   },
   {
@@ -4715,7 +4715,7 @@
    "score": 5
   },
   {
-   "q": "gta 6 where to find wrestling",
+   "q": "gta 6 where to find whitetail buck",
    "score": 5
   },
   {
@@ -4815,19 +4815,19 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to beat satan",
+   "q": "gta 6 how to buy a boat",
    "score": 4
   },
   {
-   "q": "gta 6 how to complete chapter 1",
+   "q": "gta 6 how to crack lucia",
    "score": 4
   },
   {
-   "q": "gta 6 how to drive",
+   "q": "gta 6 how to drill safe",
    "score": 4
   },
   {
-   "q": "gta 6 how to enter cheats",
+   "q": "gta 6 how to enter cheat codes",
    "score": 4
   },
   {
@@ -4835,15 +4835,15 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to get a tank",
+   "q": "gta 6 how to get a dog",
    "score": 4
   },
   {
-   "q": "gta 6 how to get best car",
+   "q": "gta 6 how to get brass knuckles",
    "score": 4
   },
   {
-   "q": "gta 6 how to get car from impound",
+   "q": "gta 6 how to get chrome wheels",
    "score": 4
   },
   {
@@ -4859,7 +4859,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to get free garage",
+   "q": "gta 6 how to get free money",
    "score": 4
   },
   {
@@ -4867,7 +4867,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to get happily ever after",
+   "q": "gta 6 how to get high honor",
    "score": 4
   },
   {
@@ -4875,11 +4875,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to get lmg",
+   "q": "gta 6 how to get lambo",
    "score": 4
   },
   {
-   "q": "gta 6 how to get more garage space",
+   "q": "gta 6 how to get matching tattoos",
    "score": 4
   },
   {
@@ -4891,15 +4891,15 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to get perfect cartel heist",
+   "q": "gta 6 how to get professional criminal profile fast",
    "score": 4
   },
   {
-   "q": "gta 6 how to get ripped",
+   "q": "gta 6 how to get randy mission",
    "score": 4
   },
   {
-   "q": "gta 6 how to get supercars",
+   "q": "gta 6 how to get slim jim",
    "score": 4
   },
   {
@@ -4915,19 +4915,19 @@
    "score": 4
   },
   {
+   "q": "gta 6 how to get widebody g wagon",
+   "score": 4
+  },
+  {
    "q": "gta 6 how to get your impounded car back",
    "score": 4
   },
   {
-   "q": "gta 6 how to get zombix and adrenaline",
+   "q": "gta 6 how to hotwire a car",
    "score": 4
   },
   {
-   "q": "gta 6 how to hook atm",
-   "score": 4
-  },
-  {
-   "q": "gta 6 how to increase criminal profile",
+   "q": "gta 6 how to increase stats",
    "score": 4
   },
   {
@@ -4935,15 +4935,15 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to keep cars with advanced trackers",
+   "q": "gta 6 how to keep cars with trackers",
    "score": 4
   },
   {
-   "q": "gta 6 how to lose muscle",
+   "q": "gta 6 how to lose weight",
    "score": 4
   },
   {
-   "q": "gta 6 how to make money chapter 1",
+   "q": "gta 6 how to max out stats",
    "score": 4
   },
   {
@@ -4955,7 +4955,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to put money in bank",
+   "q": "gta 6 how to play early ps5",
    "score": 4
   },
   {
@@ -4963,7 +4963,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to register any vehcile",
+   "q": "gta 6 how to register mammoth 92a patriot",
+   "score": 4
+  },
+  {
+   "q": "gta 6 how to save guns",
    "score": 4
   },
   {
@@ -4971,15 +4975,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to suplex",
+   "q": "gta 6 how to take lucia on a date",
    "score": 4
   },
   {
-   "q": "gta 6 how to take off advanced tracker",
-   "score": 4
-  },
-  {
-   "q": "gta 6 how to unlock all radio stations",
+   "q": "gta 6 how to unlock atm",
    "score": 4
   },
   {
@@ -4987,7 +4987,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to unlock credit check",
+   "q": "gta 6 how to unlock cheat codes",
    "score": 4
   },
   {
@@ -5023,7 +5023,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to unlock randy missions",
+   "q": "gta 6 how to unlock red headlights",
    "score": 4
   },
   {
@@ -5051,7 +5051,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 how to winch atm",
+   "q": "gta 6 how to wear watches",
    "score": 4
   },
   {
@@ -5155,7 +5155,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 mission fixing the sink",
+   "q": "gta 6 mission full",
    "score": 4
   },
   {
@@ -5184,10 +5184,6 @@
   },
   {
    "q": "gta 6 mission nightclub",
-   "score": 4
-  },
-  {
-   "q": "gta 6 mission passed",
    "score": 4
   },
   {
@@ -5235,7 +5231,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 secret buttons",
+   "q": "gta 6 secret base",
    "score": 4
   },
   {
@@ -5255,7 +5251,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 secret free garage",
+   "q": "gta 6 secret fishing lure",
    "score": 4
   },
   {
@@ -5263,11 +5259,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 secret hell mission",
+   "q": "gta 6 secret haircuts",
    "score": 4
   },
   {
-   "q": "gta 6 secret island bunker",
+   "q": "gta 6 secret interiors",
    "score": 4
   },
   {
@@ -5279,11 +5275,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 secret locations money",
+   "q": "gta 6 secret locations cars",
    "score": 4
   },
   {
-   "q": "gta 6 secret money tips",
+   "q": "gta 6 secret money spots",
    "score": 4
   },
   {
@@ -5415,11 +5411,11 @@
    "score": 4
   },
   {
-   "q": "gta 6 where to find cowboy boots",
+   "q": "gta 6 where to find charles",
    "score": 4
   },
   {
-   "q": "gta 6 where to find dom's car",
+   "q": "gta 6 where to find durango",
    "score": 4
   },
   {
@@ -5431,7 +5427,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 where to find gloves",
+   "q": "gta 6 where to find good cars",
    "score": 4
   },
   {
@@ -5451,7 +5447,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 where to find money chapter 1",
+   "q": "gta 6 where to find mandy",
    "score": 4
   },
   {
@@ -5459,7 +5455,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 where to find old truck",
+   "q": "gta 6 where to find ocelot",
    "score": 4
   },
   {
@@ -5475,7 +5471,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 where to find truck",
+   "q": "gta 6 where to find transgression",
    "score": 4
   },
   {
@@ -5487,7 +5483,7 @@
    "score": 4
   },
   {
-   "q": "gta 6 where to find whitetail buck",
+   "q": "gta 6 where to find wyman's car",
    "score": 4
   },
   {
@@ -5571,23 +5567,23 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to bulletproof car",
+   "q": "gta 6 how to beat satan",
    "score": 3
   },
   {
-   "q": "gta 6 how to change clothes",
+   "q": "gta 6 how to complete chapter 1",
    "score": 3
   },
   {
-   "q": "gta 6 how to duplicate stash bags",
+   "q": "gta 6 how to drive",
    "score": 3
   },
   {
-   "q": "gta 6 how to enter cheat codes",
+   "q": "gta 6 how to enter airport",
    "score": 3
   },
   {
-   "q": "gta 6 how to flip a car",
+   "q": "gta 6 how to fix driving",
    "score": 3
   },
   {
@@ -5595,11 +5591,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to get a dog",
+   "q": "gta 6 how to get a jet",
    "score": 3
   },
   {
-   "q": "gta 6 how to get better cars",
+   "q": "gta 6 how to get best car",
    "score": 3
   },
   {
@@ -5615,7 +5611,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to get fast car",
+   "q": "gta 6 how to get free garage",
    "score": 3
   },
   {
@@ -5623,11 +5619,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to get high honor",
-   "score": 3
-  },
-  {
-   "q": "gta 6 how to get into mile zero air station",
+   "q": "gta 6 how to get high end cars",
    "score": 3
   },
   {
@@ -5639,7 +5631,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to get low criminal profile",
+   "q": "gta 6 how to get lmg",
    "score": 3
   },
   {
@@ -5663,11 +5655,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to get relationship up",
+   "q": "gta 6 how to get ripped",
    "score": 3
   },
   {
-   "q": "gta 6 how to get skull mask",
+   "q": "gta 6 how to get supercars",
    "score": 3
   },
   {
@@ -5683,15 +5675,15 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to get widebody g wagon",
+   "q": "gta 6 how to get widebody dubsta",
    "score": 3
   },
   {
-   "q": "gta 6 how to hotwire",
+   "q": "gta 6 how to hook atm",
    "score": 3
   },
   {
-   "q": "gta 6 how to improve focus",
+   "q": "gta 6 how to increase health",
    "score": 3
   },
   {
@@ -5699,15 +5691,15 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to keep money",
+   "q": "gta 6 how to keep cars with advanced trackers",
    "score": 3
   },
   {
-   "q": "gta 6 how to lose weight",
+   "q": "gta 6 how to level up focus fast",
    "score": 3
   },
   {
-   "q": "gta 6 how to make a car yours",
+   "q": "gta 6 how to mod your save ps5",
    "score": 3
   },
   {
@@ -5719,7 +5711,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to play on pc",
+   "q": "gta 6 how to put money in bank",
    "score": 3
   },
   {
@@ -5731,19 +5723,19 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to save",
-   "score": 3
-  },
-  {
    "q": "gta 6 how to save yago",
    "score": 3
   },
   {
-   "q": "gta 6 how to take atm",
+   "q": "gta 6 how to store cars",
    "score": 3
   },
   {
-   "q": "gta 6 how to unlock atm",
+   "q": "gta 6 how to take off advanced tracker",
+   "score": 3
+  },
+  {
+   "q": "gta 6 how to unlock all fishing lures",
    "score": 3
   },
   {
@@ -5751,7 +5743,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to unlock coal",
+   "q": "gta 6 how to unlock credit check",
    "score": 3
   },
   {
@@ -5787,7 +5779,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to unlock red headlights",
+   "q": "gta 6 how to unlock rain",
    "score": 3
   },
   {
@@ -5803,7 +5795,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 how to wear watches",
+   "q": "gta 6 how to unlock vaults",
+   "score": 3
+  },
+  {
+   "q": "gta 6 how to win mud races",
    "score": 3
   },
   {
@@ -5811,7 +5807,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 jigsaw location",
+   "q": "gta 6 jail location",
    "score": 3
   },
   {
@@ -5855,6 +5851,10 @@
    "score": 3
   },
   {
+   "q": "gta 6 mission 16",
+   "score": 3
+  },
+  {
    "q": "gta 6 mission alien",
    "score": 3
   },
@@ -5875,7 +5875,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 mission failed cutscenes",
+   "q": "gta 6 mission fixing the sink",
    "score": 3
   },
   {
@@ -5971,7 +5971,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 secret bugatti",
+   "q": "gta 6 secret buffs",
    "score": 3
   },
   {
@@ -5987,7 +5987,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 secret fishing lure",
+   "q": "gta 6 secret facility",
    "score": 3
   },
   {
@@ -5995,11 +5995,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 secret hellcat",
+   "q": "gta 6 secret hell mission",
    "score": 3
   },
   {
-   "q": "gta 6 secret interiors",
+   "q": "gta 6 secret island mission",
    "score": 3
   },
   {
@@ -6011,11 +6011,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 secret locations cars",
+   "q": "gta 6 secret locations chapter 2",
    "score": 3
   },
   {
-   "q": "gta 6 secret motorcycle",
+   "q": "gta 6 secret money tips",
    "score": 3
   },
   {
@@ -6043,7 +6043,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 secret vice city portal",
+   "q": "gta 6 secret vehicles locations",
    "score": 3
   },
   {
@@ -6139,11 +6139,11 @@
    "score": 3
   },
   {
-   "q": "gta 6 where to find baller std",
+   "q": "gta 6 where to find bravado gauntlet hellfire",
    "score": 3
   },
   {
-   "q": "gta 6 where to find cowboy hat",
+   "q": "gta 6 where to find cowboy boots",
    "score": 3
   },
   {
@@ -6159,7 +6159,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 where to find good cars",
+   "q": "gta 6 where to find g35",
    "score": 3
   },
   {
@@ -6179,7 +6179,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 where to find money chapter 2",
+   "q": "gta 6 where to find money chapter 1",
    "score": 3
   },
   {
@@ -6187,7 +6187,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 where to find ocelot",
+   "q": "gta 6 where to find old man mask",
    "score": 3
   },
   {
@@ -6203,7 +6203,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 where to find treasure",
+   "q": "gta 6 where to find the alien",
    "score": 3
   },
   {
@@ -6215,7 +6215,7 @@
    "score": 3
   },
   {
-   "q": "gta 6 where to find wyman's car",
+   "q": "gta 6 where to find whyman cars",
    "score": 3
   },
   {
@@ -6239,7 +6239,11 @@
    "score": 3
   },
   {
-   "q": "how to get gta 6 xbox cloud gaming",
+   "q": "how to get gold in zombie rng gta 6",
+   "score": 3
+  },
+  {
+   "q": "how to get gta 6 xbox build",
    "score": 3
   },
   {
@@ -6267,7 +6271,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 devil location",
+   "q": "gta 6 dreads location",
    "score": 2
   },
   {
@@ -6299,15 +6303,15 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to buy a boat",
+   "q": "gta 6 how to buy mask",
    "score": 2
   },
   {
-   "q": "gta 6 how to crack safe",
+   "q": "gta 6 how to change clothes",
    "score": 2
   },
   {
-   "q": "gta 6 how to dodge",
+   "q": "gta 6 how to do the cartel heist perfect",
    "score": 2
   },
   {
@@ -6319,23 +6323,23 @@
    "score": 2
   },
   {
+   "q": "gta 6 how to finish chapter 1",
+   "score": 2
+  },
+  {
    "q": "gta 6 how to first person xbox",
    "score": 2
   },
   {
-   "q": "gta 6 how to fix driving",
+   "q": "gta 6 how to get a clone key",
    "score": 2
   },
   {
-   "q": "gta 6 how to get all endings",
+   "q": "gta 6 how to get better cars",
    "score": 2
   },
   {
    "q": "gta 6 how to get buff quick",
-   "score": 2
-  },
-  {
-   "q": "gta 6 how to get bugatti glitch",
    "score": 2
   },
   {
@@ -6347,7 +6351,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to get free bugatti",
+   "q": "gta 6 how to get fast car",
    "score": 2
   },
   {
@@ -6355,7 +6359,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to get high end cars",
+   "q": "gta 6 how to get hazmat suit",
    "score": 2
   },
   {
@@ -6367,7 +6371,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to get lucia out",
+   "q": "gta 6 how to get low criminal profile",
    "score": 2
   },
   {
@@ -6399,11 +6403,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to get sticky bombs",
+   "q": "gta 6 how to get skyline",
    "score": 2
   },
   {
-   "q": "gta 6 how to get the bugatti",
+   "q": "gta 6 how to get the snap gun",
    "score": 2
   },
   {
@@ -6423,11 +6427,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to heist",
+   "q": "gta 6 how to hotwire",
    "score": 2
   },
   {
-   "q": "gta 6 how to increase stats",
+   "q": "gta 6 how to increase bank limit chapter 3",
    "score": 2
   },
   {
@@ -6435,15 +6439,15 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to keep boats",
+   "q": "gta 6 how to keep money",
    "score": 2
   },
   {
-   "q": "gta 6 how to level up focus fast",
+   "q": "gta 6 how to lift trucks",
    "score": 2
   },
   {
-   "q": "gta 6 how to max out stats",
+   "q": "gta 6 how to make money chapter 1",
    "score": 2
   },
   {
@@ -6455,7 +6459,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to plant charges on cell towers",
+   "q": "gta 6 how to play on pc",
    "score": 2
   },
   {
@@ -6463,11 +6467,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to rob pawn shop",
-   "score": 2
-  },
-  {
-   "q": "gta 6 how to save game",
+   "q": "gta 6 how to remove advanced tracker",
    "score": 2
   },
   {
@@ -6475,11 +6475,15 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to tow",
+   "q": "gta 6 how to suplex",
    "score": 2
   },
   {
-   "q": "gta 6 how to unlock all fishing lures",
+   "q": "gta 6 how to take atm",
+   "score": 2
+  },
+  {
+   "q": "gta 6 how to unlock all cheat codes",
    "score": 2
   },
   {
@@ -6487,7 +6491,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to unlock credit check mission",
+   "q": "gta 6 how to unlock coal",
    "score": 2
   },
   {
@@ -6519,7 +6523,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to unlock rain",
+   "q": "gta 6 how to unlock randy mission",
    "score": 2
   },
   {
@@ -6535,11 +6539,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 how to win mud races",
+   "q": "gta 6 how to workout together",
    "score": 2
   },
   {
-   "q": "gta 6 jumbo location",
+   "q": "gta 6 jigsaw location",
    "score": 2
   },
   {
@@ -6576,10 +6580,6 @@
   },
   {
    "q": "gta 6 meet drequan mission",
-   "score": 2
-  },
-  {
-   "q": "gta 6 mission 4",
    "score": 2
   },
   {
@@ -6647,6 +6647,10 @@
    "score": 2
   },
   {
+   "q": "gta 6 mission passed",
+   "score": 2
+  },
+  {
    "q": "gta 6 mission power play",
    "score": 2
   },
@@ -6703,7 +6707,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 secret bunker tank",
+   "q": "gta 6 secret buttons",
    "score": 2
   },
   {
@@ -6719,7 +6723,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 secret facility",
+   "q": "gta 6 secret fish",
    "score": 2
   },
   {
@@ -6727,11 +6731,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 secret heist",
+   "q": "gta 6 secret hellcat",
    "score": 2
   },
   {
-   "q": "gta 6 secret island mission",
+   "q": "gta 6 secret injection",
    "score": 2
   },
   {
@@ -6739,11 +6743,11 @@
    "score": 2
   },
   {
-   "q": "gta 6 secret locations chapter 2",
+   "q": "gta 6 secret locations chapter 3",
    "score": 2
   },
   {
-   "q": "gta 6 secret mansion",
+   "q": "gta 6 secret motorcycle",
    "score": 2
   },
   {
@@ -6767,7 +6771,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 secret villa",
+   "q": "gta 6 secret vice city portal",
    "score": 2
   },
   {
@@ -6851,7 +6855,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 where to find bmw",
+   "q": "gta 6 where to find baller std",
    "score": 2
   },
   {
@@ -6871,7 +6875,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 where to find g35",
+   "q": "gta 6 where to find growler",
    "score": 2
   },
   {
@@ -6891,7 +6895,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 where to find money trucks",
+   "q": "gta 6 where to find money chapter 2",
    "score": 2
   },
   {
@@ -6899,7 +6903,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 where to find old man mask",
+   "q": "gta 6 where to find ocelot jugular for randy",
    "score": 2
   },
   {
@@ -6915,7 +6919,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 where to find the furry",
+   "q": "gta 6 where to find truck",
    "score": 2
   },
   {
@@ -6927,7 +6931,7 @@
    "score": 2
   },
   {
-   "q": "gta 6 where to find whyman cars",
+   "q": "gta 6 where to find windsor",
    "score": 2
   },
   {
@@ -6963,7 +6967,7 @@
    "score": 2
   },
   {
-   "q": "how to get gta 6 on xbox series s",
+   "q": "how to get gta 6 xbox cloud gaming",
    "score": 2
   },
   {
@@ -6983,7 +6987,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 donk location",
+   "q": "gta 6 devil location",
    "score": 1
   },
   {
@@ -7007,15 +7011,15 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to buy a garage",
+   "q": "gta 6 how to bring down criminal profile",
    "score": 1
   },
   {
-   "q": "gta 6 how to change criminal profile",
+   "q": "gta 6 how to crack safe",
    "score": 1
   },
   {
-   "q": "gta 6 how to deposit money",
+   "q": "gta 6 how to dodge",
    "score": 1
   },
   {
@@ -7023,11 +7027,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to finish chapter 1",
+   "q": "gta 6 how to fight satan",
    "score": 1
   },
   {
-   "q": "gta 6 how to get all garages",
+   "q": "gta 6 how to get a garage",
    "score": 1
   },
   {
@@ -7035,7 +7039,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to get boat",
+   "q": "gta 6 how to get bugatti glitch",
    "score": 1
   },
   {
@@ -7047,11 +7051,15 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to get every garage",
+   "q": "gta 6 how to get extra garages",
    "score": 1
   },
   {
-   "q": "gta 6 how to get focus",
+   "q": "gta 6 how to get free bugatti",
+   "score": 1
+  },
+  {
+   "q": "gta 6 how to get gold on zombie shooting range",
    "score": 1
   },
   {
@@ -7079,7 +7087,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to get lucia thicker",
+   "q": "gta 6 how to get lucia out",
    "score": 1
   },
   {
@@ -7107,11 +7115,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to get skyline",
+   "q": "gta 6 how to get ski mask",
    "score": 1
   },
   {
-   "q": "gta 6 how to get the snap gun",
+   "q": "gta 6 how to get to chapter 3",
    "score": 1
   },
   {
@@ -7135,11 +7143,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to hit big banks",
+   "q": "gta 6 how to heist",
    "score": 1
   },
   {
-   "q": "gta 6 how to increase health",
+   "q": "gta 6 how to increase love",
    "score": 1
   },
   {
@@ -7151,11 +7159,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to lift trucks",
+   "q": "gta 6 how to level up focus",
    "score": 1
   },
   {
-   "q": "gta 6 how to meet randy",
+   "q": "gta 6 how to make a car yours",
    "score": 1
   },
   {
@@ -7167,27 +7175,27 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to pick up weapons",
+   "q": "gta 6 how to play golf",
    "score": 1
   },
   {
-   "q": "gta 6 how to quickly improve relationship",
+   "q": "gta 6 how to quickly lower criminal profile",
    "score": 1
   },
   {
-   "q": "gta 6 how to remove tracker",
+   "q": "gta 6 how to rob pawn shop",
    "score": 1
   },
   {
-   "q": "gta 6 how to slam",
+   "q": "gta 6 how to save",
    "score": 1
   },
   {
-   "q": "gta 6 how to tuck in shirt",
+   "q": "gta 6 how to tow",
    "score": 1
   },
   {
-   "q": "gta 6 how to unlock all cheat codes",
+   "q": "gta 6 how to unlock all weapons",
    "score": 1
   },
   {
@@ -7195,7 +7203,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to unlock crosstown traffic",
+   "q": "gta 6 how to unlock cheetah",
    "score": 1
   },
   {
@@ -7227,7 +7235,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to unlock slim jim",
+   "q": "gta 6 how to unlock shrewsbury sms-01",
    "score": 1
   },
   {
@@ -7239,7 +7247,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 how to win pool",
+   "q": "gta 6 how to use winch",
+   "score": 1
+  },
+  {
+   "q": "gta 6 how to wear gloves",
    "score": 1
   },
   {
@@ -7255,7 +7267,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 jersey location",
+   "q": "gta 6 jumbo location",
    "score": 1
   },
   {
@@ -7295,7 +7307,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 mission 20",
+   "q": "gta 6 mission 5",
    "score": 1
   },
   {
@@ -7419,7 +7431,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 secret bunker locations",
+   "q": "gta 6 secret bugatti",
    "score": 1
   },
   {
@@ -7435,7 +7447,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 secret fish",
+   "q": "gta 6 secret free garage",
    "score": 1
   },
   {
@@ -7443,11 +7455,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 secret hurricane mission",
+   "q": "gta 6 secret heist",
    "score": 1
   },
   {
-   "q": "gta 6 secret injection",
+   "q": "gta 6 secret inputs",
    "score": 1
   },
   {
@@ -7455,11 +7467,11 @@
    "score": 1
   },
   {
-   "q": "gta 6 secret locations chapter 3",
+   "q": "gta 6 secret locations vice city",
    "score": 1
   },
   {
-   "q": "gta 6 secret myth hunting",
+   "q": "gta 6 secret muscle cars",
    "score": 1
   },
   {
@@ -7480,6 +7492,10 @@
   },
   {
    "q": "gta 6 secret urus",
+   "score": 1
+  },
+  {
+   "q": "gta 6 secret villa",
    "score": 1
   },
   {
@@ -7563,7 +7579,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 where to find brian's car",
+   "q": "gta 6 where to find bmw",
    "score": 1
   },
   {
@@ -7583,7 +7599,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 where to find growler",
+   "q": "gta 6 where to find girls",
    "score": 1
   },
   {
@@ -7607,7 +7623,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 where to find moses",
+   "q": "gta 6 where to find money trucks",
    "score": 1
   },
   {
@@ -7631,7 +7647,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 where to find the transgressor",
+   "q": "gta 6 where to find treasure",
    "score": 1
   },
   {
@@ -7643,7 +7659,7 @@
    "score": 1
   },
   {
-   "q": "gta 6 where to find windsor",
+   "q": "gta 6 where to find water plane",
    "score": 1
   },
   {
@@ -7671,11 +7687,7 @@
    "score": 1
   },
   {
-   "q": "how to get gold in zombie rng gta 6",
-   "score": 1
-  },
-  {
-   "q": "how to get gta 6 early xbox",
+   "q": "how to get gta 6 on xbox series s",
    "score": 1
   },
   {
