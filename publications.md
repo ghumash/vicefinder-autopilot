@@ -109,3 +109,4 @@
 | vf_104_nancycrawler | Where to Find Nancy's Crawler in GTA 6 (Garage Code) | 2026-12-13 17:00 | youtube.com/shorts/IX7JgIDvwXA |
 | vf_107_manure | How to Rob a Jewelry Store With Manure in GTA 6 (No Cops) | 2026-12-15 16:00 | youtube.com/shorts/NP6v4Tqh_N8 |
 | vf_108_hailesclub | Mount Hailes Club Safe Code in GTA 6 ($10,000 Cash) | 2026-12-15 21:00 | youtube.com/shorts/tja1EWZxc5o |
+| vf_109_whitegator | Where to Find the White Alligator in GTA 6 (Leaf Links Golf Course) | 2026-12-16 11:00 | youtube.com/shorts/VTJB2pszrFI |
