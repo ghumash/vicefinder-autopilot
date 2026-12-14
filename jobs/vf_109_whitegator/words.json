@@ -1,6 +1,6 @@
 {
  "key": "2fc23c2b3b6d",
- "tempo": 1.092,
+ "tempo": 1.093,
  "words": [
   {
    "word": "Where",
@@ -85,31 +85,31 @@
   {
    "word": "near",
    "start": 3.88,
-   "end": 4
+   "end": 4.02
   },
   {
    "word": "the",
-   "start": 4,
+   "start": 4.02,
    "end": 4.18
   },
   {
    "word": "fourth",
    "start": 4.18,
-   "end": 4.38
+   "end": 4.36
   },
   {
    "word": "hole.",
-   "start": 4.38,
-   "end": 4.72
+   "start": 4.36,
+   "end": 4.7
   },
   {
    "word": "You",
-   "start": 4.72,
-   "end": 4.82
+   "start": 4.7,
+   "end": 4.8
   },
   {
    "word": "will",
-   "start": 4.82,
+   "start": 4.8,
    "end": 4.9
   },
   {
@@ -125,11 +125,11 @@
   {
    "word": "pure",
    "start": 5.12,
-   "end": 5.28
+   "end": 5.26
   },
   {
    "word": "white",
-   "start": 5.28,
+   "start": 5.26,
    "end": 5.5
   },
   {
@@ -145,11 +145,11 @@
   {
    "word": "the",
    "start": 6.1,
-   "end": 6.22
+   "end": 6.2
   },
   {
    "word": "grass.",
-   "start": 6.22,
+   "start": 6.2,
    "end": 6.64
   },
   {
@@ -190,11 +190,11 @@
   {
    "word": "normal",
    "start": 7.54,
-   "end": 7.74
+   "end": 7.76
   },
   {
    "word": "ones",
-   "start": 7.74,
+   "start": 7.76,
    "end": 8
   },
   {
@@ -210,7 +210,7 @@
   {
    "word": "water.",
    "start": 8.24,
-   "end": 8.6
+   "end": 8.58
   },
   {
    "word": "First",
@@ -270,11 +270,11 @@
   {
    "word": "Shoot",
    "start": 10.52,
-   "end": 10.74
+   "end": 10.72
   },
   {
    "word": "it",
-   "start": 10.74,
+   "start": 10.72,
    "end": 10.84
   },
   {
@@ -290,27 +290,27 @@
   {
    "word": "to",
    "start": 11.04,
-   "end": 11.137
+   "end": 11.134
   },
   {
    "word": "twenty",
-   "start": 11.137,
-   "end": 11.429
+   "start": 11.134,
+   "end": 11.417
   },
   {
    "word": "five",
-   "start": 11.429,
-   "end": 11.623
+   "start": 11.417,
+   "end": 11.606
   },
   {
    "word": "thousand",
-   "start": 11.623,
-   "end": 12.011
+   "start": 11.606,
+   "end": 11.983
   },
   {
    "word": "dollars.",
-   "start": 12.011,
-   "end": 12.4
+   "start": 11.983,
+   "end": 12.36
   }
  ]
 }
