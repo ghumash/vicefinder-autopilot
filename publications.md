@@ -111,3 +111,4 @@
 | vf_108_hailesclub | Mount Hailes Club Safe Code in GTA 6 ($10,000 Cash) | 2026-12-15 21:00 | youtube.com/shorts/tja1EWZxc5o |
 | vf_109_whitegator | Where to Find the White Alligator in GTA 6 (Leaf Links Golf Course) | 2026-12-16 11:00 | youtube.com/shorts/VTJB2pszrFI |
 | vf_110_fathomfr36 | 9.9 Speed Car in GTA 6 (Fathom FR36 Location) | 2026-12-16 16:00 | youtube.com/shorts/Kt1qaJHIOHo |
+| vf_111_cometS2 | Hardtop Comet S2 in GTA 6 (Porsche GT3 RS Location) | 2026-12-16 21:00 | youtube.com/shorts/fWthF3SjAtY |
