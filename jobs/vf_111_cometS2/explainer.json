@@ -22,8 +22,8 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 0,
-   "end": 2,
+   "start": 65,
+   "end": 67,
    "x": 960,
    "until": "Go"
   },
@@ -79,8 +79,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 66,
-   "end": 68,
+   "start": 69.5,
+   "end": 71.5,
    "x": 960,
    "until": "Spray"
   }
