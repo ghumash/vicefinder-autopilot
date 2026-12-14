@@ -11,7 +11,7 @@
  "music_gap": 17,
  "hook": "Find the *White Alligator*",
  "title": "Where to Find the White Alligator in GTA 6 (Leaf Links Golf Course)",
- "script": "Where to find the white alligator in GTA 6. Go here. Leaf Links golf course. Look near the fourth hole. First get Bret's clue. Shoot it for up to twenty five thousand dollars.",
+ "script": "Where to find the white alligator in GTA 6. Go here. Leaf Links golf course. Look near the fourth hole. You will see a pure white alligator on the grass. Do not mix it up with the normal ones in the water. First get a clue from Bret, or it will not spawn. Shoot it for up to twenty five thousand dollars.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -39,6 +39,20 @@
    "src": "src/a.mp4",
    "start": 115,
    "end": 117,
+   "x": 960,
+   "until": "You"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 119,
+   "end": 120.5,
+   "x": 960,
+   "until": "Do"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 122,
+   "end": 124,
    "x": 960,
    "until": "First"
   },

@@ -11,7 +11,7 @@
  "music_gap": 17,
  "hook": "Loot the *Country Club*",
  "title": "Mount Hailes Club Safe Code in GTA 6 ($10,000 Cash)",
- "script": "How to loot Mount Hailes Country Club in GTA 6. Go here. North Waning Sands. Enter through the back door. Inspect the framed signatures. Every one shows eighteen. Enter 1818 on the safe. Inside is ten thousand dollars in cash.",
+ "script": "How to loot Mount Hailes Country Club in GTA 6. Go here. North Waning Sands. Sneak in through the back door and crouch into the office. Take down the guard quietly. Inspect the framed signatures on the wall. Every single one shows the number eighteen. Enter 1818 on the safe. Inside is ten thousand dollars in cash.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -33,12 +33,19 @@
     3830,
     2133
    ],
-   "until": "Enter"
+   "until": "Sneak"
   },
   {
    "src": "src/a.mp4",
    "start": 9,
    "end": 11,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
    "x": 960,
    "until": "Inspect"
   },
