@@ -112,3 +112,5 @@
 | vf_109_whitegator | Where to Find the White Alligator in GTA 6 (Leaf Links Golf Course) | 2026-12-16 11:00 | youtube.com/shorts/VTJB2pszrFI |
 | vf_110_fathomfr36 | 9.9 Speed Car in GTA 6 (Fathom FR36 Location) | 2026-12-16 16:00 | youtube.com/shorts/Kt1qaJHIOHo |
 | vf_111_cometS2 | Hardtop Comet S2 in GTA 6 (Porsche GT3 RS Location) | 2026-12-16 21:00 | youtube.com/shorts/fWthF3SjAtY |
+| vf_112_giorgiozorrusso | Giorgio's Zorrusso in GTA 6 (Penthouse Helipad Trick) | 2026-12-17 11:00 | youtube.com/shorts/L4-BnFy1oFg |
+| vf_113_hydehunt | Hyde Island Hunt in GTA 6 (Legendary Sniper, $20K) | 2026-12-17 11:00 | youtube.com/shorts/r3TPoqZAvpo |
