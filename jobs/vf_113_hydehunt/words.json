@@ -1,0 +1,331 @@
+{
+ "key": "9d8bbe66f891",
+ "tempo": 1.092,
+ "words": [
+  {
+   "word": "Hyde",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "Island",
+   "start": 0.1,
+   "end": 0.32
+  },
+  {
+   "word": "hunt",
+   "start": 0.32,
+   "end": 0.54
+  },
+  {
+   "word": "in",
+   "start": 0.54,
+   "end": 0.66
+  },
+  {
+   "word": "GTA",
+   "start": 0.66,
+   "end": 1
+  },
+  {
+   "word": "6,",
+   "start": 1,
+   "end": 1.38
+  },
+  {
+   "word": "a",
+   "start": 1.38,
+   "end": 1.44
+  },
+  {
+   "word": "secret",
+   "start": 1.44,
+   "end": 1.64
+  },
+  {
+   "word": "escape",
+   "start": 1.64,
+   "end": 1.88
+  },
+  {
+   "word": "for",
+   "start": 1.88,
+   "end": 1.97
+  },
+  {
+   "word": "twenty",
+   "start": 1.97,
+   "end": 2.15
+  },
+  {
+   "word": "thousand",
+   "start": 2.15,
+   "end": 2.39
+  },
+  {
+   "word": "dollars",
+   "start": 2.39,
+   "end": 2.6
+  },
+  {
+   "word": "and",
+   "start": 2.6,
+   "end": 2.98
+  },
+  {
+   "word": "a",
+   "start": 2.98,
+   "end": 3.1
+  },
+  {
+   "word": "legendary",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "word": "sniper.",
+   "start": 3.3,
+   "end": 3.82
+  },
+  {
+   "word": "Go",
+   "start": 3.76,
+   "end": 3.96
+  },
+  {
+   "word": "here.",
+   "start": 3.96,
+   "end": 4.3
+  },
+  {
+   "word": "Hyde",
+   "start": 4.3,
+   "end": 4.46
+  },
+  {
+   "word": "Island,",
+   "start": 4.46,
+   "end": 4.7
+  },
+  {
+   "word": "far",
+   "start": 4.7,
+   "end": 4.9
+  },
+  {
+   "word": "north.",
+   "start": 4.9,
+   "end": 5.22
+  },
+  {
+   "word": "Take",
+   "start": 5.22,
+   "end": 5.32
+  },
+  {
+   "word": "a",
+   "start": 5.32,
+   "end": 5.4
+  },
+  {
+   "word": "boat",
+   "start": 5.4,
+   "end": 5.54
+  },
+  {
+   "word": "and",
+   "start": 5.54,
+   "end": 5.66
+  },
+  {
+   "word": "head",
+   "start": 5.66,
+   "end": 5.76
+  },
+  {
+   "word": "to",
+   "start": 5.76,
+   "end": 5.86
+  },
+  {
+   "word": "the",
+   "start": 5.86,
+   "end": 5.94
+  },
+  {
+   "word": "island.",
+   "start": 5.94,
+   "end": 6.3
+  },
+  {
+   "word": "Walk",
+   "start": 5.96,
+   "end": 6.44
+  },
+  {
+   "word": "inland",
+   "start": 6.44,
+   "end": 6.64
+  },
+  {
+   "word": "until",
+   "start": 6.64,
+   "end": 6.84
+  },
+  {
+   "word": "you",
+   "start": 6.84,
+   "end": 6.96
+  },
+  {
+   "word": "get",
+   "start": 6.96,
+   "end": 7.08
+  },
+  {
+   "word": "darted",
+   "start": 7.08,
+   "end": 7.34
+  },
+  {
+   "word": "and",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "word": "wake",
+   "start": 7.46,
+   "end": 7.58
+  },
+  {
+   "word": "in",
+   "start": 7.58,
+   "end": 7.72
+  },
+  {
+   "word": "a",
+   "start": 7.72,
+   "end": 7.76
+  },
+  {
+   "word": "container.",
+   "start": 7.76,
+   "end": 8.24
+  },
+  {
+   "word": "Grab",
+   "start": 8.06,
+   "end": 8.36
+  },
+  {
+   "word": "the",
+   "start": 8.36,
+   "end": 8.48
+  },
+  {
+   "word": "pistol",
+   "start": 8.48,
+   "end": 8.7
+  },
+  {
+   "word": "and",
+   "start": 8.7,
+   "end": 8.84
+  },
+  {
+   "word": "shotgun",
+   "start": 8.84,
+   "end": 9.12
+  },
+  {
+   "word": "at",
+   "start": 9.12,
+   "end": 9.3
+  },
+  {
+   "word": "the",
+   "start": 9.3,
+   "end": 9.4
+  },
+  {
+   "word": "lit",
+   "start": 9.4,
+   "end": 9.48
+  },
+  {
+   "word": "outposts.",
+   "start": 9.48,
+   "end": 10
+  },
+  {
+   "word": "Kill",
+   "start": 9.78,
+   "end": 10.1
+  },
+  {
+   "word": "the",
+   "start": 10.1,
+   "end": 10.24
+  },
+  {
+   "word": "dog,",
+   "start": 10.24,
+   "end": 10.52
+  },
+  {
+   "word": "then",
+   "start": 10.52,
+   "end": 10.6
+  },
+  {
+   "word": "the",
+   "start": 10.6,
+   "end": 10.7
+  },
+  {
+   "word": "hunter.",
+   "start": 10.7,
+   "end": 10.98
+  },
+  {
+   "word": "Loot",
+   "start": 10.96,
+   "end": 11.16
+  },
+  {
+   "word": "his",
+   "start": 11.16,
+   "end": 11.28
+  },
+  {
+   "word": "body",
+   "start": 11.28,
+   "end": 11.48
+  },
+  {
+   "word": "for",
+   "start": 11.48,
+   "end": 11.66
+  },
+  {
+   "word": "the",
+   "start": 11.66,
+   "end": 11.78
+  },
+  {
+   "word": "Island",
+   "start": 11.78,
+   "end": 12.04
+  },
+  {
+   "word": "Poacher",
+   "start": 12.04,
+   "end": 12.38
+  },
+  {
+   "word": "FF-50.",
+   "start": 12.38,
+   "end": 13.48
+  }
+ ]
+}
