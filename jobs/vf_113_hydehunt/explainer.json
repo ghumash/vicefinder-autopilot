@@ -1,0 +1,100 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Hyde Island *Sniper* in GTA 6",
+ "title": "Hyde Island Hunt in GTA 6 (Legendary Sniper, $20K)",
+ "script": "Hyde Island hunt in GTA 6, a secret escape for twenty thousand dollars and a legendary sniper. Go here. Hyde Island, far north. Take a boat and head to the island. Walk inland until you get darted and wake in a container. Grab the pistol and shotgun at the lit outposts. Kill the dog, then the hunter. Loot his body for the Island Poacher FF-50.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18010292591793504.mp4",
+   "game": "0,520,1080,1400"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 91.5,
+   "end": 93.5,
+   "x": 540,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3320,
+    960
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 540,
+   "until": "Walk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20.2,
+   "end": 22.2,
+   "x": 540,
+   "until": "wake"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "x": 540,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51,
+   "x": 540,
+   "until": "shotgun"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55.5,
+   "end": 57.5,
+   "x": 540,
+   "until": "Kill"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65,
+   "end": 67,
+   "x": 540,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 71,
+   "end": 73,
+   "x": 540,
+   "until": "Loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 75,
+   "end": 77.5,
+   "x": 540,
+   "until": "FF-50"
+  }
+ ],
+ "cover": {
+  "text": "HYDE ISLAND *HUNT*",
+  "badge": "FREE LEGENDARY SNIPER"
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/Dg8xNLaNi2a/"
+}

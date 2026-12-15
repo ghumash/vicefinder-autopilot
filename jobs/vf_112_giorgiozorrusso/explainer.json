@@ -1,0 +1,100 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Rarest *Car* in GTA 6",
+ "title": "Giorgio's Zorrusso in GTA 6 (Penthouse Helipad Trick)",
+ "script": "Giorgio's Zorrusso in GTA 6, the one car you can't drive out. Go here. Giorgio's Tower in Vice City. Take the elevator to the helipad and fly his helicopter to the right. Jump out and parachute onto the red racetrack. Inside, walk up to the Zorrusso and clone the key. Register it at Pay 'n' Spray.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18124192303988469.mp4",
+   "game": "0,650,1080,1270"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 3,
+   "end": 5,
+   "x": 540,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4210,
+    4650
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18.5,
+   "x": 540,
+   "until": "fly"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "x": 540,
+   "until": "right"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25,
+   "x": 540,
+   "until": "Jump"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33.5,
+   "end": 35.5,
+   "x": 540,
+   "until": "onto"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 37,
+   "end": 39,
+   "x": 540,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 540,
+   "until": "Zorrusso"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 53,
+   "x": 540,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 66,
+   "x": 540,
+   "until": "Spray"
+  }
+ ],
+ "cover": {
+  "text": "RAREST *CAR*",
+  "badge": "GIORGIO'S ZORRUSSO"
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/Dg5WBz0I5Ft/"
+}
