@@ -1,0 +1,28 @@
+[0.0] Come on!
+[30.7] Here's your name.
+[31.5] Here's your name.
+[33.5] Here's your name.
+[35.5] This is my name.
+[44.4] Come on.
+[53.5] I missed the boat.
+[55.8] Anyway, up next is the general master of equipment.
+[60.0] Oh, yes.
+[60.3] It's a phoenix root.
+[61.4] Yeah.
+[62.5] Yeah.
+[63.2] Yeah.
+[64.2] Yeah.
+[67.1] Yeah.
+[67.3] Yeah.
+[67.3] Yeah.
+[68.6] Yeah.
+[69.2] Yeah.
+[71.8] Yeah.
+[71.2] Yeah.
+[72.2] Yeah.
+[73.2] Yeah.
+[67.3] How about we do it that way?
+[68.6] Oh, yeah.
+[72.3] Get some scenic roots.
+[94.9] Thank you.
+[124.9] Thank you.
