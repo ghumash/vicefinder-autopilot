@@ -24,7 +24,7 @@
    "src": "src/a.mp4",
    "start": 91.5,
    "end": 93.5,
-   "x": 540,
+   "x": 960,
    "until": "Go"
   },
   {
@@ -39,56 +39,56 @@
    "src": "src/a.mp4",
    "start": 11,
    "end": 13,
-   "x": 540,
+   "x": 960,
    "until": "Walk"
   },
   {
    "src": "src/a.mp4",
    "start": 20.2,
    "end": 22.2,
-   "x": 540,
+   "x": 960,
    "until": "wake"
   },
   {
    "src": "src/a.mp4",
    "start": 26,
    "end": 28,
-   "x": 540,
+   "x": 960,
    "until": "Grab"
   },
   {
    "src": "src/a.mp4",
    "start": 49,
    "end": 51,
-   "x": 540,
+   "x": 960,
    "until": "shotgun"
   },
   {
    "src": "src/a.mp4",
    "start": 55.5,
    "end": 57.5,
-   "x": 540,
+   "x": 960,
    "until": "Kill"
   },
   {
    "src": "src/a.mp4",
    "start": 65,
    "end": 67,
-   "x": 540,
+   "x": 960,
    "until": "then"
   },
   {
    "src": "src/a.mp4",
    "start": 71,
    "end": 73,
-   "x": 540,
+   "x": 960,
    "until": "Loot"
   },
   {
    "src": "src/a.mp4",
    "start": 75,
    "end": 77.5,
-   "x": 540,
+   "x": 960,
    "until": "FF-50"
   }
  ],
