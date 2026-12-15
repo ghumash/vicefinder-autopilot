@@ -64,13 +64,13 @@
   },
   {
    "word": "Go",
-   "start": 2.6,
+   "start": 2.4,
    "end": 2.78
   },
   {
    "word": "here.",
    "start": 2.78,
-   "end": 2.98
+   "end": 3.02
   },
   {
    "word": "Giorgio's",
@@ -80,26 +80,26 @@
   {
    "word": "Tower",
    "start": 3.52,
-   "end": 3.72
+   "end": 3.74
   },
   {
    "word": "in",
-   "start": 3.72,
-   "end": 3.92
+   "start": 3.74,
+   "end": 3.94
   },
   {
    "word": "Vice",
-   "start": 3.92,
+   "start": 3.94,
    "end": 4.02
   },
   {
    "word": "City.",
    "start": 4.02,
-   "end": 4.3
+   "end": 4.38
   },
   {
    "word": "Take",
-   "start": 4.34,
+   "start": 4.2,
    "end": 4.52
   },
   {
@@ -110,11 +110,11 @@
   {
    "word": "elevator",
    "start": 4.64,
-   "end": 4.82
+   "end": 4.86
   },
   {
    "word": "to",
-   "start": 4.82,
+   "start": 4.86,
    "end": 4.98
   },
   {
@@ -125,11 +125,11 @@
   {
    "word": "helipad",
    "start": 5.1,
-   "end": 5.36
+   "end": 5.38
   },
   {
    "word": "and",
-   "start": 5.36,
+   "start": 5.38,
    "end": 5.52
   },
   {
@@ -140,21 +140,21 @@
   {
    "word": "his",
    "start": 5.7,
-   "end": 5.88
+   "end": 5.86
   },
   {
    "word": "helicopter",
-   "start": 5.88,
-   "end": 6.08
+   "start": 5.86,
+   "end": 6.12
   },
   {
    "word": "to",
-   "start": 6.08,
-   "end": 6.3
+   "start": 6.12,
+   "end": 6.32
   },
   {
    "word": "the",
-   "start": 6.3,
+   "start": 6.32,
    "end": 6.38
   },
   {
@@ -164,17 +164,17 @@
   },
   {
    "word": "Jump",
-   "start": 6.6,
-   "end": 6.8
+   "start": 6.4,
+   "end": 6.82
   },
   {
    "word": "out",
-   "start": 6.8,
-   "end": 6.96
+   "start": 6.82,
+   "end": 6.94
   },
   {
    "word": "and",
-   "start": 6.96,
+   "start": 6.94,
    "end": 7.06
   },
   {
@@ -195,16 +195,16 @@
   {
    "word": "red",
    "start": 7.68,
-   "end": 7.8
+   "end": 7.78
   },
   {
    "word": "racetrack.",
-   "start": 7.8,
-   "end": 8.22
+   "start": 7.78,
+   "end": 8.26
   },
   {
    "word": "Inside,",
-   "start": 8.22,
+   "start": 8.04,
    "end": 8.62
   },
   {
@@ -215,26 +215,26 @@
   {
    "word": "up",
    "start": 8.76,
-   "end": 8.88
+   "end": 8.9
   },
   {
    "word": "to",
-   "start": 8.88,
+   "start": 8.9,
    "end": 9
   },
   {
    "word": "the",
    "start": 9,
-   "end": 9.1
+   "end": 9.08
   },
   {
    "word": "Zorrusso",
-   "start": 9.1,
-   "end": 9.34
+   "start": 9.08,
+   "end": 9.36
   },
   {
    "word": "and",
-   "start": 9.34,
+   "start": 9.36,
    "end": 9.56
   },
   {
@@ -250,37 +250,37 @@
   {
    "word": "key.",
    "start": 9.86,
-   "end": 10.06
+   "end": 10.12
   },
   {
    "word": "Register",
-   "start": 10.1,
-   "end": 10.4
+   "start": 10.06,
+   "end": 10.42
   },
   {
    "word": "it",
-   "start": 10.4,
-   "end": 10.56
+   "start": 10.42,
+   "end": 10.58
   },
   {
    "word": "at",
-   "start": 10.56,
+   "start": 10.58,
    "end": 10.68
   },
   {
    "word": "Pay",
    "start": 10.68,
-   "end": 10.92
+   "end": 10.94
   },
   {
    "word": "'n'",
-   "start": 10.92,
-   "end": 10.96
+   "start": 10.94,
+   "end": 10.98
   },
   {
    "word": "Spray.",
-   "start": 10.94,
-   "end": 11.68
+   "start": 10.96,
+   "end": 11.6
   }
  ]
 }

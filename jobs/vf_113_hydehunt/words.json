@@ -5,11 +5,11 @@
   {
    "word": "Hyde",
    "start": 0,
-   "end": 0.1
+   "end": 0.12
   },
   {
    "word": "Island",
-   "start": 0.1,
+   "start": 0.12,
    "end": 0.32
   },
   {
@@ -75,21 +75,21 @@
   {
    "word": "a",
    "start": 2.98,
-   "end": 3.1
+   "end": 3.12
   },
   {
    "word": "legendary",
-   "start": 3.1,
+   "start": 3.12,
    "end": 3.3
   },
   {
    "word": "sniper.",
    "start": 3.3,
-   "end": 3.82
+   "end": 3.84
   },
   {
    "word": "Go",
-   "start": 3.76,
+   "start": 3.78,
    "end": 3.96
   },
   {
@@ -100,36 +100,36 @@
   {
    "word": "Hyde",
    "start": 4.3,
-   "end": 4.46
+   "end": 4.44
   },
   {
    "word": "Island,",
-   "start": 4.46,
-   "end": 4.7
+   "start": 4.44,
+   "end": 4.68
   },
   {
    "word": "far",
-   "start": 4.7,
-   "end": 4.9
+   "start": 4.68,
+   "end": 4.92
   },
   {
    "word": "north.",
-   "start": 4.9,
-   "end": 5.22
+   "start": 4.92,
+   "end": 5.2
   },
   {
    "word": "Take",
-   "start": 5.22,
+   "start": 5.2,
    "end": 5.32
   },
   {
    "word": "a",
    "start": 5.32,
-   "end": 5.4
+   "end": 5.42
   },
   {
    "word": "boat",
-   "start": 5.4,
+   "start": 5.42,
    "end": 5.54
   },
   {
@@ -140,46 +140,46 @@
   {
    "word": "head",
    "start": 5.66,
-   "end": 5.76
+   "end": 5.78
   },
   {
    "word": "to",
-   "start": 5.76,
-   "end": 5.86
+   "start": 5.78,
+   "end": 5.88
   },
   {
    "word": "the",
-   "start": 5.86,
+   "start": 5.88,
    "end": 5.94
   },
   {
    "word": "island.",
    "start": 5.94,
-   "end": 6.3
+   "end": 6.28
   },
   {
    "word": "Walk",
-   "start": 5.96,
+   "start": 6.22,
    "end": 6.44
   },
   {
    "word": "inland",
    "start": 6.44,
-   "end": 6.64
+   "end": 6.62
   },
   {
    "word": "until",
-   "start": 6.64,
-   "end": 6.84
+   "start": 6.62,
+   "end": 6.86
   },
   {
    "word": "you",
-   "start": 6.84,
-   "end": 6.96
+   "start": 6.86,
+   "end": 6.94
   },
   {
    "word": "get",
-   "start": 6.96,
+   "start": 6.94,
    "end": 7.08
   },
   {
@@ -195,51 +195,51 @@
   {
    "word": "wake",
    "start": 7.46,
-   "end": 7.58
+   "end": 7.6
   },
   {
    "word": "in",
-   "start": 7.58,
-   "end": 7.72
+   "start": 7.6,
+   "end": 7.7
   },
   {
    "word": "a",
-   "start": 7.72,
-   "end": 7.76
+   "start": 7.7,
+   "end": 7.8
   },
   {
    "word": "container.",
-   "start": 7.76,
+   "start": 7.8,
    "end": 8.24
   },
   {
    "word": "Grab",
-   "start": 8.06,
+   "start": 8.18,
    "end": 8.36
   },
   {
    "word": "the",
    "start": 8.36,
-   "end": 8.48
+   "end": 8.5
   },
   {
    "word": "pistol",
-   "start": 8.48,
-   "end": 8.7
+   "start": 8.5,
+   "end": 8.66
   },
   {
    "word": "and",
-   "start": 8.7,
+   "start": 8.66,
    "end": 8.84
   },
   {
    "word": "shotgun",
    "start": 8.84,
-   "end": 9.12
+   "end": 9.1
   },
   {
    "word": "at",
-   "start": 9.12,
+   "start": 9.1,
    "end": 9.3
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "word": "Kill",
-   "start": 9.78,
+   "start": 9.92,
    "end": 10.1
   },
   {
@@ -280,21 +280,21 @@
   {
    "word": "the",
    "start": 10.6,
-   "end": 10.7
+   "end": 10.72
   },
   {
    "word": "hunter.",
-   "start": 10.7,
-   "end": 10.98
+   "start": 10.72,
+   "end": 11.02
   },
   {
    "word": "Loot",
-   "start": 10.96,
-   "end": 11.16
+   "start": 11.02,
+   "end": 11.14
   },
   {
    "word": "his",
-   "start": 11.16,
+   "start": 11.14,
    "end": 11.28
   },
   {
@@ -310,22 +310,22 @@
   {
    "word": "the",
    "start": 11.66,
-   "end": 11.78
+   "end": 11.76
   },
   {
    "word": "Island",
-   "start": 11.78,
-   "end": 12.04
+   "start": 11.76,
+   "end": 12.02
   },
   {
    "word": "Poacher",
-   "start": 12.04,
+   "start": 12.02,
    "end": 12.38
   },
   {
    "word": "FF-50.",
    "start": 12.38,
-   "end": 13.48
+   "end": 13.46
   }
  ]
 }
