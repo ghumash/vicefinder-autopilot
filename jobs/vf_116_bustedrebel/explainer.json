@@ -1,0 +1,79 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Free *Rebel* Truck in GTA 6",
+ "title": "Busted Cheater Rebel in GTA 6 (Port Gellhorn Couple)",
+ "script": "Busted Cheater Rebel in GTA 6, a free off-road pickup. Go here. Port Gellhorn, at the house of a married couple. Come back at night a few times. The yard gets vandalized and a wrecked Karin Rebel sits outside. Take it. Then upgrade it at the Capri Classic Mod Shop for better speed.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18118435862024347.mp4",
+   "game": "0,400,1080,1160"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1770,
+    2780
+   ],
+   "until": "Come"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "x": 960,
+   "until": "wrecked"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "x": 960,
+   "until": "Capri"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "speed"
+  }
+ ],
+ "cover": {
+  "text": "FREE *REBEL* TRUCK",
+  "badge": "PORT GELLHORN"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dg8LfM2Ihka/"
+}

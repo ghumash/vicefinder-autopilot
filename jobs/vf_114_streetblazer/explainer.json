@@ -1,0 +1,93 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Locked *Garage* in GTA 6",
+ "title": "Locked Street Blazer Garage in GTA 6 (Moreau Fire Pit)",
+ "script": "Locked Street Blazer garage in GTA 6. Go here. Moreau, in the far north of Lummox County. Find the lakeside cabin with the locked garage. Sit down at the fire pit chairs. Then walk to the bridge and back. Take a seat once more. You get health, stamina and focus buffs. Now the garage opens. Inside is a rare Nagasaki quad bike.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17970655233249721.mp4",
+   "game": "0,400,1080,1160"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 40,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2975,
+    1300
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "x": 960,
+   "until": "Sit"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "You"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "x": 960,
+   "until": "Now"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43.5,
+   "x": 960,
+   "until": "bike"
+  }
+ ],
+ "cover": {
+  "text": "LOCKED *GARAGE*",
+  "badge": "RARE QUAD INSIDE"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dg-aZ4kIilj/"
+}

@@ -1,0 +1,100 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Shipwreck *Loot* in GTA 6",
+ "title": "Shipwreck Loot in GTA 6 (Featherstone Islands Flamingos)",
+ "script": "Shipwreck loot in GTA 6. Go here. Featherstone Islands, off the northwest coast. Fly in by helicopter and land safely. Press focus and shoot the glowing flamingos. They drop cocaine bricks. Open every loot crate on the beach. Then climb the wreck for a rare collectible card. Sell your bricks to Tyrone for cash.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17983899657152061.mp4",
+   "game": "0,260,1080,1300"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 1,
+   "end": 3,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2150,
+    1235
+   ],
+   "until": "Fly"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "x": 960,
+   "until": "Press"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "x": 960,
+   "until": "shoot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "x": 960,
+   "until": "They"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28.5,
+   "end": 30.5,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 960,
+   "until": "collectible"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "x": 960,
+   "until": "Sell"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64,
+   "x": 960,
+   "until": "cash"
+  }
+ ],
+ "cover": {
+  "text": "SHIPWRECK *LOOT*",
+  "badge": "FLAMINGO BRICKS"
+ },
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/Dg-kZEyAn_e/"
+}
