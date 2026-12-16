@@ -114,3 +114,6 @@
 | vf_111_cometS2 | Hardtop Comet S2 in GTA 6 (Porsche GT3 RS Location) | 2026-12-16 21:00 | youtube.com/shorts/fWthF3SjAtY |
 | vf_112_giorgiozorrusso | Giorgio's Zorrusso in GTA 6 (Penthouse Helipad Trick) | 2026-12-17 11:00 | youtube.com/shorts/L4-BnFy1oFg |
 | vf_113_hydehunt | Hyde Island Hunt in GTA 6 (Legendary Sniper, $20K) | 2026-12-17 11:00 | youtube.com/shorts/r3TPoqZAvpo |
+| vf_114_streetblazer | Locked Street Blazer Garage in GTA 6 (Moreau Fire Pit) | 2026-12-17 16:00 | youtube.com/shorts/KY2SvUK5OyU |
+| vf_115_shipwreck | Shipwreck Loot in GTA 6 (Featherstone Islands Flamingos) | 2026-12-17 16:00 | youtube.com/shorts/j-Ukcb3CVbs |
+| vf_116_bustedrebel | Busted Cheater Rebel in GTA 6 (Port Gellhorn Couple) | 2026-12-17 16:00 | youtube.com/shorts/xXJIkuzb5XA |
