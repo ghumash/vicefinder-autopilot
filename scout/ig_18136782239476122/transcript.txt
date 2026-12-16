@@ -1,0 +1,16 @@
+[0.4] Well, I can see you're not happy.
+[2.8] You need a hug.
+[4.9] I kinda do.
+[7.2] Kill me!
+[8.9] Why do you want to kill me?
+[11.3] I'm sorry.
+[12.9] No!
+[14.2] No!
+[15.1] No!
+[19.4] Remember me?
+[23.5] Uh, Dad?
+[24.9] Rose?
+[25.5] I think we need to talk about the elephant in the room.
+[28.1] No, we don't.
+[29.2] We need to run!
+[30.1] Ah!
