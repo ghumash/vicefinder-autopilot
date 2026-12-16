@@ -1,0 +1,15 @@
+[0.0] Do you want to go from picking locks this slowly to picking
+[2.4] them as fast as possible?
+[3.4] And do you want to change your weapon reticle from this with
+[6.4] loads of bloom to this clean reticle that makes aiming so much
+[9.5] easier on GTA 6?
+[10.7] Well here's the settings you need to change.
+[12.7] First you want to press start and head into settings.
+[14.9] Scroll across until you find gameplay.
+[17.1] Then scroll down to the accessibility tab.
+[19.6] Find tap assist and change it to 5 out of 5.
+[22.9] Next find hold assist and change it to 4 out of 4.
+[25.7] Lastly head back into settings.
+[28.2] across until you find UI, then scroll down until you see reticle,
+[32.0] turn persistent center dot to on, scroll down to reticle shape and
+[35.8] change it to 3 out of 4.
