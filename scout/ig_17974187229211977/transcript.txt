@@ -1,0 +1,28 @@
+[0.0] Wait a moment!
+[0.6] What happened again?
+[2.9] Let's go!
+[18.3] My god!
+[19.3] What is this place?
+[23.7] Yes!
+[24.2] Yes!
+[25.0] Do you believe it all now?
+[26.9] Come on, let's go!
+[30.0] Look at this place!
+[44.1] Oh, but this is it.
+[45.9] This is it.
+[49.3] This must be the calming chamber.
+[52.2] I don't know.
+[53.0] Maybe it's just sewer fluid.
+[55.3] Can you still be so naive?
+[56.2] I need to take a final step.
+[70.0] Yeah, you are.
+[78.8] Seek where's coming?
+[80.2] Chamber, there goes.
+[81.9] Hey, this is the border of the door.
+[84.3] The chamber is on top.
+[85.7] Do not step inside.
+[88.4] Step on top.
+[88.9] We have trespasses.
+[90.7] I'll bring dangerous equipment.
+[93.0] The chamber of Air Force do not step inside.
+[107.0] The Lock the door.
