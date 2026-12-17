@@ -188,14 +188,11 @@ def main(folder: str) -> int:
     if words:
         wps = len(words) / max(0.1, words[-1]["end"] - words[0]["start"])
         info["wps"] = round(wps, 2)
-        want = cfg["voice"].get("wps")
-        if want and abs(wps - want) / want > 0.12:
-            err.append(f"6. темп {wps:.2f} слова/с, задано {want}")
-    wjf = Path(folder) / "words.json"                  # голос не должен «плыть»: ускорение записи ≤ ±10% (Тигран
-    tempo = json.loads(wjf.read_text(encoding="utf-8")).get("tempo", 1) if wjf.exists() else 1   # 2026-11-26)
+    wjf = Path(folder) / "words.json"                  # голос в родной скорости (tempo 1.0 в words.json)
+    tempo = json.loads(wjf.read_text(encoding="utf-8")).get("tempo", 1) if wjf.exists() else 1
     info["voice_tempo"] = tempo
-    if abs(tempo - 1) > 0.1:
-        err.append(f"6. голос ускорен в {tempo} раза - тембр меняется, Kokoro должен читать сам (speed)")
+    if abs(tempo - 1) > 0.001:                   # Тигран 2026-12-17: голос только в родной скорости
+        err.append(f"6. голос ускорен или замедлен ({tempo}) - нужна родная скорость")
 
     # 15. конец со смыслом: фраза целиком, голос не оборван, ролик не короче голоса
     if vo.exists():

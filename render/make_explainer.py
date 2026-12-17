@@ -3,9 +3,9 @@
 explainer.json (пути - относительно папки файла):
 {
   "hook": "Never steal a *Tesla* in GTA 6",        # текст сверху первые ~2,5 с (*слово* - бирюзой)
-  "script": "Never steal a Tesla in GTA 6. ...",    # текст диктора (70-110 слов, первое слово - сразу)
-  "voice": {"engine": "kokoro" | "edge" | "elevenlabs" | "omnivoice", "id": "am_fenrir", "wps": 5.0, "bass": 7,
-            "max_pause": 0.08},                     # слов в секунду, бас дБ, самая длинная пауза с
+  "script": "Never steal a Tesla in GTA 6. ...",    # текст диктора (45-70 слов, первое слово - сразу)
+  "voice": {"engine": "kokoro" | "edge" | "elevenlabs" | "omnivoice", "id": "am_puck", "bass": 7,
+            "max_pause": 0.08},                     # бас дБ, самая длинная пауза с; скорость - всегда родная
   "layout": "full" | "blur",                        # игра на весь экран (кроп 9:16) | 16:9 на размытом фоне
   "shots": [                                        # по порядку; длина шота - до слова "until" в голосе
     {"map": "@/assets/map/kelly.png", "from": [960, 600, 1000], "to": [780, 700, 420],   # или end-start
@@ -67,10 +67,6 @@ WM_Y = HOOK_TOP + 3 * HOOK_LINE + round(H * 0.012)   # призыв «Subscribe 
 MAP_MIN = 2.5
 
 
-HAS_RUBBERBAND = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True,
-                                                text=True).stdout
-
-
 def run(*cmd):
     subprocess.run([str(c) for c in cmd], check=True)
 
@@ -82,14 +78,15 @@ def ffprobe_dur(p: Path) -> float:
 
 # ---------- голос ----------
 # Голос делается одинаково для любого движка: сырой TTS -> паузы сжаты до max_pause (речь без остановок,
-# как у референса: у «Последней извилины» пауза между фразами <= 0,16 с) -> темп под wps (слов в секунду,
-# rubberband - тембр не меняется) -> бас -> тайминги слов (Groq Whisper, написание - из сценария).
+# как у референса: у «Последней извилины» пауза между фразами <= 0,16 с) -> бас -> тайминги слов (Groq Whisper,
+# написание - из сценария). Скорость речи - родная, без ускорения и замедления (Тигран 2026-12-17: «не ускоряй, не
+# замедляй голос»; до этого подгонка под wps 5,0 - Kokoro am_puck сам читает ~3,5 слова/с). "wps"/"speed" не читаются.
 def tts_kokoro(text: str, v: dict, raw: Path):
     from kokoro_onnx import Kokoro
     import soundfile as sf
     d = Path(os.environ.get("KOKORO_DIR") or Path(os.environ.get("LOCALAPPDATA", "")) / "claude-tools" / "kokoro")
     k = Kokoro(str(d / "kokoro-v1.0.onnx"), str(d / "voices-v1.0.bin"))
-    audio, sr = k.create(text, voice=v["id"], speed=v.get("speed", 1.0),
+    audio, sr = k.create(text, voice=v["id"], speed=1.0,
                          lang="en-gb" if v["id"].startswith("b") else "en-us")   # bm_/bf_ - британские
     sf.write(raw, audio, sr)
 
@@ -185,8 +182,8 @@ SAY = {"WAiNK": "Wink", "Zorrusso": "Zorusso"}            # общие назв�
 
 
 def voice(cfg: dict, folder: Path) -> tuple[Path, list[dict]]:
-    """voice: {"engine": "kokoro"|"edge"|"elevenlabs", "id": ..., "wps": 5.5 (слов/с), "bass": 7 (дБ),
-    "max_pause": 0.08 (с)}. Готовый voice.wav + words.json (кэш по сценарию и настройкам)."""
+    """voice: {"engine": "kokoro"|"edge"|"elevenlabs", "id": ..., "bass": 7 (дБ), "max_pause": 0.08 (с)},
+    скорость родная. Готовый voice.wav + words.json (кэш по сценарию и настройкам)."""
     v, text = cfg["voice"], cfg["script"]
     say = {**SAY, **cfg.get("say", {})}                 # произношение: слово сценария -> как читать (субтитры - сценарий)
     spoken = " ".join(say.get(w.strip(".,!?"), w.strip(".,!?")) + w[len(w.rstrip(".,!?")):] for w in text.split())
@@ -196,18 +193,11 @@ def voice(cfg: dict, folder: Path) -> tuple[Path, list[dict]]:
         return wav, json.loads(wj.read_text(encoding="utf-8"))["words"]
     raw, tight = folder / "voice_raw.wav", folder / "voice_tight.wav"
     TTS[v["engine"]](spoken, v, raw)
-    speech = tighten(raw, tight, v.get("max_pause", 0.08))
-    tempo = v["wps"] / (len(text.split()) / speech) if v.get("wps") else 1.0
-    if v["engine"] == "kokoro" and abs(tempo - 1) > 0.08:  # сильное ускорение меняет тембр - Kokoro читает сам быстрее
-        TTS["kokoro"](spoken, {**v, "speed": round(min(max(tempo, 0.7), 1.6), 3)}, raw)
-        speech = tighten(raw, tight, v.get("max_pause", 0.08))
-        tempo = v["wps"] / (len(text.split()) / speech)
-    stretch = "rubberband=tempo" if HAS_RUBBERBAND else "atempo"     # нет librubberband в ffmpeg - atempo
-    af = [f"{stretch}={tempo:.4f}" if abs(tempo - 1) > 0.01 else "anull",
-          f"lowshelf=f=120:g={v.get('bass', 0)}", "highshelf=f=6000:g=-2"]
+    tighten(raw, tight, v.get("max_pause", 0.08))
+    af = [f"lowshelf=f=120:g={v.get('bass', 0)}", "highshelf=f=6000:g=-2"]
     run("ffmpeg", "-v", "error", "-y", "-i", tight, "-af", ",".join(af), "-ar", "48000", "-ac", "1", wav)
     words = monotonic(align_script(text.split(), groq_words(wav)))
-    wj.write_text(json.dumps({"key": key, "tempo": round(tempo, 3), "words": words}, ensure_ascii=False, indent=1),
+    wj.write_text(json.dumps({"key": key, "tempo": 1.0, "words": words}, ensure_ascii=False, indent=1),
                   encoding="utf-8")
     for p in (raw, tight, raw.with_suffix(".mp3")):
         p.unlink(missing_ok=True)
