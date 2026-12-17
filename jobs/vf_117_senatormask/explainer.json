@@ -1,0 +1,93 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Reagan-style *mask* in GTA 6",
+ "title": "Reagan Mask in GTA 6 (Senator Mask, Rococo Rich Van)",
+ "script": "How to get the Ronald Reagan lookalike mask in GTA 6, the Senator mask. Go here. Rococo Rich, Ocean Beach. A crew robs the jewelry store. If it is quiet, save and reload. Follow them to their van. Let them open the back, then take them out. The mask is inside the van. Loot the stash bags too.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17919356820559096.mp4",
+   "game": "0,610,1080,1310"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "x": 960,
+   "until": "Senator"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4900,
+    4110
+   ],
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 960,
+   "until": "If"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "x": 960,
+   "until": "Follow"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "x": 960,
+   "until": "Let"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 57,
+   "end": 59,
+   "x": 960,
+   "until": "Loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 60,
+   "end": 62,
+   "x": 960,
+   "until": "too"
+  }
+ ],
+ "cover": {
+  "text": "FREE *PRESIDENT* MASK",
+  "badge": "POINT BREAK MASK"
+ },
+ "credit": "Gameplay: @schlayerr (Instagram) - https://www.instagram.com/reel/DhBpVRwuI1w/"
+}

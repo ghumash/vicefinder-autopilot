@@ -1,0 +1,93 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "wps": 5.0,
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "music": "@/assets/music/hypnosis.mp3",
+ "music_gap": 17,
+ "hook": "Pink *Sakura* car in GTA 6",
+ "title": "Pink Sakura Banshee in GTA 6 (Willie's Mystery Paint)",
+ "script": "How to get the Pink Sakura Banshee in GTA 6. Go here. North Kelly County. Find a red Bravado Banshee at the Paradise Wines bar. If it is missing, save and reload. Register the car. Then drive to One-Eyed Willie's, north of Lake Leonida. Buy the Mystery Paint Job. It needs the Ultimate Edition. The pink Sakura livery is revealed after purchase.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18040228862666828.mp4",
+   "game": "0,300,1080,1190"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 4,
+   "end": 6,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2700,
+    2420
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 960,
+   "until": "If"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15.5,
+   "end": 17.5,
+   "x": 960,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17.5,
+   "end": 19.5,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19.5,
+   "end": 21.5,
+   "x": 960,
+   "until": "Buy"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21.5,
+   "end": 23.5,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23.5,
+   "end": 25.5,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "purchase"
+  }
+ ],
+ "cover": {
+  "text": "PINK *SAKURA* CAR",
+  "badge": "BANSHEE LOCATION"
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/Dg9yNOJJ7FJ/"
+}
