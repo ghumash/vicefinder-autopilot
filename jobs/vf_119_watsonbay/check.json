@@ -1,0 +1,29 @@
+{
+ "ok": false,
+ "errors": [
+  "1. длина 10.7 с, нужно 12-35 с"
+ ],
+ "warnings": [],
+ "info": {
+  "duration": 10.7,
+  "wps": 4.76,
+  "voice_tempo": 1.087,
+  "lufs": -14.0,
+  "true_peak": -1.5,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 143,
+   "contrast": 57,
+   "sharp": 7525
+  },
+  "watermark": {
+   "text": "@VICEFINDER",
+   "box": [
+    440,
+    667,
+    640,
+    702
+   ]
+  }
+ }
+}

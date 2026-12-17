@@ -1,0 +1,296 @@
+{
+ "key": "526f6dd6497f",
+ "tempo": 0.931,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.14
+  },
+  {
+   "word": "get",
+   "start": 0.14,
+   "end": 0.22
+  },
+  {
+   "word": "the",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "word": "Ronald",
+   "start": 0.34,
+   "end": 0.52
+  },
+  {
+   "word": "Reagan",
+   "start": 0.52,
+   "end": 0.78
+  },
+  {
+   "word": "lookalike",
+   "start": 0.78,
+   "end": 1.08
+  },
+  {
+   "word": "mask",
+   "start": 1.08,
+   "end": 1.34
+  },
+  {
+   "word": "in",
+   "start": 1.34,
+   "end": 1.48
+  },
+  {
+   "word": "GTA",
+   "start": 1.48,
+   "end": 1.82
+  },
+  {
+   "word": "6,",
+   "start": 1.82,
+   "end": 2.16
+  },
+  {
+   "word": "the",
+   "start": 2.16,
+   "end": 2.36
+  },
+  {
+   "word": "Senator",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "word": "mask.",
+   "start": 2.48,
+   "end": 2.9
+  },
+  {
+   "word": "Go",
+   "start": 2.9,
+   "end": 3.02
+  },
+  {
+   "word": "here.",
+   "start": 3.02,
+   "end": 3.3
+  },
+  {
+   "word": "Rococo",
+   "start": 3.24,
+   "end": 3.64
+  },
+  {
+   "word": "Rich,",
+   "start": 3.64,
+   "end": 3.84
+  },
+  {
+   "word": "Ocean",
+   "start": 3.84,
+   "end": 4.06
+  },
+  {
+   "word": "Beach.",
+   "start": 4.06,
+   "end": 4.4
+  },
+  {
+   "word": "A",
+   "start": 4.52,
+   "end": 4.6
+  },
+  {
+   "word": "crew",
+   "start": 4.6,
+   "end": 4.7
+  },
+  {
+   "word": "robs",
+   "start": 4.7,
+   "end": 4.88
+  },
+  {
+   "word": "the",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "word": "jewelry",
+   "start": 5.04,
+   "end": 5.2
+  },
+  {
+   "word": "store.",
+   "start": 5.2,
+   "end": 5.48
+  },
+  {
+   "word": "If",
+   "start": 5.48,
+   "end": 5.66
+  },
+  {
+   "word": "it",
+   "start": 5.66,
+   "end": 5.74
+  },
+  {
+   "word": "is",
+   "start": 5.74,
+   "end": 5.82
+  },
+  {
+   "word": "quiet,",
+   "start": 5.82,
+   "end": 6.22
+  },
+  {
+   "word": "save",
+   "start": 6.22,
+   "end": 6.4
+  },
+  {
+   "word": "and",
+   "start": 6.4,
+   "end": 6.54
+  },
+  {
+   "word": "reload.",
+   "start": 6.54,
+   "end": 7
+  },
+  {
+   "word": "Follow",
+   "start": 7.04,
+   "end": 7.22
+  },
+  {
+   "word": "them",
+   "start": 7.22,
+   "end": 7.38
+  },
+  {
+   "word": "to",
+   "start": 7.38,
+   "end": 7.48
+  },
+  {
+   "word": "their",
+   "start": 7.48,
+   "end": 7.6
+  },
+  {
+   "word": "van.",
+   "start": 7.6,
+   "end": 7.96
+  },
+  {
+   "word": "Let",
+   "start": 7.96,
+   "end": 8.06
+  },
+  {
+   "word": "them",
+   "start": 8.06,
+   "end": 8.18
+  },
+  {
+   "word": "open",
+   "start": 8.18,
+   "end": 8.34
+  },
+  {
+   "word": "the",
+   "start": 8.34,
+   "end": 8.48
+  },
+  {
+   "word": "back,",
+   "start": 8.48,
+   "end": 8.76
+  },
+  {
+   "word": "then",
+   "start": 8.76,
+   "end": 8.82
+  },
+  {
+   "word": "take",
+   "start": 8.82,
+   "end": 8.98
+  },
+  {
+   "word": "them",
+   "start": 8.98,
+   "end": 9.12
+  },
+  {
+   "word": "out.",
+   "start": 9.12,
+   "end": 9.32
+  },
+  {
+   "word": "The",
+   "start": 9.32,
+   "end": 9.46
+  },
+  {
+   "word": "mask",
+   "start": 9.46,
+   "end": 9.68
+  },
+  {
+   "word": "is",
+   "start": 9.68,
+   "end": 9.82
+  },
+  {
+   "word": "inside",
+   "start": 9.82,
+   "end": 10
+  },
+  {
+   "word": "the",
+   "start": 10,
+   "end": 10.16
+  },
+  {
+   "word": "van.",
+   "start": 10.16,
+   "end": 10.56
+  },
+  {
+   "word": "Loot",
+   "start": 10.56,
+   "end": 10.68
+  },
+  {
+   "word": "the",
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "word": "stash",
+   "start": 10.82,
+   "end": 10.96
+  },
+  {
+   "word": "bags",
+   "start": 10.96,
+   "end": 11.26
+  },
+  {
+   "word": "too.",
+   "start": 11.26,
+   "end": 12
+  }
+ ]
+}
