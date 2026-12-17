@@ -60,10 +60,11 @@ HOOK_TOP, HOOK_LINE = 260, 128                  # хук и призыв све�
 # высоты - ниже кнопок верха телефона (13 %), выше колонки справа (55 %), не задевает хук, призыв и субтитры.
 WM_TEXT, WM_FS, WM_OPACITY = "@VICEFINDER", 35, 0.70
 WM_Y = HOOK_TOP + 3 * HOOK_LINE + round(H * 0.012)   # призыв «Subscribe for daily GTA 6 guides» - 3 строки
-# Карта на экране не меньше MAP_MIN (Тигран 2026-12-06: «чтобы человек успел посмотреть локацию на карте, не торопились»;
-# у 30 из 31 вышедшего ролика карта была 0,9-2,8 с, метка садится на 1,9 с). Фраза под картой короче - голос ждёт
-# (тишина после неё, map_holds), ролик длиннее на 1-2 с; длина ролика по смыслу, не под 15 с.
-MAP_MIN = 3.6
+# Карта на экране не меньше MAP_MIN: маршрут доходит до конца, метка садится (1,9 с), подпись встаёт (2,35 с) - и
+# сразу дальше. Голос не ждёт карту (Тигран 2026-12-17: «голос не останавливался, шёл по драйву; маршрут не обрывался
+# на полпути; после него никакой задержки»): фраза с местом короче - речь идёт дальше поверх карты, пауз нет.
+# Было с 2026-12-06: карта 3,6 с и тишина в голосе до 1-2 с (map_holds) - рвала темп.
+MAP_MIN = 2.5
 
 
 HAS_RUBBERBAND = "rubberband" in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True,
@@ -361,7 +362,7 @@ def sentence_end(words: list[dict], t: float, limit: float = 3.0) -> float:
 
 def plan(cfg: dict, words: list[dict], dur: float) -> list[tuple]:
     """Шоты под голос: (шот, от, до, длина по словам). Карта - до конца фразы с местом и не короче MAP_MIN (голос
-    ждёт её - map_holds); шот, чья склейка оказалась внутри карты, пропускается."""
+    не ждёт: идёт дальше поверх карты); шот, чья склейка оказалась внутри карты, пропускается."""
     parts, have, i = [], 0.0, 0
     shots = cfg["shots"]
     while have < dur - 0.02:
@@ -380,50 +381,6 @@ def plan(cfg: dict, words: list[dict], dur: float) -> list[tuple]:
         have += length
         i += 1
     return parts
-
-
-def map_holds(cfg: dict, words: list[dict], dur: float) -> tuple[list[dict], float, list[list[float]]]:
-    """Карта по словам короче MAP_MIN -> после неё пауза в голосе: слова дальше сдвигаются, ролик длиннее.
-    Возвращает слова, новую длину и паузы [[секунда ролика, длина], ...]."""
-    held, holds = set(), []
-    while True:
-        at = 0.0
-        for n, (s, a, b, natural) in enumerate(plan(cfg, words, dur)):
-            if "map" in s and n not in held and natural < MAP_MIN - 0.01:
-                t, pad = at + natural, MAP_MIN - natural
-                words = [{**w, "start": w["start"] + pad, "end": w["end"] + pad} if w["start"] >= t - 0.01 else w
-                         for w in words]
-                holds.append([round(t, 3), round(pad, 3)])
-                held.add(n)
-                dur += pad
-                break
-            at += b - a
-        else:
-            return words, dur, holds
-
-
-def hold_voice(wav: Path, holds: list[list[float]], out: Path) -> Path:
-    """Тишина в голос на местах пауз map_holds (секунды - уже со сдвигом от прошлых пауз)."""
-    if not holds:
-        return wav
-    cuts, shift = [], 0.0
-    for t, pad in holds:
-        cuts.append((t - shift, pad))
-        shift += pad
-    n = len(cuts) + 1
-    fc, prev = [f"[0:a]asplit={n}" + "".join(f"[p{k}]" for k in range(n))], 0.0
-    seq = ""
-    for k, (t, pad) in enumerate(cuts):
-        fc.append(f"[p{k}]atrim={prev:.3f}:{t:.3f},asetpts=PTS-STARTPTS[a{k}]")
-        fc.append(f"aevalsrc=0:d={pad:.3f}:s=48000:c=mono[z{k}]")
-        seq += f"[a{k}][z{k}]"
-        prev = t
-    fc.append(f"[p{n - 1}]atrim=start={prev:.3f},asetpts=PTS-STARTPTS[a{n - 1}]")
-    seq += f"[a{n - 1}]"
-    fc.append(f"{seq}concat=n={2 * n - 1}:v=0:a=1[out]")
-    run("ffmpeg", "-v", "error", "-y", "-i", wav, "-filter_complex", ";".join(fc), "-map", "[out]",
-        "-ar", "48000", "-ac", "1", out)
-    return out
 
 
 def build_video(cfg: dict, folder: Path, dur: float, words: list[dict]) -> Path:
@@ -692,8 +649,7 @@ def main():
     folder = cfg_path.parent
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
     wav, words = voice(cfg, folder)                       # voice.wav и words.json - чистый голос (кэш, тест 6)
-    words, dur, holds = map_holds(cfg, words, ffprobe_dur(wav) + 0.4)
-    wav = hold_voice(wav, holds, folder / "voice_hold.wav")
+    dur = ffprobe_dur(wav) + 0.4
     video = build_video(cfg, folder, dur, words)
     ass = subtitles(cfg, words, folder, dur)
     audio = mix_audio(cfg, folder, video, wav, dur)
@@ -702,9 +658,8 @@ def main():
     frame = folder / "cover_src.jpg"
     if cfg["cover"].get("src"):
         frame = asset(folder, cfg["cover"]["src"])
-    elif cfg["cover"].get("t") is not None:                # cover.t - по голосу без пауз карты: сдвиг на них
-        ct = cfg["cover"]["t"] + sum(pad for at, pad in holds if at <= cfg["cover"]["t"] + 0.01)
-        run("ffmpeg", "-v", "error", "-y", "-ss", f"{min(ct, dur - 0.5):.2f}", "-i", video,
+    elif cfg["cover"].get("t") is not None:
+        run("ffmpeg", "-v", "error", "-y", "-ss", f"{min(cfg['cover']['t'], dur - 0.5):.2f}", "-i", video,
             "-frames:v", "1", "-q:v", "1", frame)
     else:
         best_cover_frame(folder, video, frame)
@@ -720,7 +675,7 @@ def main():
          "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
          "-ar", "48000", "-movflags", "+faststart", str(out)], check=True, cwd=folder)
     story(out, folder / "story.jpg", dur)
-    for p in list(folder.glob("seg*.mp4")) + [audio, folder / "voice_hold.wav"]:
+    for p in list(folder.glob("seg*.mp4")) + [audio]:
         p.unlink(missing_ok=True)
     print(f"ok: {out} ({dur:.1f} с, слов {len(words)}, {loudness(out):.1f} LUFS)")
     from check_explainer import main as check                # тесты - Документы/Тесты.md
