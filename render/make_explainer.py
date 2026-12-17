@@ -41,12 +41,16 @@ HERE = Path(__file__).resolve().parent
 FONT_FILE = HERE / "fonts" / "LuckiestGuy-Regular.ttf"
 # интро канала (Тигран 2026-11-25): синяя волна-портал поверх начала ролика (чёрный фон вырезан, intro_portal.mov),
 # ускорено: волна x2, лучи с обычной скоростью (intro_fast_A.mov, 0,77 с; "intro" в explainer.json - другой файл)
-# Звуки (Тигран 2026-12-17: «звуковые эффекты - современнее»; openverse-sfx, все CC0, кредиты - assets/sfx_credits.txt):
-# интро - «Deep Whoosh #1» (Kinoton), склейки - «Transition Swoosh» (adh.dreaming), метка карты - «GASP_UI_Pop_1»
-# (Rob_Marion). Было: «Magic Whoosh», тонкий whoosh и щелчок (whoosh.wav, portal_sfx.wav, pop.wav).
-FLASH, WHOOSH = HERE / "assets" / "intro_fast_A.mov", HERE / "assets" / "whoosh_modern.wav"
-PORTAL_SFX = HERE / "assets" / "portal_modern.wav"
-POP = HERE / "assets" / "pop_modern.wav"
+# Звуки (Тигран 2026-12-17: «как в том видео, футуристичные»; Mixkit, лицензия Mixkit Sound Effects Free License,
+# кредиты - assets/sfx_credits.txt): интро - «Futuristic space intro», склейки - «Futuristic transition sweep»,
+# метка карты - «Software interface start». Было: CC0 из Freesound (*_modern.wav), до них whoosh.wav, portal_sfx.wav, pop.wav.
+FLASH, WHOOSH = HERE / "assets" / "intro_fast_A.mov", HERE / "assets" / "whoosh_future.wav"
+PORTAL_SFX = HERE / "assets" / "portal_future.wav"
+POP = HERE / "assets" / "pop_future.wav"
+# Музыка (Тигран 2026-12-17: «потише ставить»): «The Clique» (Michael Ramir C., Mixkit Stock Music Free License) -
+# бесплатная замена треку из его рилса (тот коммерческий). music_bed.mp3 - 60 с трека с 0:20, тихо под голосом.
+MUSIC = HERE / "assets" / "music_bed.mp3"
+MUSIC_GAP = 20            # музыка на 20 LU тише голоса: слышна, но не мешает
 VOICE_LUFS = -16          # голос в миксе до финальной громкости
 GAME_UNDER = 42           # игра под голосом на 42 LU тише - эталон k01 (Тигран 2026-11-26: звук как в первом ролике)
 CTA = r"*Subscribe*\Nfor daily GTA 6 guides"  # текст сверху последние 1,6 с; "cta": false в explainer.json - без него (A/B)
@@ -599,20 +603,23 @@ def game_audio(cfg: dict, folder: Path, video: Path) -> tuple[Path, float]:
 
 
 def mix_audio(cfg: dict, folder: Path, video: Path, wav: Path, dur: float) -> Path:
-    """Голос + игра (на GAME_UNDER LU тише голоса) + звуки -> ровно -14 LUFS, пик -1,5 дБ. Без музыки (Тигран 2026-12-17:
-    «нравится вариант без музыки»; "music" в explainer.json не читается)."""
+    """Голос + игра (на GAME_UNDER LU тише голоса) + звуки + музыка MUSIC (на MUSIC_GAP LU тише голоса) -> ровно -14 LUFS,
+    пик -1,5 дБ. Музыка одна на все ролики; "music" в explainer.json не читается."""
     cuts = cfg.get("_cuts", [])
     game, game_gain = game_audio(cfg, folder, video)     # голос стримера и музыка убраны, уровень - как у k01
     ins = ["-i", str(game), "-i", str(wav), "-i", str(WHOOSH), "-i", str(PORTAL_SFX)]
     fc = (f"[1:a]loudnorm=I={VOICE_LUFS}:TP=-2,aresample=48000[vo];[0:a]volume={game_gain:.2f}dB[g];"
           f"[3:a]volume={cfg.get('portal_vol', 0.5)},aresample=48000[pt];"
           + "".join(f"[2:a]volume=0.32,adelay={int(c * 1000)}|{int(c * 1000)}[w{i}];" for i, c in enumerate(cuts)))
-    mix = "[vo][g][pt]" + "".join(f"[w{i}]" for i in range(len(cuts)))
-    n = 3 + len(cuts)
+    ins += ["-i", str(MUSIC)]
+    fc += (f"[4:a]atrim=0:{dur:.3f},loudnorm=I={VOICE_LUFS - MUSIC_GAP}:TP=-8,aresample=48000,"
+           f"afade=t=out:st={max(dur - 0.8, 0):.3f}:d=0.8[mu];")
+    mix = "[vo][g][pt][mu]" + "".join(f"[w{i}]" for i in range(len(cuts)))
+    n = 4 + len(cuts)
     pops = cfg.get("_pops", [])                          # щелчки карты: метка приземлилась, подпись появилась
     if pops:
         ins += ["-i", str(POP)]
-        fc += f"[4:a]asplit={len(pops)}" + "".join(f"[ps{i}]" for i in range(len(pops))) + ";"
+        fc += f"[5:a]asplit={len(pops)}" + "".join(f"[ps{i}]" for i in range(len(pops))) + ";"
         fc += "".join(f"[ps{i}]volume=0.45,adelay={int(c * 1000)}|{int(c * 1000)},aresample=48000[p{i}];"
                       for i, c in enumerate(pops))
         mix += "".join(f"[p{i}]" for i in range(len(pops)))

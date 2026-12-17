@@ -1,4 +1,12 @@
-Звуки роликов ViceFinder (все CC0, Freesound через Openverse, скилл openverse-sfx; выбраны 2026-12-17):
-whoosh_modern.wav - "Transition Swoosh" by adh.dreaming, CC0 1.0 - https://freesound.org/people/adh.dreaming/sounds/632763 (склейки, после карты)
-portal_modern.wav - "Deep Whoosh #1" by Kinoton, CC0 1.0 - https://freesound.org/people/Kinoton/sounds/351256 (интро-портал)
-pop_modern.wav - "GASP_UI_Pop_1.wav" by Rob_Marion, CC0 1.0 - https://freesound.org/people/Rob_Marion/sounds/541993 (метка на карте)
+Звуки и музыка роликов ViceFinder (выбраны 2026-12-17, Тигран: «футуристичные, как в том видео» и «музыку потише»).
+Mixkit: коммерческое использование без указания автора; НЕЛЬЗЯ регистрировать в Content ID и раздавать файлы отдельно.
+Лицензии: https://mixkit.co/license/#sfxFree и https://mixkit.co/license/#musicFree
+
+whoosh_future.wav - "Futuristic transition sweep" (Mixkit SFX 2519), Mixkit Sound Effects Free License - склейки, после карты
+portal_future.wav - "Futuristic space intro" (Mixkit SFX 3146, первые 1,1 с), Mixkit Sound Effects Free License - интро-портал
+pop_future.wav - "Software interface start" (Mixkit SFX 2575, 0,7 с), Mixkit Sound Effects Free License - метка на карте
+music_bed.mp3 - "The Clique" by Michael Ramir C. (Mixkit music 1156, 60 с с 0:20), Mixkit Stock Music Free License - музыка под голосом
+
+Прошлые (не используются): whoosh_modern.wav, portal_modern.wav, pop_modern.wav - CC0 из Freesound
+("Transition Swoosh" adh.dreaming 632763, "Deep Whoosh #1" Kinoton 351256, "GASP_UI_Pop_1" Rob_Marion 541993);
+ещё раньше whoosh.wav, portal_sfx.wav, pop.wav и music/.
