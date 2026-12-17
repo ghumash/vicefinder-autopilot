@@ -1,10 +1,13 @@
-# Выход одобренного ролика ViceFinder на YouTube (исходник - 03_Vice_Explained/pipeline/cloud/publish.yml в репозитории
+# Выход одобренного ролика ViceFinder на YouTube (исходник - 02_ViceFinder/pipeline/cloud/publish.yml в репозитории
 # Claude; здесь - .github/workflows/publish.yml в ghumash/vicefinder-autopilot).
 # jobs/<папка>/approved.txt (ставит облачный редактор) -> ролик и обложки из релиза «clips» -> vf_upload.py up --fast:
 # private с publishAt на ближайший свободный час 9-23 ET, не больше 3 в день (лишнее - на следующие дни 11/16/21 ET;
 # запас 2-3 дня, Тигран 2026-12-04) -> health/stock.json (запас), jobs/<папка>/published.json и строка
 # в publications.md. Каждый час: одобренные, но не выложенные (лимит загрузок YouTube на сутки) - снова; обложка
 # cover_yt.jpg - через 20+ мин после загрузки (сразу YouTube её теряет) -> jobs/<папка>/thumb.txt; лимит обложек - повтор.
+# Новая обложка (Тигран 2026-12-17: ключевой момент ролика вместо карты): jobs/<папка>/thumb_redo.txt - cover.jpg и
+# cover_yt.jpg из jobs/<папка>/ уходят в релиз, вышедшему ролику - и на YouTube; не больше 12 за запуск (постепенно,
+# квота YouTube), после успеха thumb_redo.txt убирается.
 name: publish
 on:
   schedule:
@@ -56,6 +59,16 @@ jobs:
             printf '{"youtube": "%s", "at": "%s", "uploaded": "%s"}\n' "$vid" "$at" "$(date -u +%FT%TZ)" > "$d/published.json"
           done
           python -X utf8 vf_upload.py stock health/stock.json || true   # запас для редактора: полон (2+ дня вперёд) - новое не делает
+          mkdir -p work; redo=0
+          for r in jobs/*/thumb_redo.txt; do            # новые обложки (и ещё не вышедшим - для будущей выкладки)
+            [ -f "$r" ] || continue; d=$(dirname "$r"); f=$(basename "$d")
+            [ $redo -lt 12 ] || break; redo=$((redo + 1))
+            cp "$d/cover.jpg" "work/${f}_cover.jpg"; cp "$d/cover_yt.jpg" "work/${f}_cover_yt.jpg"
+            gh release upload clips "work/${f}_cover.jpg" "work/${f}_cover_yt.jpg" --clobber || continue
+            if [ ! -f "$d/published.json" ]; then rm "$r"; continue; fi
+            vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$d/published.json")
+            python -X utf8 vf_upload.py thumb "$vid" --file "work/${f}_cover_yt.jpg" && date -u +%FT%TZ > "$d/thumb.txt" && rm "$r" || true
+          done
           for p in jobs/*/published.json; do
             [ -f "$p" ] || continue; d=$(dirname "$p"); f=$(basename "$d"); [ -f "$d/thumb.txt" ] && continue
             vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$p")

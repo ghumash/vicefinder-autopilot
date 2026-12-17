@@ -508,38 +508,63 @@ def font(size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(str(FONT_FILE), size)
 
 
-def best_cover_frame(folder: Path, video: Path, out: Path):
-    """Кадр обложки сам (Тигран 2026-11-26: чёткий, светлый, видно, что происходит): сначала первый кадр ролика
-    (объект), каждые 0,2 с; если там нет кадра, проходящего тест 9 (`Тесты.md`), - лучший по всему ролику."""
+def cover_windows(shots: list[dict]) -> list[tuple[float, float]]:
+    """Где искать кадр обложки, по порядку (Тигран 2026-12-17: «в обложке ключевой момент ролика, не карта»):
+    первый шот игры (объект), шот сразу после карты (место или предмет), потом остальные шоты игры. Карты - никогда."""
+    game = [s for s in shots if s["kind"] != "map"]
+    after_map = [b for a, b in zip(shots, shots[1:]) if a["kind"] == "map" and b["kind"] != "map"]
+    order = []
+    for s in game[:1] + after_map + game:
+        if s not in order:
+            order.append(s)
+    return [(s["at"] + 0.15, s["at"] + s["len"] - 0.15) for s in order if s["len"] > 0.4]
+
+
+def key_time(key, shots: list[dict]) -> float | None:
+    """cover.key - ключевой момент в исходнике: секунда (или {"src": "src/a.mp4", "t": 47}) -> секунда ролика.
+    Берётся шот, где этот момент показан; не показан (шот обрезан) - ближайший кадр того шота."""
+    src, t = (key.get("src"), key["t"]) if isinstance(key, dict) else (None, key)
+    game = [s for s in shots if s["kind"] != "map" and (src is None or s["src"] == src)]
+    if not game:
+        return None
+    s = min(game, key=lambda s: 0 if s["from"] <= t <= s["to"] else min(abs(t - s["from"]), abs(t - s["to"])))
+    return s["at"] + min(max(t - s["from"], 0.1), s["len"] - 0.1)
+
+
+def in_map(t: float, shots: list[dict]) -> bool:
+    return any(s["kind"] == "map" and s["at"] <= t < s["at"] + s["len"] for s in shots)
+
+
+def best_cover_frame(folder: Path, video: Path, out: Path) -> float:
+    """Кадр обложки сам (Тигран 2026-11-26: чёткий, светлый, видно, что происходит): по окнам cover_windows, каждые
+    0,2 с; берётся первое окно, где есть кадр, проходящий тест 9 (`Тесты.md`), в нём - самый чёткий. Нет такого -
+    лучший кадр игры по всему ролику (covers.py высветлит). Возвращает секунду кадра."""
     from check_explainer import COVER_MIN, cover_quality
     shots = json.loads((folder / "timeline.json").read_text(encoding="utf-8"))["shots"]
     tmp = folder / "cover_try.jpg"
-
-    def scan(t0, t1, step):
-        best = None
+    best = None
+    for t0, t1 in cover_windows(shots):
         t = t0
         while t < t1:
             run("ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", video, "-frames:v", "1", "-q:v", "1", tmp)
             q = cover_quality(tmp)
-            ok = all(q[k] >= COVER_MIN[k] for k in COVER_MIN)
-            score = (ok, q["sharp"])
+            score = (all(q[k] >= COVER_MIN[k] for k in COVER_MIN), q["luma"] >= 40, q["sharp"])
             if not best or score > best[0]:
                 best = (score, t)
                 out.write_bytes(tmp.read_bytes())
-            t += step
-        return best
-
-    best = scan(0.3, shots[0]["at"] + shots[0]["len"] - 0.1, 0.2)
-    if not best[0][0]:
-        scan(0.3, shots[-1]["at"] + shots[-1]["len"] - 0.3, 0.4)
+            t += 0.2
+        if best and best[0][0]:
+            break
     tmp.unlink(missing_ok=True)
+    return best[1]
 
 
 def make_cover(cfg: dict, frame: Path, out: Path):
     """Обложка - covers.py (правила - Документы/Обложки.md): по умолчанию стиль badge - голубая рамка, бейдж,
     крупный текст (*слово* - голубым), стрелка или круг на объект; тёмный кадр высветляется.
     cover: {"text": "ANY CAR *IS YOURS*", "t": 1.6, "style": "badge", "badge": "KEY CLONER", "arrow": [x, y],
-            "ring": [x, y, r], "src": "кадр.jpg" (свой чёткий кадр вместо кадра ролика)}"""
+            "ring": [x, y, r], "src": "кадр.jpg" (свой чёткий кадр вместо кадра ролика),
+            "key": 47 | {"src": "src/a.mp4", "t": 47} (ключевой момент - секунда исходника, где виден предмет/место)}"""
     from covers import make
     c = cfg["cover"]
     make(str(frame), str(out), c.get("style", "badge"), c["text"], c.get("badge"),
@@ -621,8 +646,48 @@ def mix_audio(cfg: dict, folder: Path, video: Path, wav: Path, dur: float) -> Pa
     return out
 
 
+def cover_files(cfg: dict, folder: Path, video: Path, dur: float) -> Path:
+    """cover.jpg + cover_yt.jpg. Кадр: cover.src (свой кадр, не карта) -> cover.key (ключевой момент, секунда исходника) -> cover.t (секунда
+    ролика, если не на карте) -> best_cover_frame.
+    Секунда кадра пишется в timeline.json ("cover_at", тест 9: обложка не с карты)."""
+    tl_path = folder / "timeline.json"
+    tl = json.loads(tl_path.read_text(encoding="utf-8"))
+    c, frame, at = cfg["cover"], folder / "cover_src.jpg", None
+    if c.get("src") and "map/" not in c["src"]:
+        frame = asset(folder, c["src"])
+    elif c.get("key") is not None and key_time(c["key"], tl["shots"]) is not None:
+        at = key_time(c["key"], tl["shots"])
+        run("ffmpeg", "-v", "error", "-y", "-ss", f"{at:.2f}", "-i", video, "-frames:v", "1", "-q:v", "1", frame)
+    elif c.get("t") is not None and not in_map(min(c["t"], dur - 0.5), tl["shots"]):
+        at = min(c["t"], dur - 0.5)
+        run("ffmpeg", "-v", "error", "-y", "-ss", f"{at:.2f}", "-i", video, "-frames:v", "1", "-q:v", "1", frame)
+    else:
+        at = best_cover_frame(folder, video, frame)
+    tl["cover_at"] = None if at is None else round(at, 2)
+    tl_path.write_text(json.dumps(tl, indent=1), encoding="utf-8")
+    cover = folder / "cover.jpg"
+    make_cover(cfg, frame, cover)
+    return cover
+
+
+def cover_only(cfg_path: Path):
+    """Только новые обложки для уже вышедшего ролика (Тигран 2026-12-17: заменить обложки-карты на ключевой момент):
+    в папке - explainer.json, words.json, check.json (длина) и исходники src/. Голос и звук не делаются."""
+    folder = cfg_path.parent
+    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    words = json.loads((folder / "words.json").read_text(encoding="utf-8"))["words"]
+    dur = json.loads((folder / "check.json").read_text(encoding="utf-8"))["info"]["duration"]
+    video = build_video(cfg, folder, dur, words)
+    cover_files(cfg, folder, video, dur)
+    for p in list(folder.glob("seg*.mp4")) + [video]:
+        p.unlink(missing_ok=True)
+    print(f"ok: {folder / 'cover.jpg'}")
+
+
 def main():
     cfg_path = Path(sys.argv[1]).resolve()
+    if "--cover-only" in sys.argv:
+        return cover_only(cfg_path)
     folder = cfg_path.parent
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
     wav, words = voice(cfg, folder)                       # voice.wav и words.json - чистый голос (кэш, тест 6)
@@ -632,16 +697,7 @@ def main():
     audio = mix_audio(cfg, folder, video, wav, dur)
     out = folder / cfg.get("out", "clip.mp4")
     # обложка - кадр монтажа на cover.t, ставится последними 0,1 с (повтор сразу уходит во вспышку)
-    frame = folder / "cover_src.jpg"
-    if cfg["cover"].get("src"):
-        frame = asset(folder, cfg["cover"]["src"])
-    elif cfg["cover"].get("t") is not None:
-        run("ffmpeg", "-v", "error", "-y", "-ss", f"{min(cfg['cover']['t'], dur - 0.5):.2f}", "-i", video,
-            "-frames:v", "1", "-q:v", "1", frame)
-    else:
-        best_cover_frame(folder, video, frame)
-    cover = folder / "cover.jpg"
-    make_cover(cfg, frame, cover)
+    cover = cover_files(cfg, folder, video, dur)
     fc = (f"[2:v]format=rgba,fps={FPS}[fx];[0:v][fx]overlay=0:0:eof_action=pass[b];"
           f"[b]subtitles='{ass.name}':fontsdir='{(HERE / 'fonts').as_posix().replace(':', chr(92) + ':')}'[v1];"
           f"[3:v]scale={W}:{H},format=yuv420p[cv];[v1][cv]overlay=0:0:enable='gte(t,{dur - 0.1:.3f})',"

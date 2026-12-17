@@ -258,6 +258,9 @@ def main(folder: str) -> int:
         info["cover"] = q
         if q["luma"] < COVER_MIN["luma"] or q["contrast"] < COVER_MIN["contrast"] or q["sharp"] < COVER_MIN["sharp"]:
             err.append(f"9. фон обложки тёмный или мыльный {q} (нужно {COVER_MIN}) - другой кадр, светлее и чётче")
+        at = tl.get("cover_at")                 # Тигран 2026-12-17: на обложке ключевой момент ролика, не карта
+        if at is not None and any(s["kind"] == "map" and s["at"] <= at < s["at"] + s["len"] for s in tl["shots"]):
+            err.append(f"9. кадр обложки ({at} с) - с карты, нужен ключевой момент игры")
 
     # 10. whoosh - только после карты и на отмеченных стыках (не на каждой склейке)
     if len(tl["whoosh"]) > 3:
