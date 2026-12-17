@@ -1,0 +1,86 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "How to get the *Gentrifier Comet*",
+ "title": "Gentrifier Comet in GTA 6 (Bluegrass Tower Egg)",
+ "script": "How to get the Gentrifier Comet in GTA 6, a yellow Comet S2. Go here. Bluegrass, South Vice-Dale. Climb the tall tower. Take an egg from the nest and throw it far and hard off the top. In Chapter 3, clear the Kitty Litter lab at the motel. A few days later, the car waits outside. It has no tracker.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18083149754415243.mp4",
+   "game": "0,250,1080,1400"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 57,
+   "end": 59,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3300,
+    5000
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 960,
+   "until": "Throw"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 17,
+   "x": 960,
+   "until": "In"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "x": 960,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 60,
+   "end": 62,
+   "x": 960,
+   "until": "tracker"
+  }
+ ],
+ "cover": {
+  "text": "SECRET *YELLOW* COMET",
+  "badge": "EASTER EGG CAR",
+  "key": {
+   "t": 58
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dg8opJeow_O/"
+}

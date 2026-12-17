@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Where to find the *gold card*",
+ "title": "Leroy Rook Gold Card in GTA 6 (Belville Closet Safe)",
+ "script": "Where to find the gold Leroy Rook card in GTA 6. Go here. Harmony Drive, south Belville. Find the big cream house and go round the back. Snap Gun the patio doors. In the bedroom closet, break open the safe. The card sells for about eight thousand five hundred dollars.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18093992777696131.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 70,
+   "end": 72,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3800,
+    3250
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 58,
+   "x": 960,
+   "until": "Snap"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 63,
+   "end": 65,
+   "x": 960,
+   "until": "In"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 72,
+   "end": 74,
+   "x": 960,
+   "until": "dollars"
+  }
+ ],
+ "cover": {
+  "text": "RARE *GOLD* CARD",
+  "badge": "$8,500 CARD",
+  "key": {
+   "t": 70
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhB1n1PRhPh/"
+}

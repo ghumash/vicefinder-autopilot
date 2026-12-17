@@ -1,0 +1,86 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Where to find the *gold Vectre*",
+ "title": "Gold Vectre in GTA 6 (Waning Sands Garage)",
+ "script": "How to find the gold Vectre in GTA 6. Go here. A house in Waning Sands. The car is locked in the garage. Move the pile blocking the side door. Pick the lock with the Snap Gun. Clone the key with the Key Cloner and drive it out. Register it at a Pay 'n' Spray for about fourteen thousand dollars.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17921544192262243.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 57,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4200,
+    2600
+   ],
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "x": 960,
+   "until": "Move"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "x": 960,
+   "until": "Pick"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "x": 960,
+   "until": "Clone"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "x": 960,
+   "until": "and"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 960,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55,
+   "x": 960,
+   "until": "dollars"
+  }
+ ],
+ "cover": {
+  "text": "FREE *GOLD* CAR",
+  "badge": "GOLD VECTRE",
+  "key": {
+   "t": 56
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhAqhDytpE4/"
+}
