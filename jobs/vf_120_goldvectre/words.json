@@ -1,0 +1,306 @@
+{
+ "key": "7d679dc26b3a",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "word": "find",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "word": "the",
+   "start": 0.42,
+   "end": 0.56
+  },
+  {
+   "word": "gold",
+   "start": 0.56,
+   "end": 0.78
+  },
+  {
+   "word": "Vectre",
+   "start": 0.78,
+   "end": 1.12
+  },
+  {
+   "word": "in",
+   "start": 1.12,
+   "end": 1.4
+  },
+  {
+   "word": "GTA",
+   "start": 1.4,
+   "end": 1.94
+  },
+  {
+   "word": "6.",
+   "start": 1.94,
+   "end": 2.58
+  },
+  {
+   "word": "Go",
+   "start": 2.48,
+   "end": 2.7
+  },
+  {
+   "word": "here.",
+   "start": 2.7,
+   "end": 3.12
+  },
+  {
+   "word": "A",
+   "start": 3.06,
+   "end": 3.28
+  },
+  {
+   "word": "house",
+   "start": 3.28,
+   "end": 3.52
+  },
+  {
+   "word": "in",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "word": "Waning",
+   "start": 3.76,
+   "end": 4.06
+  },
+  {
+   "word": "Sands.",
+   "start": 4.06,
+   "end": 4.68
+  },
+  {
+   "word": "The",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "word": "car",
+   "start": 4.8,
+   "end": 5.06
+  },
+  {
+   "word": "is",
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "word": "locked",
+   "start": 5.28,
+   "end": 5.58
+  },
+  {
+   "word": "in",
+   "start": 5.58,
+   "end": 5.78
+  },
+  {
+   "word": "the",
+   "start": 5.78,
+   "end": 5.88
+  },
+  {
+   "word": "garage.",
+   "start": 5.88,
+   "end": 6.54
+  },
+  {
+   "word": "Move",
+   "start": 6.02,
+   "end": 6.7
+  },
+  {
+   "word": "the",
+   "start": 6.7,
+   "end": 6.84
+  },
+  {
+   "word": "pile",
+   "start": 6.84,
+   "end": 7.14
+  },
+  {
+   "word": "blocking",
+   "start": 7.14,
+   "end": 7.48
+  },
+  {
+   "word": "the",
+   "start": 7.48,
+   "end": 7.7
+  },
+  {
+   "word": "side",
+   "start": 7.7,
+   "end": 7.98
+  },
+  {
+   "word": "door.",
+   "start": 7.98,
+   "end": 8.42
+  },
+  {
+   "word": "Pick",
+   "start": 8.0,
+   "end": 8.6
+  },
+  {
+   "word": "the",
+   "start": 8.6,
+   "end": 8.78
+  },
+  {
+   "word": "lock",
+   "start": 8.78,
+   "end": 9.04
+  },
+  {
+   "word": "with",
+   "start": 9.04,
+   "end": 9.2
+  },
+  {
+   "word": "the",
+   "start": 9.2,
+   "end": 9.34
+  },
+  {
+   "word": "Snap",
+   "start": 9.34,
+   "end": 9.58
+  },
+  {
+   "word": "Gun.",
+   "start": 9.58,
+   "end": 10.08
+  },
+  {
+   "word": "Clone",
+   "start": 9.98,
+   "end": 10.3
+  },
+  {
+   "word": "the",
+   "start": 10.3,
+   "end": 10.5
+  },
+  {
+   "word": "key",
+   "start": 10.5,
+   "end": 10.64
+  },
+  {
+   "word": "with",
+   "start": 10.64,
+   "end": 10.82
+  },
+  {
+   "word": "the",
+   "start": 10.82,
+   "end": 10.98
+  },
+  {
+   "word": "Key",
+   "start": 10.98,
+   "end": 11.12
+  },
+  {
+   "word": "Cloner",
+   "start": 11.12,
+   "end": 11.46
+  },
+  {
+   "word": "and",
+   "start": 11.46,
+   "end": 11.68
+  },
+  {
+   "word": "drive",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "word": "it",
+   "start": 11.92,
+   "end": 12.1
+  },
+  {
+   "word": "out.",
+   "start": 12.1,
+   "end": 12.4
+  },
+  {
+   "word": "Register",
+   "start": 12.12,
+   "end": 12.74
+  },
+  {
+   "word": "it",
+   "start": 12.74,
+   "end": 13
+  },
+  {
+   "word": "at",
+   "start": 13,
+   "end": 13.12
+  },
+  {
+   "word": "a",
+   "start": 13.12,
+   "end": 13.18
+  },
+  {
+   "word": "Pay",
+   "start": 13.18,
+   "end": 13.32
+  },
+  {
+   "word": "'n'",
+   "start": 13.32,
+   "end": 13.54
+  },
+  {
+   "word": "Spray",
+   "start": 13.54,
+   "end": 13.84
+  },
+  {
+   "word": "for",
+   "start": 13.84,
+   "end": 14.1
+  },
+  {
+   "word": "about",
+   "start": 14.1,
+   "end": 14.39
+  },
+  {
+   "word": "fourteen",
+   "start": 14.39,
+   "end": 14.853
+  },
+  {
+   "word": "thousand",
+   "start": 14.853,
+   "end": 15.317
+  },
+  {
+   "word": "dollars.",
+   "start": 15.317,
+   "end": 15.78
+  }
+ ]
+}
