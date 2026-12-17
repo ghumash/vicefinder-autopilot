@@ -1,246 +1,331 @@
 {
- "key": "4552eb86b535",
- "tempo": 1.087,
+ "key": "5c6a1bd8f965",
+ "tempo": 0.954,
  "words": [
   {
    "word": "Watson",
    "start": 0,
-   "end": 0.1
+   "end": 0.12
   },
   {
    "word": "Bay",
-   "start": 0.1,
-   "end": 0.22
+   "start": 0.12,
+   "end": 0.28
   },
   {
    "word": "safehouse",
-   "start": 0.22,
-   "end": 0.56
+   "start": 0.28,
+   "end": 0.892
   },
   {
    "word": "loot",
-   "start": 0.56,
-   "end": 0.7
+   "start": 0.892,
+   "end": 1.164
   },
   {
    "word": "in",
-   "start": 0.7,
-   "end": 0.84
+   "start": 1.164,
+   "end": 1.3
   },
   {
    "word": "GTA",
-   "start": 0.84,
-   "end": 1.08
+   "start": 1.3,
+   "end": 1.504
   },
   {
    "word": "6.",
-   "start": 1.08,
-   "end": 1.48
+   "start": 1.504,
+   "end": 1.64
   },
   {
    "word": "Go",
-   "start": 1.38,
-   "end": 1.54
-  },
-  {
-   "word": "here.",
-   "start": 1.54,
+   "start": 1.56,
    "end": 1.72
   },
   {
-   "word": "Watson",
+   "word": "here.",
    "start": 1.72,
-   "end": 1.94
+   "end": 1.9
+  },
+  {
+   "word": "Watson",
+   "start": 1.92,
+   "end": 2.16
   },
   {
    "word": "Bay,",
-   "start": 1.94,
-   "end": 2.22
-  },
-  {
-   "word": "Mariana",
-   "start": 2.22,
+   "start": 2.16,
    "end": 2.42
   },
   {
-   "word": "County.",
+   "word": "Mariana",
    "start": 2.42,
-   "end": 2.86
+   "end": 2.62
+  },
+  {
+   "word": "County.",
+   "start": 2.62,
+   "end": 2.92
   },
   {
    "word": "A",
-   "start": 2.78,
-   "end": 2.94
+   "start": 2.92,
+   "end": 3.02
   },
   {
    "word": "guarded",
-   "start": 2.94,
-   "end": 3.08
+   "start": 3.02,
+   "end": 3.28
   },
   {
    "word": "house",
-   "start": 3.08,
-   "end": 3.24
+   "start": 3.28,
+   "end": 3.42
   },
   {
    "word": "packs",
-   "start": 3.24,
-   "end": 3.4
+   "start": 3.42,
+   "end": 3.58
   },
   {
    "word": "rifles,",
-   "start": 3.4,
-   "end": 3.96
+   "start": 3.58,
+   "end": 4.06
   },
   {
    "word": "cash",
-   "start": 3.96,
-   "end": 4
+   "start": 4.06,
+   "end": 4.14
   },
   {
    "word": "and",
-   "start": 4,
-   "end": 4.1
+   "start": 4.14,
+   "end": 4.26
   },
   {
    "word": "a",
-   "start": 4.1,
-   "end": 4.18
+   "start": 4.26,
+   "end": 4.34
   },
   {
    "word": "safe.",
-   "start": 4.18,
-   "end": 4.8
+   "start": 4.34,
+   "end": 4.54
+  },
+  {
+   "word": "The",
+   "start": 4.5,
+   "end": 4.66
+  },
+  {
+   "word": "security",
+   "start": 4.66,
+   "end": 4.88
+  },
+  {
+   "word": "is",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "word": "high,",
+   "start": 5.04,
+   "end": 5.28
+  },
+  {
+   "word": "so",
+   "start": 5.28,
+   "end": 5.36
+  },
+  {
+   "word": "use",
+   "start": 5.36,
+   "end": 5.52
+  },
+  {
+   "word": "a",
+   "start": 5.52,
+   "end": 5.62
+  },
+  {
+   "word": "silenced",
+   "start": 5.62,
+   "end": 5.86
+  },
+  {
+   "word": "weapon.",
+   "start": 5.86,
+   "end": 6.16
   },
   {
    "word": "Take",
-   "start": 4.34,
-   "end": 4.5
-  },
-  {
-   "word": "out",
-   "start": 4.5,
-   "end": 4.6
-  },
-  {
-   "word": "the",
-   "start": 4.6,
-   "end": 4.7
-  },
-  {
-   "word": "guards",
-   "start": 4.7,
-   "end": 4.86
-  },
-  {
-   "word": "quietly.",
-   "start": 4.86,
-   "end": 5.24
-  },
-  {
-   "word": "Inside,",
-   "start": 5.26,
-   "end": 5.68
-  },
-  {
-   "word": "grab",
-   "start": 5.68,
-   "end": 5.8
-  },
-  {
-   "word": "the",
-   "start": 5.8,
-   "end": 5.92
-  },
-  {
-   "word": "rifle",
-   "start": 5.92,
-   "end": 6.12
-  },
-  {
-   "word": "and",
    "start": 6.12,
    "end": 6.28
   },
   {
-   "word": "the",
+   "word": "out",
    "start": 6.28,
-   "end": 6.34
+   "end": 6.4
+  },
+  {
+   "word": "the",
+   "start": 6.4,
+   "end": 6.54
+  },
+  {
+   "word": "guards",
+   "start": 6.54,
+   "end": 6.7
+  },
+  {
+   "word": "quietly.",
+   "start": 6.7,
+   "end": 7
+  },
+  {
+   "word": "Inside,",
+   "start": 7.14,
+   "end": 7.56
+  },
+  {
+   "word": "grab",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "the",
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "word": "rifle",
+   "start": 7.8,
+   "end": 8
+  },
+  {
+   "word": "and",
+   "start": 8,
+   "end": 8.16
+  },
+  {
+   "word": "the",
+   "start": 8.16,
+   "end": 8.24
   },
   {
    "word": "cash.",
-   "start": 6.34,
-   "end": 6.68
+   "start": 8.24,
+   "end": 8.6
   },
   {
    "word": "The",
-   "start": 6.64,
-   "end": 6.82
-  },
-  {
-   "word": "safe",
-   "start": 6.82,
-   "end": 6.94
-  },
-  {
-   "word": "code",
-   "start": 6.94,
-   "end": 7.04
-  },
-  {
-   "word": "is",
-   "start": 7.04,
-   "end": 7.16
-  },
-  {
-   "word": "1819.",
-   "start": 7.16,
-   "end": 8.1
-  },
-  {
-   "word": "Check",
-   "start": 8.14,
-   "end": 8.32
-  },
-  {
-   "word": "the",
-   "start": 8.32,
-   "end": 8.42
-  },
-  {
-   "word": "garage,",
-   "start": 8.42,
+   "start": 8.6,
    "end": 8.64
   },
   {
-   "word": "a",
-   "start": 8.64,
+   "word": "safe",
+   "start": 8.62,
    "end": 8.82
   },
   {
-   "word": "rare",
+   "word": "code",
    "start": 8.82,
-   "end": 8.92
-  },
-  {
-   "word": "truck",
-   "start": 8.92,
-   "end": 9.049
+   "end": 8.96
   },
   {
    "word": "is",
-   "start": 9.049,
-   "end": 9.1
+   "start": 8.96,
+   "end": 9.08
+  },
+  {
+   "word": "1819.",
+   "start": 9.08,
+   "end": 9.96
+  },
+  {
+   "word": "Enter",
+   "start": 10.26,
+   "end": 10.38
+  },
+  {
+   "word": "the",
+   "start": 10.38,
+   "end": 10.48
+  },
+  {
+   "word": "code,",
+   "start": 10.48,
+   "end": 10.66
+  },
+  {
+   "word": "do",
+   "start": 10.66,
+   "end": 10.78
+  },
+  {
+   "word": "not",
+   "start": 10.78,
+   "end": 10.88
+  },
+  {
+   "word": "blow",
+   "start": 10.88,
+   "end": 11.04
+  },
+  {
+   "word": "the",
+   "start": 11.04,
+   "end": 11.16
+  },
+  {
+   "word": "door.",
+   "start": 11.16,
+   "end": 11.44
+  },
+  {
+   "word": "Check",
+   "start": 11.38,
+   "end": 11.56
+  },
+  {
+   "word": "the",
+   "start": 11.56,
+   "end": 11.7
+  },
+  {
+   "word": "garage,",
+   "start": 11.7,
+   "end": 11.94
+  },
+  {
+   "word": "a",
+   "start": 11.94,
+   "end": 12.12
+  },
+  {
+   "word": "rare",
+   "start": 12.12,
+   "end": 12.24
+  },
+  {
+   "word": "truck",
+   "start": 12.24,
+   "end": 12.397
+  },
+  {
+   "word": "is",
+   "start": 12.397,
+   "end": 12.46
   },
   {
    "word": "parked",
-   "start": 9.1,
-   "end": 9.3
+   "start": 12.46,
+   "end": 12.66
   },
   {
    "word": "inside.",
-   "start": 9.3,
-   "end": 10.08
+   "start": 12.66,
+   "end": 13.48
   }
  ]
 }
