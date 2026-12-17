@@ -11,7 +11,7 @@
  "music_gap": 17,
  "hook": "Watson Bay *safehouse* loot",
  "title": "Watson Bay Safehouse Loot in GTA 6 (Safe Code 1819)",
- "script": "Watson Bay safehouse loot in GTA 6. Go here. Watson Bay, Mariana County. A guarded house packs rifles, cash and a safe. Take out the guards quietly. Inside, grab the rifle and the cash. The safe code is 1819. Check the garage, a rare truck is parked inside.",
+ "script": "Watson Bay safehouse loot in GTA 6. Go here. Watson Bay, Mariana County. A guarded house packs rifles, cash and a safe. The security is high, so use a silenced weapon. Take out the guards quietly. Inside, grab the rifle and the cash. The safe code is 1819. Enter the code, do not blow the door. Check the garage, a rare truck is parked inside.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -33,6 +33,20 @@
     2490,
     5540
    ],
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
    "until": "Take"
   },
   {
@@ -53,6 +67,13 @@
    "src": "src/a.mp4",
    "start": 57.5,
    "end": 59.5,
+   "x": 960,
+   "until": "Enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 60,
+   "end": 62,
    "x": 960,
    "until": "Check"
   },
