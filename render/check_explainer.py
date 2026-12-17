@@ -82,8 +82,8 @@ def cover_quality(path) -> dict:
 
 
 def map_problems(shots: list[dict]) -> list[str]:
-    """17. Маршрут карты доходит до конца (Тигран 2026-12-17: «не обрывался на полпути»): карта не короче MAP_MIN."""
-    return [f"17. карта на экране {s['len']:.1f} с - маршрут и метка не успевают, нужно не меньше {MAP_MIN} с"
+    """17. Метка на карте успевает сесть (Тигран 2026-12-17): карта не короче MAP_MIN."""
+    return [f"17. карта на экране {s['len']:.1f} с - метка не успевает сесть, нужно не меньше {MAP_MIN} с"
             for s in shots if s["kind"] == "map" and s["len"] < MAP_MIN - 0.05]
 
 
@@ -214,10 +214,6 @@ def main(folder: str) -> int:
             err.append(f"7. громкость {lufs[-1]} LUFS, нужно -14 ±1")
         if peak and float(peak[-1]) > -1:
             err.append(f"7. пик {peak[-1]} дБ, нужно не выше -1")
-    if cfg.get("music") and not (Path(__file__).parent / cfg["music"][2:]).exists():
-        err.append(f"7. нет файла музыки {cfg['music']}")
-    if not cfg.get("music"):
-        warn.append("7. без музыки (стандарт канала - тихая музыка под голосом)")
 
     # 13. звук игры под голосом - как в k01 (Тигран 2026-11-26: в роликах из Reels под диктором шум и эхо)
     ga = d / "game_audio.json"

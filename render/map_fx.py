@@ -1,16 +1,13 @@
 """Карта GTA 6 с анимацией для make_explainer.py (Тигран 2026-11-26: «карта - настоящая карта GTA 6, с motion-эффектами»).
 
 Карта - официальная карта Леониды от Rockstar (assets/map/leonida.jpg, 5775x7900, rockstargames.com/VI/media,
-«Leonida Map & Cover Art Poster»). Координаты "pin" / "route" - пиксели этой карты.
+«Leonida Map & Cover Art Poster»). Координаты "pin" - пиксели этой карты.
 
-Три стиля (приёмы и тайминги - из разбора motion-дизайна для Shorts, Документы/План.md, раздел «Карта»):
-- "drop"  - Satellite Drop: влёт с размытием движения, наклон-перспектива, приземление с тряской, метка падает
-            с отскоком (easeOutBack), затемнение вокруг, расходящиеся кольца, подпись выпрыгивает; дальше лёгкий дрейф.
-- "hud"   - Tactical HUD: глитч-вход (RGB-сдвиг), карта в бирюзе с сеткой и сканлайнами, луч радара вокруг цели,
-            на проходе луча - метка, кольца и подпись печатается по буквам.
-- "route" - Route Run: от известного места (обычно Vice City) рисуется светящаяся линия маршрута, камера летит за ней,
-            в конце - метка, кольца и подпись.
-render() отдаёт рамки метки/подписи по кадрам (для тестов) и моменты щелчков (pop.wav) от начала шота.
+Стиль одна «метка» (Тигран 2026-12-17: линия маршрута «слишком нарисованная, много теней, непрофессионально» - только
+метка, как своя метка игрока на карте GTA 6): плавный зум от всей Леониды к месту, плоская бирюзовая метка с белой
+обводкой опускается на место (сглаженные края - рисуется в 4 раза крупнее и уменьшается), под ней тонкое кольцо-пульс,
+подпись - по желанию. Без линии, без затемнения вокруг, без тяжёлых теней. Старые стили (route, drop, hud) убраны.
+render() отдаёт рамки метки/подписи по кадрам (для тестов) и моменты щелчков от начала шота.
 """
 import math
 import subprocess
@@ -22,9 +19,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 Image.MAX_IMAGE_PIXELS = None
 INNER = (200, 200, 5560, 7640)         # без белой рамки, сетки 1-9/A-M по краям постера
 _cache: dict = {}
-STYLE = "route"                        # выбор Тиграна 2026-11-26 (из drop / hud / route)
-VICE_CITY = [3836, 4125]               # центр Vice City на карте - начало маршрута
-PIN = 1.4                              # метка ~170 px: видна на телефоне (разбор ui-ux-pro-max 2026-11-26)
+PIN = 1.4                              # метка ~150 px: видна на телефоне (разбор ui-ux-pro-max 2026-11-26)
+T_ZOOM = 0.95                          # зум к месту, с
+T_LAND = 0.95                          # метка начинает опускаться
+T_DONE = 1.4                           # метка села, подпись встала - дальше карту можно убирать
 
 
 def ease_out_expo(t): return 1.0 if t >= 1 else 1 - 2 ** (-10 * t)
@@ -61,77 +59,41 @@ def to_frame(pt, win, W, H):
     return (pt[0] - left) * W / w, (pt[1] - top) * H / h
 
 
-TILT_PAD = 1.25                         # кадр для наклона берём шире: верх «уходит вдаль» без пустых углов
+SS = 4                                  # метка рисуется в 4 раза крупнее и уменьшается - ровные края
+_pins: dict = {}
 
 
-def perspective(img: Image.Image, top_ratio: float, W: int) -> Image.Image:
-    """Наклон «карта лежит на столе»: img шире кадра (W*TILT_PAD); верх кадра показывает полосу шире низа."""
-    W2, H = img.size
-    m, e = (W2 - W) / 2, W * (1 / top_ratio - 1) / 2
-    src = [(m - e, 0), (m + W + e, 0), (m + W, H), (m, H)]
-    dst = [(0, 0), (W, 0), (W, H), (0, H)]
-    a = []
-    for (x, y), (u, v) in zip(dst, src):
-        a.append([x, y, 1, 0, 0, 0, -u * x, -u * y])
-        a.append([0, 0, 0, x, y, 1, -v * x, -v * y])
-    coeffs = np.linalg.solve(np.array(a, float), np.array([c for q in src for c in q], float))
-    return img.transform((W, H), Image.Transform.PERSPECTIVE, tuple(coeffs), Image.Resampling.BICUBIC)
+def pin_img(teal_rgb, s: float) -> tuple[Image.Image, tuple[int, int]]:
+    """Метка-капля: бирюза, белая обводка, белая точка внутри. Возвращает RGBA и точку кончика (x, y) в ней."""
+    key = (teal_rgb, round(s, 2))
+    if key not in _pins:
+        R, L, O = 38 * s * SS, 78 * s * SS, 7 * s * SS     # радиус головы, высота до кончика, обводка
+        w, h = int(2 * (R + O) + 8), int(L + R + 2 * O + 8)
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        cx, cy, tip = w / 2, R + O + 4, (w / 2, h - 4)
+
+        def drop(r, tip_y):                                # голова + касательные к кончику
+            dy = tip_y - cy
+            a = math.asin(min(1.0, r / dy))                # точки касания - на угле a ниже горизонтали
+            return [(cx, tip_y)] + [(cx + r * math.cos(t), cy - r * math.sin(t))
+                                    for t in np.linspace(-a, math.pi + a, 96)]
+        d.polygon(drop(R + O, tip[1]), fill=(255, 255, 255, 255))
+        d.polygon(drop(R, tip[1] - O * 1.6), fill=(*teal_rgb, 255))
+        d.ellipse((cx - R * 0.38, cy - R * 0.38, cx + R * 0.38, cy + R * 0.38), fill=(255, 255, 255, 255))
+        small = im.resize((max(1, w // SS), max(1, h // SS)), Image.Resampling.LANCZOS)
+        _pins[key] = (small, (small.width // 2, small.height - 1))
+    return _pins[key]
 
 
-def tilt_point(x: float, y: float, top_ratio: float, W: int, W2: int, H: int) -> tuple[float, float]:
-    """Где точка (x, y) широкого кадра окажется после perspective()."""
-    m, e = (W2 - W) / 2, W * (1 / top_ratio - 1) / 2
-    k = e * (1 - y / H)
-    return (x - (m - k)) * W / (W + 2 * k), y
-
-
-def hblur(img: Image.Image, px: int) -> Image.Image:
-    """Размытие движения по горизонтали (среднее сдвинутых копий)."""
-    if px < 2:
-        return img
-    a = np.asarray(img, np.float32)
-    acc = np.zeros_like(a)
-    n = 6
-    for i in range(n):
-        acc += np.roll(a, int(px * (i / (n - 1) - 0.5)), axis=1)
-    return Image.fromarray((acc / n).astype(np.uint8))
-
-
-def spotlight(img: Image.Image, c, alpha: float, r=320, feather=160, color=(8, 16, 38)) -> Image.Image:
-    if alpha <= 0.01:
-        return img
-    W, H = img.size
-    yy, xx = np.ogrid[:H, :W]
-    d = np.sqrt((xx - c[0]) ** 2 + (yy - c[1]) ** 2)
-    m = np.clip((d - r) / feather, 0, 1)[..., None] * alpha
-    a = np.asarray(img, np.float32)
-    return Image.fromarray((a * (1 - m) + np.array(color, np.float32) * m).astype(np.uint8))
-
-
-def draw_pin(ov: ImageDraw.ImageDraw, x, y, teal, navy, s=1.0, shadow=1.0):
-    """Метка-капля, кончик в (x, y); высота ~120 px."""
-    if shadow > 0:
-        ov.ellipse((x - 34 * shadow, y - 9 * shadow, x + 34 * shadow, y + 9 * shadow), fill=(0, 0, 0, int(110 * shadow)))
-    r = 38 * s
-    cy = y - 82 * s
-    w = r + 7 * s                                        # белый контур: метка читается на любом цвете карты
-    ov.polygon([(x - w * 0.82, cy + w * 0.55), (x + w * 0.82, cy + w * 0.55), (x, y + 9 * s)], fill=(255, 255, 255, 255))
-    ov.ellipse((x - w, cy - w, x + w, cy + w), fill=(255, 255, 255, 255))
-    ov.polygon([(x - r * 0.82, cy + r * 0.55), (x + r * 0.82, cy + r * 0.55), (x, y)], fill=teal, outline=navy)
-    ov.ellipse((x - r, cy - r, x + r, cy + r), fill=teal, outline=navy, width=max(2, int(6 * s)))
-    ov.line([(x - r * 0.8, cy + r * 0.6), (x, y)], fill=navy, width=max(2, int(6 * s)))
-    ov.line([(x + r * 0.8, cy + r * 0.6), (x, y)], fill=navy, width=max(2, int(6 * s)))
-    ov.ellipse((x - r * 0.38, cy - r * 0.38, x + r * 0.38, cy + r * 0.38), fill=navy)
-
-
-def rings(ov: ImageDraw.ImageDraw, x, y, t, teal_rgb, n=2, period=1.0, gap=0.33):
-    for j in range(n):
-        ph = ((t - j * gap) % period) / period
-        if t - j * gap < 0:
-            continue
-        r = 30 + 180 * ease_out_cubic(ph)
-        ov.ellipse((x - r, y - r * 0.55, x + r, y + r * 0.55), outline=(*teal_rgb, int(220 * (1 - ph))),
-                   width=max(2, int(8 - 6 * ph)))
+def pulse(ov_im: Image.Image, x, y, t, teal_rgb, period=1.4):
+    """Одно тонкое кольцо на земле под меткой: расходится и тает."""
+    ph = (t % period) / period
+    r = 18 + 120 * ease_out_cubic(ph)
+    ring = Image.new("RGBA", ov_im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(ring).ellipse((x - r, y - r * 0.5, x + r, y + r * 0.5), outline=(*teal_rgb, int(200 * (1 - ph))),
+                                 width=4)
+    ov_im.alpha_composite(ring)
 
 
 def label_img(text: str, font: ImageFont.FreeTypeFont, teal, navy, typed: int | None = None, cursor=False):
@@ -146,12 +108,6 @@ def label_img(text: str, font: ImageFont.FreeTypeFont, teal, navy, typed: int | 
 
 def render(s: dict, path: Path, length: float, out: Path, W: int, H: int, fps: int, font_file: Path,
            teal_hex: str, navy_hex: str, safe=(110, 970)) -> tuple[list, list]:
-    style = s.get("style", STYLE)
-    if style == "route" and not s.get("route"):         # маршрут по умолчанию - от центра Vice City
-        if math.dist(VICE_CITY, s["pin"]) < 900:         # место в самом Vice City - маршрута нет, «спуск»
-            style = "drop"
-        else:
-            s = {**s, "route": [VICE_CITY]}
     teal_rgb = tuple(int(teal_hex[i:i + 2], 16) for i in (0, 2, 4))
     teal, navy = (*teal_rgb, 255), (11, 16, 38, 255)
     pin = s["pin"]
@@ -165,144 +121,36 @@ def render(s: dict, path: Path, length: float, out: Path, W: int, H: int, fps: i
                              "anullsrc=r=48000:cl=stereo", "-shortest", "-c:v", "libx264", "-preset", "fast",
                              "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000", "-ac", "2",
                              str(out)], stdin=subprocess.PIPE)
-    pops, boxes = [], []
-    pin_cy = pin[1] - close_h * 0.01                       # метка у центра: рамка с кольцами под водяным знаком (2026-12-06,
-                                                           # при 0.08 знак @VICEFINDER ложился на метку), надпись карты - выше субтитров
-
-    route = s.get("route") or []
-    if style == "route":
-        pts = np.array(route + [pin], float)
-        seg = np.hypot(*np.diff(pts, axis=0).T)
-        cum = np.concatenate([[0], np.cumsum(seg)])
-
-        def along(u):
-            d = u * cum[-1]
-            i = min(len(seg) - 1, int(np.searchsorted(cum, d, side="right") - 1))
-            k = (d - cum[i]) / max(seg[i], 1e-6)
-            return pts[i] + (pts[i + 1] - pts[i]) * k, i
-
-    T_LAND = {"drop": 0.9, "hud": 1.0, "route": 1.9}[style]
-    pops.append(round(T_LAND, 2))
+    boxes = []
+    pin_cy = pin[1] - close_h * 0.01                       # метка у центра, под водяным знаком (2026-12-06)
     for k in range(n):
         t = k / fps
-        # ---- камера ----
-        if style == "route":
-            start = pts[0]
-            if t < 0.5:
-                e = ease_out_expo(t / 0.5)
-                c = (wide[0] + (start[0] - wide[0]) * e, wide[1] + (start[1] - wide[1]) * e)
-                h = wide[2] + (2600 - wide[2]) * e
-            else:
-                u = ease_in_out_cubic(clamp01((t - 0.5) / 1.3))
-                head, _ = along(u)
-                c = (head[0], head[1])
-                h = 2600 + (close_h - 2600) * u
-            if t > 1.8:
-                c, h = (pin[0], pin_cy), close_h * (1 - 0.03 * (t - 1.8) / max(0.1, length - 1.8))
-        else:
-            dur_in = 0.9 if style == "drop" else 1.0
-            e = (ease_out_expo if style == "drop" else ease_in_out_cubic)(clamp01(t / dur_in))
-            c = (wide[0] + (pin[0] - wide[0]) * e, wide[1] + (pin_cy - wide[1]) * e)
-            h = wide[2] + (close_h - wide[2]) * e
-            if t > dur_in:                                  # лёгкий дрейф: кадр никогда не стоит
-                h *= 1 - 0.03 * (t - dur_in) / max(0.1, length - dur_in)
-        VW = int(W * TILT_PAD) // 2 * 2 if style == "drop" else W
-        if style == "drop" and t < 0.4:                     # размытие движения: среднее 3 подкадров
-            subs = []
-            for sub in (-1 / 3, 0, 1 / 3):
-                tt = max(0.0, t + sub / fps)
-                ee = ease_out_expo(clamp01(tt / 0.9))
-                subs.append(np.asarray(view(path, wide[0] + (pin[0] - wide[0]) * ee,
-                                            wide[1] + (pin_cy - wide[1]) * ee,
-                                            wide[2] + (close_h - wide[2]) * ee, VW, H)[0], np.float32))
-            fr = Image.fromarray((sum(subs) / 3).astype(np.uint8))
-            win = view(path, *c, h, VW, H)[1]
-        else:
-            fr, win = view(path, *c, h, VW, H)
-        # ---- стиль кадра ----
-        if style == "drop":
-            if t < 0.12:
-                fr = hblur(fr, int(80 * math.sin(math.pi * t / 0.12)))
-            tilt = 0.82 + 0.14 * ease_out_expo(clamp01(t / 0.9)) if t < 0.9 else 0.96
-            fr = perspective(fr, tilt, W)
-            if 0.9 <= t < 1.08:                             # приземление - тряска
-                a = 14 * math.exp(-(t - 0.9) / 0.06)
-                dx, dy = a * math.sin(2 * math.pi * 30 * t), a * math.cos(2 * math.pi * 27 * t)
-                fr = fr.transform(fr.size, Image.Transform.AFFINE, (1, 0, dx, 0, 1, dy), Image.Resampling.BILINEAR)
-        elif style == "hud":
-            g = np.asarray(fr.convert("L"), np.float32)[..., None] / 255
-            tint = np.array([10, 40, 60], np.float32) * (1 - g) + np.array(teal_rgb, np.float32) * g * 0.85
-            a = tint
-            a[::4, :, :] *= 0.82                            # сканлайны
-            fr = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
-            d = ImageDraw.Draw(fr)
-            for gx in range(0, W, 120):
-                d.line([(gx, 0), (gx, H)], fill=(40, 90, 110), width=1)
-            for gy in range(0, H, 120):
-                d.line([(0, gy), (W, gy)], fill=(40, 90, 110), width=1)
-            if t < 0.1:                                     # глитч-вход
-                a = np.asarray(fr).copy()
-                sh = int(18 * (1 - t / 0.1)) + 4
-                a[..., 0] = np.roll(a[..., 0], sh, axis=1)
-                a[..., 2] = np.roll(a[..., 2], -sh, axis=1)
-                for y0 in (int(H * 0.3), int(H * 0.62)):
-                    a[y0:y0 + 90] = np.roll(a[y0:y0 + 90], 60, axis=1)
-                fr = Image.fromarray(a)
-        px, py = to_frame(pin, win, VW, H)
-        if style == "drop":                                 # координаты метки на наклонённом кадре
-            px, py = tilt_point(px, py, tilt, W, VW, H)
-        if style == "drop":
-            fr = spotlight(fr, (px, py), 0.55 * clamp01((t - 1.1) / 0.3))
-        if style == "route":                                # прибыли - карта вокруг чуть темнее, взгляд на метку
-            fr = spotlight(fr, (px, py - 60), 0.35 * clamp01((t - T_LAND) / 0.3), r=360, feather=220)
+        e = ease_in_out_cubic(clamp01(t / T_ZOOM))         # ---- камера: плавный зум к месту, потом лёгкий дрейф
+        c = (wide[0] + (pin[0] - wide[0]) * e, wide[1] + (pin_cy - wide[1]) * e)
+        h = wide[2] + (close_h - wide[2]) * e
+        if t > T_ZOOM:
+            h *= 1 - 0.03 * (t - T_ZOOM) / max(0.1, length - T_ZOOM)
+        fr, win = view(path, *c, h, W, H)
+        px, py = to_frame(pin, win, W, H)
         ov_im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ov = ImageDraw.Draw(ov_im)
         box = None
-        if style == "route":                                # линия маршрута со свечением
-            u = ease_in_out_cubic(clamp01((t - 0.5) / 1.3)) if t >= 0.5 else 0
-            if u > 0:
-                head, i = along(u)
-                line = [to_frame(p, win, W, H) for p in list(pts[:i + 1]) + [head]]
-                glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))   # тёмная тень: линия видна и на бирюзовой воде
-                ImageDraw.Draw(glow).line(line, fill=(8, 16, 38, 170), width=40, joint="curve")
-                ov_im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(8)))
-                ov.line(line, fill=navy, width=24, joint="curve")
-                ov.line(line, fill=(255, 255, 255, 255), width=16, joint="curve")
-                ov.line(line, fill=teal, width=9, joint="curve")
-                hx, hy = line[-1]
-                ov.ellipse((hx - 20, hy - 20, hx + 20, hy + 20), fill=(255, 255, 255, 255), outline=navy, width=6)
-        if style == "hud" and t >= 0.2:                     # луч радара
-            ang = (t - 0.2) / 0.8 * 2 * math.pi - math.pi / 2
-            R = 420
-            for j in range(14):
-                a2 = ang - j * 0.05
-                ov.line([(px, py), (px + R * math.cos(a2), py + R * math.sin(a2))],
-                        fill=(*teal_rgb, int(150 * (1 - j / 14))), width=6)
-            ov.ellipse((px - R, py - R, px + R, py + R), outline=(*teal_rgb, 120), width=3)
-            ov.ellipse((px - R / 2, py - R / 2, px + R / 2, py + R / 2), outline=(*teal_rgb, 80), width=2)
         tp = t - T_LAND
-        if tp >= 0:
-            if style == "drop":
-                p = clamp01(tp / 0.35)
-                drop = (1 - ease_out_back(p)) * 220
-                rings(ov, px, py, tp - 0.35, teal_rgb) if tp > 0.35 else None
-                draw_pin(ov, px, py - drop, teal, navy, PIN, shadow=p)
-            else:
-                rings(ov, px, py, tp, teal_rgb)
-                sc = ease_out_back(clamp01(tp / 0.3))
-                draw_pin(ov, px, py, teal, navy, max(0.05, sc * PIN), shadow=clamp01(tp / 0.3))
+        if tp >= 0:                                        # ---- метка опускается на место
+            p = clamp01(tp / 0.3)
+            if p >= 1:
+                pulse(ov_im, px, py, tp - 0.3, teal_rgb)
+            im, (ax, ay) = pin_img(teal_rgb, PIN * (0.7 + 0.3 * ease_out_back(p)))
+            if p < 1:
+                im = im.copy()
+                im.putalpha(im.getchannel("A").point(lambda v: int(v * min(1.0, p * 2.5))))
+            drop = (1 - ease_out_cubic(p)) * 70
+            ov_im.alpha_composite(im, (int(px - ax), int(py - ay - drop)))
             box = [px - 190, py - 175 * PIN - 20, px + 190, py + 40]
-        t_lab = T_LAND + (0.4 if style == "drop" else 0.15)
+        t_lab = T_LAND + 0.15
         if lab_text and t >= t_lab:
-            tl = t - t_lab
-            if style == "hud":
-                typed = min(len(lab_text), int(tl / 0.035) + 1)
-                li = label_img(lab_text, f_label, teal, navy, typed, cursor=int(t * 4) % 2 == 0)
-                sc = 1.0
-            else:
-                li = label_img(lab_text, f_label, teal, navy)
-                tt = clamp01(tl / 0.3)
-                sc = max(0.05, 1.08 * ease_out_back(tt) if tt < 0.8 else 1.08 - 0.08 * (tt - 0.8) / 0.2)
+            tt = clamp01((t - t_lab) / 0.3)
+            li = label_img(lab_text, f_label, teal, navy)
+            sc = max(0.05, 1.08 * ease_out_back(tt) if tt < 0.8 else 1.08 - 0.08 * (tt - 0.8) / 0.2)
             if sc != 1.0:
                 li = li.resize((max(1, int(li.width * sc)), max(1, int(li.height * sc))), Image.Resampling.BICUBIC)
             lx = max(safe[0] + 10, min(safe[1] - 10 - li.width, px - li.width / 2))
@@ -318,9 +166,8 @@ def render(s: dict, path: Path, length: float, out: Path, W: int, H: int, fps: i
     proc.stdin.close()
     if proc.wait():
         raise SystemExit("map_fx: ffmpeg")
-    if lab_text:
-        pops.append(round(T_LAND + (0.4 if style == "drop" else 0.15), 2))
-    return boxes, [p for p in pops if p < length]
+    pops = [T_LAND + 0.2] + ([t_lab] if lab_text else [])
+    return boxes, [round(p, 2) for p in pops if p < length]
 
 
 def grid(out: Path, step: int = 250, path: Path = Path(__file__).parent / "assets/map/leonida.jpg"):

@@ -1,0 +1,4 @@
+Звуки роликов ViceFinder (все CC0, Freesound через Openverse, скилл openverse-sfx; выбраны 2026-12-17):
+whoosh_modern.wav - "Transition Swoosh" by adh.dreaming, CC0 1.0 - https://freesound.org/people/adh.dreaming/sounds/632763 (склейки, после карты)
+portal_modern.wav - "Deep Whoosh #1" by Kinoton, CC0 1.0 - https://freesound.org/people/Kinoton/sounds/351256 (интро-портал)
+pop_modern.wav - "GASP_UI_Pop_1.wav" by Rob_Marion, CC0 1.0 - https://freesound.org/people/Rob_Marion/sounds/541993 (метка на карте)

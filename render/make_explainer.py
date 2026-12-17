@@ -12,7 +12,6 @@ explainer.json (пути - относительно папки файла):
      "pin": [780, 696], "label": "KELLY COUNTY", "until": "Starlet"},  # карта: окно 9:16 (центр x,y, высота)
     {"src": "src/a.mp4", "start": 1, "end": 9, "x": 960,
      "box": [0, 0, 1920, 1080], "until": "help", "whoosh": true}],
-  "music": "@/assets/music/hypnosis.mp3", "music_gap": 17,  # музыка на столько дБ тише голоса
   "game_under": 42,                                 # игра на столько LU тише голоса (как k01; не трогать без Тиграна)
   "cover": {"text": "NEVER *STEAL* THIS", "t": 3.0},  # обложка: текст до 3 слов и секунда ролика
   "out": "clip.mp4"
@@ -42,10 +41,12 @@ HERE = Path(__file__).resolve().parent
 FONT_FILE = HERE / "fonts" / "LuckiestGuy-Regular.ttf"
 # интро канала (Тигран 2026-11-25): синяя волна-портал поверх начала ролика (чёрный фон вырезан, intro_portal.mov),
 # ускорено: волна x2, лучи с обычной скоростью (intro_fast_A.mov, 0,77 с; "intro" в explainer.json - другой файл)
-# + звук «Magic Whoosh» (Freesound, DustyWind, CC0 - assets/portal_sfx_credit.txt)
-FLASH, WHOOSH = HERE / "assets" / "intro_fast_A.mov", HERE / "assets" / "whoosh.wav"
-PORTAL_SFX = HERE / "assets" / "portal_sfx.wav"
-POP = HERE / "assets" / "pop.wav"
+# Звуки (Тигран 2026-12-17: «звуковые эффекты - современнее»; openverse-sfx, все CC0, кредиты - assets/sfx_credits.txt):
+# интро - «Deep Whoosh #1» (Kinoton), склейки - «Transition Swoosh» (adh.dreaming), метка карты - «GASP_UI_Pop_1»
+# (Rob_Marion). Было: «Magic Whoosh», тонкий whoosh и щелчок (whoosh.wav, portal_sfx.wav, pop.wav).
+FLASH, WHOOSH = HERE / "assets" / "intro_fast_A.mov", HERE / "assets" / "whoosh_modern.wav"
+PORTAL_SFX = HERE / "assets" / "portal_modern.wav"
+POP = HERE / "assets" / "pop_modern.wav"
 VOICE_LUFS = -16          # голос в миксе до финальной громкости
 GAME_UNDER = 42           # игра под голосом на 42 LU тише - эталон k01 (Тигран 2026-11-26: звук как в первом ролике)
 CTA = r"*Subscribe*\Nfor daily GTA 6 guides"  # текст сверху последние 1,6 с; "cta": false в explainer.json - без него (A/B)
@@ -60,11 +61,11 @@ HOOK_TOP, HOOK_LINE = 260, 128                  # хук и призыв све�
 # высоты - ниже кнопок верха телефона (13 %), выше колонки справа (55 %), не задевает хук, призыв и субтитры.
 WM_TEXT, WM_FS, WM_OPACITY = "@VICEFINDER", 35, 0.70
 WM_Y = HOOK_TOP + 3 * HOOK_LINE + round(H * 0.012)   # призыв «Subscribe for daily GTA 6 guides» - 3 строки
-# Карта на экране не меньше MAP_MIN: маршрут доходит до конца, метка садится (1,9 с), подпись встаёт (2,35 с) - и
-# сразу дальше. Голос не ждёт карту (Тигран 2026-12-17: «голос не останавливался, шёл по драйву; маршрут не обрывался
-# на полпути; после него никакой задержки»): фраза с местом короче - речь идёт дальше поверх карты, пауз нет.
-# Было с 2026-12-06: карта 3,6 с и тишина в голосе до 1-2 с (map_holds) - рвала темп.
-MAP_MIN = 2.5
+# Карта на экране не меньше MAP_MIN: зум к месту, метка села, подпись встала (map_fx.T_DONE 1,4 с) + чуть посмотреть - и
+# сразу дальше. Голос не ждёт карту (Тигран 2026-12-17: «голос не останавливался, шёл по драйву; после карты никакой
+# задержки»): фраза с местом короче - речь идёт дальше поверх карты, пауз нет. С 2026-12-17 на карте только метка,
+# без линии маршрута (было 2,5 с под маршрут; до того 3,6 с и тишина в голосе - map_holds).
+MAP_MIN = 2.0
 
 
 def run(*cmd):
@@ -598,7 +599,8 @@ def game_audio(cfg: dict, folder: Path, video: Path) -> tuple[Path, float]:
 
 
 def mix_audio(cfg: dict, folder: Path, video: Path, wav: Path, dur: float) -> Path:
-    """Голос + игра (на GAME_UNDER LU тише голоса) + whoosh + музыка (на music_gap дБ тише голоса) -> ровно -14 LUFS, пик -1,5 дБ."""
+    """Голос + игра (на GAME_UNDER LU тише голоса) + звуки -> ровно -14 LUFS, пик -1,5 дБ. Без музыки (Тигран 2026-12-17:
+    «нравится вариант без музыки»; "music" в explainer.json не читается)."""
     cuts = cfg.get("_cuts", [])
     game, game_gain = game_audio(cfg, folder, video)     # голос стримера и музыка убраны, уровень - как у k01
     ins = ["-i", str(game), "-i", str(wav), "-i", str(WHOOSH), "-i", str(PORTAL_SFX)]
@@ -615,13 +617,6 @@ def mix_audio(cfg: dict, folder: Path, video: Path, wav: Path, dur: float) -> Pa
                       for i, c in enumerate(pops))
         mix += "".join(f"[p{i}]" for i in range(len(pops)))
         n += len(pops)
-    mi = 5 if pops else 4
-    if cfg.get("music"):
-        ins += ["-stream_loop", "-1", "-i", str(asset(folder, cfg["music"]))]
-        fc += (f"[{mi}:a]atrim=0:{dur:.3f},loudnorm=I={-16 - cfg.get('music_gap', 17)}:TP=-8,aresample=48000,"
-               f"afade=t=in:d=0.15[m];")
-        mix += "[m]"
-        n += 1
     fc += f"{mix}amix=inputs={n}:normalize=0:duration=first,atrim=0:{dur:.3f}[a]"
     pre = folder / "mix_pre.wav"
     run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "[a]", "-ar", "48000", "-ac", "2", pre)
