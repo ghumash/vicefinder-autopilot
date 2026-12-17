@@ -117,3 +117,5 @@
 | vf_114_streetblazer | Locked Street Blazer Garage in GTA 6 (Moreau Fire Pit) | 2026-12-17 16:00 | youtube.com/shorts/KY2SvUK5OyU |
 | vf_115_shipwreck | Shipwreck Loot in GTA 6 (Featherstone Islands Flamingos) | 2026-12-17 16:00 | youtube.com/shorts/j-Ukcb3CVbs |
 | vf_116_bustedrebel | Busted Cheater Rebel in GTA 6 (Port Gellhorn Couple) | 2026-12-17 16:00 | youtube.com/shorts/xXJIkuzb5XA |
+| vf_117_senatormask | Reagan Mask in GTA 6 (Senator Mask, Rococo Rich Van) | 2026-12-18 11:00 | youtube.com/shorts/I_GcHCQ48Qw |
+| vf_118_sakurabanshee | Pink Sakura Banshee in GTA 6 (Willie's Mystery Paint) | 2026-12-18 11:00 | youtube.com/shorts/GSADWlVHeXk |
