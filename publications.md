@@ -119,3 +119,4 @@
 | vf_116_bustedrebel | Busted Cheater Rebel in GTA 6 (Port Gellhorn Couple) | 2026-12-17 16:00 | youtube.com/shorts/xXJIkuzb5XA |
 | vf_117_senatormask | Reagan Mask in GTA 6 (Senator Mask, Rococo Rich Van) | 2026-12-18 11:00 | youtube.com/shorts/I_GcHCQ48Qw |
 | vf_118_sakurabanshee | Pink Sakura Banshee in GTA 6 (Willie's Mystery Paint) | 2026-12-18 11:00 | youtube.com/shorts/GSADWlVHeXk |
+| vf_119_watsonbay | Watson Bay Safehouse Loot in GTA 6 (Safe Code 1819) | 2026-12-18 16:00 | youtube.com/shorts/WVqDJw5IOdQ |
