@@ -10,11 +10,11 @@
   {
    "word": "to",
    "start": 0.08,
-   "end": 0.22
+   "end": 0.2
   },
   {
    "word": "find",
-   "start": 0.22,
+   "start": 0.2,
    "end": 0.36
   },
   {
@@ -35,11 +35,11 @@
   {
    "word": "watch",
    "start": 1,
-   "end": 1.42
+   "end": 1.44
   },
   {
    "word": "in",
-   "start": 1.42,
+   "start": 1.44,
    "end": 1.68
   },
   {
@@ -50,21 +50,21 @@
   {
    "word": "6.",
    "start": 2.24,
-   "end": 2.88
+   "end": 2.86
   },
   {
    "word": "Go",
-   "start": 2.38,
+   "start": 2.82,
    "end": 3.02
   },
   {
    "word": "here.",
    "start": 3.02,
-   "end": 3.5
+   "end": 3.48
   },
   {
    "word": "Park",
-   "start": 3.38,
+   "start": 3.56,
    "end": 3.82
   },
   {
@@ -75,11 +75,11 @@
   {
    "word": "VCIA.",
    "start": 4.5,
-   "end": 4.98
+   "end": 4.88
   },
   {
    "word": "Climb",
-   "start": 4.9,
+   "start": 5.04,
    "end": 5.34
   },
   {
@@ -95,16 +95,16 @@
   {
    "word": "top",
    "start": 5.58,
-   "end": 5.82
+   "end": 5.8
   },
   {
    "word": "floor",
-   "start": 5.82,
-   "end": 6.14
+   "start": 5.8,
+   "end": 6.1
   },
   {
    "word": "and",
-   "start": 6.14,
+   "start": 6.1,
    "end": 6.38
   },
   {
@@ -115,36 +115,36 @@
   {
    "word": "the",
    "start": 6.66,
-   "end": 6.82
+   "end": 6.84
   },
   {
    "word": "door",
-   "start": 6.82,
-   "end": 7.02
+   "start": 6.84,
+   "end": 7
   },
   {
    "word": "with",
-   "start": 7.02,
+   "start": 7,
    "end": 7.24
   },
   {
    "word": "your",
    "start": 7.24,
-   "end": 7.38
+   "end": 7.36
   },
   {
    "word": "snap",
-   "start": 7.38,
-   "end": 7.64
+   "start": 7.36,
+   "end": 7.66
   },
   {
    "word": "gun.",
-   "start": 7.64,
-   "end": 8.14
+   "start": 7.66,
+   "end": 8.12
   },
   {
    "word": "In",
-   "start": 8.04,
+   "start": 8.2,
    "end": 8.36
   },
   {
@@ -155,16 +155,16 @@
   {
    "word": "bedroom,",
    "start": 8.46,
-   "end": 8.98
+   "end": 9
   },
   {
    "word": "a",
-   "start": 8.98,
-   "end": 9.14
+   "start": 9,
+   "end": 9.1
   },
   {
    "word": "Crowex",
-   "start": 9.14,
+   "start": 9.1,
    "end": 9.42
   },
   {
@@ -180,36 +180,36 @@
   {
    "word": "waiting.",
    "start": 9.98,
-   "end": 10.52
+   "end": 10.3
   },
   {
    "word": "Grab",
-   "start": 10.06,
-   "end": 10.8
+   "start": 10.5,
+   "end": 10.78
   },
   {
    "word": "it.",
-   "start": 10.8,
-   "end": 11.04
+   "start": 10.78,
+   "end": 11
   },
   {
    "word": "A",
-   "start": 10.82,
-   "end": 11.16
+   "start": 11.02,
+   "end": 11.18
   },
   {
    "word": "collectible",
-   "start": 11.16,
+   "start": 11.18,
    "end": 11.64
   },
   {
    "word": "card",
    "start": 11.64,
-   "end": 11.98
+   "end": 11.96
   },
   {
    "word": "is",
-   "start": 11.98,
+   "start": 11.96,
    "end": 12.14
   },
   {
@@ -220,11 +220,11 @@
   {
    "word": "top",
    "start": 12.32,
-   "end": 12.48
+   "end": 12.46
   },
   {
    "word": "of",
-   "start": 12.48,
+   "start": 12.46,
    "end": 12.66
   },
   {
@@ -235,27 +235,27 @@
   {
    "word": "fridge.",
    "start": 12.74,
-   "end": 13.24
+   "end": 13.16
   },
   {
    "word": "Walk",
-   "start": 13,
+   "start": 13.14,
    "end": 13.38
   },
   {
    "word": "out",
    "start": 13.38,
-   "end": 13.56
+   "end": 13.54
   },
   {
    "word": "with",
-   "start": 13.56,
-   "end": 13.72
+   "start": 13.54,
+   "end": 13.7
   },
   {
    "word": "both.",
-   "start": 13.72,
-   "end": 14.18
+   "start": 13.7,
+   "end": 14.52
   }
  ]
 }
