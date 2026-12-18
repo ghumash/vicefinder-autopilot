@@ -1,0 +1,4 @@
+[0.0] I'm going to go.
+[30.0] Come on!
+[60.0] I'm going to go.
+[90.0] Oh, well, well, well.
