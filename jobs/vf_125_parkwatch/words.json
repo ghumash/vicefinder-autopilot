@@ -1,0 +1,276 @@
+{
+ "key": "00c4a7535758",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.22
+  },
+  {
+   "word": "find",
+   "start": 0.22,
+   "end": 0.36
+  },
+  {
+   "word": "a",
+   "start": 0.36,
+   "end": 0.5
+  },
+  {
+   "word": "free",
+   "start": 0.5,
+   "end": 0.64
+  },
+  {
+   "word": "luxury",
+   "start": 0.64,
+   "end": 1
+  },
+  {
+   "word": "watch",
+   "start": 1,
+   "end": 1.42
+  },
+  {
+   "word": "in",
+   "start": 1.42,
+   "end": 1.68
+  },
+  {
+   "word": "GTA",
+   "start": 1.68,
+   "end": 2.24
+  },
+  {
+   "word": "6.",
+   "start": 2.24,
+   "end": 2.88
+  },
+  {
+   "word": "Go",
+   "start": 2.36,
+   "end": 3.02
+  },
+  {
+   "word": "here.",
+   "start": 3.02,
+   "end": 3.44
+  },
+  {
+   "word": "Park",
+   "start": 3.34,
+   "end": 3.72
+  },
+  {
+   "word": "Apartments,",
+   "start": 3.72,
+   "end": 4.26
+  },
+  {
+   "word": "beside",
+   "start": 4.26,
+   "end": 4.74
+  },
+  {
+   "word": "Vice",
+   "start": 4.74,
+   "end": 5.1
+  },
+  {
+   "word": "City",
+   "start": 5.1,
+   "end": 5.26
+  },
+  {
+   "word": "airport.",
+   "start": 5.26,
+   "end": 5.78
+  },
+  {
+   "word": "Climb",
+   "start": 5.76,
+   "end": 6.04
+  },
+  {
+   "word": "to",
+   "start": 6.04,
+   "end": 6.16
+  },
+  {
+   "word": "the",
+   "start": 6.16,
+   "end": 6.3
+  },
+  {
+   "word": "top",
+   "start": 6.3,
+   "end": 6.52
+  },
+  {
+   "word": "floor",
+   "start": 6.52,
+   "end": 6.86
+  },
+  {
+   "word": "and",
+   "start": 6.86,
+   "end": 7.08
+  },
+  {
+   "word": "open",
+   "start": 7.08,
+   "end": 7.36
+  },
+  {
+   "word": "the",
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "word": "door",
+   "start": 7.52,
+   "end": 7.7
+  },
+  {
+   "word": "with",
+   "start": 7.7,
+   "end": 7.94
+  },
+  {
+   "word": "your",
+   "start": 7.94,
+   "end": 8.06
+  },
+  {
+   "word": "snap",
+   "start": 8.06,
+   "end": 8.32
+  },
+  {
+   "word": "gun.",
+   "start": 8.32,
+   "end": 8.84
+  },
+  {
+   "word": "In",
+   "start": 8.78,
+   "end": 9
+  },
+  {
+   "word": "the",
+   "start": 9,
+   "end": 9.08
+  },
+  {
+   "word": "bedroom,",
+   "start": 9.08,
+   "end": 9.56
+  },
+  {
+   "word": "a",
+   "start": 9.56,
+   "end": 9.7
+  },
+  {
+   "word": "Crowex",
+   "start": 9.7,
+   "end": 10.0
+  },
+  {
+   "word": "watch",
+   "start": 10,
+   "end": 10.28
+  },
+  {
+   "word": "is",
+   "start": 10.28,
+   "end": 10.52
+  },
+  {
+   "word": "waiting.",
+   "start": 10.52,
+   "end": 10.98
+  },
+  {
+   "word": "Grab",
+   "start": 10.56,
+   "end": 11.26
+  },
+  {
+   "word": "it.",
+   "start": 11.26,
+   "end": 11.5
+  },
+  {
+   "word": "A",
+   "start": 11.28,
+   "end": 11.62
+  },
+  {
+   "word": "collectible",
+   "start": 11.62,
+   "end": 12.1
+  },
+  {
+   "word": "card",
+   "start": 12.1,
+   "end": 12.42
+  },
+  {
+   "word": "is",
+   "start": 12.42,
+   "end": 12.6
+  },
+  {
+   "word": "on",
+   "start": 12.6,
+   "end": 12.76
+  },
+  {
+   "word": "top",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "word": "of",
+   "start": 12.88,
+   "end": 13.04
+  },
+  {
+   "word": "the",
+   "start": 13.04,
+   "end": 13.14
+  },
+  {
+   "word": "fridge.",
+   "start": 13.14,
+   "end": 13.64
+  },
+  {
+   "word": "Walk",
+   "start": 13.34,
+   "end": 13.8
+  },
+  {
+   "word": "out",
+   "start": 13.8,
+   "end": 13.96
+  },
+  {
+   "word": "with",
+   "start": 13.96,
+   "end": 14.12
+  },
+  {
+   "word": "both.",
+   "start": 14.12,
+   "end": 15.06
+  }
+ ]
+}

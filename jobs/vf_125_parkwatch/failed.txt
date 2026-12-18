@@ -1,0 +1,6 @@
+[0;93m2026-12-18 05:59:49.187770830 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_125_parkwatch/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_125_parkwatch/clip.mp4 (15.0 с, слов 54, -14.1 LUFS)
+check vf_125_parkwatch: ОШИБКИ {'duration': 15.0, 'wps': 3.59, 'voice_tempo': 1.0, 'lufs': -14.1, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 102, 'contrast': 45, 'sharp': 375}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
+  ✗ 5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): ['1.0 с (4.8 с)']
+  ! 5. кусок исходника показан второй раз: ['13.1 с']
