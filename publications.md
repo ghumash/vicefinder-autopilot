@@ -122,3 +122,4 @@
 | vf_119_watsonbay | Watson Bay Safehouse Loot in GTA 6 (Safe Code 1819) | 2026-12-18 16:00 | youtube.com/shorts/WVqDJw5IOdQ |
 | vf_120_goldvectre | Gold Vectre in GTA 6 (Waning Sands Garage) | 2026-12-17 23:00 | youtube.com/shorts/4HJ0MpwvE1s |
 | vf_122_leroyrook | Leroy Rook Gold Card in GTA 6 (Belville Closet Safe) | 2026-12-19 11:00 | youtube.com/shorts/YCmY_ZxOeQ4 |
+| vf_124_trailerthrax | Free Bugatti on a Trailer in GTA 6 (Boone Speedway) | 2026-12-19 16:00 | youtube.com/shorts/ev9iUxnFz2c |
