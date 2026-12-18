@@ -120,3 +120,4 @@
 | vf_117_senatormask | Reagan Mask in GTA 6 (Senator Mask, Rococo Rich Van) | 2026-12-18 11:00 | youtube.com/shorts/I_GcHCQ48Qw |
 | vf_118_sakurabanshee | Pink Sakura Banshee in GTA 6 (Willie's Mystery Paint) | 2026-12-18 11:00 | youtube.com/shorts/GSADWlVHeXk |
 | vf_119_watsonbay | Watson Bay Safehouse Loot in GTA 6 (Safe Code 1819) | 2026-12-18 16:00 | youtube.com/shorts/WVqDJw5IOdQ |
+| vf_120_goldvectre | Gold Vectre in GTA 6 (Waning Sands Garage) | 2026-12-17 23:00 | youtube.com/shorts/4HJ0MpwvE1s |
