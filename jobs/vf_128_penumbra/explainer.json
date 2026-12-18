@@ -1,0 +1,57 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Rare *stock car* location",
+ "title": "Where to Find the Blue Drake Penumbra in GTA 6",
+ "script": "Where to find the Blue Drake Penumbra in GTA 6. Go here. Gellhorn International Raceway, near the north grandstand. Find the yellow scoop container. Cut the padlock with the Cut-Off Tool from Chapter 3. Inside is the one-off Maibatsu Penumbra stock car. Drive it out.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_1yL-x37Z1kA.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 554,
+   "end": 556,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1740,
+    3480
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 546,
+   "end": 549,
+   "x": 960,
+   "until": "Cut"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 550,
+   "end": 553,
+   "x": 960,
+   "until": "out"
+  }
+ ],
+ "cover": {
+  "text": "RARE *STOCK CAR*",
+  "badge": "BLUE DRAKE PENUMBRA",
+  "key": {
+   "t": 554
+  }
+ },
+ "credit": "Gameplay: AlibiGator (YouTube) - https://www.youtube.com/watch?v=1yL-x37Z1kA"
+}

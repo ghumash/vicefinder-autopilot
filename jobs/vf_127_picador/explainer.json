@@ -1,0 +1,64 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Free *hot rod* location",
+ "title": "Where to Find the Caliente Picador in GTA 6 (Quarry)",
+ "script": "Where to find the Declasse Caliente Picador in GTA 6. Go here. Breakwater Quarry, in the south corner of the construction yard. Use the bulldozer to push the blocking containers aside. Then cut open the yellow scoop container with the Cut-Off Tool from Chapter 3. Inside is the custom hot rod.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "yt_1yL-x37Z1kA.mp4"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 574,
+   "end": 576,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2600,
+    4650
+   ],
+   "until": "Use"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 558,
+   "end": 561,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 562,
+   "end": 565,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 566,
+   "end": 569,
+   "x": 960,
+   "until": "rod"
+  }
+ ],
+ "cover": {
+  "text": "FREE *HOT ROD*",
+  "badge": "PICADOR",
+  "key": {
+   "t": 575
+  }
+ },
+ "credit": "Gameplay: AlibiGator (YouTube) - https://www.youtube.com/watch?v=1yL-x37Z1kA"
+}
