@@ -388,6 +388,33 @@ def demand(seen: dict) -> list[str]:
 
 
 # ---------- эфиры по темам: перевод в текст и поиск слов ----------
+TWITCH_GQL = "https://gql.twitch.tv/gql"
+TWITCH_CLIENT = "kimne78kx3ncx6brgo4mv6wki5h1ko"   # публичный Client-ID сайта Twitch (им же ходит yt-dlp), не наш ключ
+TWITCH_CAT = ('{ game(name: "Grand Theft Auto VI") { videos(first: 30, types: [ARCHIVE], languages: ["en"], sort: VIEWS) '
+              '{ edges { node { id title lengthSeconds createdAt viewCount owner { login } } } } } }')
+
+
+def twitch_category(post=None) -> list[dict]:
+    """Свежие записи эфиров из категории Grand Theft Auto VI (английские), кто бы ни стримил. 2026-12-18: стримеры
+    из sources.json ушли в другие игры - 5 дней 0 эфиров; по категории их десятки, в названии GTA может и не быть."""
+    def default(body: bytes) -> dict:
+        req = urllib.request.Request(TWITCH_GQL, data=body, headers={**UA, "Client-ID": TWITCH_CLIENT, "Content-Type": "application/json"})
+        return json.load(urllib.request.urlopen(req, timeout=30))
+    now = datetime.now(timezone.utc)
+    data = (post or default)(json.dumps({"query": TWITCH_CAT}).encode())
+    out = []
+    for e in ((((data.get("data") or {}).get("game") or {}).get("videos") or {}).get("edges") or []):
+        v = e["node"]
+        ch = (v.get("owner") or {}).get("login") or ""
+        ts = datetime.fromisoformat(v["createdAt"].replace("Z", "+00:00"))
+        if not ch or blocked(ch) or now - ts > POOL_FRESH or (v.get("lengthSeconds") or 0) < 1800:
+            continue
+        out.append({"base": f"tw_{v['id']}", "platform": "twitch", "streamer": ch, "title": v.get("title"),
+                    "url": f"https://www.twitch.tv/videos/{v['id']}", "page": f"https://www.twitch.tv/videos/{v['id']}",
+                    "duration": v.get("lengthSeconds") or 0, "prio": v.get("viewCount") or 0})
+    return out
+
+
 def stream_pool(src: dict) -> list[dict]:
     """Эфиры GTA 6 для перевода в текст. Twitch - story_twitch (проходят сюжет, первыми) и twitch из sources.json;
     Kick - кто сейчас стримит GTA VI по-английски + kick/story_kick (с 2026-12 Kick не отдаёт запись эфира без
@@ -441,6 +468,11 @@ def stream_pool(src: dict) -> list[dict]:
             pool.append({"base": f"tw_{vid}", "platform": "twitch", "streamer": ch, "title": e.get("title"),
                          "url": f"https://www.twitch.tv/videos/{vid}", "page": f"https://www.twitch.tv/videos/{vid}",
                          "duration": e.get("duration") or 0, "prio": 10 ** 9 if ch in src.get("story_twitch", []) else 0})
+    try:
+        have = {v["base"] for v in pool}
+        pool += [v for v in twitch_category() if v["base"] not in have]
+    except Exception as e:  # noqa: BLE001
+        print(f"twitch категория GTA VI: {e}")
     for v in pool:                                     # сюжет/100%/без комментариев в названии эфира - первыми
         v["prio"] = v["prio"] * (3 if STORY.search(v.get("title") or "") else 1)
     return sorted(pool, key=lambda v: v["prio"], reverse=True)
