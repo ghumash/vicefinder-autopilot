@@ -58,8 +58,14 @@
   {
    "src": "src/a.mp4",
    "start": 46,
-   "end": 48,
+   "end": 47.3,
    "until": "fridge"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 45.5,
+   "until": "both"
   }
  ],
  "cover": {
