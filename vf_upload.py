@@ -21,7 +21,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-from vf_stock import DAY_CAP, ET, STOCK_DAYS, stock  # noqa: F401 - запас и лимит дня, общие с редактором
+from vf_stock import DAY_CAP, ET, STOCK_DAYS, published_times, stock  # noqa: F401 - запас и лимит дня, общие с редактором
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -88,6 +88,13 @@ def scheduled(yt) -> list:
 def on_channel(yt, title: str) -> dict | None:
     """Ролик с таким же названием уже есть на канале (любой статус) - второй раз не загружаем (Тигран 2026-11-26)."""
     return next((v for v in channel_videos(yt) if v["snippet"]["title"].strip().lower() == title.strip().lower()), None)
+
+
+def with_local(taken: list, jobs: Path = Path(__file__).resolve().parent / "jobs") -> list:
+    """Слоты из YouTube + из jobs/*/published.json. YouTube отдаёт publishAt только что загруженного ролика не сразу:
+    2026-12-16 publish.yml грузил 3 ролика подряд (каждый - отдельный запуск vf_upload.py), все трое увидели слот
+    свободным - вышли в одну минуту, а 17 декабря стало 6 роликов при лимите 3."""
+    return taken + [t for t in published_times(jobs) if not any(abs((t - x).total_seconds()) < 60 for x in taken)]
 
 
 def free_slot(taken: list, after: datetime) -> datetime:
@@ -221,7 +228,7 @@ def main():
     if a.cmd == "thumb":  # облако: обложка ролику через 20+ мин после загрузки; ошибка - код 1, повтор в следующий запуск
         set_thumb(yt, a.folder, Path(a.file))
         return print(f"ok: обложка {a.folder}")
-    taken = [] if a.dry else scheduled(yt)
+    taken = [] if a.dry else with_local(scheduled(yt))
     if a.cmd == "stock":    # облако: health/stock.json - редактор не делает новое, когда запас полон
         st = stock(taken)
         Path(a.folder or "health/stock.json").write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
