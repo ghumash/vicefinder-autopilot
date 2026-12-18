@@ -3,11 +3,38 @@
  "accounts": {
   "youtube": {
    "subscriberCount": 27,
-   "viewCount": 108025,
-   "videoCount": 113
+   "viewCount": 111416,
+   "videoCount": 114
   }
  },
  "youtube": [
+  {
+   "id": "2wXyIPecumA",
+   "title": "Free Luxury Watch in GTA 6 (Park Apartments, VCIA)",
+   "published": "2026-12-20T02:00:00Z",
+   "privacy": "private",
+   "views_public": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "ev9iUxnFz2c",
+   "title": "Free Bugatti on a Trailer in GTA 6 (Boone Speedway)",
+   "published": "2026-12-19T21:00:00Z",
+   "privacy": "private",
+   "views_public": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "4HJ0MpwvE1s",
+   "title": "Gold Vectre in GTA 6 (Waning Sands Garage)",
+   "published": "2026-12-18T04:00:14Z",
+   "privacy": "public",
+   "views_public": 855,
+   "likes": 17,
+   "comments": 0
+  },
   {
    "id": "YCmY_ZxOeQ4",
    "title": "Leroy Rook Gold Card in GTA 6 (Belville Closet Safe)",
@@ -18,20 +45,11 @@
    "comments": 0
   },
   {
-   "id": "4HJ0MpwvE1s",
-   "title": "Gold Vectre in GTA 6 (Waning Sands Garage)",
-   "published": "2026-12-18T04:00:00Z",
-   "privacy": "private",
-   "views_public": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "j-Ukcb3CVbs",
    "title": "Shipwreck Loot in GTA 6 (Featherstone Islands Flamingos)",
    "published": "2026-12-17T21:00:14Z",
    "privacy": "public",
-   "views_public": 874,
+   "views_public": 903,
    "likes": 6,
    "comments": 0
   },
@@ -40,7 +58,7 @@
    "title": "Locked Street Blazer Garage in GTA 6 (Moreau Fire Pit)",
    "published": "2026-12-17T21:00:03Z",
    "privacy": "public",
-   "views_public": 814,
+   "views_public": 852,
    "likes": 5,
    "comments": 0
   },
@@ -49,8 +67,8 @@
    "title": "Busted Cheater Rebel in GTA 6 (Port Gellhorn Couple)",
    "published": "2026-12-17T21:00:03Z",
    "privacy": "public",
-   "views_public": 769,
-   "likes": 6,
+   "views_public": 776,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -58,7 +76,7 @@
    "title": "Hyde Island Hunt in GTA 6 (Legendary Sniper, $20K)",
    "published": "2026-12-17T16:00:30Z",
    "privacy": "public",
-   "views_public": 1051,
+   "views_public": 1059,
    "likes": 13,
    "comments": 0
   },
@@ -67,7 +85,7 @@
    "title": "Giorgio's Zorrusso in GTA 6 (Penthouse Helipad Trick)",
    "published": "2026-12-17T16:00:00Z",
    "privacy": "public",
-   "views_public": 1059,
+   "views_public": 1069,
    "likes": 4,
    "comments": 0
   },
@@ -103,7 +121,7 @@
    "title": "Hardtop Comet S2 in GTA 6 (Porsche GT3 RS Location)",
    "published": "2026-12-17T02:00:09Z",
    "privacy": "public",
-   "views_public": 989,
+   "views_public": 1002,
    "likes": 4,
    "comments": 0
   },
@@ -112,8 +130,8 @@
    "title": "9.9 Speed Car in GTA 6 (Fathom FR36 Location)",
    "published": "2026-12-16T21:00:32Z",
    "privacy": "public",
-   "views_public": 1062,
-   "likes": 6,
+   "views_public": 1218,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -121,7 +139,7 @@
    "title": "Where to Find the White Alligator in GTA 6 (Leaf Links Golf Course)",
    "published": "2026-12-16T16:00:38Z",
    "privacy": "public",
-   "views_public": 1072,
+   "views_public": 1081,
    "likes": 7,
    "comments": 0
   },
@@ -130,7 +148,7 @@
    "title": "Mount Hailes Club Safe Code in GTA 6 ($10,000 Cash)",
    "published": "2026-12-16T02:00:25Z",
    "privacy": "public",
-   "views_public": 1205,
+   "views_public": 1255,
    "likes": 8,
    "comments": 1
   },
@@ -139,7 +157,7 @@
    "title": "How to Rob a Jewelry Store With Manure in GTA 6 (No Cops)",
    "published": "2026-12-15T21:00:26Z",
    "privacy": "public",
-   "views_public": 1039,
+   "views_public": 1040,
    "likes": 6,
    "comments": 0
   },
@@ -166,7 +184,7 @@
    "title": "How to Get the Tourist's Camera in GTA 6 (Ocean Beach Docks)",
    "published": "2026-12-15T02:00:04Z",
    "privacy": "public",
-   "views_public": 1109,
+   "views_public": 1112,
    "likes": 8,
    "comments": 0
   },
@@ -175,7 +193,7 @@
    "title": "How to Hunt the Mutated Crab in GTA 6 ($20K From Bret)",
    "published": "2026-12-14T21:00:25Z",
    "privacy": "public",
-   "views_public": 1114,
+   "views_public": 1123,
    "likes": 8,
    "comments": 0
   },
@@ -184,7 +202,7 @@
    "title": "Where to Find a Free Luxury Watch in GTA 6 (Vice Beach Dog)",
    "published": "2026-12-14T16:00:19Z",
    "privacy": "public",
-   "views_public": 990,
+   "views_public": 991,
    "likes": 4,
    "comments": 0
   },
@@ -193,7 +211,7 @@
    "title": "Where to Find Nancy's Crawler in GTA 6 (Garage Code)",
    "published": "2026-12-13T22:00:40Z",
    "privacy": "public",
-   "views_public": 1017,
+   "views_public": 1019,
    "likes": 4,
    "comments": 0
   },
@@ -202,7 +220,7 @@
    "title": "Spiderweb Coquette Location in GTA 6 (Key Lento Code)",
    "published": "2026-12-13T22:00:27Z",
    "privacy": "public",
-   "views_public": 1025,
+   "views_public": 1027,
    "likes": 1,
    "comments": 0
   },
@@ -211,7 +229,7 @@
    "title": "Where to Find the '74 Vamos in GTA 6 (Grayson Code)",
    "published": "2026-12-13T22:00:16Z",
    "privacy": "public",
-   "views_public": 1267,
+   "views_public": 1274,
    "likes": 8,
    "comments": 0
   },
@@ -220,7 +238,7 @@
    "title": "Chameleon Elegy Location in GTA 6 (Ocean Beach, Midnight)",
    "published": "2026-12-13T16:00:35Z",
    "privacy": "public",
-   "views_public": 306,
+   "views_public": 307,
    "likes": 2,
    "comments": 0
   },
@@ -229,7 +247,7 @@
    "title": "Black Widow Emerus Location in GTA 6 (Port Vice City)",
    "published": "2026-12-13T16:00:23Z",
    "privacy": "public",
-   "views_public": 86,
+   "views_public": 92,
    "likes": 0,
    "comments": 0
   },
@@ -256,7 +274,7 @@
    "title": "Where to Find the Dominator GT in GTA 6 (Catalan Key Garage)",
    "published": "2026-12-12T21:00:33Z",
    "privacy": "public",
-   "views_public": 88,
+   "views_public": 103,
    "likes": 1,
    "comments": 0
   },
@@ -292,7 +310,7 @@
    "title": "How to Get the Luchador Mask in GTA 6 (Hamlet Wrestler)",
    "published": "2026-12-11T21:00:16Z",
    "privacy": "public",
-   "views_public": 1020,
+   "views_public": 1022,
    "likes": 7,
    "comments": 0
   },
@@ -337,7 +355,7 @@
    "title": "Where to Find Vanessa's Pink Growler in GTA 6 (La Perle)",
    "published": "2026-12-11T01:00:04Z",
    "privacy": "public",
-   "views_public": 1734,
+   "views_public": 1801,
    "likes": 10,
    "comments": 0
   },
@@ -355,7 +373,7 @@
    "title": "How to Get Lucia's Secret Bunny Pajamas in GTA 6 (Freddie's Bunker)",
    "published": "2026-12-10T22:00:13Z",
    "privacy": "public",
-   "views_public": 24,
+   "views_public": 27,
    "likes": 0,
    "comments": 0
   },
@@ -400,7 +418,7 @@
    "title": "Where to Find the Free Underwater Truck in GTA 6 (Port Gellhorn)",
    "published": "2026-12-10T04:00:11Z",
    "privacy": "public",
-   "views_public": 84,
+   "views_public": 87,
    "likes": 1,
    "comments": 0
   },
@@ -409,7 +427,7 @@
    "title": "Where to Find the Mamba GT Wrecks in GTA 6 (Wyman's Cars)",
    "published": "2026-12-09T22:00:35Z",
    "privacy": "public",
-   "views_public": 239,
+   "views_public": 240,
    "likes": 2,
    "comments": 0
   },
@@ -418,7 +436,7 @@
    "title": "Where to Find a Penthouse Luxury Watch in GTA 6 (Vice Beach)",
    "published": "2026-12-09T22:00:33Z",
    "privacy": "public",
-   "views_public": 1856,
+   "views_public": 1911,
    "likes": 16,
    "comments": 0
   },
@@ -427,8 +445,17 @@
    "title": "How to Get the Free Testarossa in GTA 6 (1010 Garage Code)",
    "published": "2026-12-09T22:00:27Z",
    "privacy": "public",
-   "views_public": 461,
+   "views_public": 465,
    "likes": 5,
+   "comments": 0
+  },
+  {
+   "id": "5giSbWTbbWY",
+   "title": "How to Trigger a Hurricane in GTA 6 (Freddie's Bunker)",
+   "published": "2026-12-09T16:00:32Z",
+   "privacy": "public",
+   "views_public": 11,
+   "likes": 0,
    "comments": 0
   },
   {
@@ -445,16 +472,7 @@
    "title": "Where to Find One-Eyed Willy's Mod Shop in GTA 6",
    "published": "2026-12-09T16:00:27Z",
    "privacy": "public",
-   "views_public": 28,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "NJdTVVrS2T8",
-   "title": "Where to Find the Copperheads W-14 Rifle in GTA 6 (Millport)",
-   "published": "2026-12-09T16:00:03Z",
-   "privacy": "public",
-   "views_public": 16,
+   "views_public": 38,
    "likes": 0,
    "comments": 0
   },
@@ -490,7 +508,7 @@
    "title": "Where to Find a Free Muscle Car in GTA 6 (Frogswater Barn)",
    "published": "2026-12-07T21:00:13Z",
    "privacy": "public",
-   "views_public": 762,
+   "views_public": 764,
    "likes": 7,
    "comments": 0
   },
@@ -499,7 +517,7 @@
    "title": "Where to Find the Pink Cadillac in GTA 6 (Cotton Candy Devanity)",
    "published": "2026-12-07T21:00:12Z",
    "privacy": "public",
-   "views_public": 611,
+   "views_public": 620,
    "likes": 5,
    "comments": 0
   },
@@ -508,7 +526,7 @@
    "title": "Where to Find the Rusty Corvette in GTA 6 (La Perle)",
    "published": "2026-12-07T16:00:23Z",
    "privacy": "public",
-   "views_public": 37,
+   "views_public": 38,
    "likes": 1,
    "comments": 0
   },
@@ -526,7 +544,7 @@
    "title": "Midlife Crisis VF5 Location in GTA 6 (Legendary SMG)",
    "published": "2026-12-07T01:00:36Z",
    "privacy": "public",
-   "views_public": 352,
+   "views_public": 354,
    "likes": 4,
    "comments": 0
   },
@@ -535,7 +553,7 @@
    "title": "Where to Find the Cuban Hermes in GTA 6 (Draper Island)",
    "published": "2026-12-06T22:00:04Z",
    "privacy": "public",
-   "views_public": 329,
+   "views_public": 330,
    "likes": 2,
    "comments": 0
   },
@@ -544,7 +562,7 @@
    "title": "Where to Find the Applesauce Bobcat in GTA 6 (Garage Code)",
    "published": "2026-12-06T21:00:37Z",
    "privacy": "public",
-   "views_public": 49,
+   "views_public": 50,
    "likes": 0,
    "comments": 0
   },
@@ -643,7 +661,7 @@
    "title": "How to Rob an Armored Truck in GTA 6 (Yasmani's Tip)",
    "published": "2026-12-04T18:00:07Z",
    "privacy": "public",
-   "views_public": 1317,
+   "views_public": 1321,
    "likes": 9,
    "comments": 0
   },
@@ -652,7 +670,7 @@
    "title": "Where to Find the Black Eagle Rifle in GTA 6 (Balsero)",
    "published": "2026-12-04T17:00:04Z",
    "privacy": "public",
-   "views_public": 1133,
+   "views_public": 1135,
    "likes": 18,
    "comments": 0
   },
@@ -670,7 +688,7 @@
    "title": "How to Remove Red Trackers in GTA 6 (Randy's Mamba GT)",
    "published": "2026-12-04T15:00:26Z",
    "privacy": "public",
-   "views_public": 1162,
+   "views_public": 1163,
    "likes": 5,
    "comments": 1
   },
@@ -679,7 +697,7 @@
    "title": "How to Unlock Underglow in GTA 6 (Neon Lights)",
    "published": "2026-12-04T14:00:27Z",
    "privacy": "public",
-   "views_public": 1358,
+   "views_public": 1363,
    "likes": 11,
    "comments": 0
   },
@@ -697,7 +715,7 @@
    "title": "Where to Customize Your Supercar in GTA 6 (Euroform)",
    "published": "2026-12-02T14:00:07Z",
    "privacy": "public",
-   "views_public": 1246,
+   "views_public": 1247,
    "likes": 7,
    "comments": 0
   },
@@ -706,7 +724,7 @@
    "title": "How to Invite Your Partner to a Robbery in GTA 6",
    "published": "2026-12-02T01:00:26Z",
    "privacy": "public",
-   "views_public": 1190,
+   "views_public": 1191,
    "likes": 6,
    "comments": 0
   },
@@ -724,8 +742,8 @@
    "title": "How to Meet Randy in GTA 6 (Car Service, Chapter 3)",
    "published": "2026-12-01T19:00:25Z",
    "privacy": "public",
-   "views_public": 7318,
-   "likes": 61,
+   "views_public": 7561,
+   "likes": 62,
    "comments": 0
   },
   {
@@ -742,7 +760,7 @@
    "title": "Where to Sell Stolen Jewelry in GTA 6 (Best Fence)",
    "published": "2026-12-01T17:00:00Z",
    "privacy": "public",
-   "views_public": 5390,
+   "views_public": 5426,
    "likes": 50,
    "comments": 1
   },
@@ -760,7 +778,7 @@
    "title": "How to Use the Snap Gun in GTA 6 (Lockpick Doors)",
    "published": "2026-12-01T15:00:23Z",
    "privacy": "public",
-   "views_public": 4948,
+   "views_public": 5009,
    "likes": 20,
    "comments": 1
   },
@@ -823,7 +841,7 @@
    "title": "GTA 6 Casa de Empeno Safe Code (Pawn Shop Job)",
    "published": "2026-11-30T15:00:15Z",
    "privacy": "public",
-   "views_public": 1046,
+   "views_public": 1050,
    "likes": 4,
    "comments": 0
   },
@@ -850,7 +868,7 @@
    "title": "Where to Find No Flusher Tags in GTA 6 (Ocean Beach)",
    "published": "2026-11-30T01:00:05Z",
    "privacy": "public",
-   "views_public": 1557,
+   "views_public": 1566,
    "likes": 17,
    "comments": 0
   },
@@ -886,7 +904,7 @@
    "title": "GTA 6 Donovan Banks Safe Code (Jewelry Job, Clean Getaway)",
    "published": "2026-11-29T17:00:29Z",
    "privacy": "public",
-   "views_public": 1879,
+   "views_public": 1883,
    "likes": 10,
    "comments": 0
   },
@@ -913,7 +931,7 @@
    "title": "GTA 6 Thrax Garage Code (No Flusher Tags Quest)",
    "published": "2026-11-29T14:00:19Z",
    "privacy": "public",
-   "views_public": 1569,
+   "views_public": 1570,
    "likes": 18,
    "comments": 0
   },
@@ -922,7 +940,7 @@
    "title": "How to Unlock the Key Cloner in GTA 6 (Randy's Mission)",
    "published": "2026-11-29T04:00:29Z",
    "privacy": "public",
-   "views_public": 2962,
+   "views_public": 2969,
    "likes": 24,
    "comments": 0
   },
@@ -931,7 +949,7 @@
    "title": "How to Get the Snap Gun in GTA 6 (Yasmani's Shop)",
    "published": "2026-11-29T03:00:02Z",
    "privacy": "public",
-   "views_public": 1396,
+   "views_public": 1399,
    "likes": 15,
    "comments": 1
   },
@@ -1057,7 +1075,7 @@
    "title": "GTA 6 Tactical Outfit Location (Armor, Boots)",
    "published": "2026-11-26T01:00:28Z",
    "privacy": "public",
-   "views_public": 2026,
+   "views_public": 2027,
    "likes": 13,
    "comments": 0
   },
@@ -1081,7 +1099,7 @@
    "url": "https://www.instagram.com/reel/DhEOaXkiIEE/",
    "folder": "vf_116_bustedrebel",
    "published": "2026-12-17T22:13:53+0000",
-   "views": 145,
+   "views": 147,
    "likes": 1,
    "comments": 0
   },
@@ -1090,7 +1108,7 @@
    "url": "https://www.instagram.com/reel/DhEK1EwiDwI/",
    "folder": "vf_115_shipwreck",
    "published": "2026-12-17T21:42:44+0000",
-   "views": 1212,
+   "views": 1215,
    "likes": 21,
    "comments": 0
   },
@@ -1099,7 +1117,7 @@
    "url": "https://www.instagram.com/reel/DhEHPquCHwY/",
    "folder": "vf_114_streetblazer",
    "published": "2026-12-17T21:11:24+0000",
-   "views": 139,
+   "views": 145,
    "likes": 3,
    "comments": 0
   },
@@ -1117,8 +1135,8 @@
    "url": "https://www.instagram.com/reel/DhDnHVotpNf/",
    "folder": "vf_112_giorgiozorrusso",
    "published": "2026-12-17T16:30:37+0000",
-   "views": 901,
-   "likes": 28,
+   "views": 1185,
+   "likes": 33,
    "comments": 0
   },
   {
@@ -1135,7 +1153,7 @@
    "url": "https://www.instagram.com/reel/DhBhgzZhGwO/",
    "folder": "vf_110_fathomfr36",
    "published": "2026-12-16T21:03:11+0000",
-   "views": 130,
+   "views": 131,
    "likes": 0,
    "comments": 0
   },
@@ -1144,7 +1162,7 @@
    "url": "https://www.instagram.com/reel/DhBMET-Sf0v/",
    "folder": "vf_109_whitegator",
    "published": "2026-12-16T17:55:47+0000",
-   "views": 1693,
+   "views": 1697,
    "likes": 31,
    "comments": 0
   },
@@ -1153,7 +1171,7 @@
    "url": "https://www.instagram.com/reel/Dg_lqjXz-rv/",
    "folder": "vf_108_hailesclub",
    "published": "2026-12-16T03:01:01+0000",
-   "views": 171,
+   "views": 172,
    "likes": 3,
    "comments": 0
   },
@@ -1180,7 +1198,7 @@
    "url": "https://www.instagram.com/reel/Dg9EpI-obr3/",
    "folder": "vf_99_touristcamera",
    "published": "2026-12-15T03:33:58+0000",
-   "views": 1670,
+   "views": 1672,
    "likes": 19,
    "comments": 0
   },
@@ -1198,7 +1216,7 @@
    "url": "https://www.instagram.com/reel/Dg8t2ypp_Fn/",
    "folder": "vf_97_crabhunt",
    "published": "2026-12-15T00:14:50+0000",
-   "views": 143,
+   "views": 144,
    "likes": 2,
    "comments": 0
   },
@@ -1225,7 +1243,7 @@
    "url": "https://www.instagram.com/reel/Dg8Fa43hlBA/",
    "folder": "vf_103_vamos",
    "published": "2026-12-14T18:21:30+0000",
-   "views": 185,
+   "views": 187,
    "likes": 1,
    "comments": 0
   },
@@ -1243,7 +1261,7 @@
    "url": "https://www.instagram.com/reel/Dg7ynB-h0i-/",
    "folder": "vf_95_mallrob",
    "published": "2026-12-14T15:37:10+0000",
-   "views": 1513,
+   "views": 1514,
    "likes": 22,
    "comments": 0
   },
@@ -1270,7 +1288,7 @@
    "url": "https://www.instagram.com/reel/Dg6WHW0M0if/",
    "folder": "vf_92_getawaytune",
    "published": "2026-12-14T02:08:54+0000",
-   "views": 2463,
+   "views": 2467,
    "likes": 21,
    "comments": 0
   },
@@ -1351,7 +1369,7 @@
    "url": "https://www.instagram.com/reel/Dg36d92xOWN/",
    "folder": "vf_88_iguanas",
    "published": "2026-12-13T03:28:50+0000",
-   "views": 1547,
+   "views": 1560,
    "likes": 21,
    "comments": 0
   },
@@ -1378,7 +1396,7 @@
    "url": "https://www.instagram.com/reel/Dg3j5Y-Amlc/",
    "folder": "vf_84_bunnypj",
    "published": "2026-12-13T00:11:36+0000",
-   "views": 1446,
+   "views": 1451,
    "likes": 11,
    "comments": 0
   },
@@ -1396,7 +1414,7 @@
    "url": "https://www.instagram.com/reel/Dg3ErjOBbMc/",
    "folder": "vf_71_jugular",
    "published": "2026-12-12T19:38:50+0000",
-   "views": 185,
+   "views": 186,
    "likes": 2,
    "comments": 0
   },
@@ -1441,7 +1459,7 @@
    "url": "https://www.instagram.com/reel/Dg1VhhIi23J/",
    "folder": "vf_77_testarossa",
    "published": "2026-12-12T03:27:36+0000",
-   "views": 183,
+   "views": 185,
    "likes": 4,
    "comments": 0
   },
@@ -1468,8 +1486,8 @@
    "url": "https://www.instagram.com/reel/Dg0-7kkMyls/",
    "folder": "vf_68_oneeyedwilly",
    "published": "2026-12-12T00:10:15+0000",
-   "views": 3083,
-   "likes": 27,
+   "views": 3181,
+   "likes": 28,
    "comments": 0
   },
   {
@@ -1495,7 +1513,7 @@
    "url": "https://www.instagram.com/reel/Dg0WZOgpKjH/",
    "folder": "vf_64_kalaga",
    "published": "2026-12-11T18:15:54+0000",
-   "views": 1504,
+   "views": 1505,
    "likes": 25,
    "comments": 0
   },
@@ -1505,7 +1523,7 @@
    "folder": "vf_60_cypher",
    "published": "2026-12-11T16:53:46+0000",
    "views": 1262,
-   "likes": 37,
+   "likes": 36,
    "comments": 0
   },
   {
@@ -1549,7 +1567,7 @@
    "url": "https://www.instagram.com/reel/DgyeDCvpsGb/",
    "folder": "vf_62_midlife",
    "published": "2026-12-11T00:44:18+0000",
-   "views": 1766,
+   "views": 1770,
    "likes": 32,
    "comments": 0
   },
@@ -1594,7 +1612,7 @@
    "url": "https://www.instagram.com/reel/Dgxn_C8vKl9/",
    "folder": "vf_53_contender",
    "published": "2026-12-10T16:51:52+0000",
-   "views": 1564,
+   "views": 1567,
    "likes": 36,
    "comments": 0
   },
@@ -1630,7 +1648,7 @@
    "url": "https://www.instagram.com/reel/DgwCQRQobkp/",
    "folder": "vf_47_bunkertank",
    "published": "2026-12-10T02:02:57+0000",
-   "views": 160,
+   "views": 161,
    "likes": 0,
    "comments": 0
   },
@@ -1639,7 +1657,7 @@
    "url": "https://www.instagram.com/reel/Dgv5IAyhOYk/",
    "folder": "vf_46_gloves",
    "published": "2026-12-10T00:43:11+0000",
-   "views": 3050,
+   "views": 3053,
    "likes": 40,
    "comments": 0
   },
@@ -1648,7 +1666,7 @@
    "url": "https://www.instagram.com/reel/Dgv03_NwuSn/",
    "folder": "vf_45_armoredtruck",
    "published": "2026-12-10T00:06:02+0000",
-   "views": 1616,
+   "views": 1617,
    "likes": 13,
    "comments": 0
   },
@@ -1666,7 +1684,7 @@
    "url": "https://www.instagram.com/reel/DgvVpKStLK1/",
    "folder": "vf_42_redtracker",
    "published": "2026-12-09T19:33:07+0000",
-   "views": 1618,
+   "views": 1622,
    "likes": 16,
    "comments": 0
   },
@@ -1684,7 +1702,7 @@
    "url": "https://www.instagram.com/reel/DgvDDjdNi7V/",
    "folder": "vf_40_parachute",
    "published": "2026-12-09T16:50:41+0000",
-   "views": 391,
+   "views": 394,
    "likes": 2,
    "comments": 0
   },
@@ -1738,7 +1756,7 @@
    "url": "https://www.instagram.com/reel/DgtP4OQpc_r/",
    "folder": "vf_34_sellfence",
    "published": "2026-12-09T00:04:14+0000",
-   "views": 1618,
+   "views": 1619,
    "likes": 15,
    "comments": 0
   },
@@ -1756,7 +1774,7 @@
    "url": "https://www.instagram.com/reel/DgswsZtArYa/",
    "folder": "vf_30_snapuse",
    "published": "2026-12-08T19:31:44+0000",
-   "views": 1700,
+   "views": 1701,
    "likes": 8,
    "comments": 0
   },
@@ -1810,7 +1828,7 @@
    "url": "https://www.instagram.com/reel/DgqxA62TFjY/",
    "folder": "vf_25_garagetrick",
    "published": "2026-12-08T00:56:07+0000",
-   "views": 1448,
+   "views": 1449,
    "likes": 31,
    "comments": 0
   },
@@ -1819,7 +1837,7 @@
    "url": "https://www.instagram.com/reel/DgqnuXPhZ9v/",
    "folder": "vf_24_pawnsafe",
    "published": "2026-12-07T23:34:57+0000",
-   "views": 1658,
+   "views": 1666,
    "likes": 11,
    "comments": 0
   },
@@ -1828,7 +1846,7 @@
    "url": "https://www.instagram.com/reel/Dgqeb_1h4n3/",
    "folder": "vf_23_thraxgate",
    "published": "2026-12-07T22:13:45+0000",
-   "views": 1670,
+   "views": 1674,
    "likes": 16,
    "comments": 0
   },
@@ -1846,7 +1864,7 @@
    "url": "https://www.instagram.com/reel/DgqLtu7NZZy/",
    "folder": "vf_21_noflushertags",
    "published": "2026-12-07T19:30:10+0000",
-   "views": 1935,
+   "views": 1947,
    "likes": 19,
    "comments": 0
   },
@@ -1909,7 +1927,7 @@
    "url": "https://www.instagram.com/reel/DgoCmwkhAjl/",
    "folder": "vf_14_noflusher",
    "published": "2026-12-06T23:32:05+0000",
-   "views": 3831,
+   "views": 3832,
    "likes": 46,
    "comments": 0
   },
@@ -2071,7 +2089,7 @@
    "url": "https://www.instagram.com/reel/DgjMS8wpwLf/",
    "folder": "vf_49_scuba",
    "published": "2026-12-05T02:20:34+0000",
-   "views": 3304,
+   "views": 3329,
    "likes": 13,
    "comments": 0
   },
