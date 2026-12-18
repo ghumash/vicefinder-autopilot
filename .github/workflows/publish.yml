@@ -7,7 +7,8 @@
 # cover_yt.jpg - через 20+ мин после загрузки (сразу YouTube её теряет) -> jobs/<папка>/thumb.txt; лимит обложек - повтор.
 # Новая обложка (Тигран 2026-12-17: ключевой момент ролика вместо карты): jobs/<папка>/thumb_redo.txt - cover.jpg и
 # cover_yt.jpg из jobs/<папка>/ уходят в релиз, вышедшему ролику - и на YouTube; не больше 12 за запуск (постепенно,
-# квота YouTube), после успеха thumb_redo.txt убирается.
+# квота YouTube), после успеха thumb_redo.txt убирается. YouTube пускает ~10 обложек в сутки: сначала новые ролики,
+# потом замены; первый отказ - стоп до следующего часа (2026-12-18).
 name: publish
 on:
   schedule:
@@ -59,16 +60,7 @@ jobs:
             printf '{"youtube": "%s", "at": "%s", "uploaded": "%s"}\n' "$vid" "$at" "$(date -u +%FT%TZ)" > "$d/published.json"
           done
           python -X utf8 vf_upload.py stock health/stock.json || true   # запас для редактора: полон (2+ дня вперёд) - новое не делает
-          mkdir -p work; redo=0
-          for r in jobs/*/thumb_redo.txt; do            # новые обложки (и ещё не вышедшим - для будущей выкладки)
-            [ -f "$r" ] || continue; d=$(dirname "$r"); f=$(basename "$d")
-            [ $redo -lt 12 ] || break; redo=$((redo + 1))
-            cp "$d/cover.jpg" "work/${f}_cover.jpg"; cp "$d/cover_yt.jpg" "work/${f}_cover_yt.jpg"
-            gh release upload clips "work/${f}_cover.jpg" "work/${f}_cover_yt.jpg" --clobber || continue
-            if [ ! -f "$d/published.json" ]; then rm "$r"; continue; fi
-            vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$d/published.json")
-            python -X utf8 vf_upload.py thumb "$vid" --file "work/${f}_cover_yt.jpg" && date -u +%FT%TZ > "$d/thumb.txt" && rm "$r" || true
-          done
+          mkdir -p work
           for p in jobs/*/published.json; do
             [ -f "$p" ] || continue; d=$(dirname "$p"); f=$(basename "$d"); [ -f "$d/thumb.txt" ] && continue
             vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$p")
@@ -76,6 +68,17 @@ jobs:
             [ -n "$vid" ] || continue; [ $(( $(date +%s) - $(date -d "$up" +%s) )) -ge 1200 ] || continue
             gh release download clips -p "${f}_cover_yt.jpg" -O "work/${f}_cover_yt.jpg" --clobber || continue
             python -X utf8 vf_upload.py thumb "$vid" --file "work/${f}_cover_yt.jpg" && date -u +%FT%TZ > "$d/thumb.txt" || true
+          done
+          mkdir -p work; redo=0
+          for r in jobs/*/thumb_redo.txt; do            # новые обложки (и ещё не вышедшим - для будущей выкладки)
+            [ -f "$r" ] || continue; d=$(dirname "$r"); f=$(basename "$d")
+            [ $redo -lt 12 ] || break; redo=$((redo + 1))   # YouTube: ~10 новых обложек в сутки (uploadRateLimitExceeded)
+            cp "$d/cover.jpg" "work/${f}_cover.jpg"; cp "$d/cover_yt.jpg" "work/${f}_cover_yt.jpg"
+            gh release upload clips "work/${f}_cover.jpg" "work/${f}_cover_yt.jpg" --clobber || continue
+            if [ ! -f "$d/published.json" ]; then rm "$r"; continue; fi
+            vid=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('youtube',''))" "$d/published.json")
+            python -X utf8 vf_upload.py thumb "$vid" --file "work/${f}_cover_yt.jpg" || break   # лимит - до следующего запуска
+            date -u +%FT%TZ > "$d/thumb.txt"; rm "$r"
           done
       - name: save
         run: |
