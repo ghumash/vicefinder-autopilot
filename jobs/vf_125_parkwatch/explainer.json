@@ -1,0 +1,74 @@
+{
+ "hook": "Free *luxury watch* spot",
+ "title": "Free Luxury Watch in GTA 6 (Park Apartments, VCIA)",
+ "script": "Where to find a free luxury watch in GTA 6. Go here. Park Apartments, beside Vice City airport. Climb to the top floor and open the door with your snap gun. In the bedroom, a Crowex watch is waiting. Grab it. A collectible card is on top of the fridge. Walk out with both.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18224017786352080.mp4",
+   "game": "0,650,1080,1270"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "until": "watch"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3550,
+    4560
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "until": "floor"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "until": "gun"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "bedroom"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 42,
+   "until": "waiting"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "until": "fridge"
+  }
+ ],
+ "cover": {
+  "text": "FREE *WATCH*",
+  "badge": "PARK APARTMENTS",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 43
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DhEuqphIVgZ/"
+}

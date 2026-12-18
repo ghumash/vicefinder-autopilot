@@ -1,0 +1,74 @@
+{
+ "hook": "Free *Bugatti* on a trailer",
+ "title": "Free Bugatti on a Trailer in GTA 6 (Boone Speedway)",
+ "script": "Where to find a free Bugatti in GTA 6. Go here. Boone Speedway in Hamlet. In the dirt lot by the south entrance, a Thrax sits on a car trailer. Bring a key cloner, it has an advanced tracker. No Thrax? Save, reload, and check again. Register it for a hundred thousand dollars once Randy unlocks advanced trackers.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17914938615657777.mp4",
+   "game": "0,600,1080,1320"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "Bugatti"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3200,
+    5490
+   ],
+   "until": "In"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "until": "entrance"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14,
+   "until": "trailer"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "until": "cloner"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "again"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65,
+   "end": 68,
+   "until": "trackers"
+  }
+ ],
+ "cover": {
+  "text": "FREE *BUGATTI*",
+  "badge": "HAMLET TRAILER",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 10
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/Dg8cwWpxwvh/"
+}
