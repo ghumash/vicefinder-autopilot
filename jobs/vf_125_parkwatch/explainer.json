@@ -57,14 +57,14 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 46,
-   "end": 47.3,
+   "start": 45.6,
+   "end": 46.6,
    "until": "fridge"
   },
   {
    "src": "src/a.mp4",
-   "start": 44,
-   "end": 45.5,
+   "start": 43.2,
+   "end": 45.2,
    "until": "both"
   }
  ],
