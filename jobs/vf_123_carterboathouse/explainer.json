@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Easy *Boathouse* loot",
+ "title": "Carter Mining Boathouse Loot in GTA 6 (Bonanza Safe Code)",
+ "script": "Where to find the Carter Mining Boathouse loot in GTA 6. Go here, to Bonanza, in northern Lummox County. Take out the guards on the pier, then enter by the side door facing the water. Grab the cocaine inside. Read the green sticky note on the table, it shows your safe code. Open the safe in the corner. Then check the boat in the back slip. A stash bag sits on deck.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18128911214294220.mp4",
+   "game": "0,850,1080,1070"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 26.5,
+   "end": 28.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2780,
+    1110
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21.5,
+   "end": 23.5,
+   "x": 960,
+   "until": "enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28.5,
+   "end": 30.5,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "x": 960,
+   "until": "Read"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 38.5,
+   "end": 40.5,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50.5,
+   "end": 52.5,
+   "x": 960,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55,
+   "x": 960,
+   "until": "deck"
+  }
+ ],
+ "cover": {
+  "text": "EASY *BOATHOUSE* LOOT",
+  "badge": "BONANZA SAFE CODE",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 28
+  }
+ },
+ "credit": "Gameplay: @itzzdday (Instagram) - https://www.instagram.com/reel/Dg0mVdzyP3j/"
+}
