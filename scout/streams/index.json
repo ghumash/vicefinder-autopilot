@@ -238,23 +238,33 @@
   "at": "2026-12-18T17:54:13+00:00"
  },
  "tw_2960629441": {
-  "until": 21600,
+  "until": 22479,
   "platform": "twitch",
   "streamer": "stormfall33",
   "title": "WE BACK IN VICE CITY | GTA 6 [CHAPTER 4] !pobox",
   "url": "https://www.twitch.tv/videos/2960629441",
   "page": "https://www.twitch.tv/videos/2960629441",
   "duration": 22479,
-  "at": "2026-12-19T14:30:15+00:00"
+  "at": "2026-12-19T18:45:20+00:00"
  },
  "tw_2961377093": {
-  "until": 18000,
+  "until": 19800,
   "platform": "twitch",
   "streamer": "stormfall33",
   "title": "GTA 6 CHAPTER 4 HEIST ➡ trying POE 2 1.0 | IRL later w/ @esfandtv",
   "url": "https://www.twitch.tv/videos/2961377093",
   "page": "https://www.twitch.tv/videos/2961377093",
   "duration": 21968,
-  "at": "2026-12-19T14:30:33+00:00"
+  "at": "2026-12-19T18:46:11+00:00"
+ },
+ "tw_2957258545": {
+  "until": 921,
+  "platform": "twitch",
+  "streamer": "flight23white",
+  "title": "yo",
+  "url": "https://www.twitch.tv/videos/2957258545",
+  "page": "https://www.twitch.tv/videos/2957258545",
+  "duration": 15864,
+  "at": "2026-12-19T18:46:27+00:00"
  }
 }
