@@ -1,0 +1,80 @@
+{
+ "hook": "Rare *Jubilee* in GTA 6",
+ "title": "Diamond Jubilee Location in GTA 6 (Leaf Links Mansion)",
+ "script": "Where to find the Diamond Jubilee in GTA 6. Go here. Leaf Links, the big mansion. Take out the guard outside, so the alarm stays quiet. Push the sound system away from the garage door. The custom Jubilee is parked inside. You need a key cloner. Clone the key, drive out, and register it at a Pay and Spray.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18018824753993408.mp4",
+   "game": "0,640,1080,1280"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "until": "Jubilee"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4480,
+    3300
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "until": "quiet"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "until": "door"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "until": "inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "until": "cloner"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "until": "key"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 73,
+   "end": 75,
+   "until": "Spray"
+  }
+ ],
+ "cover": {
+  "text": "RARE *JUBILEE*",
+  "badge": "LEAF LINKS",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 43
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhDTz53xkGw/"
+}

@@ -1,0 +1,80 @@
+{
+ "hook": "Secret *Safe* in Ambrosia",
+ "title": "Ambrosia Wash House Safe Code in GTA 6 (62412)",
+ "script": "How to open the secret safe in Ambrosia in GTA 6. Go here. Just east of town, a dog barks inside the old wash house. The door is barricaded, so climb the ladder and drop in through the roof. A collectible card sits on the shelf. The safe code is under it: six two four one two. Inside, cash and valuables.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18088500998709539.mp4",
+   "game": "0,400,1080,1160"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64,
+   "until": "safe"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3020,
+    2720
+   ],
+   "until": "Just"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "until": "house"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "until": "barricaded"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "until": "roof"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 57,
+   "until": "shelf"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59,
+   "end": 61,
+   "until": "two"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65,
+   "end": 67,
+   "until": "valuables"
+  }
+ ],
+ "cover": {
+  "text": "SAFE *62412*",
+  "badge": "AMBROSIA",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 62
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhF2nDAIwYz/"
+}

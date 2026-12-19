@@ -1,0 +1,74 @@
+{
+ "hook": "Free *Rancher* truck spot",
+ "title": "Where to Find the Flower Powered Rancher in GTA 6",
+ "script": "Where to find the Flower Powered Rancher in GTA 6. Go here. Kalaga Reservoir. Right by the lake sits an abandoned farmhouse. Inside, bags of weed and a yellow box of cash. Then check the barn next to it. The Rancher is parked inside with a custom livery. It's a standout, so register it at a Pay and Spray.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18088500998709539.mp4",
+   "game": "0,400,1080,1160"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35,
+   "until": "Rancher"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3180,
+    1740
+   ],
+   "until": "Right"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 6,
+   "end": 8,
+   "until": "farmhouse"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "until": "cash"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "until": "it"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 32,
+   "until": "livery"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "Spray"
+  }
+ ],
+ "cover": {
+  "text": "FLOWER *RANCHER*",
+  "badge": "KALAGA RESERVOIR",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 33
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhF2nDAIwYz/"
+}
