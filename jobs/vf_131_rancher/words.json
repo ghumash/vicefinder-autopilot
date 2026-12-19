@@ -75,16 +75,16 @@
   {
    "word": "Right",
    "start": 4.58,
-   "end": 4.84
+   "end": 4.86
   },
   {
    "word": "by",
-   "start": 4.84,
-   "end": 5.04
+   "start": 4.86,
+   "end": 5.02
   },
   {
    "word": "the",
-   "start": 5.04,
+   "start": 5.02,
    "end": 5.18
   },
   {
@@ -95,11 +95,11 @@
   {
    "word": "sits",
    "start": 5.34,
-   "end": 5.6
+   "end": 5.62
   },
   {
    "word": "an",
-   "start": 5.6,
+   "start": 5.62,
    "end": 5.74
   },
   {
@@ -110,21 +110,21 @@
   {
    "word": "farmhouse.",
    "start": 6.16,
-   "end": 7.06
+   "end": 7.02
   },
   {
    "word": "Inside,",
    "start": 6.98,
-   "end": 7.58
+   "end": 7.62
   },
   {
    "word": "bags",
-   "start": 7.58,
-   "end": 7.94
+   "start": 7.62,
+   "end": 7.92
   },
   {
    "word": "of",
-   "start": 7.94,
+   "start": 7.92,
    "end": 8.08
   },
   {
@@ -160,11 +160,11 @@
   {
    "word": "cash.",
    "start": 9.34,
-   "end": 9.92
+   "end": 9.9
   },
   {
    "word": "Then",
-   "start": 9.64,
+   "start": 9.8,
    "end": 10.04
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "word": "The",
-   "start": 11.12,
+   "start": 11.24,
    "end": 11.4
   },
   {
@@ -215,11 +215,11 @@
   {
    "word": "parked",
    "start": 11.86,
-   "end": 12.16
+   "end": 12.18
   },
   {
    "word": "inside",
-   "start": 12.16,
+   "start": 12.18,
    "end": 12.64
   },
   {
@@ -235,31 +235,31 @@
   {
    "word": "custom",
    "start": 12.92,
-   "end": 13.26
+   "end": 13.24
   },
   {
    "word": "livery.",
-   "start": 13.26,
+   "start": 13.24,
    "end": 13.78
   },
   {
    "word": "It's",
-   "start": 13.74,
+   "start": 13.72,
    "end": 13.98
   },
   {
    "word": "a",
    "start": 13.98,
-   "end": 14.06
+   "end": 14.04
   },
   {
    "word": "standout,",
-   "start": 14.06,
-   "end": 14.52
+   "start": 14.04,
+   "end": 14.5
   },
   {
    "word": "so",
-   "start": 14.52,
+   "start": 14.5,
    "end": 14.72
   },
   {
@@ -275,27 +275,27 @@
   {
    "word": "at",
    "start": 15.38,
-   "end": 15.5
+   "end": 15.48
   },
   {
    "word": "a",
-   "start": 15.5,
+   "start": 15.48,
    "end": 15.58
   },
   {
    "word": "Pay",
    "start": 15.58,
-   "end": 15.82
+   "end": 15.8
   },
   {
    "word": "and",
-   "start": 15.82,
-   "end": 16.02
+   "start": 15.8,
+   "end": 16
   },
   {
    "word": "Spray.",
-   "start": 16.02,
-   "end": 16.48
+   "start": 16,
+   "end": 16.92
   }
  ]
 }
