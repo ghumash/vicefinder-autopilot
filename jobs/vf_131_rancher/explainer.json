@@ -20,7 +20,7 @@
   {
    "src": "src/a.mp4",
    "start": 33,
-   "end": 35,
+   "end": 34.5,
    "until": "Rancher"
   },
   {
@@ -63,8 +63,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 27,
-   "end": 29,
+   "start": 34.5,
+   "end": 35.7,
    "until": "Spray"
   }
  ],
