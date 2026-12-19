@@ -124,3 +124,5 @@
 | vf_122_leroyrook | Leroy Rook Gold Card in GTA 6 (Belville Closet Safe) | 2026-12-19 11:00 | youtube.com/shorts/YCmY_ZxOeQ4 |
 | vf_124_trailerthrax | Free Bugatti on a Trailer in GTA 6 (Boone Speedway) | 2026-12-19 16:00 | youtube.com/shorts/ev9iUxnFz2c |
 | vf_125_parkwatch | Free Luxury Watch in GTA 6 (Park Apartments, VCIA) | 2026-12-19 21:00 | youtube.com/shorts/2wXyIPecumA |
+| vf_129_jubilee | Diamond Jubilee Location in GTA 6 (Leaf Links Mansion) | 2026-12-20 11:00 | youtube.com/shorts/xZ4q-kl9vnk |
+| vf_130_washhouse | Ambrosia Wash House Safe Code in GTA 6 (62412) | 2026-12-20 16:00 | youtube.com/shorts/ylguZ_DzAyw |
