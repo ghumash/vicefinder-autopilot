@@ -53,12 +53,18 @@
    "src": "src/a.mp4",
    "start": 30,
    "end": 32,
+   "until": "inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32,
+   "end": 33,
    "until": "livery"
   },
   {
    "src": "src/a.mp4",
    "start": 35,
-   "end": 37,
+   "end": 36,
    "until": "Spray"
   }
  ],
@@ -67,7 +73,7 @@
   "badge": "KALAGA RESERVOIR",
   "key": {
    "src": "src/a.mp4",
-   "t": 33
+   "t": 31
   }
  },
  "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhF2nDAIwYz/"
