@@ -1,0 +1,301 @@
+{
+ "key": "26126e096297",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "word": "find",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": "the",
+   "start": 0.34,
+   "end": 0.46
+  },
+  {
+   "word": "Diamond",
+   "start": 0.46,
+   "end": 0.84
+  },
+  {
+   "word": "Jubilee",
+   "start": 0.84,
+   "end": 1.28
+  },
+  {
+   "word": "in",
+   "start": 1.28,
+   "end": 1.52
+  },
+  {
+   "word": "GTA",
+   "start": 1.52,
+   "end": 2.08
+  },
+  {
+   "word": "6.",
+   "start": 2.08,
+   "end": 2.7
+  },
+  {
+   "word": "Go",
+   "start": 2.6,
+   "end": 2.84
+  },
+  {
+   "word": "here.",
+   "start": 2.84,
+   "end": 3.16
+  },
+  {
+   "word": "Leaf",
+   "start": 3.24,
+   "end": 3.44
+  },
+  {
+   "word": "Links,",
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "word": "the",
+   "start": 3.76,
+   "end": 3.9
+  },
+  {
+   "word": "big",
+   "start": 3.9,
+   "end": 4.06
+  },
+  {
+   "word": "mansion.",
+   "start": 4.06,
+   "end": 4.72
+  },
+  {
+   "word": "Take",
+   "start": 4.56,
+   "end": 4.8
+  },
+  {
+   "word": "out",
+   "start": 4.8,
+   "end": 4.96
+  },
+  {
+   "word": "the",
+   "start": 4.96,
+   "end": 5.06
+  },
+  {
+   "word": "guard",
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "word": "outside,",
+   "start": 5.28,
+   "end": 5.64
+  },
+  {
+   "word": "so",
+   "start": 5.64,
+   "end": 5.96
+  },
+  {
+   "word": "the",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "word": "alarm",
+   "start": 6.08,
+   "end": 6.44
+  },
+  {
+   "word": "stays",
+   "start": 6.44,
+   "end": 6.76
+  },
+  {
+   "word": "quiet.",
+   "start": 6.76,
+   "end": 7.34
+  },
+  {
+   "word": "Push",
+   "start": 7.28,
+   "end": 7.48
+  },
+  {
+   "word": "the",
+   "start": 7.48,
+   "end": 7.66
+  },
+  {
+   "word": "sound",
+   "start": 7.66,
+   "end": 7.92
+  },
+  {
+   "word": "system",
+   "start": 7.92,
+   "end": 8.22
+  },
+  {
+   "word": "away",
+   "start": 8.22,
+   "end": 8.5
+  },
+  {
+   "word": "from",
+   "start": 8.5,
+   "end": 8.72
+  },
+  {
+   "word": "the",
+   "start": 8.72,
+   "end": 8.84
+  },
+  {
+   "word": "garage",
+   "start": 8.84,
+   "end": 9.06
+  },
+  {
+   "word": "door.",
+   "start": 9.06,
+   "end": 9.64
+  },
+  {
+   "word": "The",
+   "start": 9.62,
+   "end": 9.84
+  },
+  {
+   "word": "custom",
+   "start": 9.84,
+   "end": 10.12
+  },
+  {
+   "word": "Jubilee",
+   "start": 10.12,
+   "end": 10.56
+  },
+  {
+   "word": "is",
+   "start": 10.56,
+   "end": 10.74
+  },
+  {
+   "word": "parked",
+   "start": 10.74,
+   "end": 11
+  },
+  {
+   "word": "inside.",
+   "start": 11,
+   "end": 11.66
+  },
+  {
+   "word": "You",
+   "start": 11.24,
+   "end": 11.86
+  },
+  {
+   "word": "need",
+   "start": 11.86,
+   "end": 11.96
+  },
+  {
+   "word": "a",
+   "start": 11.96,
+   "end": 12.08
+  },
+  {
+   "word": "key",
+   "start": 12.08,
+   "end": 12.24
+  },
+  {
+   "word": "cloner.",
+   "start": 12.24,
+   "end": 12.74
+  },
+  {
+   "word": "Clone",
+   "start": 12.72,
+   "end": 12.98
+  },
+  {
+   "word": "the",
+   "start": 12.98,
+   "end": 13.18
+  },
+  {
+   "word": "key,",
+   "start": 13.18,
+   "end": 13.52
+  },
+  {
+   "word": "drive",
+   "start": 13.52,
+   "end": 13.84
+  },
+  {
+   "word": "out,",
+   "start": 13.84,
+   "end": 14.2
+  },
+  {
+   "word": "and",
+   "start": 14.2,
+   "end": 14.26
+  },
+  {
+   "word": "register",
+   "start": 14.26,
+   "end": 14.64
+  },
+  {
+   "word": "it",
+   "start": 14.64,
+   "end": 14.84
+  },
+  {
+   "word": "at",
+   "start": 14.84,
+   "end": 14.94
+  },
+  {
+   "word": "a",
+   "start": 14.94,
+   "end": 15
+  },
+  {
+   "word": "Pay",
+   "start": 15,
+   "end": 15.18
+  },
+  {
+   "word": "and",
+   "start": 15.18,
+   "end": 15.36
+  },
+  {
+   "word": "Spray.",
+   "start": 15.36,
+   "end": 15.84
+  }
+ ]
+}

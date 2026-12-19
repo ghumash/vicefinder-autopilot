@@ -1,0 +1,311 @@
+{
+ "key": "5b023bfe1438",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "word": "open",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "word": "the",
+   "start": 0.42,
+   "end": 0.58
+  },
+  {
+   "word": "secret",
+   "start": 0.58,
+   "end": 0.9
+  },
+  {
+   "word": "safe",
+   "start": 0.9,
+   "end": 1.22
+  },
+  {
+   "word": "in",
+   "start": 1.22,
+   "end": 1.4
+  },
+  {
+   "word": "Ambrosia",
+   "start": 1.4,
+   "end": 1.88
+  },
+  {
+   "word": "in",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "word": "GTA",
+   "start": 2.08,
+   "end": 2.62
+  },
+  {
+   "word": "6.",
+   "start": 2.62,
+   "end": 3.16
+  },
+  {
+   "word": "Go",
+   "start": 2.8,
+   "end": 3.28
+  },
+  {
+   "word": "here.",
+   "start": 3.28,
+   "end": 3.6
+  },
+  {
+   "word": "Just",
+   "start": 3.3,
+   "end": 3.88
+  },
+  {
+   "word": "east",
+   "start": 3.88,
+   "end": 4.06
+  },
+  {
+   "word": "of",
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "word": "town,",
+   "start": 4.2,
+   "end": 4.58
+  },
+  {
+   "word": "a",
+   "start": 4.58,
+   "end": 4.7
+  },
+  {
+   "word": "dog",
+   "start": 4.7,
+   "end": 5.02
+  },
+  {
+   "word": "barks",
+   "start": 5.02,
+   "end": 5.4
+  },
+  {
+   "word": "inside",
+   "start": 5.4,
+   "end": 5.7
+  },
+  {
+   "word": "the",
+   "start": 5.7,
+   "end": 5.86
+  },
+  {
+   "word": "old",
+   "start": 5.86,
+   "end": 6
+  },
+  {
+   "word": "wash",
+   "start": 6,
+   "end": 6.3
+  },
+  {
+   "word": "house.",
+   "start": 6.3,
+   "end": 6.7
+  },
+  {
+   "word": "The",
+   "start": 6.64,
+   "end": 6.84
+  },
+  {
+   "word": "door",
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "word": "is",
+   "start": 7.04,
+   "end": 7.18
+  },
+  {
+   "word": "barricaded,",
+   "start": 7.18,
+   "end": 7.76
+  },
+  {
+   "word": "so",
+   "start": 7.76,
+   "end": 7.98
+  },
+  {
+   "word": "climb",
+   "start": 7.98,
+   "end": 8.24
+  },
+  {
+   "word": "the",
+   "start": 8.24,
+   "end": 8.42
+  },
+  {
+   "word": "ladder",
+   "start": 8.42,
+   "end": 8.66
+  },
+  {
+   "word": "and",
+   "start": 8.66,
+   "end": 8.9
+  },
+  {
+   "word": "drop",
+   "start": 8.9,
+   "end": 9.12
+  },
+  {
+   "word": "in",
+   "start": 9.12,
+   "end": 9.34
+  },
+  {
+   "word": "through",
+   "start": 9.34,
+   "end": 9.5
+  },
+  {
+   "word": "the",
+   "start": 9.5,
+   "end": 9.62
+  },
+  {
+   "word": "roof.",
+   "start": 9.62,
+   "end": 9.96
+  },
+  {
+   "word": "A",
+   "start": 9.92,
+   "end": 10.08
+  },
+  {
+   "word": "collectible",
+   "start": 10.08,
+   "end": 10.54
+  },
+  {
+   "word": "card",
+   "start": 10.54,
+   "end": 10.9
+  },
+  {
+   "word": "sits",
+   "start": 10.9,
+   "end": 11.2
+  },
+  {
+   "word": "on",
+   "start": 11.2,
+   "end": 11.34
+  },
+  {
+   "word": "the",
+   "start": 11.34,
+   "end": 11.46
+  },
+  {
+   "word": "shelf.",
+   "start": 11.46,
+   "end": 11.84
+  },
+  {
+   "word": "The",
+   "start": 11.78,
+   "end": 11.94
+  },
+  {
+   "word": "safe",
+   "start": 11.94,
+   "end": 12.16
+  },
+  {
+   "word": "code",
+   "start": 12.16,
+   "end": 12.44
+  },
+  {
+   "word": "is",
+   "start": 12.44,
+   "end": 12.58
+  },
+  {
+   "word": "under",
+   "start": 12.58,
+   "end": 12.78
+  },
+  {
+   "word": "it:",
+   "start": 12.78,
+   "end": 13.06
+  },
+  {
+   "word": "six",
+   "start": 13.06,
+   "end": 13.307
+  },
+  {
+   "word": "two",
+   "start": 13.307,
+   "end": 13.554
+  },
+  {
+   "word": "four",
+   "start": 13.554,
+   "end": 13.884
+  },
+  {
+   "word": "one",
+   "start": 13.884,
+   "end": 14.131
+  },
+  {
+   "word": "two.",
+   "start": 14.131,
+   "end": 14.46
+  },
+  {
+   "word": "Inside,",
+   "start": 14.46,
+   "end": 15.2
+  },
+  {
+   "word": "cash",
+   "start": 15.2,
+   "end": 15.52
+  },
+  {
+   "word": "and",
+   "start": 15.52,
+   "end": 15.7
+  },
+  {
+   "word": "valuables.",
+   "start": 15.7,
+   "end": 16.84
+  }
+ ]
+}
