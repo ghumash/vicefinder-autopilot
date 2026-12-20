@@ -1,0 +1,47 @@
+[2.2] Oh, shit.
+[2.9] Hold on.
+[5.5] Robbery operator.
+[6.0] You drove a criminal to this old building and overheard him talking
+[8.2] about a safe.
+[13.0] I don't have any weapons.
+[13.9] I need a car.
+[14.8] I'll do this later.
+[16.3] That's cool, though.
+[17.9] All right.
+[18.1] Stay on task.
+[26.4] It's in the front of your car?
+[28.1] I don't think anything's left in the front of the car, man.
+[34.5] I'm not getting my hands under there.
+[43.9] Let's do it in another car.
+[44.8] I'll come back later.
+[46.2] That's cool, though.
+[47.7] I need gas.
+[52.1] And...
+[53.5] Okay.
+[53.9] What's that over there?
+[58.8] I could just call and get this repaired.
+[62.0] Alright, let me stay on task.
+[64.9] Alright, I'm actually kind of up here now, though.
+[67.6] I want this key cloner.
+[75.2] I was waiting for the...
+[76.2] What was the police or whatever?
+[93.0] I'm driving erratically.
+[94.1] I agree.
+[94.3] I'm driving erratically.
+[95.1] I think I can get there this way, too.
+[109.6] Yeah, I can.
+[113.1] This thing is fucked up.
+[114.0] Hey, well, at least it got us this far.
+[122.6] That break just did not work very well.
+[129.7] This thing moves, though.
+[131.3] I remember this thing moving.
+[147.0] How did I...
+[146.9] I'm so far away still.
+[149.4] How is I this far away?
+[152.6] The mirror is gone, man.
+[158.4] I think I'm dumping this car.
+[159.1] It's becoming a liability.
+[161.1] The car is becoming a liability.
+[170.6] Ooh.
+[171.4] I almost just spilled the whole thing.
+[173.9] I'm not going to get out of here.
