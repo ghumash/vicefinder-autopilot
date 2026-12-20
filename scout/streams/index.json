@@ -248,23 +248,33 @@
   "at": "2026-12-19T18:45:20+00:00"
  },
  "tw_2961377093": {
-  "until": 21600,
+  "until": 21968,
   "platform": "twitch",
   "streamer": "stormfall33",
   "title": "GTA 6 CHAPTER 4 HEIST ➡ trying POE 2 1.0 | IRL later w/ @esfandtv",
   "url": "https://www.twitch.tv/videos/2961377093",
   "page": "https://www.twitch.tv/videos/2961377093",
   "duration": 21968,
-  "at": "2026-12-19T23:20:40+00:00"
+  "at": "2026-12-20T02:12:34+00:00"
  },
  "tw_2957258545": {
-  "until": 2721,
+  "until": 4521,
   "platform": "twitch",
   "streamer": "flight23white",
   "title": "yo",
   "url": "https://www.twitch.tv/videos/2957258545",
   "page": "https://www.twitch.tv/videos/2957258545",
   "duration": 15864,
-  "at": "2026-12-19T23:22:13+00:00"
+  "at": "2026-12-20T02:13:16+00:00"
+ },
+ "tw_2960443448": {
+  "until": 1432,
+  "platform": "twitch",
+  "streamer": "jerma985",
+  "title": "Steal Car - Thief",
+  "url": "https://www.twitch.tv/videos/2960443448",
+  "page": "https://www.twitch.tv/videos/2960443448",
+  "duration": 24758,
+  "at": "2026-12-20T02:13:42+00:00"
  }
 }
