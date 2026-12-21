@@ -1,0 +1,6 @@
+[0.0] Thank you.
+[30.0] I'm going to go.
+[60.0] Thank you.
+[70.3] I'm going to go.
+[100.3] Come on.
+[130.3] Thank you.
