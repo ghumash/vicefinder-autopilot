@@ -1,0 +1,34 @@
+[20.8] I'm going to go to the next episode.
+[30.3] I am Domestibot.
+[31.3] Domestibot lives to serve.
+[32.4] Domestibot lives to bring you a snack.
+[34.0] Domestibot lives to light your cigars.
+[35.5] Internal diagnostics indicate that arms and wheels are no longer functional.
+[38.5] Domestibot lives to do things it cannot do.
+[42.9] Aw, your name's me.
+[44.5] It's a shame they turned out.
+[45.9] Domestibot is trash.
+[47.3] Domestibot must clean a...
+[48.5] Domestibot is made from bullet-resistant...
+[49.9] Aw, I mean, you still talk pretty well.
+[52.7] Talking is not one of the four directives.
+[54.4] Directive 1.
+[55.1] Serve the owner's house.
+[55.9] Unable to execute.
+[56.9] Directive 1.
+[57.4] Directive 2.
+[58.2] Protect the cleaning implements.
+[59.4] Unable to execute.
+[60.3] Directive 2.
+[60.8] Directive 3.
+[61.5] Uphold the clean floor.
+[62.7] Unable to execute.
+[63.8] Directive 3.
+[64.2] Directive 4.
+[65.1] Classify.
+[65.7] Demestibot will wait to execute.
+[66.9] Directive 4.
+[67.7] Thank you for talking to Demestibot.
+[68.9] Conversation simulation terminated.
+[73.5] Drive offline.
+[74.4] All modes.
