@@ -1,0 +1,5 @@
+[0.0] Oh Thank you.
+[60.0] I'm sorry.
+[68.4] Thank you.
+[98.4] Oh, no.
+[128.4] Thank you.
