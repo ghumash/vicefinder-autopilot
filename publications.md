@@ -127,3 +127,4 @@
 | vf_129_jubilee | Diamond Jubilee Location in GTA 6 (Leaf Links Mansion) | 2026-12-20 11:00 | youtube.com/shorts/xZ4q-kl9vnk |
 | vf_130_washhouse | Ambrosia Wash House Safe Code in GTA 6 (62412) | 2026-12-20 16:00 | youtube.com/shorts/ylguZ_DzAyw |
 | vf_131_rancher | Where to Find the Flower Powered Rancher in GTA 6 | 2026-12-20 21:00 | youtube.com/shorts/LawjHVFcqas |
+| vf_133_tequestarifle | Free Legendary Rifle in GTA 6 (Cockroach Xtreme, Tequesta) | 2026-12-22 09:00 | youtube.com/shorts/p4uFeYKiohg |
