@@ -1,0 +1,80 @@
+{
+ "hook": "Steal *Dante's Vitello*",
+ "title": "How to Steal Dante's Vitello in GTA 6 (Starfish Island)",
+ "script": "How to steal Dante's Vitello in GTA 6. Go here. It is in a mansion on Starfish Island. Take out the guards so the police are not called. Break into the garage with a key cloner. It has an advanced tracker, so register it at a Pay and Spray for forty three thousand dollars.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18124283785767929.mp4",
+   "game": "0,660,1080,1260"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "6"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4515,
+    4050
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "until": "out"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "until": "so"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "until": "Break"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "until": "with"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "until": "dollars"
+  }
+ ],
+ "cover": {
+  "text": "STEAL *DANTE'S VITELLO*",
+  "badge": "STARFISH ISLAND",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 33
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhK0qL9Rr6-/"
+}

@@ -1,0 +1,86 @@
+{
+ "hook": "Fastest *superbike* in GTA 6",
+ "title": "Fastest Superbike in GTA 6 (Burnished Alvino Location)",
+ "script": "How to find the Burnished Alvino bike in GTA 6. Go here. It is in a mansion on Starfish Island. Take out the two guards at the gate. Then enter the garage on the left. The bike is alarmed, but it has no tracker and needs no key cloner. Register it for nine thousand dollars.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17917090506572167.mp4",
+   "game": "0,660,1080,1260"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "bike"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4535,
+    4045
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "until": "two"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "until": "left"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "until": "alarmed"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 24,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "until": "cloner"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "until": "dollars"
+  }
+ ],
+ "cover": {
+  "text": "FASTEST *SUPERBIKE*",
+  "badge": "NO TRACKER",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 20
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhJANomtFUU/"
+}

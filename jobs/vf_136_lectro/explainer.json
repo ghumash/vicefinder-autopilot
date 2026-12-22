@@ -1,0 +1,80 @@
+{
+ "hook": "Free *bike* in GTA 6",
+ "title": "Emilio's Lectro Bike Location in GTA 6 (No Tracker)",
+ "script": "How to find Emilio's Lectro bike in GTA 6. Go here. It is in Rockridge, Vice City. Head to Emilio's Auto Center and go round the back. Lift the shutter. No snap gun needed. The bike has no tracker and needs no key cloner. Register it for fifty four hundred dollars.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17917090506572167.mp4",
+   "game": "0,660,1080,1260"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 60,
+   "end": 62,
+   "until": "bike"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3830,
+    3950
+   ],
+   "until": "Head"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 58,
+   "until": "Center"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 58,
+   "end": 60,
+   "until": "Lift"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64,
+   "until": "No"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 64,
+   "end": 66,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 68,
+   "end": 70,
+   "until": "dollars"
+  }
+ ],
+ "cover": {
+  "text": "FREE *BIKE*",
+  "badge": "NO TRACKER",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 65
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhJANomtFUU/"
+}
