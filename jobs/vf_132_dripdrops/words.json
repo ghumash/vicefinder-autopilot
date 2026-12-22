@@ -1,5 +1,5 @@
 {
- "key": "f5b9708a7f8f",
+ "key": "8b5fc8f484af",
  "tempo": 1.0,
  "words": [
   {
@@ -10,297 +10,307 @@
   {
    "word": "to",
    "start": 0.1,
-   "end": 0.22
+   "end": 0.2
   },
   {
    "word": "find",
-   "start": 0.22,
-   "end": 0.44
+   "start": 0.2,
+   "end": 0.38
   },
   {
    "word": "the",
-   "start": 0.44,
-   "end": 0.6
+   "start": 0.38,
+   "end": 0.56
   },
   {
    "word": "Drip",
-   "start": 0.6,
-   "end": 0.76
+   "start": 0.56,
+   "end": 0.74
   },
   {
    "word": "Drops",
-   "start": 0.76,
-   "end": 1.08
+   "start": 0.74,
+   "end": 0.96
   },
   {
    "word": "safe",
-   "start": 1.08,
-   "end": 1.38
+   "start": 0.96,
+   "end": 1.28
   },
   {
    "word": "code",
-   "start": 1.38,
-   "end": 1.7
+   "start": 1.28,
+   "end": 1.6
   },
   {
    "word": "in",
-   "start": 1.7,
-   "end": 1.86
+   "start": 1.6,
+   "end": 1.78
   },
   {
    "word": "GTA",
-   "start": 1.86,
-   "end": 2.32
+   "start": 1.78,
+   "end": 2.24
   },
   {
    "word": "6.",
-   "start": 2.32,
-   "end": 2.96
+   "start": 2.24,
+   "end": 2.84
   },
   {
    "word": "Go",
-   "start": 2.6,
-   "end": 3.08
+   "start": 2.42,
+   "end": 2.96
   },
   {
    "word": "here.",
-   "start": 3.08,
-   "end": 3.48
+   "start": 2.96,
+   "end": 3.36
   },
   {
    "word": "It",
-   "start": 3.1,
-   "end": 3.6
+   "start": 2.98,
+   "end": 3.46
   },
   {
    "word": "is",
-   "start": 3.6,
-   "end": 3.74
+   "start": 3.46,
+   "end": 3.6
   },
   {
    "word": "in",
-   "start": 3.74,
-   "end": 3.9
+   "start": 3.6,
+   "end": 3.78
   },
   {
    "word": "La",
-   "start": 3.9,
-   "end": 4.04
+   "start": 3.78,
+   "end": 3.84
   },
   {
    "word": "Perle.",
-   "start": 4.04,
-   "end": 4.5
+   "start": 3.84,
+   "end": 4.24
   },
   {
    "word": "Behind",
-   "start": 4.42,
-   "end": 4.72
+   "start": 4.18,
+   "end": 4.48
   },
   {
    "word": "the",
-   "start": 4.72,
-   "end": 4.9
+   "start": 4.48,
+   "end": 4.66
   },
   {
    "word": "Drip",
-   "start": 4.9,
-   "end": 5.06
+   "start": 4.66,
+   "end": 4.8
   },
   {
    "word": "Drops",
-   "start": 5.06,
-   "end": 5.38
+   "start": 4.8,
+   "end": 5.16
   },
   {
    "word": "clothing",
-   "start": 5.38,
-   "end": 5.74
+   "start": 5.16,
+   "end": 5.48
   },
   {
    "word": "store,",
-   "start": 5.74,
-   "end": 6.22
+   "start": 5.48,
+   "end": 5.96
   },
   {
    "word": "break",
-   "start": 6.22,
-   "end": 6.4
+   "start": 5.96,
+   "end": 6.12
   },
   {
    "word": "open",
-   "start": 6.4,
-   "end": 6.6
+   "start": 6.12,
+   "end": 6.34
   },
   {
    "word": "the",
-   "start": 6.6,
-   "end": 6.74
+   "start": 6.34,
+   "end": 6.46
   },
   {
    "word": "back",
-   "start": 6.74,
-   "end": 6.94
+   "start": 6.46,
+   "end": 6.7
   },
   {
    "word": "door",
-   "start": 6.94,
-   "end": 7.2
+   "start": 6.7,
+   "end": 6.9
   },
   {
    "word": "and",
-   "start": 7.2,
-   "end": 7.36
+   "start": 6.9,
+   "end": 7.06
   },
   {
    "word": "take",
-   "start": 7.36,
-   "end": 7.56
+   "start": 7.06,
+   "end": 7.26
   },
   {
    "word": "down",
-   "start": 7.56,
-   "end": 7.76
+   "start": 7.26,
+   "end": 7.44
   },
   {
    "word": "the",
-   "start": 7.76,
-   "end": 7.92
+   "start": 7.44,
+   "end": 7.6
   },
   {
    "word": "gang",
-   "start": 7.92,
-   "end": 8.08
+   "start": 7.6,
+   "end": 7.76
   },
   {
    "word": "members.",
-   "start": 8.08,
-   "end": 8.68
+   "start": 7.76,
+   "end": 8.34
   },
   {
    "word": "Crack",
-   "start": 8.36,
-   "end": 8.88
+   "start": 7.98,
+   "end": 8.56
   },
   {
    "word": "the",
-   "start": 8.88,
-   "end": 9.02
+   "start": 8.56,
+   "end": 8.72
   },
   {
    "word": "first",
-   "start": 9.02,
-   "end": 9.24
+   "start": 8.72,
+   "end": 8.9
   },
   {
    "word": "safe.",
-   "start": 9.24,
-   "end": 9.64
+   "start": 8.9,
+   "end": 9.28
   },
   {
    "word": "A",
-   "start": 9.26,
-   "end": 9.78
+   "start": 8.92,
+   "end": 9.42
   },
   {
    "word": "note",
-   "start": 9.78,
-   "end": 10
+   "start": 9.42,
+   "end": 9.62
   },
   {
    "word": "inside",
-   "start": 10,
-   "end": 10.42
+   "start": 9.62,
+   "end": 10.04
   },
   {
    "word": "gives",
-   "start": 10.42,
-   "end": 10.72
+   "start": 10.04,
+   "end": 10.34
   },
   {
    "word": "the",
-   "start": 10.72,
-   "end": 10.9
+   "start": 10.34,
+   "end": 10.52
   },
   {
    "word": "second",
-   "start": 10.9,
-   "end": 11.12
+   "start": 10.52,
+   "end": 10.74
   },
   {
    "word": "code.",
-   "start": 11.12,
-   "end": 11.64
+   "start": 10.74,
+   "end": 11.28
   },
   {
    "word": "Cross",
-   "start": 11.58,
-   "end": 11.88
+   "start": 11.2,
+   "end": 11.48
   },
   {
    "word": "to",
-   "start": 11.88,
-   "end": 12.06
+   "start": 11.48,
+   "end": 11.66
   },
   {
    "word": "the",
-   "start": 12.06,
-   "end": 12.18
+   "start": 11.66,
+   "end": 11.76
   },
   {
    "word": "yellow",
-   "start": 12.18,
-   "end": 12.4
+   "start": 11.76,
+   "end": 12
   },
   {
    "word": "apartments,",
-   "start": 12.4,
-   "end": 13.1
+   "start": 12,
+   "end": 12.68
   },
   {
    "word": "room",
-   "start": 13.1,
-   "end": 13.26
+   "start": 12.68,
+   "end": 12.84
   },
   {
    "word": "twelve.",
-   "start": 13.26,
-   "end": 13.84
+   "start": 12.84,
+   "end": 13.46
   },
   {
    "word": "Enter",
-   "start": 13.76,
-   "end": 14.08
+   "start": 13.34,
+   "end": 13.68
   },
   {
    "word": "four",
-   "start": 14.08,
-   "end": 14.4
+   "start": 13.68,
+   "end": 13.984
   },
   {
    "word": "one",
-   "start": 14.4,
-   "end": 14.64
+   "start": 13.984,
+   "end": 14.212
   },
   {
    "word": "two",
-   "start": 14.64,
-   "end": 14.88
+   "start": 14.212,
+   "end": 14.44
   },
   {
    "word": "four.",
-   "start": 14.88,
-   "end": 15.28
+   "start": 14.44,
+   "end": 14.82
   },
   {
    "word": "Cash",
+   "start": 14.74,
+   "end": 15.14
+  },
+  {
+   "word": "and",
    "start": 15.14,
-   "end": 15.54
+   "end": 15.3
+  },
+  {
+   "word": "valuables",
+   "start": 15.3,
+   "end": 15.84
   },
   {
    "word": "inside.",
-   "start": 15.54,
-   "end": 16.62
+   "start": 15.84,
+   "end": 16.92
   }
  ]
 }

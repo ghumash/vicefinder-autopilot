@@ -50,11 +50,11 @@
   {
    "word": "GTA",
    "start": 2.58,
-   "end": 3.14
+   "end": 3.1
   },
   {
    "word": "6.",
-   "start": 3.14,
+   "start": 3.1,
    "end": 3.82
   },
   {
@@ -65,11 +65,11 @@
   {
    "word": "here.",
    "start": 3.96,
-   "end": 4.42
+   "end": 4.4
   },
   {
    "word": "It",
-   "start": 4.32,
+   "start": 4.34,
    "end": 4.54
   },
   {
@@ -120,11 +120,11 @@
   {
    "word": "couch",
    "start": 7.2,
-   "end": 7.5
+   "end": 7.52
   },
   {
    "word": "hanging",
-   "start": 7.5,
+   "start": 7.52,
    "end": 7.8
   },
   {
@@ -140,11 +140,11 @@
   {
    "word": "tree.",
    "start": 8.2,
-   "end": 8.68
+   "end": 8.66
   },
   {
    "word": "Shoot",
-   "start": 8.68,
+   "start": 8.66,
    "end": 8.94
   },
   {
@@ -185,12 +185,12 @@
   {
    "word": "on",
    "start": 10.56,
-   "end": 10.76
+   "end": 10.74
   },
   {
    "word": "it.",
-   "start": 10.76,
-   "end": 10.94
+   "start": 10.74,
+   "end": 10.92
   },
   {
    "word": "A",
@@ -210,11 +210,11 @@
   {
    "word": "revolver",
    "start": 11.8,
-   "end": 12.4
+   "end": 12.38
   },
   {
    "word": "appears.",
-   "start": 12.4,
+   "start": 12.38,
    "end": 13.08
   },
   {

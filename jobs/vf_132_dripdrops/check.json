@@ -1,20 +1,20 @@
 {
- "ok": false,
- "errors": [
-  "7. пик 0.3 дБ, нужно не выше -1"
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "5. кусок исходника показан второй раз: ['15.8 с']"
  ],
- "warnings": [],
  "info": {
-  "duration": 16.6,
-  "wps": 3.61,
+  "duration": 16.9,
+  "wps": 3.66,
   "voice_tempo": 1.0,
-  "lufs": -14.1,
-  "true_peak": 0.3,
+  "lufs": -14.0,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 60,
-   "contrast": 62,
-   "sharp": 347
+   "luma": 62,
+   "contrast": 37,
+   "sharp": 209
   },
   "watermark": {
    "text": "@VICEFINDER",
