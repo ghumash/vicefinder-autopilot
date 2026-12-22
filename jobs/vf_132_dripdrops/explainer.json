@@ -1,7 +1,7 @@
 {
  "hook": "*Drip Drops* safe code",
  "title": "Drip Drops Safe Code in GTA 6 (4124, La Perle)",
- "script": "How to find the Drip Drops safe code in GTA 6. Go here. It is in La Perle, behind the Drip Drops clothing store. Break open the back door and take down the gang members. Crack the first safe. A note inside gives the second code. Cross to the yellow apartments, room twelve. Enter four one two four. Cash inside.",
+ "script": "How to find the Drip Drops safe code in GTA 6. Go here. It is in La Perle. Behind the Drip Drops clothing store, break open the back door and take down the gang members. Crack the first safe. A note inside gives the second code. Cross to the yellow apartments, room twelve. Enter four one two four. Cash inside.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -29,7 +29,7 @@
     3920,
     3665
    ],
-   "until": "Break"
+   "until": "Behind"
   },
   {
    "src": "src/a.mp4",
