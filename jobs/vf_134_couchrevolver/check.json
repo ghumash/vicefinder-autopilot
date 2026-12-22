@@ -1,0 +1,31 @@
+{
+ "ok": false,
+ "errors": [
+  "5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): ['1.7 с (5.1 с)']"
+ ],
+ "warnings": [
+  "5. кусок исходника показан второй раз: ['13.7 с']"
+ ],
+ "info": {
+  "duration": 14.6,
+  "wps": 3.24,
+  "voice_tempo": 1.0,
+  "lufs": -14.1,
+  "true_peak": -1.5,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 111,
+   "contrast": 61,
+   "sharp": 481
+  },
+  "watermark": {
+   "text": "@VICEFINDER",
+   "box": [
+    440,
+    667,
+    640,
+    702
+   ]
+  }
+ }
+}

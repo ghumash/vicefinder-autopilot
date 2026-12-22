@@ -1,0 +1,6 @@
+[0;93m2026-12-22 06:02:27.441424970 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_134_couchrevolver/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_134_couchrevolver/clip.mp4 (14.6 с, слов 46, -14.1 LUFS)
+check vf_134_couchrevolver: ОШИБКИ {'duration': 14.6, 'wps': 3.24, 'voice_tempo': 1.0, 'lufs': -14.1, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 111, 'contrast': 61, 'sharp': 481}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
+  ✗ 5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): ['1.7 с (5.1 с)']
+  ! 5. кусок исходника показан второй раз: ['13.7 с']
