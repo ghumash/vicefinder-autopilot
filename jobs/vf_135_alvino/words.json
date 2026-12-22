@@ -104,7 +104,7 @@
   },
   {
    "word": "Take",
-   "start": 5.7,
+   "start": 5.72,
    "end": 5.96
   },
   {
@@ -175,7 +175,7 @@
   {
    "word": "left.",
    "start": 8.58,
-   "end": 8.94
+   "end": 8.96
   },
   {
    "word": "The",
@@ -260,22 +260,22 @@
   {
    "word": "for",
    "start": 13.2,
-   "end": 13.388
+   "end": 13.385
   },
   {
    "word": "nine",
-   "start": 13.388,
-   "end": 13.638
+   "start": 13.385,
+   "end": 13.632
   },
   {
    "word": "thousand",
-   "start": 13.638,
-   "end": 14.139
+   "start": 13.632,
+   "end": 14.126
   },
   {
    "word": "dollars.",
-   "start": 14.139,
-   "end": 14.64
+   "start": 14.126,
+   "end": 14.62
   }
  ]
 }
