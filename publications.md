@@ -130,3 +130,5 @@
 | vf_133_tequestarifle | Free Legendary Rifle in GTA 6 (Cockroach Xtreme, Tequesta) | 2026-12-22 09:00 | youtube.com/shorts/p4uFeYKiohg |
 | vf_132_dripdrops | Drip Drops Safe Code in GTA 6 (4124, La Perle) | 2026-12-22 10:00 | youtube.com/shorts/p27dA9YRDB0 |
 | vf_134_couchrevolver | Couch Potato Mustang Revolver in GTA 6 (Dunk's Trailer) | 2026-12-22 11:00 | youtube.com/shorts/i_kgz1P7kF8 |
+| vf_135_alvino | Fastest Superbike in GTA 6 (Burnished Alvino Location) | 2026-12-23 11:00 | youtube.com/shorts/ygU4dNoMgy8 |
+| vf_136_lectro | Emilio's Lectro Bike Location in GTA 6 (No Tracker) | 2026-12-23 16:00 | youtube.com/shorts/iw960eUv3BE |
