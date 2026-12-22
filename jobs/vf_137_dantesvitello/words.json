@@ -1,0 +1,276 @@
+{
+ "key": "d04d53908abb",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.22
+  },
+  {
+   "word": "steal",
+   "start": 0.22,
+   "end": 0.46
+  },
+  {
+   "word": "Dante's",
+   "start": 0.46,
+   "end": 1.12
+  },
+  {
+   "word": "Vitello",
+   "start": 1.12,
+   "end": 1.6
+  },
+  {
+   "word": "in",
+   "start": 1.6,
+   "end": 1.86
+  },
+  {
+   "word": "GTA",
+   "start": 1.86,
+   "end": 2.4
+  },
+  {
+   "word": "6.",
+   "start": 2.4,
+   "end": 3
+  },
+  {
+   "word": "Go",
+   "start": 2.56,
+   "end": 3.14
+  },
+  {
+   "word": "here.",
+   "start": 3.14,
+   "end": 3.54
+  },
+  {
+   "word": "It",
+   "start": 3.5,
+   "end": 3.68
+  },
+  {
+   "word": "is",
+   "start": 3.68,
+   "end": 3.8
+  },
+  {
+   "word": "in",
+   "start": 3.8,
+   "end": 3.94
+  },
+  {
+   "word": "a",
+   "start": 3.94,
+   "end": 4
+  },
+  {
+   "word": "mansion",
+   "start": 4,
+   "end": 4.34
+  },
+  {
+   "word": "on",
+   "start": 4.34,
+   "end": 4.62
+  },
+  {
+   "word": "Starfish",
+   "start": 4.62,
+   "end": 5.06
+  },
+  {
+   "word": "Island.",
+   "start": 5.06,
+   "end": 5.68
+  },
+  {
+   "word": "Take",
+   "start": 5.6,
+   "end": 5.84
+  },
+  {
+   "word": "out",
+   "start": 5.84,
+   "end": 5.98
+  },
+  {
+   "word": "the",
+   "start": 5.98,
+   "end": 6.12
+  },
+  {
+   "word": "guards",
+   "start": 6.12,
+   "end": 6.48
+  },
+  {
+   "word": "so",
+   "start": 6.48,
+   "end": 6.64
+  },
+  {
+   "word": "the",
+   "start": 6.64,
+   "end": 6.78
+  },
+  {
+   "word": "police",
+   "start": 6.78,
+   "end": 7.04
+  },
+  {
+   "word": "are",
+   "start": 7.04,
+   "end": 7.2
+  },
+  {
+   "word": "not",
+   "start": 7.2,
+   "end": 7.42
+  },
+  {
+   "word": "called.",
+   "start": 7.42,
+   "end": 7.96
+  },
+  {
+   "word": "Break",
+   "start": 7.94,
+   "end": 8.18
+  },
+  {
+   "word": "into",
+   "start": 8.18,
+   "end": 8.36
+  },
+  {
+   "word": "the",
+   "start": 8.36,
+   "end": 8.48
+  },
+  {
+   "word": "garage",
+   "start": 8.48,
+   "end": 8.76
+  },
+  {
+   "word": "with",
+   "start": 8.76,
+   "end": 9.1
+  },
+  {
+   "word": "a",
+   "start": 9.1,
+   "end": 9.24
+  },
+  {
+   "word": "key",
+   "start": 9.24,
+   "end": 9.38
+  },
+  {
+   "word": "cloner.",
+   "start": 9.38,
+   "end": 9.92
+  },
+  {
+   "word": "It",
+   "start": 9.72,
+   "end": 10.04
+  },
+  {
+   "word": "has",
+   "start": 10.04,
+   "end": 10.18
+  },
+  {
+   "word": "an",
+   "start": 10.18,
+   "end": 10.28
+  },
+  {
+   "word": "advanced",
+   "start": 10.28,
+   "end": 10.68
+  },
+  {
+   "word": "tracker,",
+   "start": 10.68,
+   "end": 11.06
+  },
+  {
+   "word": "so",
+   "start": 11.06,
+   "end": 11.38
+  },
+  {
+   "word": "register",
+   "start": 11.38,
+   "end": 11.82
+  },
+  {
+   "word": "it",
+   "start": 11.82,
+   "end": 12.02
+  },
+  {
+   "word": "at",
+   "start": 12.02,
+   "end": 12.12
+  },
+  {
+   "word": "a",
+   "start": 12.12,
+   "end": 12.2
+  },
+  {
+   "word": "Pay",
+   "start": 12.2,
+   "end": 12.42
+  },
+  {
+   "word": "and",
+   "start": 12.42,
+   "end": 12.64
+  },
+  {
+   "word": "Spray",
+   "start": 12.64,
+   "end": 12.94
+  },
+  {
+   "word": "for",
+   "start": 12.94,
+   "end": 13.122
+  },
+  {
+   "word": "forty",
+   "start": 13.122,
+   "end": 13.426
+  },
+  {
+   "word": "three",
+   "start": 13.426,
+   "end": 13.729
+  },
+  {
+   "word": "thousand",
+   "start": 13.729,
+   "end": 14.214
+  },
+  {
+   "word": "dollars.",
+   "start": 14.214,
+   "end": 14.7
+  }
+ ]
+}
