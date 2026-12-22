@@ -1,5 +1,5 @@
 {
- "key": "6f5fb0b56a9b",
+ "key": "9ca88c880d7b",
  "tempo": 1.0,
  "words": [
   {
@@ -50,31 +50,31 @@
   {
    "word": "GTA",
    "start": 2.58,
-   "end": 3.1
+   "end": 3.14
   },
   {
    "word": "6.",
-   "start": 3.1,
+   "start": 3.14,
    "end": 3.82
   },
   {
    "word": "Go",
-   "start": 3.3,
+   "start": 3.34,
    "end": 3.96
   },
   {
    "word": "here.",
    "start": 3.96,
-   "end": 4.38
+   "end": 4.42
   },
   {
    "word": "It",
    "start": 4.32,
-   "end": 4.52
+   "end": 4.54
   },
   {
    "word": "is",
-   "start": 4.52,
+   "start": 4.54,
    "end": 4.68
   },
   {
@@ -85,152 +85,152 @@
   {
    "word": "Port",
    "start": 4.94,
-   "end": 5.1
+   "end": 5.08
   },
   {
-   "word": "Gellhorn,",
-   "start": 5.1,
-   "end": 5.58
+   "word": "Gellhorn.",
+   "start": 5.08,
+   "end": 5.8
   },
   {
-   "word": "near",
-   "start": 5.58,
-   "end": 5.88
+   "word": "Near",
+   "start": 5.8,
+   "end": 6
   },
   {
    "word": "Dunk's",
-   "start": 5.88,
-   "end": 6.26
+   "start": 6,
+   "end": 6.32
   },
   {
-   "word": "trailer.",
-   "start": 6.26,
-   "end": 6.86
+   "word": "trailer,",
+   "start": 6.32,
+   "end": 7.02
   },
   {
-   "word": "Find",
-   "start": 6.82,
-   "end": 7.22
+   "word": "find",
+   "start": 6.34,
+   "end": 7.06
   },
   {
    "word": "the",
-   "start": 7.22,
-   "end": 7.36
+   "start": 7.06,
+   "end": 7.2
   },
   {
    "word": "couch",
-   "start": 7.36,
-   "end": 7.68
+   "start": 7.2,
+   "end": 7.5
   },
   {
    "word": "hanging",
-   "start": 7.68,
-   "end": 7.94
+   "start": 7.5,
+   "end": 7.8
   },
   {
    "word": "from",
-   "start": 7.94,
-   "end": 8.2
+   "start": 7.8,
+   "end": 8.06
   },
   {
    "word": "the",
-   "start": 8.2,
-   "end": 8.34
+   "start": 8.06,
+   "end": 8.2
   },
   {
    "word": "tree.",
-   "start": 8.34,
-   "end": 8.82
+   "start": 8.2,
+   "end": 8.68
   },
   {
    "word": "Shoot",
-   "start": 8.82,
-   "end": 9.06
+   "start": 8.68,
+   "end": 8.94
   },
   {
    "word": "it",
-   "start": 9.06,
-   "end": 9.22
+   "start": 8.94,
+   "end": 9.12
   },
   {
    "word": "down.",
-   "start": 9.22,
-   "end": 9.74
+   "start": 9.12,
+   "end": 9.62
   },
   {
    "word": "Then",
-   "start": 9.74,
-   "end": 9.86
+   "start": 9.62,
+   "end": 9.74
   },
   {
    "word": "walk",
-   "start": 9.86,
-   "end": 10.1
+   "start": 9.74,
+   "end": 9.96
   },
   {
    "word": "up",
-   "start": 10.1,
-   "end": 10.32
+   "start": 9.96,
+   "end": 10.2
   },
   {
    "word": "and",
-   "start": 10.32,
-   "end": 10.46
+   "start": 10.2,
+   "end": 10.34
   },
   {
    "word": "sit",
-   "start": 10.46,
-   "end": 10.66
+   "start": 10.34,
+   "end": 10.56
   },
   {
    "word": "on",
-   "start": 10.66,
-   "end": 10.86
+   "start": 10.56,
+   "end": 10.76
   },
   {
    "word": "it.",
-   "start": 10.86,
-   "end": 11.04
+   "start": 10.76,
+   "end": 10.94
   },
   {
    "word": "A",
-   "start": 11.04,
-   "end": 11.22
+   "start": 10.92,
+   "end": 11.1
   },
   {
    "word": "free",
-   "start": 11.22,
-   "end": 11.4
+   "start": 11.1,
+   "end": 11.28
   },
   {
    "word": "legendary",
-   "start": 11.4,
-   "end": 11.92
+   "start": 11.28,
+   "end": 11.8
   },
   {
    "word": "revolver",
-   "start": 11.92,
-   "end": 12.52
+   "start": 11.8,
+   "end": 12.4
   },
   {
    "word": "appears.",
-   "start": 12.52,
-   "end": 13.2
+   "start": 12.4,
+   "end": 13.08
   },
   {
    "word": "No",
-   "start": 13.1,
-   "end": 13.4
+   "start": 12.58,
+   "end": 13.28
   },
   {
    "word": "fight",
-   "start": 13.4,
-   "end": 13.66
+   "start": 13.28,
+   "end": 13.54
   },
   {
    "word": "needed.",
-   "start": 13.66,
-   "end": 14.18
+   "start": 13.54,
+   "end": 14.06
   }
  ]
 }
