@@ -63,8 +63,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 35,
-   "end": 37,
+   "start": 39,
+   "end": 41,
    "until": "Pay"
   },
   {
@@ -85,7 +85,7 @@
   "badge": "STARFISH ISLAND",
   "key": {
    "src": "src/a.mp4",
-   "t": 57
+   "t": 33
   }
  },
  "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhK0qL9Rr6-/"
