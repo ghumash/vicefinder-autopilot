@@ -13,7 +13,7 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18124283785767929.mp4",
-   "game": "0,660,1080,1260"
+   "game": "0,740,1080,1180"
   }
  ],
  "shots": [
@@ -73,7 +73,7 @@
   "badge": "STARFISH ISLAND",
   "key": {
    "src": "src/a.mp4",
-   "t": 33
+   "t": 57
   }
  },
  "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhK0qL9Rr6-/"
