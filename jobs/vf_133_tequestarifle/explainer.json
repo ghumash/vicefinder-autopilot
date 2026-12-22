@@ -1,0 +1,80 @@
+{
+ "hook": "Free legendary *rifle*",
+ "title": "Free Legendary Rifle in GTA 6 (Cockroach Xtreme, Tequesta)",
+ "script": "How to find a free legendary rifle in GTA 6. Go here. It is in Tequesta, in the Sunrise Motel courtyard. The garage opens easily. Walk in and look behind the stack of toilet paper. That is the Cockroach Xtreme 556 assault rifle. Grab it, plus body armor and a grenade launcher. No fight needed.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18156656269545628.mp4",
+   "game": "0,660,1080,1260"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 57,
+   "end": 59,
+   "until": "rifle"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3900,
+    4680
+   ],
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "until": "courtyard"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 52,
+   "until": "opens"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "until": "paper"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59,
+   "end": 61,
+   "until": "556"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 63,
+   "until": "launcher"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 63,
+   "end": 65,
+   "until": "needed"
+  }
+ ],
+ "cover": {
+  "text": "FREE *LEGENDARY* AR",
+  "badge": "TEQUESTA",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 58
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DhOP8Lmu4uR/"
+}

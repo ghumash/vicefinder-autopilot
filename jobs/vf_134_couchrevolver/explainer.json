@@ -1,0 +1,80 @@
+{
+ "hook": "Free *legendary* revolver",
+ "title": "Couch Potato Mustang Revolver in GTA 6 (Dunk's Trailer)",
+ "script": "How to get the Couch Potato Mustang revolver in GTA 6. Go here. It is in Port Gellhorn, near Dunk's trailer. Find the couch hanging from the tree. Shoot it down. Then walk up and sit on it. A free legendary revolver appears. No fight needed.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18156656269545628.mp4",
+   "game": "0,660,1080,1260"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 100,
+   "end": 102,
+   "until": "revolver"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1780,
+    2860
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 87,
+   "end": 89,
+   "until": "trailer"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 82,
+   "end": 84,
+   "until": "tree"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 85,
+   "end": 87,
+   "until": "down"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 89,
+   "end": 91,
+   "until": "it"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 93,
+   "end": 95,
+   "until": "appears"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 96,
+   "end": 98,
+   "until": "needed"
+  }
+ ],
+ "cover": {
+  "text": "FREE *LEGENDARY* REVOLVER",
+  "badge": "PORT GELLHORN",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 100
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DhOP8Lmu4uR/"
+}
