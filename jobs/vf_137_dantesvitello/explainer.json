@@ -59,12 +59,24 @@
    "src": "src/a.mp4",
    "start": 31,
    "end": 33,
-   "until": "It"
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "Pay"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 42,
+   "end": 44,
+   "until": "forty"
   },
   {
    "src": "src/a.mp4",
    "start": 46,
-   "end": 48,
+   "end": 47.8,
    "until": "dollars"
   }
  ],
