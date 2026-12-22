@@ -25,16 +25,16 @@
   {
    "word": "free",
    "start": 0.52,
-   "end": 0.66
+   "end": 0.68
   },
   {
    "word": "legendary",
-   "start": 0.66,
-   "end": 1.12
+   "start": 0.68,
+   "end": 1.14
   },
   {
    "word": "rifle",
-   "start": 1.12,
+   "start": 1.14,
    "end": 1.56
   },
   {
@@ -54,17 +54,17 @@
   },
   {
    "word": "Go",
-   "start": 2.82,
+   "start": 2.56,
    "end": 3.02
   },
   {
    "word": "here.",
    "start": 3.02,
-   "end": 3.42
+   "end": 3.44
   },
   {
    "word": "It",
-   "start": 3.38,
+   "start": 3.04,
    "end": 3.56
   },
   {
@@ -105,31 +105,31 @@
   {
    "word": "courtyard.",
    "start": 5.52,
-   "end": 6.12
+   "end": 6.16
   },
   {
    "word": "The",
    "start": 6.12,
-   "end": 6.28
+   "end": 6.26
   },
   {
    "word": "garage",
-   "start": 6.28,
-   "end": 6.58
+   "start": 6.26,
+   "end": 6.66
   },
   {
    "word": "opens",
-   "start": 6.58,
-   "end": 7
+   "start": 6.66,
+   "end": 7.02
   },
   {
    "word": "easily.",
-   "start": 7,
+   "start": 7.02,
    "end": 7.72
   },
   {
    "word": "Walk",
-   "start": 7.64,
+   "start": 7.18,
    "end": 7.88
   },
   {
@@ -155,31 +155,31 @@
   {
    "word": "the",
    "start": 8.54,
-   "end": 8.74
+   "end": 8.72
   },
   {
    "word": "stack",
-   "start": 8.74,
+   "start": 8.72,
    "end": 8.9
   },
   {
    "word": "of",
    "start": 8.9,
-   "end": 9.06
+   "end": 9.08
   },
   {
    "word": "toilet",
-   "start": 9.06,
-   "end": 9.32
+   "start": 9.08,
+   "end": 9.34
   },
   {
    "word": "paper.",
-   "start": 9.32,
-   "end": 9.76
+   "start": 9.34,
+   "end": 9.96
   },
   {
    "word": "That",
-   "start": 9.9,
+   "start": 9.7,
    "end": 10.12
   },
   {
@@ -195,16 +195,16 @@
   {
    "word": "Cockroach",
    "start": 10.36,
-   "end": 10.84
+   "end": 10.86
   },
   {
    "word": "Xtreme",
-   "start": 10.84,
-   "end": 11.24
+   "start": 10.86,
+   "end": 11.28
   },
   {
    "word": "556",
-   "start": 11.24,
+   "start": 11.28,
    "end": 12.54
   },
   {
@@ -215,16 +215,16 @@
   {
    "word": "rifle.",
    "start": 12.92,
-   "end": 13.42
+   "end": 13.48
   },
   {
    "word": "Grab",
-   "start": 13.46,
-   "end": 13.7
+   "start": 13.2,
+   "end": 13.72
   },
   {
    "word": "it,",
-   "start": 13.7,
+   "start": 13.72,
    "end": 13.9
   },
   {
@@ -255,27 +255,27 @@
   {
    "word": "grenade",
    "start": 15.08,
-   "end": 15.38
+   "end": 15.42
   },
   {
    "word": "launcher.",
-   "start": 15.38,
-   "end": 16.02
+   "start": 15.42,
+   "end": 16.06
   },
   {
    "word": "No",
-   "start": 15.4,
-   "end": 16.2
+   "start": 15.54,
+   "end": 16.22
   },
   {
    "word": "fight",
-   "start": 16.2,
-   "end": 16.48
+   "start": 16.22,
+   "end": 16.52
   },
   {
    "word": "needed.",
-   "start": 16.48,
-   "end": 17.3
+   "start": 16.52,
+   "end": 17.38
   }
  ]
 }

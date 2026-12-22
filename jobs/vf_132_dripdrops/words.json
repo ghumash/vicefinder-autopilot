@@ -140,26 +140,26 @@
   {
    "word": "back",
    "start": 6.68,
-   "end": 6.9
+   "end": 6.94
   },
   {
    "word": "door",
-   "start": 6.9,
-   "end": 7.12
+   "start": 6.94,
+   "end": 7.14
   },
   {
    "word": "and",
-   "start": 7.12,
+   "start": 7.14,
    "end": 7.32
   },
   {
    "word": "take",
    "start": 7.32,
-   "end": 7.5
+   "end": 7.52
   },
   {
    "word": "down",
-   "start": 7.5,
+   "start": 7.52,
    "end": 7.68
   },
   {
@@ -179,7 +179,7 @@
   },
   {
    "word": "Crack",
-   "start": 8.16,
+   "start": 8.28,
    "end": 8.8
   },
   {
@@ -210,21 +210,21 @@
   {
    "word": "inside",
    "start": 9.9,
-   "end": 10.34
+   "end": 10.32
   },
   {
    "word": "gives",
-   "start": 10.34,
+   "start": 10.32,
    "end": 10.64
   },
   {
    "word": "the",
    "start": 10.64,
-   "end": 10.8
+   "end": 10.82
   },
   {
    "word": "second",
-   "start": 10.8,
+   "start": 10.82,
    "end": 11.04
   },
   {
@@ -265,7 +265,7 @@
   {
    "word": "twelve.",
    "start": 13.14,
-   "end": 13.78
+   "end": 13.74
   },
   {
    "word": "Enter",
@@ -294,7 +294,7 @@
   },
   {
    "word": "Cash",
-   "start": 15.04,
+   "start": 15.02,
    "end": 15.44
   },
   {
