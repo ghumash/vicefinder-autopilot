@@ -77,6 +77,12 @@
    "src": "src/a.mp4",
    "start": 63,
    "end": 65,
+   "until": "Cash"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65,
+   "end": 67,
    "until": "inside"
   }
  ],

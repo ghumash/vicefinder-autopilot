@@ -65,6 +65,12 @@
    "src": "src/a.mp4",
    "start": 96,
    "end": 98,
+   "until": "No"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98,
+   "end": 100,
    "until": "needed"
   }
  ],
