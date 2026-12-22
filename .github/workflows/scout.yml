@@ -1,8 +1,10 @@
-# Свой поиск кадров ViceFinder (исходник - 03_Vice_Explained/pipeline/cloud/scout.yml в репозитории Claude;
+# Свой поиск кадров ViceFinder (исходник - 02_ViceFinder/pipeline/cloud/scout.yml в репозитории Claude;
 # здесь - .github/workflows/scout.yml в ghumash/vicefinder-autopilot). Скрипт - render/vf_scout.py.
 # Главное (2026-12-04): эфиры GTA 6 -> текст (scout/streams/) -> куски по темам wanted.json (sh_*) + спрос scout/demand.json;
 # плюс свежие (до 3 дней) Reels-гайды авторов Instagram (scout/ig_*, с 2026-12-04) и клипы Kick/Twitch -> scout/<id>/ (кадры, расшифровка, сетка) + релиз «finds».
 # Запуск: каждые 3 часа (за 20 мин до облачного редактора) + в конце каждого запуска редактор пушит scout/tick.txt.
+# С 2026-12-22 облачного редактора будит этот сценарий, только когда запас (vf_stock.py: ahead + waiting) меньше 6 или есть
+# несмотренный монтаж, и не чаще раза в 5 ч - секрет VF_EDITOR_FIRE_TOKEN; без секрета редактор работает по своему расписанию.
 # Ни от одного другого проекта не зависит (Тигран 2026-11-28): свои секреты VF_*, свой релиз.
 name: scout
 on:
@@ -60,3 +62,34 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: wake editor
+        env:
+          FIRE_TOKEN: ${{ secrets.VF_EDITOR_FIRE_TOKEN }}
+        run: |
+          # Облачный редактор (trig_01Emiz1WVCFqLsyxd18Z722u) - только когда есть работа: лимиты Claude (Тигран 2026-12-22)
+          [ -n "$FIRE_TOKEN" ] || { echo "нет VF_EDITOR_FIRE_TOKEN - редактор работает по своему расписанию"; exit 0; }
+          git pull -q || true
+          git fetch -q --shallow-since="$(date -u -d '-8 hours' +%FT%TZ)" origin main || true
+          last=$(git log -1 --author=vf-editor --format=%ct origin/main 2>/dev/null || true)
+          if [ -n "$last" ] && [ $(( $(date +%s) - last )) -lt 18000 ]; then echo "редактор работал меньше 5 ч назад - не будим"; exit 0; fi
+          why=$(python3 - <<'PY'
+          import json, pathlib, subprocess, sys
+          st = json.loads(subprocess.run([sys.executable, "-X", "utf8", "vf_stock.py"], capture_output=True, text=True,
+                                         encoding="utf-8").stdout or "{}")
+          stock = st.get("ahead", 0) + st.get("waiting", 0)
+          jobs = [d for d in pathlib.Path("jobs").iterdir() if d.is_dir()]
+          undecided = sum(1 for d in jobs if (d / "explainer.json").exists()
+                          and not any((d / f).exists() for f in ("approved.txt", "rejected.txt", "published.json")))
+          r = []
+          if not st: r.append("stock unknown")
+          elif stock < 6 and not st.get("full"): r.append(f"stock {stock} < 6")
+          if undecided: r.append(f"undecided jobs {undecided}")
+          print(", ".join(r))
+          PY
+          )
+          git checkout -q -- health 2>/dev/null || true
+          [ -n "$why" ] || { echo "работы нет - редактор не нужен"; exit 0; }
+          echo "будим редактора: $why"
+          curl -sS -f -X POST "https://api.anthropic.com/v1/claude_code/routines/trig_01Emiz1WVCFqLsyxd18Z722u/fire" \
+            -H "Authorization: Bearer $FIRE_TOKEN" -H "anthropic-version: 2026-10-21" -H "Content-Type: application/json" \
+            -d "{\"text\": \"Woken by scout.yml: $why\"}" || echo "::warning::редактор не разбужен (следующий запуск поиска повторит)"
