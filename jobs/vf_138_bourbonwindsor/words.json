@@ -1,0 +1,251 @@
+{
+ "key": "bca3f3f84231",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "Bourbon",
+   "start": 0,
+   "end": 0.26
+  },
+  {
+   "word": "Windsor,",
+   "start": 0.26,
+   "end": 0.78
+  },
+  {
+   "word": "the",
+   "start": 0.78,
+   "end": 0.88
+  },
+  {
+   "word": "bulletproof",
+   "start": 0.88,
+   "end": 1.38
+  },
+  {
+   "word": "convertible",
+   "start": 1.38,
+   "end": 2
+  },
+  {
+   "word": "in",
+   "start": 2,
+   "end": 2.22
+  },
+  {
+   "word": "GTA",
+   "start": 2.22,
+   "end": 2.76
+  },
+  {
+   "word": "6.",
+   "start": 2.76,
+   "end": 3.38
+  },
+  {
+   "word": "Go",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "word": "here.",
+   "start": 3.52,
+   "end": 3.96
+  },
+  {
+   "word": "Sound4Sound",
+   "start": 4.04,
+   "end": 4.92
+  },
+  {
+   "word": "Studio",
+   "start": 4.92,
+   "end": 5.3
+  },
+  {
+   "word": "in",
+   "start": 5.3,
+   "end": 5.58
+  },
+  {
+   "word": "Stockyard.",
+   "start": 5.58,
+   "end": 6.24
+  },
+  {
+   "word": "Walk",
+   "start": 6.32,
+   "end": 6.52
+  },
+  {
+   "word": "through",
+   "start": 6.52,
+   "end": 6.7
+  },
+  {
+   "word": "the",
+   "start": 6.7,
+   "end": 6.84
+  },
+  {
+   "word": "reception",
+   "start": 6.84,
+   "end": 7.18
+  },
+  {
+   "word": "and",
+   "start": 7.18,
+   "end": 7.5
+  },
+  {
+   "word": "drive",
+   "start": 7.5,
+   "end": 7.78
+  },
+  {
+   "word": "it",
+   "start": 7.78,
+   "end": 7.98
+  },
+  {
+   "word": "out.",
+   "start": 7.98,
+   "end": 8.2
+  },
+  {
+   "word": "It",
+   "start": 8.22,
+   "end": 8.4
+  },
+  {
+   "word": "has",
+   "start": 8.4,
+   "end": 8.52
+  },
+  {
+   "word": "no",
+   "start": 8.52,
+   "end": 8.72
+  },
+  {
+   "word": "tracker.",
+   "start": 8.72,
+   "end": 9.36
+  },
+  {
+   "word": "Register",
+   "start": 9.34,
+   "end": 9.7
+  },
+  {
+   "word": "it",
+   "start": 9.7,
+   "end": 10
+  },
+  {
+   "word": "at",
+   "start": 10,
+   "end": 10.1
+  },
+  {
+   "word": "a",
+   "start": 10.1,
+   "end": 10.2
+  },
+  {
+   "word": "Pay",
+   "start": 10.2,
+   "end": 10.38
+  },
+  {
+   "word": "n",
+   "start": 10.38,
+   "end": 10.436
+  },
+  {
+   "word": "Spray",
+   "start": 10.436,
+   "end": 10.713
+  },
+  {
+   "word": "for",
+   "start": 10.713,
+   "end": 10.88
+  },
+  {
+   "word": "nine",
+   "start": 10.88,
+   "end": 11.101
+  },
+  {
+   "word": "thousand",
+   "start": 11.101,
+   "end": 11.545
+  },
+  {
+   "word": "five",
+   "start": 11.545,
+   "end": 11.767
+  },
+  {
+   "word": "hundred",
+   "start": 11.767,
+   "end": 12.156
+  },
+  {
+   "word": "dollars.",
+   "start": 12.156,
+   "end": 12.6
+  },
+  {
+   "word": "Close",
+   "start": 12.78,
+   "end": 13
+  },
+  {
+   "word": "the",
+   "start": 13,
+   "end": 13.2
+  },
+  {
+   "word": "roof",
+   "start": 13.2,
+   "end": 13.36
+  },
+  {
+   "word": "first,",
+   "start": 13.36,
+   "end": 13.8
+  },
+  {
+   "word": "the",
+   "start": 13.74,
+   "end": 13.94
+  },
+  {
+   "word": "soft",
+   "start": 13.94,
+   "end": 14.22
+  },
+  {
+   "word": "top",
+   "start": 14.22,
+   "end": 14.46
+  },
+  {
+   "word": "is",
+   "start": 14.46,
+   "end": 14.66
+  },
+  {
+   "word": "not",
+   "start": 14.66,
+   "end": 14.84
+  },
+  {
+   "word": "armored.",
+   "start": 14.84,
+   "end": 15.66
+  }
+ ]
+}
