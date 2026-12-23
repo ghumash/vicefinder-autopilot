@@ -1,5 +1,5 @@
 {
- "key": "6bbbfa7cf337",
+ "key": "add8566801fe",
  "tempo": 1.0,
  "words": [
   {
@@ -25,237 +25,232 @@
   {
    "word": "one",
    "start": 1.32,
-   "end": 1.47
+   "end": 1.476
   },
   {
    "word": "of",
-   "start": 1.47,
-   "end": 1.57
+   "start": 1.476,
+   "end": 1.58
   },
   {
    "word": "a",
-   "start": 1.57,
-   "end": 1.62
+   "start": 1.58,
+   "end": 1.632
   },
   {
    "word": "kind",
-   "start": 1.62,
-   "end": 1.82
+   "start": 1.632,
+   "end": 1.84
   },
   {
    "word": "pistol",
-   "start": 1.82,
-   "end": 2.24
+   "start": 1.84,
+   "end": 2.28
   },
   {
    "word": "in",
-   "start": 2.24,
-   "end": 2.5
+   "start": 2.28,
+   "end": 2.52
   },
   {
    "word": "GTA",
-   "start": 2.5,
-   "end": 3.04
+   "start": 2.52,
+   "end": 3.06
   },
   {
    "word": "6.",
-   "start": 3.04,
-   "end": 3.68
+   "start": 3.06,
+   "end": 3.7
   },
   {
    "word": "Go",
-   "start": 3.62,
-   "end": 3.84
+   "start": 3.66,
+   "end": 3.86
   },
   {
    "word": "here.",
-   "start": 3.84,
-   "end": 4.36
+   "start": 3.86,
+   "end": 4.14
   },
   {
    "word": "Raul's",
-   "start": 4.36,
-   "end": 4.78
+   "start": 4.32,
+   "end": 4.8
   },
   {
-   "word": "compound",
-   "start": 4.78,
-   "end": 5.3
-  },
-  {
-   "word": "in",
-   "start": 5.3,
-   "end": 5.54
+   "word": "compound,",
+   "start": 4.8,
+   "end": 5.34
   },
   {
    "word": "Stockyard.",
-   "start": 5.54,
-   "end": 6.32
+   "start": 5.34,
+   "end": 6.26
   },
   {
    "word": "In",
-   "start": 6.32,
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "word": "the",
+   "start": 6.36,
    "end": 6.46
   },
   {
-   "word": "the",
-   "start": 6.46,
-   "end": 6.58
-  },
-  {
    "word": "Safe",
-   "start": 6.58,
-   "end": 6.82
+   "start": 6.46,
+   "end": 6.74
   },
   {
    "word": "Word",
-   "start": 6.82,
-   "end": 7.08
+   "start": 6.74,
+   "end": 6.98
   },
   {
    "word": "mission,",
-   "start": 7.08,
-   "end": 7.42
+   "start": 6.98,
+   "end": 7.3
   },
   {
    "word": "take",
-   "start": 7.42,
-   "end": 7.76
+   "start": 7.3,
+   "end": 7.66
   },
   {
    "word": "Nicole's",
-   "start": 7.76,
-   "end": 8.28
+   "start": 7.66,
+   "end": 8.18
   },
   {
    "word": "practice",
-   "start": 8.28,
-   "end": 8.64
+   "start": 8.18,
+   "end": 8.52
   },
   {
    "word": "now.",
-   "start": 8.64,
-   "end": 9.16
+   "start": 8.52,
+   "end": 9.06
   },
   {
    "word": "Crack",
-   "start": 9.08,
-   "end": 9.42
+   "start": 9.02,
+   "end": 9.34
   },
   {
    "word": "the",
-   "start": 9.42,
-   "end": 9.6
+   "start": 9.34,
+   "end": 9.5
   },
   {
    "word": "practice",
-   "start": 9.6,
-   "end": 9.96
+   "start": 9.5,
+   "end": 9.86
   },
   {
    "word": "safe",
-   "start": 9.96,
-   "end": 10.32
+   "start": 9.86,
+   "end": 10.22
   },
   {
    "word": "and",
-   "start": 10.32,
-   "end": 10.54
+   "start": 10.22,
+   "end": 10.44
   },
   {
    "word": "the",
-   "start": 10.54,
-   "end": 10.64
+   "start": 10.44,
+   "end": 10.56
   },
   {
    "word": "pistol",
-   "start": 10.64,
-   "end": 10.96
+   "start": 10.56,
+   "end": 10.86
   },
   {
    "word": "is",
-   "start": 10.96,
-   "end": 11.22
+   "start": 10.86,
+   "end": 11.14
   },
   {
    "word": "yours.",
-   "start": 11.22,
-   "end": 11.52
+   "start": 11.14,
+   "end": 11.42
   },
   {
    "word": "Pick",
-   "start": 11.24,
-   "end": 11.96
+   "start": 11.16,
+   "end": 11.86
   },
   {
    "word": "the",
-   "start": 11.96,
-   "end": 12.14
+   "start": 11.86,
+   "end": 12.04
   },
   {
    "word": "cash",
-   "start": 12.14,
-   "end": 12.4
+   "start": 12.04,
+   "end": 12.32
   },
   {
    "word": "option",
-   "start": 12.4,
-   "end": 12.74
+   "start": 12.32,
+   "end": 12.64
   },
   {
    "word": "for",
-   "start": 12.74,
-   "end": 13
+   "start": 12.64,
+   "end": 12.9
   },
   {
    "word": "fifteen",
-   "start": 13,
-   "end": 13.17
+   "start": 12.9,
+   "end": 13.08
   },
   {
    "word": "hundred",
-   "start": 13.17,
-   "end": 13.34
+   "start": 13.08,
+   "end": 13.26
   },
   {
    "word": "extra.",
-   "start": 13.34,
-   "end": 13.9
+   "start": 13.26,
+   "end": 13.82
   },
   {
    "word": "Do",
-   "start": 14.16,
-   "end": 14.32
+   "start": 14.02,
+   "end": 14.2
   },
   {
    "word": "not",
-   "start": 14.32,
-   "end": 14.54
+   "start": 14.2,
+   "end": 14.38
   },
   {
    "word": "skip",
-   "start": 14.54,
-   "end": 14.82
+   "start": 14.38,
+   "end": 14.68
   },
   {
    "word": "it,",
-   "start": 14.82,
-   "end": 15.14
+   "start": 14.68,
+   "end": 14.9
   },
   {
    "word": "it",
-   "start": 15.14,
-   "end": 15.22
+   "start": 14.92,
+   "end": 15.1
   },
   {
    "word": "is",
-   "start": 15.22,
-   "end": 15.38
+   "start": 15.1,
+   "end": 15.22
   },
   {
    "word": "missable.",
-   "start": 15.38,
-   "end": 15.82
+   "start": 15.22,
+   "end": 16.08
   }
  ]
 }

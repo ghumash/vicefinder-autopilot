@@ -1,6 +1,0 @@
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_138_bourbonwindsor/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_138_bourbonwindsor/clip.mp4 (15.7 с, слов 49, -14.1 LUFS)
-check vf_138_bourbonwindsor: ОШИБКИ {'duration': 15.7, 'wps': 3.13, 'voice_tempo': 1.0, 'lufs': -14.1, 'true_peak': -1.4, 'game_under_voice': 42.0, 'cover': {'luma': 95, 'contrast': 65, 'sharp': 126}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
-  ✗ 3. хук в 3 строки - сократить до 2
-  ✗ 5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): ['1.4 с (4.9 с)']
-  ! 5. кусок исходника показан второй раз: ['10.2 с', '11.7 с', '13.2 с', '14.7 с']

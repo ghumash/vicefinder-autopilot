@@ -1,221 +1,221 @@
 {
- "key": "fe2e556aa68d",
+ "key": "4c51eccfd176",
  "tempo": 1.0,
  "words": [
   {
    "word": "The",
    "start": 0,
-   "end": 0.12
+   "end": 0.1
   },
   {
    "word": "missable",
-   "start": 0.12,
-   "end": 0.42
+   "start": 0.1,
+   "end": 0.4
   },
   {
    "word": "gold",
-   "start": 0.42,
-   "end": 0.74
+   "start": 0.4,
+   "end": 0.7
   },
   {
    "word": "Crowex",
-   "start": 0.74,
-   "end": 1.2
+   "start": 0.7,
+   "end": 1.18
   },
   {
    "word": "watch",
-   "start": 1.2,
+   "start": 1.18,
    "end": 1.62
   },
   {
    "word": "in",
    "start": 1.62,
-   "end": 1.82
+   "end": 1.8
   },
   {
    "word": "GTA",
-   "start": 1.82,
-   "end": 2.38
+   "start": 1.8,
+   "end": 2.36
   },
   {
    "word": "6.",
-   "start": 2.38,
-   "end": 3.02
+   "start": 2.36,
+   "end": 2.98
   },
   {
    "word": "Go",
-   "start": 2.96,
-   "end": 3.18
+   "start": 2.92,
+   "end": 3.14
   },
   {
    "word": "here.",
-   "start": 3.18,
-   "end": 3.46
+   "start": 3.14,
+   "end": 3.6
   },
   {
    "word": "The",
-   "start": 3.62,
-   "end": 3.82
+   "start": 3.6,
+   "end": 3.84
   },
   {
    "word": "antique",
-   "start": 3.82,
+   "start": 3.84,
    "end": 4.18
   },
   {
    "word": "shop",
    "start": 4.18,
-   "end": 4.5
+   "end": 4.52
   },
   {
    "word": "in",
-   "start": 4.5,
-   "end": 4.72
+   "start": 4.52,
+   "end": 4.78
   },
   {
-   "word": "Capri,",
-   "start": 4.72,
-   "end": 5.08
-  },
-  {
-   "word": "in",
-   "start": 5.08,
+   "word": "Capri.",
+   "start": 4.78,
    "end": 5.36
   },
   {
+   "word": "In",
+   "start": 5.46,
+   "end": 5.58
+  },
+  {
    "word": "Chapter",
-   "start": 5.36,
-   "end": 5.6
+   "start": 5.58,
+   "end": 5.88
   },
   {
-   "word": "3.",
-   "start": 5.6,
-   "end": 6.2
+   "word": "3,",
+   "start": 5.88,
+   "end": 6.34
   },
   {
-   "word": "Take",
-   "start": 6.16,
-   "end": 6.42
+   "word": "take",
+   "start": 6.34,
+   "end": 6.5
   },
   {
    "word": "the",
-   "start": 6.42,
-   "end": 6.56
+   "start": 6.5,
+   "end": 6.68
   },
   {
    "word": "bag",
-   "start": 6.56,
-   "end": 6.74
+   "start": 6.68,
+   "end": 6.86
   },
   {
    "word": "from",
-   "start": 6.74,
-   "end": 6.96
+   "start": 6.86,
+   "end": 7.06
   },
   {
    "word": "your",
-   "start": 6.96,
-   "end": 7.08
+   "start": 7.06,
+   "end": 7.2
   },
   {
    "word": "closet",
-   "start": 7.08,
-   "end": 7.44
+   "start": 7.2,
+   "end": 7.56
   },
   {
    "word": "to",
-   "start": 7.44,
-   "end": 7.68
+   "start": 7.56,
+   "end": 7.8
   },
   {
    "word": "Halifax.",
-   "start": 7.68,
-   "end": 8.5
+   "start": 7.8,
+   "end": 8.6
   },
   {
    "word": "When",
-   "start": 8.44,
-   "end": 8.64
+   "start": 8.56,
+   "end": 8.76
   },
   {
    "word": "he",
-   "start": 8.64,
-   "end": 8.72
+   "start": 8.76,
+   "end": 8.84
   },
   {
    "word": "makes",
-   "start": 8.72,
-   "end": 8.92
+   "start": 8.84,
+   "end": 9.04
   },
   {
    "word": "his",
-   "start": 8.92,
-   "end": 9.06
+   "start": 9.04,
+   "end": 9.18
   },
   {
    "word": "first",
-   "start": 9.06,
-   "end": 9.32
+   "start": 9.18,
+   "end": 9.44
   },
   {
    "word": "offer,",
-   "start": 9.32,
-   "end": 9.86
+   "start": 9.44,
+   "end": 10
   },
   {
    "word": "choose",
-   "start": 9.86,
-   "end": 10.08
+   "start": 10,
+   "end": 10.24
   },
   {
    "word": "Give.",
-   "start": 10.08,
-   "end": 10.52
+   "start": 10.24,
+   "end": 10.72
   },
   {
    "word": "Say",
-   "start": 10.52,
-   "end": 10.78
+   "start": 10.72,
+   "end": 10.92
   },
   {
    "word": "no,",
-   "start": 10.78,
-   "end": 11.28
+   "start": 10.92,
+   "end": 11.2
   },
   {
    "word": "and",
-   "start": 11.28,
-   "end": 11.36
-  },
-  {
-   "word": "the",
-   "start": 11.36,
+   "start": 11.2,
    "end": 11.48
   },
   {
-   "word": "watch",
+   "word": "the",
    "start": 11.48,
-   "end": 11.74
+   "end": 11.62
+  },
+  {
+   "word": "watch",
+   "start": 11.62,
+   "end": 11.86
   },
   {
    "word": "is",
-   "start": 11.74,
-   "end": 11.92
+   "start": 11.86,
+   "end": 12.04
   },
   {
    "word": "gone",
-   "start": 11.92,
-   "end": 12.12
+   "start": 12.04,
+   "end": 12.24
   },
   {
    "word": "for",
-   "start": 12.12,
-   "end": 12.34
+   "start": 12.24,
+   "end": 12.46
   },
   {
    "word": "good.",
-   "start": 12.34,
-   "end": 13.12
+   "start": 12.46,
+   "end": 12.86
   }
  ]
 }

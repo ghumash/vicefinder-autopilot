@@ -1,5 +1,5 @@
 {
- "key": "bca3f3f84231",
+ "key": "85213767ff4f",
  "tempo": 1.0,
  "words": [
   {
@@ -10,11 +10,11 @@
   {
    "word": "Windsor,",
    "start": 0.26,
-   "end": 0.78
+   "end": 0.68
   },
   {
    "word": "the",
-   "start": 0.78,
+   "start": 0.68,
    "end": 0.88
   },
   {
@@ -40,212 +40,137 @@
   {
    "word": "6.",
    "start": 2.76,
-   "end": 3.38
+   "end": 3.46
   },
   {
    "word": "Go",
-   "start": 3.32,
-   "end": 3.52
+   "start": 3.34,
+   "end": 3.58
   },
   {
    "word": "here.",
-   "start": 3.52,
-   "end": 3.96
+   "start": 3.58,
+   "end": 4.04
   },
   {
    "word": "Sound4Sound",
-   "start": 4.04,
-   "end": 4.92
+   "start": 4.12,
+   "end": 5.06
   },
   {
-   "word": "Studio",
-   "start": 4.92,
-   "end": 5.3
-  },
-  {
-   "word": "in",
-   "start": 5.3,
-   "end": 5.58
+   "word": "Studio,",
+   "start": 5.06,
+   "end": 5.5
   },
   {
    "word": "Stockyard.",
-   "start": 5.58,
-   "end": 6.24
+   "start": 5.5,
+   "end": 6.36
   },
   {
    "word": "Walk",
-   "start": 6.32,
-   "end": 6.52
+   "start": 5.84,
+   "end": 6.54
   },
   {
    "word": "through",
-   "start": 6.52,
-   "end": 6.7
+   "start": 6.54,
+   "end": 6.74
   },
   {
    "word": "the",
-   "start": 6.7,
-   "end": 6.84
+   "start": 6.74,
+   "end": 6.88
   },
   {
    "word": "reception",
-   "start": 6.84,
-   "end": 7.18
+   "start": 6.88,
+   "end": 7.3
   },
   {
    "word": "and",
-   "start": 7.18,
-   "end": 7.5
+   "start": 7.3,
+   "end": 7.6
   },
   {
    "word": "drive",
-   "start": 7.5,
-   "end": 7.78
+   "start": 7.6,
+   "end": 7.88
   },
   {
    "word": "it",
-   "start": 7.78,
-   "end": 7.98
+   "start": 7.88,
+   "end": 8.06
   },
   {
    "word": "out.",
-   "start": 7.98,
-   "end": 8.2
+   "start": 8.06,
+   "end": 8.34
   },
   {
-   "word": "It",
-   "start": 8.22,
-   "end": 8.4
-  },
-  {
-   "word": "has",
-   "start": 8.4,
-   "end": 8.52
-  },
-  {
-   "word": "no",
-   "start": 8.52,
-   "end": 8.72
+   "word": "No",
+   "start": 8.08,
+   "end": 8.56
   },
   {
    "word": "tracker.",
-   "start": 8.72,
-   "end": 9.36
+   "start": 8.56,
+   "end": 9.18
   },
   {
    "word": "Register",
-   "start": 9.34,
-   "end": 9.7
+   "start": 8.74,
+   "end": 9.62
   },
   {
    "word": "it",
-   "start": 9.7,
-   "end": 10
-  },
-  {
-   "word": "at",
-   "start": 10,
-   "end": 10.1
-  },
-  {
-   "word": "a",
-   "start": 10.1,
-   "end": 10.2
-  },
-  {
-   "word": "Pay",
-   "start": 10.2,
-   "end": 10.38
-  },
-  {
-   "word": "n",
-   "start": 10.38,
-   "end": 10.436
-  },
-  {
-   "word": "Spray",
-   "start": 10.436,
-   "end": 10.713
+   "start": 9.62,
+   "end": 9.84
   },
   {
    "word": "for",
-   "start": 10.713,
-   "end": 10.88
+   "start": 9.84,
+   "end": 10
   },
   {
    "word": "nine",
-   "start": 10.88,
-   "end": 11.101
+   "start": 10,
+   "end": 10.23
   },
   {
    "word": "thousand",
-   "start": 11.101,
-   "end": 11.545
+   "start": 10.23,
+   "end": 10.69
   },
   {
    "word": "five",
-   "start": 11.545,
-   "end": 11.767
+   "start": 10.69,
+   "end": 10.92
   },
   {
-   "word": "hundred",
-   "start": 11.767,
-   "end": 12.156
-  },
-  {
-   "word": "dollars.",
-   "start": 12.156,
-   "end": 12.6
+   "word": "hundred.",
+   "start": 10.92,
+   "end": 11.38
   },
   {
    "word": "Close",
-   "start": 12.78,
-   "end": 13
+   "start": 11.42,
+   "end": 11.64
   },
   {
    "word": "the",
-   "start": 13,
-   "end": 13.2
+   "start": 11.64,
+   "end": 11.82
   },
   {
    "word": "roof",
-   "start": 13.2,
-   "end": 13.36
+   "start": 11.82,
+   "end": 12.02
   },
   {
-   "word": "first,",
-   "start": 13.36,
-   "end": 13.8
-  },
-  {
-   "word": "the",
-   "start": 13.74,
-   "end": 13.94
-  },
-  {
-   "word": "soft",
-   "start": 13.94,
-   "end": 14.22
-  },
-  {
-   "word": "top",
-   "start": 14.22,
-   "end": 14.46
-  },
-  {
-   "word": "is",
-   "start": 14.46,
-   "end": 14.66
-  },
-  {
-   "word": "not",
-   "start": 14.66,
-   "end": 14.84
-  },
-  {
-   "word": "armored.",
-   "start": 14.84,
-   "end": 15.66
+   "word": "first.",
+   "start": 12.02,
+   "end": 12.92
   }
  ]
 }
