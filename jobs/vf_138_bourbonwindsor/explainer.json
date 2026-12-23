@@ -1,0 +1,68 @@
+{
+ "hook": "Bulletproof *convertible* in GTA 6",
+ "title": "Bourbon Windsor Location in GTA 6 (Bulletproof Convertible)",
+ "script": "Bourbon Windsor, the bulletproof convertible in GTA 6. Go here. Sound4Sound Studio in Stockyard. Walk through the reception and drive it out. It has no tracker. Register it at a Pay n Spray for nine thousand five hundred dollars. Close the roof first, the soft top is not armored.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18018512090763565.mp4",
+   "game": "0,290,1080,1120"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 23,
+   "until": "convertible"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4167,
+    3547
+   ],
+   "until": "Walk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25,
+   "until": "reception"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "until": "out"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "until": "tracker"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 30.5,
+   "until": "Pay"
+  }
+ ],
+ "cover": {
+  "text": "BULLETPROOF *DROP-TOP*",
+  "badge": "NO TRACKER",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 21
+  }
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DhLY1cetYyN/"
+}
