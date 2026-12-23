@@ -132,3 +132,5 @@
 | vf_134_couchrevolver | Couch Potato Mustang Revolver in GTA 6 (Dunk's Trailer) | 2026-12-22 11:00 | youtube.com/shorts/i_kgz1P7kF8 |
 | vf_135_alvino | Fastest Superbike in GTA 6 (Burnished Alvino Location) | 2026-12-23 11:00 | youtube.com/shorts/ygU4dNoMgy8 |
 | vf_136_lectro | Emilio's Lectro Bike Location in GTA 6 (No Tracker) | 2026-12-23 16:00 | youtube.com/shorts/iw960eUv3BE |
+| vf_138_bourbonwindsor | Bourbon Windsor Location in GTA 6 (Bulletproof Convertible) | 2026-12-23 21:00 | youtube.com/shorts/uwX_G3h4VIs |
+| vf_139_halifaxwatch | Missable Gold Crowex Watch in GTA 6 (Halifax, Capri) | 2026-12-24 11:00 | youtube.com/shorts/P-ZPnLRAdIU |
