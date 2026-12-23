@@ -1,7 +1,7 @@
 {
- "hook": "Where to find the gold *Lamborghini* in GTA 6",
+ "hook": "Gold *Lamborghini* in GTA 6",
  "title": "Gold Lamborghini Urus Location in GTA 6 (Casanova Island)",
- "script": "Where to find the gold Lamborghini in GTA 6. Go here. Casanova Island. Take the southern road to the big light mansion behind a black gate and climb over it. The gold Urus, called the Lustrous Toros, sits in the garage on the left. You need the Key Cloner from Chapter 3 to take it. It has an Advanced Tracker, so lose the cops, then register it for twenty nine thousand nine hundred dollars.",
+ "script": "Where to find the gold Lamborghini in GTA 6. Go here. Casanova Island. Climb the black gate of the big light mansion. The gold Urus sits in the garage on the left. You need the Key Cloner from Chapter 3. It has an Advanced Tracker, so register it for twenty nine thousand nine hundred dollars.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -20,7 +20,7 @@
   {
    "src": "src/a.mp4",
    "start": 7,
-   "end": 9,
+   "end": 8.5,
    "until": "Go"
   },
   {
@@ -29,31 +29,37 @@
     4590,
     3745
    ],
-   "until": "Take"
+   "until": "Climb"
   },
   {
    "src": "src/a.mp4",
    "start": 0,
-   "end": 3,
-   "until": "garage"
+   "end": 2,
+   "until": "mansion"
   },
   {
    "src": "src/a.mp4",
    "start": 3,
-   "end": 5,
-   "until": "Key"
+   "end": 4.5,
+   "until": "gold"
   },
   {
    "src": "src/a.mp4",
-   "start": 5,
+   "start": 4.5,
+   "end": 6,
+   "until": "garage"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 6,
    "end": 7,
-   "until": "Advanced"
+   "until": "You"
   },
   {
    "src": "src/a.mp4",
    "start": 9,
    "end": 10.8,
-   "until": "register"
+   "until": "Advanced"
   }
  ],
  "cover": {
