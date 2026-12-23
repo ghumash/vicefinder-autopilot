@@ -134,3 +134,5 @@
 | vf_136_lectro | Emilio's Lectro Bike Location in GTA 6 (No Tracker) | 2026-12-23 16:00 | youtube.com/shorts/iw960eUv3BE |
 | vf_138_bourbonwindsor | Bourbon Windsor Location in GTA 6 (Bulletproof Convertible) | 2026-12-23 21:00 | youtube.com/shorts/uwX_G3h4VIs |
 | vf_139_halifaxwatch | Missable Gold Crowex Watch in GTA 6 (Halifax, Capri) | 2026-12-24 11:00 | youtube.com/shorts/P-ZPnLRAdIU |
+| vf_141_goldurus | Gold Lamborghini Urus Location in GTA 6 (Casanova Island) | 2026-12-24 16:00 | youtube.com/shorts/tm2pZwGXeo8 |
+| vf_142_xmashouse | Christmas House Location in GTA 6 (Key Lento, Santa Boat) | 2026-12-24 21:00 | youtube.com/shorts/FkTy2kEz-kY |
