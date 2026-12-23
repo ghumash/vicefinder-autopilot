@@ -1,7 +1,7 @@
 {
- "hook": "Bulletproof *convertible* in GTA 6",
+ "hook": "Bulletproof *Windsor*",
  "title": "Bourbon Windsor Location in GTA 6 (Bulletproof Convertible)",
- "script": "Bourbon Windsor, the bulletproof convertible in GTA 6. Go here. Sound4Sound Studio in Stockyard. Walk through the reception and drive it out. It has no tracker. Register it at a Pay n Spray for nine thousand five hundred dollars. Close the roof first, the soft top is not armored.",
+ "script": "Bourbon Windsor, the bulletproof convertible in GTA 6. Go here. Sound4Sound Studio, Stockyard. Walk through the reception and drive it out. No tracker. Register it for nine thousand five hundred. Close the roof first.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -20,7 +20,7 @@
   {
    "src": "src/a.mp4",
    "start": 21,
-   "end": 23,
+   "end": 22.5,
    "until": "convertible"
   },
   {
@@ -33,27 +33,39 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 23,
-   "end": 25,
+   "start": 22.5,
+   "end": 24,
    "until": "reception"
   },
   {
    "src": "src/a.mp4",
-   "start": 25,
-   "end": 27,
-   "until": "out"
+   "start": 24,
+   "end": 25.5,
+   "until": "drive"
   },
   {
    "src": "src/a.mp4",
-   "start": 27,
-   "end": 29,
+   "start": 25.5,
+   "end": 27,
    "until": "tracker"
   },
   {
    "src": "src/a.mp4",
-   "start": 29,
+   "start": 27,
+   "end": 28.5,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28.5,
+   "end": 30,
+   "until": "thousand"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
    "end": 30.5,
-   "until": "Pay"
+   "until": "first"
   }
  ],
  "cover": {

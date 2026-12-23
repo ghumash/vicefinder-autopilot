@@ -1,7 +1,7 @@
 {
  "hook": "Missable *pistol* in GTA 6",
  "title": "Gil's Kalinga .50 Pistol in GTA 6 (Missable, Chapter 3)",
- "script": "Gil's Kalinga fifty, a one of a kind pistol in GTA 6. Go here. Raul's compound in Stockyard. In the Safe Word mission, take Nicole's practice now. Crack the practice safe and the pistol is yours. Pick the cash option for fifteen hundred extra. Do not skip it, it is missable.",
+ "script": "Gil's Kalinga fifty, a one of a kind pistol in GTA 6. Go here. Raul's compound, Stockyard. In the Safe Word mission, take Nicole's practice now. Crack the practice safe and the pistol is yours. Pick the cash option for fifteen hundred extra. Do not skip it, it is missable.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -61,7 +61,7 @@
   "badge": "CHAPTER 3",
   "key": {
    "src": "src/a.mp4",
-   "t": 40
+   "t": 41
   }
  },
  "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DhOfYVJtyvM/"

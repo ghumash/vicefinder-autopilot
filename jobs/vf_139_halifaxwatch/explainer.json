@@ -1,7 +1,7 @@
 {
  "hook": "Missable gold *watch* in GTA 6",
  "title": "Missable Gold Crowex Watch in GTA 6 (Halifax, Capri)",
- "script": "The missable gold Crowex watch in GTA 6. Go here. The antique shop in Capri, in Chapter 3. Take the bag from your closet to Halifax. When he makes his first offer, choose Give. Say no, and the watch is gone for good.",
+ "script": "The missable gold Crowex watch in GTA 6. Go here. The antique shop in Capri. In Chapter 3, take the bag from your closet to Halifax. When he makes his first offer, choose Give. Say no, and the watch is gone for good.",
  "voice": {
   "engine": "kokoro",
   "id": "am_puck",
@@ -29,7 +29,7 @@
     1659,
     4155
    ],
-   "until": "Take"
+   "until": "In"
   },
   {
    "src": "src/a.mp4",
@@ -67,7 +67,7 @@
   "badge": "CHAPTER 3",
   "key": {
    "src": "src/a.mp4",
-   "t": 8
+   "t": 37
   }
  },
  "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DhOfYVJtyvM/"
