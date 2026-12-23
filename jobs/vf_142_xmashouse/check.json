@@ -1,8 +1,6 @@
 {
- "ok": false,
- "errors": [
-  "3. хук в 3 строки - сократить до 2"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
   "5. кусок исходника показан второй раз: ['14.9 с']"
  ],
@@ -11,7 +9,7 @@
   "wps": 3.94,
   "voice_tempo": 1.0,
   "lufs": -14.1,
-  "true_peak": -1.4,
+  "true_peak": -1.5,
   "game_under_voice": 42.0,
   "cover": {
    "luma": 73,
