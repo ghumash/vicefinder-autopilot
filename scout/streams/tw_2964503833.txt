@@ -2667,3 +2667,277 @@
 [14384.9] I can't fight.
 [14385.8] Come out now or we're going to escalate the situation.
 [14392.6] I don't think the cameras matter though.
+[14403.3] Since I have a mask on.
+[14430.0] Why is the door open?
+[14444.0] Well, you don't need that door no more.
+[14447.7] Spike, on the road, up ahead.
+[14452.7] Whoa, that was a look.
+[14460.0] Get over me!
+[14460.5] Why?
+[14468.0] Shit, it's smokin'!
+[14469.1] Okay.
+[14472.6] Right!
+[14475.0] Got some in front.
+[14477.7] Keep going!
+[14479.3] One in front.
+[14481.0] You're cornered, isn't it?
+[14482.2] Nowhere to go!
+[14483.4] Get out!
+[14483.8] Get out!
+[14485.1] Shit.
+[14485.8] It's on fire!
+[14487.1] Dude, are we freaking serious?
+[14489.4] Officer down!
+[14490.3] Officer down!
+[14491.3] All units, we have an officer down and we'll cue them.
+[14494.1] The interweets active.
+[14495.5] Precieing with caution.
+[14498.9] Right?
+[14500.1] It's energy now.
+[14501.3] That's me!
+[14501.9] We're on it!
+[14512.0] I can't get around!
+[14515.3] Behind you!
+[14519.4] Get on the ground!
+[14534.2] Let's go.
+[14534.7] Come on.
+[14549.4] Drop it!
+[14550.5] Drop the fucking gun!
+[14552.1] Fuck!
+[14552.5] I should've given you my turn!
+[14553.5] Change your angle!
+[14560.4] Gotta get away.
+[14575.0] Hit!
+[14575.3] Hit!
+[14578.6] Get rid of him!
+[14590.9] I'm slow to the ground!
+[14591.3] It's down!
+[14593.1] They're down on the ground!
+[14594.1] You down!
+[14600.7] Water's are down!
+[14601.7] Yeah!
+[14602.8] Come on!
+[14603.8] We gotta lose them!
+[14605.0] Come on, do that move!
+[14606.5] Uh-huh!
+[14607.5] Get back!
+[14608.5] Get the desk back!
+[14609.5] Come on!
+[14611.3] Al, get out!
+[14611.5] Get out!
+[14612.5] Hold on!
+[14613.6] What was it?
+[14614.5] Al!
+[14615.5] Hey!
+[14616.7] No!
+[14617.5] Keep me alone!
+[14621.0] Lose these idiots!
+[14622.6] Oh!
+[14631.5] Roger.
+[14631.5] In the air and on our way.
+[14633.0] our way Keep going, Bruce.
+[14637.5] Oh!
+[14640.5] Helicopter's done!
+[14642.3] Oh, fuck no!
+[14658.6] That's crazy.
+[14659.5] 4-3-3, I've lost visual on our suspects.
+[14662.1] We'll conduct a full sweep of the area.
+[14664.4] Copy, 433.
+[14665.5] Lost visual.
+[14671.2] Firefighters being dispatched to Cuesta.
+[14674.4] I lost both of them.
+[14675.8] How?
+[14679.8] T-line unit on route to the sea.
+[14691.4] Dispatching EMS to downtown.
+[14695.1] I think we made it in...
+[14696.5] How much is the cup?
+[14697.5] I think we made it in...
+[14696.5] I think we made it...
+[14699.8] Wait...
+[14725.0] We lost a couple of dangerous suspects.
+[14728.5] All units are at three.
+[14730.7] Our suspects are still laying low.
+[14732.8] Keep up the search.
+[14734.8] Suspects still at large.
+[14736.2] All units, please exercise caution.
+[14739.1] I'm sorry, Dad.
+[14740.4] I saw the opportunity to put in the water.
+[14744.8] And I took it.
+[14764.6] the bag i gave it to lucia Oh, what's this place?
+[14815.0] I'm not sure what's going on.
+[14845.7] there's so much stuff in this place.
+[14848.8] Not a bunch of stuff, but...
+[14870.6] Hmm...
+[14881.9] Wait, we can change?
+[14882.6] There we go.
+[14903.3] Cocaine?
+[14905.0] Oh shi- Well, she's got a bag covering her up.
+[14935.0] Well.
+[14955.6] Oh, that's outside to the building.
+[14959.0] Thank you.
+[14989.0] I'm going to put a little bit of water on the ground.
+[15000.9] Oh How do I use a hammer?
+[15035.2] Oh.
+[15045.7] Can I just use my gun?
+[15060.0] Oh, that beast guy!
+[15091.2] Hurry!
+[15091.5] I'm coming!
+[15095.1] Hmm?
+[15101.5] Oh, fuck!
+[15108.8] Units be advised.
+[15110.0] Wave calls coming and reporting a disturbance near Compass Marine on Westbrook
+[15113.9] Drive.
+[15116.9] Could be our perp.
+[15118.0] What does it mean?
+[15149.2] Damn, this vehicle is so expensive it costs me two thousand dollars
+[15152.8] each time like where's my free ones i don't get it so
+[15163.4] they put my vehicle on the highway huh Oh no they didn't,
+[15177.1] I was about to say.
+[15205.0] I'm sorry.
+[15235.5] hmm now what do we do wait I can go find him
+[15254.5] let's go fight him why not Yeah, me too.
+[15268.2] That's why I didn't want to do it, but I have to
+[15270.0] do it.
+[15271.2] Or the, uh...
+[15272.8] Wait, where do I go?
+[15284.6] Did I just hear a chicken?
+[15295.0] What?
+[15295.0] Oh, damn.
+[15302.5] What?
+[15303.5] What?
+[15324.5] chicken hunting Isn't that what Lemon does?
+[15330.9] He looks for birds to kill He has like a bird counter
+[15351.0] Isn't this a sign of like a Seri- Serial killer?
+[15356.3] Like when they're young?
+[15358.4] If they kill animals?
+[15361.0] I don't know.
+[15367.4] What the heck?
+[15383.5] Oh Oh, thank fuck.
+[15416.8] I don't know who the hell you are, but you showed up
+[15419.5] just in time.
+[15420.8] Here, I'll talk- You said you were a cop.
+[15423.3] You, uh, gonna call this in?
+[15425.6] Yeah, uh, I don't think that's something you gotta worry about.
+[15428.7] Thanks, though.
+[15436.1] I feel like I should follow this guy.
+[15443.5] I'm going to go.
+[15461.6] No, no, no, no, no, no.
+[15462.8] Don't go.
+[15477.5] I feel like I need to follow him.
+[15478.6] What is he doing?
+[15494.4] Search warehouse.
+[15498.8] No you don't, he just leaves.
+[15505.0] Oh, my God.
+[15535.0] Wait.
+[15555.7] Come on let up.
+[15565.0] What's happened?
+[15588.2] That's my car!
+[15595.0] They appear to have Bert and Marie in Belcero.
+[15600.9] don't move don't move what no give me your hand wait what
+[15610.6] i was just trying to get in my car oh my gosh
+[15617.8] dude like what the saved a cop and then got arrested I
+[15636.5] don't even have the drugs anymore.
+[15640.1] That was dumb.
+[15643.1] Should've just killed him.
+[15656.8] I don't even remember what I was doing.
+[15663.5] Oh.
+[15690.0] What?
+[15715.5] Wait what?
+[15718.0] Oh, I'm straight.
+[15723.2] Dude, that person...
+[15729.5] That person changed lanes and caused a whole traffic jam.
+[15748.0] Where do you belong?
+[15750.7] Oh shi- Ben.
+[15745.0] That's right, where you belong.
+[15750.7] Oh, shit.
+[15755.4] Okay, I wish that's on cue.
+[15759.7] Oh, no, come on.
+[15764.9] Yeah, I'm sorry, chat.
+[15767.4] That annoys me.
+[15768.6] We're receiving reports of a homicide in West Bistow County.
+[15773.2] Oopsies.
+[15775.0] The suspect is driving a green SUV traveling westbound.
+[15779.0] Reports indicate the vehicle is a 2000s benefactor of Dupstuff.
+[15782.5] No visual on driver.
+[15784.5] 2-3-wire closest.
+[15787.5] Respond to assist on scene.
+[15791.4] Unit feedback.
+[15792.5] The suspect has evaded pursuit.
+[15797.1] Hey, I'm tired.
+[15798.2] I don't got no patience for anyone's bullshit.
+[15805.0] I'm sorry.
+[15838.3] What is wrong with my vehicle?
+[15848.3] Dude, no turn signal.
+[15849.7] Like what is your problem, dude?
+[15855.0] Why does my car keep doing that noise and turning left?
+[15864.1] It's a little messed up, you know?
+[15872.6] It's bent into my tire?
+[15872.7] Oh!
+[15873.7] Is...
+[15878.7] I don't know.
+[15883.0] I don't know, something's wrong with it.
+[15894.1] Oh, I want control because I, um, my tires messed up.
+[15910.6] I did not mean to hit an old man.
+[15915.8] Um, some would say that is elder abuse.
+[15919.0] I say it's just...
+[15923.8] Driving practice and learning from your faults in driving, you know?
+[15948.4] Wait, he's gonna show up eventually, right?
+[15950.4] I think so.
+[15951.6] Seemed like you worked here too.
+[15953.7] Over there.
+[15954.7] Okay.
+[15960.0] Pimp my ride?
+[15960.4] I do have a pimped out ride.
+[15962.3] It's just not this one.
+[15967.8] She's leaving.
+[15969.6] I say we break in.
+[15971.9] Read my mind.
+[15973.5] Let's try a backdoor window.
+[15978.4] She locked the door when she left.
+[15988.6] Lou, hold up.
+[15989.7] What, you're gonna bash the door down?
+[15991.1] Yep.
+[15991.6] Yeah, you do you, but we can't do this quietly.
+[15998.6] Okay, how do we do this quietly?
+[16003.2] Hey, this way.
+[16008.4] I love you.
+[16018.8] Yo, look out for everyone.
+[16020.8] Do you want to check the windows?
+[16022.3] Love you.
+[16023.9] Can't buy a gumbo?
+[16032.9] Even the alleys here are fancy.
+[16035.1] Yeah, it's creepy.
+[16036.1] nowhere should be this clean it's not that high just find something
+[16041.3] to stand on yo Jay there's an open window I'm gonna climb
+[16048.7] in thanks I'll lock that door when you're in and how are
+[16053.4] we on radios all of a sudden?
+[16061.3] Why would the alarm...
+[16075.0] Oh, shit.
+[16092.6] Oh, you were...
+[16094.8] You were right?
+[16096.0] Welcome to the museum.
+[16098.4] Museum?
+[16099.5] Oh, shut up.
+[16101.2] You were right about the alarm at least.
+[16105.0] Oh, what's up, little guy?
+[16107.0] You got something?
+[16108.1] Nah, just, uh, this guy and his little...
+[16111.5] Oh, got it.
+[16113.3] Nice one.
+[16127.3] Hmm.
+[16129.4] What the fuck is this?
+[16133.4] No statue?
+[16135.6] Nope.
+[16136.4] Nothing.
+[16137.6] You?
+[16138.6] This shit's all just some fancy fucking junk.
+[16143.0] A very important piece from the Empire period, right?
+[16146.3] Sounds like some bullshit written by Halifax.
+[16149.7] So, is this like Napoleon's desk?
+[16152.4] I don't fucking know.
+[16153.6] No price tag.
+[16155.1] Well, you know what they say.
+[16156.5] If you have to ask, they know they can charge you more.
+[16159.2] Yep.
+[16164.3] I didn't mean to turn that on.
+[16189.5] painting Man even the dead bird
