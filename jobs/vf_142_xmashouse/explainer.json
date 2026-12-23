@@ -1,0 +1,74 @@
+{
+ "hook": "Where to find the *Christmas house* in GTA 6",
+ "title": "Christmas House Location in GTA 6 (Key Lento, Santa Boat)",
+ "script": "Where to find the Christmas house in GTA 6. Go here. Key Lento, on the waterfront at Sunset Drive. Look for the stilt house with Santa and reindeer on the roof. Out front is the Rudolph Tao boat on a trailer, plus a Festive Poodle. Scan them with your WAiNK. To take the boat, you need a vehicle with a trailer hitch.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18026129390733215.mp4",
+   "game": "0,600,1080,1320"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 21.5,
+   "end": 23.5,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3280,
+    6570
+   ],
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14.5,
+   "until": "Out"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10.5,
+   "until": "plus"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "Scan"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47.5,
+   "end": 50,
+   "until": "To"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 62,
+   "end": 64.5,
+   "until": "trailer"
+  }
+ ],
+ "cover": {
+  "text": "*CHRISTMAS* HOUSE",
+  "badge": "KEY LENTO",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 23
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DhP7Qy-oOEm/"
+}

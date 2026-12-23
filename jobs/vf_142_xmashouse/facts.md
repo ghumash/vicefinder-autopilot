@@ -1,0 +1,2 @@
+# vf_142 Christmas house
+- Sunset Drive, Key Lento waterfront, stilt house with Santa+reindeer on roof, Rudolph Tao boat on trailer, Festive Poodle, WAiNK scans, trailer hitch needed: games.gg, neonlightsmedia, theclick, insider-gaming (via search). Map pin on Key Lento label. Footage ig_18026129390733215 @1chr1zz (webcam cropped, game 0,600,1080,1320). Chapter requirement/seasonality not stated (sources disagree) - not mentioned.

@@ -1,0 +1,2 @@
+# vf_141 gold Urus
+- Pegassi Lustrous Toros (gold Urus), mansion garage Casanova Island (Rialto Islands), southern road, black gate, white garage left: keengamer.com, games.gg (all gold vehicles). Key Cloner Chapter 3 (Clonin' Keys), Advanced Tracker, registration $29,900: keengamer, games.gg. Map pin (4590,3745) = Casanova Island label (same as vf_04). Footage ig_18104581316096787 @persiannyx (screen-filmed; game 0,490,1080,900).
