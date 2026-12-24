@@ -1,0 +1,80 @@
+{
+ "hook": "*Catch Me If You Can* trophy",
+ "title": "Catch Me If You Can Trophy in GTA 6 (Steal the Airliner)",
+ "script": "How to get the Catch Me If You Can trophy in GTA 6. Go here. It is at VCIA, Vice City airport. Find the big airliner docked at a boarding bridge. Go up the stairs to the cockpit and take it over. Pull it onto the runway and take off. Fly away from the airport for a minute and the trophy unlocks.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17999350104097236.mp4",
+   "game": "0,0,1080,1000"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 1.8,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3250,
+    4470
+   ],
+   "until": "Find"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 18.8,
+   "until": "Go"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20.5,
+   "end": 22,
+   "until": "cockpit"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 26.2,
+   "end": 27.6,
+   "until": "Pull"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28.5,
+   "end": 30,
+   "until": "take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33,
+   "until": "Fly"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "until": "unlocks"
+  }
+ ],
+ "cover": {
+  "text": "STEAL A *JET*",
+  "badge": "EASY TROPHY",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 1
+  }
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/DhUQpAqNHfr/"
+}

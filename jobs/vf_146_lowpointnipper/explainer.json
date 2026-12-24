@@ -1,0 +1,80 @@
+{
+ "hook": "Lucia's hidden *pistol*",
+ "title": "Lucia's Hidden Pistol in GTA 6 (Low Point Nipper)",
+ "script": "Where to find Lucia's hidden pistol in GTA 6. Go here. It is in Little Cuba. Head to the payday loans store Lucia robs in the prologue, then reach the roof behind it. The Low Point Nipper pistol sits on a vent. Only Lucia can pick it up, so switch to her. It cannot be bought anywhere.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18356485798280944.mp4",
+   "game": "0,0,1080,1000"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 39.5,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3812,
+    4207
+   ],
+   "until": "Head"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 14.5,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 26.5,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 7,
+   "end": 8.5,
+   "until": "Only"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 34.5,
+   "until": "switch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40.5,
+   "end": 42,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 45.8,
+   "until": "anywhere"
+  }
+ ],
+ "cover": {
+  "text": "LUCIA'S *SECRET GUN*",
+  "badge": "UNIQUE PISTOL",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 38.5
+  }
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/DhUQtiEtnE3/"
+}
