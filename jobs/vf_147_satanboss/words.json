@@ -1,0 +1,321 @@
+{
+ "key": "7eb23e210a3a",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.22
+  },
+  {
+   "word": "fight",
+   "start": 0.22,
+   "end": 0.42
+  },
+  {
+   "word": "Satan",
+   "start": 0.42,
+   "end": 0.78
+  },
+  {
+   "word": "in",
+   "start": 0.78,
+   "end": 1.04
+  },
+  {
+   "word": "GTA",
+   "start": 1.04,
+   "end": 1.52
+  },
+  {
+   "word": "6.",
+   "start": 1.52,
+   "end": 2.16
+  },
+  {
+   "word": "Go",
+   "start": 2.06,
+   "end": 2.28
+  },
+  {
+   "word": "here.",
+   "start": 2.28,
+   "end": 2.72
+  },
+  {
+   "word": "It",
+   "start": 2.3,
+   "end": 2.84
+  },
+  {
+   "word": "is",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "word": "in",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "word": "Port",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "word": "Gellhorn.",
+   "start": 3.36,
+   "end": 3.94
+  },
+  {
+   "word": "Come",
+   "start": 3.94,
+   "end": 4.16
+  },
+  {
+   "word": "at",
+   "start": 4.16,
+   "end": 4.28
+  },
+  {
+   "word": "night",
+   "start": 4.28,
+   "end": 4.42
+  },
+  {
+   "word": "to",
+   "start": 4.42,
+   "end": 4.6
+  },
+  {
+   "word": "the",
+   "start": 4.6,
+   "end": 4.68
+  },
+  {
+   "word": "garage",
+   "start": 4.68,
+   "end": 5.1
+  },
+  {
+   "word": "lit",
+   "start": 5.1,
+   "end": 5.3
+  },
+  {
+   "word": "red,",
+   "start": 5.3,
+   "end": 5.52
+  },
+  {
+   "word": "where",
+   "start": 5.52,
+   "end": 5.72
+  },
+  {
+   "word": "two",
+   "start": 5.72,
+   "end": 5.94
+  },
+  {
+   "word": "metalheads",
+   "start": 5.94,
+   "end": 6.4
+  },
+  {
+   "word": "sit",
+   "start": 6.4,
+   "end": 6.6
+  },
+  {
+   "word": "on",
+   "start": 6.6,
+   "end": 6.7
+  },
+  {
+   "word": "a",
+   "start": 6.7,
+   "end": 6.78
+  },
+  {
+   "word": "couch.",
+   "start": 6.78,
+   "end": 7.3
+  },
+  {
+   "word": "Talk",
+   "start": 7.18,
+   "end": 7.46
+  },
+  {
+   "word": "to",
+   "start": 7.46,
+   "end": 7.64
+  },
+  {
+   "word": "them,",
+   "start": 7.64,
+   "end": 7.9
+  },
+  {
+   "word": "wait",
+   "start": 7.9,
+   "end": 8.1
+  },
+  {
+   "word": "for",
+   "start": 8.1,
+   "end": 8.28
+  },
+  {
+   "word": "the",
+   "start": 8.28,
+   "end": 8.4
+  },
+  {
+   "word": "van",
+   "start": 8.4,
+   "end": 8.66
+  },
+  {
+   "word": "and",
+   "start": 8.66,
+   "end": 8.84
+  },
+  {
+   "word": "go",
+   "start": 8.84,
+   "end": 9
+  },
+  {
+   "word": "along.",
+   "start": 9,
+   "end": 9.54
+  },
+  {
+   "word": "Walk",
+   "start": 9.46,
+   "end": 9.74
+  },
+  {
+   "word": "up",
+   "start": 9.74,
+   "end": 9.9
+  },
+  {
+   "word": "to",
+   "start": 9.9,
+   "end": 10.02
+  },
+  {
+   "word": "the",
+   "start": 10.02,
+   "end": 10.1
+  },
+  {
+   "word": "fire",
+   "start": 10.1,
+   "end": 10.38
+  },
+  {
+   "word": "and",
+   "start": 10.38,
+   "end": 10.58
+  },
+  {
+   "word": "look",
+   "start": 10.58,
+   "end": 10.72
+  },
+  {
+   "word": "into",
+   "start": 10.72,
+   "end": 10.98
+  },
+  {
+   "word": "it.",
+   "start": 10.98,
+   "end": 11.18
+  },
+  {
+   "word": "Beat",
+   "start": 11.12,
+   "end": 11.32
+  },
+  {
+   "word": "the",
+   "start": 11.32,
+   "end": 11.48
+  },
+  {
+   "word": "boss",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "word": "with",
+   "start": 11.68,
+   "end": 11.9
+  },
+  {
+   "word": "headshots,",
+   "start": 11.9,
+   "end": 12.4
+  },
+  {
+   "word": "then",
+   "start": 12.4,
+   "end": 12.62
+  },
+  {
+   "word": "grab",
+   "start": 12.62,
+   "end": 12.92
+  },
+  {
+   "word": "the",
+   "start": 12.92,
+   "end": 13.12
+  },
+  {
+   "word": "Hellspawn",
+   "start": 13.12,
+   "end": 13.58
+  },
+  {
+   "word": "shotgun",
+   "start": 13.58,
+   "end": 13.98
+  },
+  {
+   "word": "by",
+   "start": 13.98,
+   "end": 14.28
+  },
+  {
+   "word": "the",
+   "start": 14.28,
+   "end": 14.42
+  },
+  {
+   "word": "throne",
+   "start": 14.42,
+   "end": 14.66
+  },
+  {
+   "word": "before",
+   "start": 14.66,
+   "end": 15.02
+  },
+  {
+   "word": "leaving.",
+   "start": 15.02,
+   "end": 15.54
+  }
+ ]
+}

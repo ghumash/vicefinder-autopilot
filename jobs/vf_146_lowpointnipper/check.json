@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "5. кусок исходника показан второй раз: ['14.4 с']"
+ ],
+ "info": {
+  "duration": 15.4,
+  "wps": 3.74,
+  "voice_tempo": 1.0,
+  "lufs": -14.0,
+  "true_peak": -1.4,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 135,
+   "contrast": 40,
+   "sharp": 183
+  },
+  "watermark": {
+   "text": "@VICEFINDER",
+   "box": [
+    440,
+    667,
+    640,
+    702
+   ]
+  }
+ }
+}

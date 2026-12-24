@@ -1,0 +1,316 @@
+{
+ "key": "391eb320b4b8",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "word": "get",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "word": "the",
+   "start": 0.32,
+   "end": 0.46
+  },
+  {
+   "word": "Catch",
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "word": "Me",
+   "start": 0.72,
+   "end": 0.88
+  },
+  {
+   "word": "If",
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "word": "You",
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "word": "Can",
+   "start": 1.2,
+   "end": 1.34
+  },
+  {
+   "word": "trophy",
+   "start": 1.34,
+   "end": 1.66
+  },
+  {
+   "word": "in",
+   "start": 1.66,
+   "end": 1.9
+  },
+  {
+   "word": "GTA",
+   "start": 1.9,
+   "end": 2.42
+  },
+  {
+   "word": "6.",
+   "start": 2.42,
+   "end": 3.04
+  },
+  {
+   "word": "Go",
+   "start": 3,
+   "end": 3.16
+  },
+  {
+   "word": "here.",
+   "start": 3.16,
+   "end": 3.5
+  },
+  {
+   "word": "It",
+   "start": 3.56,
+   "end": 3.72
+  },
+  {
+   "word": "is",
+   "start": 3.72,
+   "end": 3.86
+  },
+  {
+   "word": "at",
+   "start": 3.86,
+   "end": 4.04
+  },
+  {
+   "word": "VCIA,",
+   "start": 4.04,
+   "end": 4.54
+  },
+  {
+   "word": "Vice",
+   "start": 4.54,
+   "end": 4.92
+  },
+  {
+   "word": "City",
+   "start": 4.92,
+   "end": 5.1
+  },
+  {
+   "word": "airport.",
+   "start": 5.1,
+   "end": 5.74
+  },
+  {
+   "word": "Find",
+   "start": 5.64,
+   "end": 5.86
+  },
+  {
+   "word": "the",
+   "start": 5.86,
+   "end": 6
+  },
+  {
+   "word": "big",
+   "start": 6,
+   "end": 6.18
+  },
+  {
+   "word": "airliner",
+   "start": 6.18,
+   "end": 6.64
+  },
+  {
+   "word": "docked",
+   "start": 6.64,
+   "end": 7.14
+  },
+  {
+   "word": "at",
+   "start": 7.14,
+   "end": 7.22
+  },
+  {
+   "word": "a",
+   "start": 7.22,
+   "end": 7.3
+  },
+  {
+   "word": "boarding",
+   "start": 7.3,
+   "end": 7.5
+  },
+  {
+   "word": "bridge.",
+   "start": 7.5,
+   "end": 8.12
+  },
+  {
+   "word": "Go",
+   "start": 8.04,
+   "end": 8.24
+  },
+  {
+   "word": "up",
+   "start": 8.24,
+   "end": 8.36
+  },
+  {
+   "word": "the",
+   "start": 8.36,
+   "end": 8.48
+  },
+  {
+   "word": "stairs",
+   "start": 8.48,
+   "end": 8.74
+  },
+  {
+   "word": "to",
+   "start": 8.74,
+   "end": 8.94
+  },
+  {
+   "word": "the",
+   "start": 8.94,
+   "end": 9.06
+  },
+  {
+   "word": "cockpit",
+   "start": 9.06,
+   "end": 9.34
+  },
+  {
+   "word": "and",
+   "start": 9.34,
+   "end": 9.66
+  },
+  {
+   "word": "take",
+   "start": 9.66,
+   "end": 9.84
+  },
+  {
+   "word": "it",
+   "start": 9.84,
+   "end": 9.96
+  },
+  {
+   "word": "over.",
+   "start": 9.96,
+   "end": 10.36
+  },
+  {
+   "word": "Pull",
+   "start": 10.3,
+   "end": 10.52
+  },
+  {
+   "word": "it",
+   "start": 10.52,
+   "end": 10.68
+  },
+  {
+   "word": "onto",
+   "start": 10.68,
+   "end": 10.84
+  },
+  {
+   "word": "the",
+   "start": 10.84,
+   "end": 11
+  },
+  {
+   "word": "runway",
+   "start": 11,
+   "end": 11.24
+  },
+  {
+   "word": "and",
+   "start": 11.24,
+   "end": 11.5
+  },
+  {
+   "word": "take",
+   "start": 11.5,
+   "end": 11.76
+  },
+  {
+   "word": "off.",
+   "start": 11.76,
+   "end": 12.2
+  },
+  {
+   "word": "Fly",
+   "start": 12.1,
+   "end": 12.32
+  },
+  {
+   "word": "away",
+   "start": 12.32,
+   "end": 12.58
+  },
+  {
+   "word": "from",
+   "start": 12.58,
+   "end": 12.84
+  },
+  {
+   "word": "the",
+   "start": 12.84,
+   "end": 12.96
+  },
+  {
+   "word": "airport",
+   "start": 12.96,
+   "end": 13.28
+  },
+  {
+   "word": "for",
+   "start": 13.28,
+   "end": 13.52
+  },
+  {
+   "word": "a",
+   "start": 13.52,
+   "end": 13.62
+  },
+  {
+   "word": "minute",
+   "start": 13.62,
+   "end": 13.82
+  },
+  {
+   "word": "and",
+   "start": 13.82,
+   "end": 14.08
+  },
+  {
+   "word": "the",
+   "start": 14.08,
+   "end": 14.2
+  },
+  {
+   "word": "trophy",
+   "start": 14.2,
+   "end": 14.5
+  },
+  {
+   "word": "unlocks.",
+   "start": 14.5,
+   "end": 15.6
+  }
+ ]
+}
