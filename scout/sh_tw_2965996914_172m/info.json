@@ -1,0 +1,28 @@
+{
+ "id": "sh_tw_2965996914_172m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "voxy",
+ "title": "First Time Playing GTA everrrr - ch 4!",
+ "url": "https://www.twitch.tv/videos/2965996914",
+ "section": [
+  10305,
+  10485
+ ],
+ "hit_s": 10364.6,
+ "hit_text": "Can I buy a fursuit?",
+ "topic": "fursuit",
+ "keys": [
+  "fursuit",
+  "fur suit"
+ ],
+ "query": "gta 6 how to get fursuit",
+ "duration_s": 180.0,
+ "size": [
+  1920,
+  1080
+ ],
+ "vf_asset": "sh_tw_2965996914_172m.mp4",
+ "status": "new",
+ "found": "2026-12-24T15:13:11+00:00"
+}
