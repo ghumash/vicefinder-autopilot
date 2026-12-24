@@ -137,3 +137,5 @@
 | vf_141_goldurus | Gold Lamborghini Urus Location in GTA 6 (Casanova Island) | 2026-12-24 16:00 | youtube.com/shorts/tm2pZwGXeo8 |
 | vf_142_xmashouse | Christmas House Location in GTA 6 (Key Lento, Santa Boat) | 2026-12-24 21:00 | youtube.com/shorts/FkTy2kEz-kY |
 | vf_144_balserobunker | Free Rocket Launcher and Unique SMG in GTA 6 (Balsero Bunker) | 2026-12-25 11:00 | youtube.com/shorts/lE8VLHUCA7A |
+| vf_147_satanboss | How to Fight Satan in GTA 6 (Hellspawn Shotgun) | 2026-12-25 16:00 | youtube.com/shorts/u6PqraoBGP4 |
+| vf_148_catchmetrophy | Catch Me If You Can Trophy in GTA 6 (Steal the Airliner) | 2026-12-25 21:00 | youtube.com/shorts/U2Pp6AAEaYQ |
