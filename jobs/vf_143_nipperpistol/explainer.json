@@ -1,0 +1,86 @@
+{
+ "hook": "*Zodiac Nipper* legendary pistol",
+ "title": "Zodiac Nipper Legendary Pistol in GTA 6 (Ocean Beach Lab)",
+ "script": "Where to find the Zodiac Nipper legendary pistol in GTA 6. Go here. It is in Ocean Beach. Behind the Gabriel Wexler beauty salon, walk down the alley with the art mural. Skip the garage and slip through the side door. Take down the gang members inside. The pistol sits on the workbench, with a red dot and a glowing wrap. It cannot be bought.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18151792393583789.mp4",
+   "game": "0,400,1080,1160"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4970,
+    4055
+   ],
+   "until": "Behind"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12,
+   "until": "Skip"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "until": "slip"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 21,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31.5,
+   "end": 33.5,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 23,
+   "end": 25,
+   "until": "with"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25.5,
+   "end": 27.5,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 31,
+   "until": "bought"
+  }
+ ],
+ "cover": {
+  "text": "LEGENDARY *PISTOL*",
+  "badge": "OCEAN BEACH",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 26
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhTiPcopLj_/"
+}

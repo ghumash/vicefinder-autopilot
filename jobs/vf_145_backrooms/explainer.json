@@ -1,0 +1,80 @@
+{
+ "hook": "Secret *Backrooms* in GTA 6",
+ "title": "Secret Backrooms in GTA 6 (Permanent Stamina + Tattoo)",
+ "script": "How to enter the secret Backrooms in GTA 6. Go here. It is on Lake Tallaloko. At the construction camp north of Millport, find the open orange container. On the workbench is a box marked with question marks. Eat what is inside. Escape the container maze by following the flashing lights. Reports say you keep a permanent stamina boost and a new tattoo.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18092798426288155.mp4",
+   "game": "0,0,1080,1230"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3650,
+    1620
+   ],
+   "until": "At"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 3,
+   "end": 5,
+   "until": "On"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 7,
+   "end": 9,
+   "until": "Eat"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11.5,
+   "end": 13.5,
+   "until": "Escape"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 22,
+   "until": "following"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "until": "Reports"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "until": "tattoo"
+  }
+ ],
+ "cover": {
+  "text": "SECRET *BACKROOMS*",
+  "badge": "FREE STAMINA",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 16
+  }
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/DhTgoIBtViX/"
+}

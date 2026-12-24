@@ -1,0 +1,80 @@
+{
+ "hook": "Free *rocket launcher* + SMG",
+ "title": "Free Rocket Launcher and Unique SMG in GTA 6 (Balsero Bunker)",
+ "script": "Where to find a free rocket launcher and unique SMG in GTA 6. Go here. It is in Balsero. Southwest of Griffin Shooting Range, find the fenced lot with a blue trailer covered in antennas. Step inside and open the floor hatch by the stove. Climb down the ladder. On the workbench sits the Conspiracist Type 9 SMG, and a rocket launcher waits beside the safes.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18095089751686966.mp4",
+   "game": "0,330,1080,900"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 31.8,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3380,
+    3915
+   ],
+   "until": "Southwest"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11,
+   "until": "Step"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 12.5,
+   "until": "open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 16,
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16.5,
+   "end": 18,
+   "until": "On"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27.8,
+   "end": 29.6,
+   "until": "and"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "until": "safes"
+  }
+ ],
+ "cover": {
+  "text": "FREE *ROCKET LAUNCHER*",
+  "badge": "HIDDEN BUNKER",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 30
+  }
+ },
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DhRANFkt0WO/"
+}
