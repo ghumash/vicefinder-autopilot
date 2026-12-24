@@ -1,0 +1,1 @@
+2026-12-24: Reel has author watermark at top and burned-in captions at bottom; any crop clear of both is too small/blurry
