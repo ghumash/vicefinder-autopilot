@@ -64,13 +64,13 @@
   {
    "src": "src/a.mp4",
    "start": 25.5,
-   "end": 27.5,
+   "end": 27.2,
    "until": "It"
   },
   {
    "src": "src/a.mp4",
-   "start": 29,
-   "end": 31,
+   "start": 28,
+   "end": 29.6,
    "until": "bought"
   }
  ],
@@ -79,7 +79,7 @@
   "badge": "OCEAN BEACH",
   "key": {
    "src": "src/a.mp4",
-   "t": 26
+   "t": 11
   }
  },
  "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhTiPcopLj_/"

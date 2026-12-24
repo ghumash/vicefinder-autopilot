@@ -19,7 +19,7 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 5,
+   "start": 5.5,
    "end": 7,
    "until": "Go"
   },
@@ -34,7 +34,7 @@
   {
    "src": "src/a.mp4",
    "start": 3,
-   "end": 5,
+   "end": 4.4,
    "until": "On"
   },
   {
@@ -45,8 +45,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 11.5,
-   "end": 13.5,
+   "start": 14,
+   "end": 15.8,
    "until": "Escape"
   },
   {
@@ -73,7 +73,7 @@
   "badge": "FREE STAMINA",
   "key": {
    "src": "src/a.mp4",
-   "t": 16
+   "t": 4.5
   }
  },
  "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/DhTgoIBtViX/"
