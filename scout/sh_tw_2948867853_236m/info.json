@@ -1,0 +1,23 @@
+{
+ "id": "sh_tw_2948867853_236m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "cohhcarnage",
+ "title": "A Great Day for GTA (6)! - Subnautica 2 (with Barry!) at 10am ET! - !Beanie is BACK - !Emberville on Jan 7th!",
+ "url": "https://www.twitch.tv/videos/2948867853",
+ "section": [
+  14140,
+  14320
+ ],
+ "hit_s": 14200.4,
+ "hit_text": "What?",
+ "topic": "zombie deer tattoo",
+ "keys": [
+  "tattoo",
+  "zombie deer"
+ ],
+ "query": "gta 6 zombie deer tattoo location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*14140-14320', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2948867853_236m_raw",
+ "found": "2026-12-25T17:55:24+00:00"
+}
