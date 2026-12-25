@@ -1,0 +1,7 @@
+[0.0] When you encounter Bud for the second time, he invites you to
+[3.0] help yourself to a beer and mentions his belief in sibling-like friendships.
+[7.6] In the midst of this, a spacecraft suddenly crashes nearby.
+[11.5] He tells Jason that you should head to the crash site.
+[14.3] However, when he attempts to enter the craft, he gets electrocuted.
+[18.0] You must save him as quickly as possible by striking him.
+[21.1] Doing so will improve your criminal profile.
