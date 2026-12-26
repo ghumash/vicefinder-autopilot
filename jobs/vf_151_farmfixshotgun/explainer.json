@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Free *Legendary* Shotgun",
+ "title": "Legendary Shotgun in GTA 6 (Throttler Verro, Farm Fix Lab)",
+ "script": "How to get the Throttler Verro shotgun in GTA 6. Go here. Farm Fix Lab, north of Belville. Spare Kyle in the Chapter 2 mission Buddy, and he clears the lab for you. Grab the legendary shotgun from the weapon case upstairs. Loot the tables, then read the notepad for the safe code. Open the office safe for cash. A rare Searing Zombie Bobber bike waits in the garage.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18120505409015531.mp4",
+   "game": "0,480,1080,1440"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3700,
+    2850
+   ],
+   "until": "Spare"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15,
+   "end": 18.5,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 27,
+   "x": 960,
+   "until": "Loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 33,
+   "end": 35.5,
+   "x": 960,
+   "until": "Read"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46.5,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 50,
+   "end": 53,
+   "x": 960,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 58.5,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "FREE *LEGENDARY* SHOTGUN",
+  "badge": "SPARE KYLE",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 29
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DgfACPPoT7Y/"
+}

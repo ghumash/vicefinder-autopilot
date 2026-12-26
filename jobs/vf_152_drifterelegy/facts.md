@@ -1,0 +1,2 @@
+- Reel @1chr1zz (ig_18120157766598844): drift Skyline in garage at Gellhorn Raceway, standard tracker, ~14k to register.
+- alcasthq gta-6-drifter-elegy, magicgameworld Drifter Elegy (Enter the Gellhorn Raceway Workshop), gamesfuze drift car guide: Annis Drifter Elegy in workshop at Gellhorn raceway south of Port Gellhorn, garage with yellow shutters behind drag strip, side door; standard tracker, register at Pay 'n' Spray. Nitrous not confirmed - not claimed. BMW M2 in the Reel = vf_60 (not used).

@@ -1,0 +1,73 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Free *Drift* Car",
+ "title": "Free Drift Car in GTA 6 (Drifter Elegy, Gellhorn Raceway)",
+ "script": "Where to find the free drift car in GTA 6. Go here. Gellhorn Raceway, south of Port Gellhorn. Head behind the drag strip to the garage with yellow shutters. Break in through the side door. Inside is the Annis Drifter Elegy, a Skyline style drift car. It has a standard tracker, so register it at a Pay and Spray.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18120157766598844.mp4",
+   "game": "0,720,1080,1200"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 41.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    1740,
+    3330
+   ],
+   "until": "Head"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 37,
+   "x": 960,
+   "until": "Break"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 37,
+   "end": 39,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 43,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 46.5,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "FREE *DRIFT* CAR",
+  "badge": "ELEGY '90",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 40
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DgixH7LxAPm/"
+}

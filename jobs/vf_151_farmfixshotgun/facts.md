@@ -1,0 +1,3 @@
+- Reel @chaz.sg (ig_18120505409015531): spare Kyle in Chapter 2 mission Buddy, Farm Fix Lab north of Belville, Throttler Verro in weapon case upstairs, notepad code 2121 -> office safe cash, Searing Zombie Bobber bike in garage.
+- keengamer / games.gg / insider-gaming Farm Fix meth lab guides: Final Chapter hideout, Leonard County north of Belville, valuables, safe code 2121.
+- alcasthq / rankedboost Throttler Verro; gtaboom/finalboss Kyle questline: Buddy? is last Kyle side mission; killing Kyle forfeits the lab visit.
