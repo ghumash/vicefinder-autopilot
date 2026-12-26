@@ -1,0 +1,13 @@
+[0.0] Hey, lady!
+[4.4] Lady, over here!
+[8.8] Miss, miss, right here!
+[14.0] I'm over here!
+[18.3] I'm right over here!
+[23.0] Now come quickly!
+[27.4] This way!
+[31.6] No, over here, lady!
+[43.7] Hey!
+[47.6] I said hey!
+[52.4] Behind you!
+[57.6] Can you hear me?
+[60.0] Thank you.
