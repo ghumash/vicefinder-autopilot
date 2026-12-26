@@ -1,0 +1,1 @@
+2026-12-26 cover test 9 (sharp) fails with all key frames of a soft 720p-like Reel; re-render did not start after 3 fixes
