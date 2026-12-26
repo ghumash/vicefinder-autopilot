@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Steal the *Infernus*",
+ "title": "How to Steal the Pegassi Infernus in GTA 6 (La Perle Trailer)",
+ "script": "How to steal the one-of-one Pegassi Infernus in GTA 6. Go here. Hit 'n' Run VC, La Perle. The car sits on a trailer, so you can't just take it. Grab the forklift from the construction site. Lift the trailer and tilt it so the car drops. Get a wanted level and Lucia opens the door. Switch to her as she climbs in. Drive off, repair it, then register it.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18119812295159293.mp4",
+   "game": "0,640,1080,1280"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 3,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3920,
+    3670
+   ],
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 16,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 33,
+   "x": 960,
+   "until": "Lift"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 42,
+   "x": 960,
+   "until": "Get"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 64,
+   "x": 960,
+   "until": "Switch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 70,
+   "end": 73,
+   "x": 960,
+   "until": "Drive"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 86,
+   "end": 90,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "STEAL THE *INFERNUS*",
+  "badge": "ONE OF ONE",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 85
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DhQsF6jRSSS/"
+}

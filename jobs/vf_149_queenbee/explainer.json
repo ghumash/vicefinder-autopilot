@@ -1,0 +1,80 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Rare *Paragon* Location",
+ "title": "Queen Bee Paragon Location in GTA 6 (Waning Sands Mansion)",
+ "script": "Queen Bee Paragon in GTA 6, a rose gold Ascot. Go here. Waning Sands. Climb the wall into the mansion yard. The car sits outside. Clone the key, and sweet talk the landscapers. Drive out, the gate opens for you. Randy pays about sixteen and a half thousand.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18021415367986498.mp4",
+   "game": "0,265,1080,890"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 14,
+   "end": 17,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4290,
+    2600
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 1,
+   "end": 3,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 4,
+   "end": 6,
+   "x": 960,
+   "until": "Clone"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 7,
+   "end": 10,
+   "x": 960,
+   "until": "Drive"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 13,
+   "x": 960,
+   "until": "Randy"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 22,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "ROSE GOLD *PARAGON*",
+  "badge": "FREE CAR",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 16
+  }
+ },
+ "credit": "Gameplay: @persiannyx (Instagram) - https://www.instagram.com/reel/DhY0mAaAtfQ/"
+}

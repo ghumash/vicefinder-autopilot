@@ -1,9 +1,9 @@
 {
- "at": "2026-12-26T00:38:12+00:00",
- "ahead": 1,
- "days": 0.1,
- "last": "2026-12-25 21:00 ET",
+ "at": "2026-12-26T02:51:25+00:00",
+ "ahead": 0,
+ "days": 0.0,
+ "last": null,
  "full": false,
  "day_cap": 3,
- "waiting": 0
+ "waiting": 1
 }
