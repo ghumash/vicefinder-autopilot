@@ -139,3 +139,4 @@
 | vf_144_balserobunker | Free Rocket Launcher and Unique SMG in GTA 6 (Balsero Bunker) | 2026-12-25 11:00 | youtube.com/shorts/lE8VLHUCA7A |
 | vf_147_satanboss | How to Fight Satan in GTA 6 (Hellspawn Shotgun) | 2026-12-25 16:00 | youtube.com/shorts/u6PqraoBGP4 |
 | vf_148_catchmetrophy | Catch Me If You Can Trophy in GTA 6 (Steal the Airliner) | 2026-12-25 21:00 | youtube.com/shorts/U2Pp6AAEaYQ |
+| vf_150_infernus | How to Steal the Pegassi Infernus in GTA 6 (La Perle Trailer) | 2026-12-26 11:00 | youtube.com/shorts/YmYXiGi9S0w |
