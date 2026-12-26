@@ -1,0 +1,5 @@
+[1.8] Hey.
+[3.4] Yeah.
+[4.2] I guess it's time for me to go.
+[5.5] Come by the store later.
+[6.6] Okay.
