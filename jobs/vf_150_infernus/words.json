@@ -1,0 +1,356 @@
+{
+ "key": "dc6badc7faa3",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "word": "steal",
+   "start": 0.2,
+   "end": 0.38
+  },
+  {
+   "word": "the",
+   "start": 0.38,
+   "end": 0.56
+  },
+  {
+   "word": "one-of-one",
+   "start": 0.56,
+   "end": 1.096
+  },
+  {
+   "word": "Pegassi",
+   "start": 1.096,
+   "end": 1.471
+  },
+  {
+   "word": "Infernus",
+   "start": 1.471,
+   "end": 1.9
+  },
+  {
+   "word": "in",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "word": "GTA",
+   "start": 2.1,
+   "end": 2.56
+  },
+  {
+   "word": "6.",
+   "start": 2.56,
+   "end": 3.16
+  },
+  {
+   "word": "Go",
+   "start": 2.7,
+   "end": 3.28
+  },
+  {
+   "word": "here.",
+   "start": 3.28,
+   "end": 3.66
+  },
+  {
+   "word": "Hit",
+   "start": 3.7,
+   "end": 3.76
+  },
+  {
+   "word": "'n'",
+   "start": 3.76,
+   "end": 3.9
+  },
+  {
+   "word": "Run",
+   "start": 3.9,
+   "end": 4.12
+  },
+  {
+   "word": "VC,",
+   "start": 4.12,
+   "end": 4.5
+  },
+  {
+   "word": "La",
+   "start": 4.5,
+   "end": 4.78
+  },
+  {
+   "word": "Perle.",
+   "start": 4.78,
+   "end": 5.14
+  },
+  {
+   "word": "The",
+   "start": 5.08,
+   "end": 5.24
+  },
+  {
+   "word": "car",
+   "start": 5.24,
+   "end": 5.44
+  },
+  {
+   "word": "sits",
+   "start": 5.44,
+   "end": 5.66
+  },
+  {
+   "word": "on",
+   "start": 5.66,
+   "end": 5.78
+  },
+  {
+   "word": "a",
+   "start": 5.78,
+   "end": 5.86
+  },
+  {
+   "word": "trailer,",
+   "start": 5.86,
+   "end": 6.1
+  },
+  {
+   "word": "so",
+   "start": 6.1,
+   "end": 6.3
+  },
+  {
+   "word": "you",
+   "start": 6.3,
+   "end": 6.42
+  },
+  {
+   "word": "can't",
+   "start": 6.42,
+   "end": 6.68
+  },
+  {
+   "word": "just",
+   "start": 6.68,
+   "end": 6.8
+  },
+  {
+   "word": "take",
+   "start": 6.8,
+   "end": 7.06
+  },
+  {
+   "word": "it.",
+   "start": 7.06,
+   "end": 7.32
+  },
+  {
+   "word": "Grab",
+   "start": 7.22,
+   "end": 7.48
+  },
+  {
+   "word": "the",
+   "start": 7.48,
+   "end": 7.6
+  },
+  {
+   "word": "forklift",
+   "start": 7.6,
+   "end": 7.94
+  },
+  {
+   "word": "from",
+   "start": 7.94,
+   "end": 8.12
+  },
+  {
+   "word": "the",
+   "start": 8.12,
+   "end": 8.24
+  },
+  {
+   "word": "construction",
+   "start": 8.24,
+   "end": 8.74
+  },
+  {
+   "word": "site.",
+   "start": 8.74,
+   "end": 9.16
+  },
+  {
+   "word": "Lift",
+   "start": 9.16,
+   "end": 9.3
+  },
+  {
+   "word": "the",
+   "start": 9.3,
+   "end": 9.44
+  },
+  {
+   "word": "trailer",
+   "start": 9.44,
+   "end": 9.74
+  },
+  {
+   "word": "and",
+   "start": 9.74,
+   "end": 9.96
+  },
+  {
+   "word": "tilt",
+   "start": 9.96,
+   "end": 10.16
+  },
+  {
+   "word": "it",
+   "start": 10.16,
+   "end": 10.32
+  },
+  {
+   "word": "so",
+   "start": 10.32,
+   "end": 10.44
+  },
+  {
+   "word": "the",
+   "start": 10.44,
+   "end": 10.56
+  },
+  {
+   "word": "car",
+   "start": 10.56,
+   "end": 10.76
+  },
+  {
+   "word": "drops.",
+   "start": 10.76,
+   "end": 11.34
+  },
+  {
+   "word": "Get",
+   "start": 11.24,
+   "end": 11.48
+  },
+  {
+   "word": "a",
+   "start": 11.48,
+   "end": 11.56
+  },
+  {
+   "word": "wanted",
+   "start": 11.56,
+   "end": 11.82
+  },
+  {
+   "word": "level",
+   "start": 11.82,
+   "end": 12.1
+  },
+  {
+   "word": "and",
+   "start": 12.1,
+   "end": 12.3
+  },
+  {
+   "word": "Lucia",
+   "start": 12.3,
+   "end": 12.52
+  },
+  {
+   "word": "opens",
+   "start": 12.52,
+   "end": 12.86
+  },
+  {
+   "word": "the",
+   "start": 12.86,
+   "end": 13.02
+  },
+  {
+   "word": "door.",
+   "start": 13.02,
+   "end": 13.38
+  },
+  {
+   "word": "Switch",
+   "start": 13.14,
+   "end": 13.66
+  },
+  {
+   "word": "to",
+   "start": 13.66,
+   "end": 13.86
+  },
+  {
+   "word": "her",
+   "start": 13.86,
+   "end": 14
+  },
+  {
+   "word": "as",
+   "start": 14,
+   "end": 14.16
+  },
+  {
+   "word": "she",
+   "start": 14.16,
+   "end": 14.26
+  },
+  {
+   "word": "climbs",
+   "start": 14.26,
+   "end": 14.56
+  },
+  {
+   "word": "in.",
+   "start": 14.56,
+   "end": 14.96
+  },
+  {
+   "word": "Drive",
+   "start": 14.68,
+   "end": 15.22
+  },
+  {
+   "word": "off,",
+   "start": 15.22,
+   "end": 15.56
+  },
+  {
+   "word": "repair",
+   "start": 15.56,
+   "end": 15.8
+  },
+  {
+   "word": "it,",
+   "start": 15.8,
+   "end": 16.08
+  },
+  {
+   "word": "then",
+   "start": 16.08,
+   "end": 16.16
+  },
+  {
+   "word": "register",
+   "start": 16.16,
+   "end": 16.6
+  },
+  {
+   "word": "it.",
+   "start": 16.6,
+   "end": 17.28
+  }
+ ]
+}
