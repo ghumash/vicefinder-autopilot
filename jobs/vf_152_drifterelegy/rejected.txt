@@ -1,0 +1,1 @@
+2026-12-26 footage file pruned from release finds (render failed: no assets match), re-take when a new source appears; topic stays free
