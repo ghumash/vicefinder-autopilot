@@ -1,0 +1,23 @@
+{
+ "id": "sh_tw_2949851855_194m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "cohhcarnage",
+ "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
+ "url": "https://www.twitch.tv/videos/2949851855",
+ "section": [
+  11607,
+  11787
+ ],
+ "hit_s": 11666.7,
+ "hit_text": "I'm not angry.",
+ "topic": "zombie deer tattoo",
+ "keys": [
+  "tattoo",
+  "zombie deer"
+ ],
+ "query": "gta 6 zombie deer tattoo location",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*11607-11787', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2949851855_194m_raw",
+ "found": "2026-12-26T00:26:29+00:00"
+}

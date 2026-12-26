@@ -1,0 +1,9 @@
+[0.3] Hey, come on!
+[1.0] Over here!
+[2.2] As your attorney, I recommend you immediately climb in here to hide
+[5.2] from the cops.
+[6.6] Come on, get into my office right now!
+[11.7] Wait, you serious?
+[13.7] Yes, now, damn it!
+[16.8] All right, fine.
+[18.8] Good, stay down.
