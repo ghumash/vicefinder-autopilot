@@ -1,7 +1,7 @@
 {
  "ok": false,
  "errors": [
-  "7. пик 0.2 дБ, нужно не выше -1"
+  "7. пик 0.9 дБ, нужно не выше -1"
  ],
  "warnings": [],
  "info": {
@@ -9,12 +9,12 @@
   "wps": 3.29,
   "voice_tempo": 1.0,
   "lufs": -14.1,
-  "true_peak": 0.2,
+  "true_peak": 0.9,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 67,
-   "contrast": 81,
-   "sharp": 411
+   "luma": 59,
+   "contrast": 69,
+   "sharp": 270
   },
   "watermark": {
    "text": "@VICEFINDER",
