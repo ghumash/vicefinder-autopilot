@@ -1,0 +1,301 @@
+{
+ "key": "677ef0aacf92",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "word": "trigger",
+   "start": 0.18,
+   "end": 0.4
+  },
+  {
+   "word": "the",
+   "start": 0.4,
+   "end": 0.6
+  },
+  {
+   "word": "Silent",
+   "start": 0.6,
+   "end": 0.94
+  },
+  {
+   "word": "Hill",
+   "start": 0.94,
+   "end": 1.18
+  },
+  {
+   "word": "secret",
+   "start": 1.18,
+   "end": 1.58
+  },
+  {
+   "word": "in",
+   "start": 1.58,
+   "end": 1.84
+  },
+  {
+   "word": "GTA",
+   "start": 1.84,
+   "end": 2.36
+  },
+  {
+   "word": "6.",
+   "start": 2.36,
+   "end": 2.98
+  },
+  {
+   "word": "Go",
+   "start": 2.54,
+   "end": 3.12
+  },
+  {
+   "word": "here.",
+   "start": 3.12,
+   "end": 3.56
+  },
+  {
+   "word": "It",
+   "start": 3.48,
+   "end": 3.66
+  },
+  {
+   "word": "is",
+   "start": 3.66,
+   "end": 3.8
+  },
+  {
+   "word": "the",
+   "start": 3.8,
+   "end": 3.92
+  },
+  {
+   "word": "Marbelle",
+   "start": 3.92,
+   "end": 4.3
+  },
+  {
+   "word": "Hotel",
+   "start": 4.3,
+   "end": 4.64
+  },
+  {
+   "word": "in",
+   "start": 4.64,
+   "end": 4.96
+  },
+  {
+   "word": "Crosstown,",
+   "start": 4.96,
+   "end": 5.52
+  },
+  {
+   "word": "next",
+   "start": 5.52,
+   "end": 5.82
+  },
+  {
+   "word": "to",
+   "start": 5.82,
+   "end": 6
+  },
+  {
+   "word": "Pizza",
+   "start": 6,
+   "end": 6.22
+  },
+  {
+   "word": "Pete.",
+   "start": 6.22,
+   "end": 6.64
+  },
+  {
+   "word": "Head",
+   "start": 6.56,
+   "end": 6.78
+  },
+  {
+   "word": "inside",
+   "start": 6.78,
+   "end": 7.28
+  },
+  {
+   "word": "and",
+   "start": 7.28,
+   "end": 7.5
+  },
+  {
+   "word": "climb",
+   "start": 7.5,
+   "end": 7.76
+  },
+  {
+   "word": "the",
+   "start": 7.76,
+   "end": 7.92
+  },
+  {
+   "word": "stairs.",
+   "start": 7.92,
+   "end": 8.44
+  },
+  {
+   "word": "A",
+   "start": 8.38,
+   "end": 8.6
+  },
+  {
+   "word": "rare",
+   "start": 8.6,
+   "end": 8.78
+  },
+  {
+   "word": "collectible",
+   "start": 8.78,
+   "end": 9.34
+  },
+  {
+   "word": "card",
+   "start": 9.34,
+   "end": 9.7
+  },
+  {
+   "word": "sits",
+   "start": 9.7,
+   "end": 10.02
+  },
+  {
+   "word": "on",
+   "start": 10.02,
+   "end": 10.18
+  },
+  {
+   "word": "the",
+   "start": 10.18,
+   "end": 10.28
+  },
+  {
+   "word": "first",
+   "start": 10.28,
+   "end": 10.5
+  },
+  {
+   "word": "landing.",
+   "start": 10.5,
+   "end": 11.06
+  },
+  {
+   "word": "Read",
+   "start": 11.04,
+   "end": 11.32
+  },
+  {
+   "word": "the",
+   "start": 11.32,
+   "end": 11.46
+  },
+  {
+   "word": "rooftop",
+   "start": 11.46,
+   "end": 11.82
+  },
+  {
+   "word": "note",
+   "start": 11.82,
+   "end": 12.12
+  },
+  {
+   "word": "for",
+   "start": 12.12,
+   "end": 12.32
+  },
+  {
+   "word": "the",
+   "start": 12.32,
+   "end": 12.42
+  },
+  {
+   "word": "combination.",
+   "start": 12.42,
+   "end": 13.24
+  },
+  {
+   "word": "Open",
+   "start": 13.16,
+   "end": 13.48
+  },
+  {
+   "word": "the",
+   "start": 13.48,
+   "end": 13.62
+  },
+  {
+   "word": "safe",
+   "start": 13.62,
+   "end": 13.86
+  },
+  {
+   "word": "on",
+   "start": 13.86,
+   "end": 14.04
+  },
+  {
+   "word": "the",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "word": "ground",
+   "start": 14.16,
+   "end": 14.44
+  },
+  {
+   "word": "floor",
+   "start": 14.44,
+   "end": 14.74
+  },
+  {
+   "word": "for",
+   "start": 14.74,
+   "end": 14.9
+  },
+  {
+   "word": "cash",
+   "start": 14.9,
+   "end": 15.38
+  },
+  {
+   "word": "and",
+   "start": 15.38,
+   "end": 15.54
+  },
+  {
+   "word": "a",
+   "start": 15.54,
+   "end": 15.62
+  },
+  {
+   "word": "Breakfast",
+   "start": 15.62,
+   "end": 15.94
+  },
+  {
+   "word": "luxury",
+   "start": 15.94,
+   "end": 16.38
+  },
+  {
+   "word": "watch.",
+   "start": 16.38,
+   "end": 16.96
+  }
+ ]
+}
