@@ -144,3 +144,4 @@
 | vf_154_candyfish | Candy Fish in GTA 6 (Candy Cane Lure, Anti-Sugar House) | 2026-12-27 16:00 | youtube.com/shorts/L7HBD3WyDUM |
 | vf_155_palmisliquor | Palmis Liquor Back Room Code in GTA 6 (La Perle) | 2026-12-27 14:00 | youtube.com/shorts/mKiGEETX9qk |
 | vf_156_silenthill | Silent Hill Secret in GTA 6 (Marbelle Hotel, Crosstown) | 2026-12-28 11:00 | youtube.com/shorts/_nrNYH6PLr0 |
+| vf_157_augiewatch | Where to Find a Luxury Watch in GTA 6 (Augie's, Rockridge) | 2026-12-28 16:00 | youtube.com/shorts/S5ZdrB9O1Rw |
