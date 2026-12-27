@@ -12,9 +12,9 @@
   "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 101,
-   "contrast": 62,
-   "sharp": 463
+   "luma": 64,
+   "contrast": 70,
+   "sharp": 326
   },
   "watermark": {
    "text": "@VICEFINDER",
