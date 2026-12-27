@@ -1,22 +1,22 @@
 {
  "ok": false,
  "errors": [
-  "5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): ['2.4 с (4.9 с)']"
+  "5. кадр дольше 4,5 с (смена плана ~ каждые 2 с): ['2.1 с (5.2 с)']"
  ],
  "warnings": [
   "5. кусок исходника показан второй раз: ['13.9 с', '16.6 с']"
  ],
  "info": {
   "duration": 17.4,
-  "wps": 3.16,
+  "wps": 3.23,
   "voice_tempo": 1.0,
   "lufs": -14.1,
-  "true_peak": -1.5,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
-   "luma": 129,
-   "contrast": 74,
-   "sharp": 208
+   "luma": 101,
+   "contrast": 62,
+   "sharp": 463
   },
   "watermark": {
    "text": "@VICEFINDER",
