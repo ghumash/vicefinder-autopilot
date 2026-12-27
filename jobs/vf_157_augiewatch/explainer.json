@@ -1,0 +1,68 @@
+{
+ "hook": "Where to find a *luxury watch*",
+ "title": "Where to Find a Luxury Watch in GTA 6 (Augie's, Rockridge)",
+ "script": "Where to find a luxury watch in GTA 6. Go here. Augie's Accounting Solutions, on NW 8th Street between Rockridge and Crosstown. Step inside and deal with the staff. Break open the safe in the office behind reception. Inside is an Argonaut luxury watch and cash. Another safe by the front door holds extra money.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18038842241677242.mp4",
+   "game": "0,420,1080,670"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3920,
+    3900
+   ],
+   "until": "Step"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 63,
+   "until": "staff"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 63,
+   "end": 65,
+   "until": "reception"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 68,
+   "end": 70,
+   "until": "cash"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 70,
+   "end": 72,
+   "until": "money"
+  }
+ ],
+ "cover": {
+  "text": "FREE *WATCH*",
+  "badge": "ROCKRIDGE",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 62
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhbBfrPqyEc/"
+}

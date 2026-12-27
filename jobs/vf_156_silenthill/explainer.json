@@ -1,0 +1,74 @@
+{
+ "hook": "*Silent Hill* in GTA 6",
+ "title": "Silent Hill Secret in GTA 6 (Marbelle Hotel, Crosstown)",
+ "script": "How to trigger the Silent Hill secret in GTA 6. Go here. It is the Marbelle Hotel in Crosstown, next to Pizza Pete. Head inside and climb the stairs. A rare collectible card sits on the first landing. Read the rooftop note for the combination. Open the safe on the ground floor for cash and a Breakfast luxury watch.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18038842241677242.mp4",
+   "game": "0,420,1080,670"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4030,
+    3900
+   ],
+   "until": "Head"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10,
+   "until": "stairs"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 16,
+   "until": "landing"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "until": "combination"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 31,
+   "end": 33,
+   "until": "safe"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "watch"
+  }
+ ],
+ "cover": {
+  "text": "SILENT *HILL*",
+  "badge": "CROSSTOWN",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 15
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhbBfrPqyEc/"
+}

@@ -1,0 +1,80 @@
+{
+ "hook": "*Palmis Liquor* back room",
+ "title": "Palmis Liquor Back Room Code in GTA 6 (La Perle)",
+ "script": "How to rob the Palmis Liquor back room in GTA 6. Go here. It is in La Perle, near the Pay n Spray. Walk in and wait for a customer to punch the code on the back door. No luck? Threaten the cashier and he gives it up. Players report the code is one four two six. Inside, break open the safe. Cash waits on the desk and inside.",
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17913354114329742.mp4",
+   "game": "0,300,1080,850"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3950,
+    3710
+   ],
+   "until": "Walk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "until": "customer"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "until": "up"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38,
+   "until": "six"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 45,
+   "end": 47,
+   "until": "safe"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "until": "desk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 48,
+   "end": 50,
+   "until": "inside"
+  }
+ ],
+ "cover": {
+  "text": "BACK ROOM *CODE*",
+  "badge": "LA PERLE",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 1
+  }
+ },
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DhWoe56tZ7m/"
+}
