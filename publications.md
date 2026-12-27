@@ -140,3 +140,4 @@
 | vf_147_satanboss | How to Fight Satan in GTA 6 (Hellspawn Shotgun) | 2026-12-25 16:00 | youtube.com/shorts/u6PqraoBGP4 |
 | vf_148_catchmetrophy | Catch Me If You Can Trophy in GTA 6 (Steal the Airliner) | 2026-12-25 21:00 | youtube.com/shorts/U2Pp6AAEaYQ |
 | vf_150_infernus | How to Steal the Pegassi Infernus in GTA 6 (La Perle Trailer) | 2026-12-26 11:00 | youtube.com/shorts/YmYXiGi9S0w |
+| vf_153_dolosdealer | Secret Supercar Dealership Safe in GTA 6 (Crosstown, 0698) | 2026-12-27 11:00 | youtube.com/shorts/uIgdombim6Y |
