@@ -1,0 +1,331 @@
+{
+ "key": "04cf1f72f537",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.18
+  },
+  {
+   "word": "find",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": "the",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": "secret",
+   "start": 0.48,
+   "end": 0.76
+  },
+  {
+   "word": "supercar",
+   "start": 0.76,
+   "end": 1.26
+  },
+  {
+   "word": "dealership",
+   "start": 1.26,
+   "end": 1.76
+  },
+  {
+   "word": "safe",
+   "start": 1.76,
+   "end": 2.02
+  },
+  {
+   "word": "in",
+   "start": 2.02,
+   "end": 2.22
+  },
+  {
+   "word": "GTA",
+   "start": 2.22,
+   "end": 2.68
+  },
+  {
+   "word": "6.",
+   "start": 2.68,
+   "end": 3.24
+  },
+  {
+   "word": "Go",
+   "start": 3.18,
+   "end": 3.36
+  },
+  {
+   "word": "here.",
+   "start": 3.36,
+   "end": 3.72
+  },
+  {
+   "word": "Crosstown,",
+   "start": 3.68,
+   "end": 4.24
+  },
+  {
+   "word": "Vice",
+   "start": 4.24,
+   "end": 4.5
+  },
+  {
+   "word": "City,",
+   "start": 4.5,
+   "end": 4.68
+  },
+  {
+   "word": "next",
+   "start": 4.68,
+   "end": 4.92
+  },
+  {
+   "word": "to",
+   "start": 4.92,
+   "end": 5.08
+  },
+  {
+   "word": "the",
+   "start": 5.08,
+   "end": 5.16
+  },
+  {
+   "word": "hospital.",
+   "start": 5.16,
+   "end": 5.76
+  },
+  {
+   "word": "Take",
+   "start": 5.7,
+   "end": 5.9
+  },
+  {
+   "word": "out",
+   "start": 5.9,
+   "end": 6.04
+  },
+  {
+   "word": "the",
+   "start": 6.04,
+   "end": 6.18
+  },
+  {
+   "word": "guards",
+   "start": 6.18,
+   "end": 6.4
+  },
+  {
+   "word": "at",
+   "start": 6.4,
+   "end": 6.58
+  },
+  {
+   "word": "the",
+   "start": 6.58,
+   "end": 6.68
+  },
+  {
+   "word": "side",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "word": "of",
+   "start": 6.88,
+   "end": 7
+  },
+  {
+   "word": "the",
+   "start": 7,
+   "end": 7.12
+  },
+  {
+   "word": "lot.",
+   "start": 7.12,
+   "end": 7.38
+  },
+  {
+   "word": "Inside",
+   "start": 7.36,
+   "end": 7.66
+  },
+  {
+   "word": "the",
+   "start": 7.66,
+   "end": 7.88
+  },
+  {
+   "word": "side",
+   "start": 7.88,
+   "end": 8.14
+  },
+  {
+   "word": "door,",
+   "start": 8.14,
+   "end": 8.48
+  },
+  {
+   "word": "grab",
+   "start": 8.48,
+   "end": 8.64
+  },
+  {
+   "word": "the",
+   "start": 8.64,
+   "end": 8.86
+  },
+  {
+   "word": "safe",
+   "start": 8.86,
+   "end": 9.06
+  },
+  {
+   "word": "code",
+   "start": 9.06,
+   "end": 9.34
+  },
+  {
+   "word": "from",
+   "start": 9.34,
+   "end": 9.54
+  },
+  {
+   "word": "the",
+   "start": 9.54,
+   "end": 9.68
+  },
+  {
+   "word": "sticky",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "word": "note.",
+   "start": 9.92,
+   "end": 10.28
+  },
+  {
+   "word": "Go",
+   "start": 10.24,
+   "end": 10.4
+  },
+  {
+   "word": "through",
+   "start": 10.4,
+   "end": 10.56
+  },
+  {
+   "word": "the",
+   "start": 10.56,
+   "end": 10.7
+  },
+  {
+   "word": "office",
+   "start": 10.7,
+   "end": 10.96
+  },
+  {
+   "word": "on",
+   "start": 10.96,
+   "end": 11.12
+  },
+  {
+   "word": "your",
+   "start": 11.12,
+   "end": 11.22
+  },
+  {
+   "word": "left.",
+   "start": 11.22,
+   "end": 11.44
+  },
+  {
+   "word": "The",
+   "start": 11.44,
+   "end": 11.6
+  },
+  {
+   "word": "safe",
+   "start": 11.6,
+   "end": 11.84
+  },
+  {
+   "word": "sits",
+   "start": 11.84,
+   "end": 12.12
+  },
+  {
+   "word": "behind",
+   "start": 12.12,
+   "end": 12.4
+  },
+  {
+   "word": "the",
+   "start": 12.4,
+   "end": 12.56
+  },
+  {
+   "word": "desk.",
+   "start": 12.56,
+   "end": 12.94
+  },
+  {
+   "word": "Enter",
+   "start": 12.94,
+   "end": 13.18
+  },
+  {
+   "word": "0698",
+   "start": 13.18,
+   "end": 14.08
+  },
+  {
+   "word": "for",
+   "start": 14.08,
+   "end": 14.42
+  },
+  {
+   "word": "cash.",
+   "start": 14.42,
+   "end": 14.96
+  },
+  {
+   "word": "Then",
+   "start": 14.86,
+   "end": 15.12
+  },
+  {
+   "word": "take",
+   "start": 15.12,
+   "end": 15.34
+  },
+  {
+   "word": "any",
+   "start": 15.34,
+   "end": 15.48
+  },
+  {
+   "word": "supercar",
+   "start": 15.48,
+   "end": 15.94
+  },
+  {
+   "word": "you",
+   "start": 15.94,
+   "end": 16.12
+  },
+  {
+   "word": "like.",
+   "start": 16.12,
+   "end": 16.82
+  }
+ ]
+}
