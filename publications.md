@@ -142,3 +142,4 @@
 | vf_150_infernus | How to Steal the Pegassi Infernus in GTA 6 (La Perle Trailer) | 2026-12-26 11:00 | youtube.com/shorts/YmYXiGi9S0w |
 | vf_153_dolosdealer | Secret Supercar Dealership Safe in GTA 6 (Crosstown, 0698) | 2026-12-27 11:00 | youtube.com/shorts/uIgdombim6Y |
 | vf_154_candyfish | Candy Fish in GTA 6 (Candy Cane Lure, Anti-Sugar House) | 2026-12-27 16:00 | youtube.com/shorts/L7HBD3WyDUM |
+| vf_155_palmisliquor | Palmis Liquor Back Room Code in GTA 6 (La Perle) | 2026-12-27 14:00 | youtube.com/shorts/mKiGEETX9qk |
