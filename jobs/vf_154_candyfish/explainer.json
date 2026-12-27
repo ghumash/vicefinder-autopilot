@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Catch the *Candy Fish*",
+ "title": "Candy Fish in GTA 6 (Candy Cane Lure, Anti-Sugar House)",
+ "script": "How to catch the candy fish in GTA 6. Go here. The Anti-Sugar house, west of Ambrosia. Break into the garage. Grab the candy cane lure. The Sungrazer inside is free, no tracker. Next, take a boat to Lake Leonida. Cast the lure mid-lake until the candy fish bites. It unlocks a rare tattoo.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18125649167056035.mp4",
+   "game": "0,430,1080,1250"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 0,
+   "end": 2,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2900,
+    2780
+   ],
+   "until": "Break"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 11,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 32,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 15,
+   "x": 960,
+   "until": "Next"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40,
+   "end": 43,
+   "x": 960,
+   "until": "Cast"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 48,
+   "end": 51,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 55,
+   "end": 58,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "RARE *CANDY FISH*",
+  "badge": "FREE TATTOO",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 51
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhaeeTtKdhH/"
+}

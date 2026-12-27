@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Secret *Supercar* Safe",
+ "title": "Secret Supercar Dealership Safe in GTA 6 (Crosstown, 0698)",
+ "script": "Where to find the secret supercar dealership safe in GTA 6. Go here. Crosstown, Vice City, next to the hospital. Take out the guards at the side of the lot. Inside the side door, grab the safe code from the sticky note. Go through the office on your left. The safe sits behind the desk. Enter 0698 for cash. Then take any supercar you like.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18003832106822658.mp4",
+   "game": "0,430,1080,1250"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 14,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4000,
+    3960
+   ],
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21,
+   "end": 24,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 42,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45,
+   "x": 960,
+   "until": "Enter"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 45,
+   "end": 47,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 56,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "SECRET *SUPERCAR* SAFE",
+  "badge": "CROSSTOWN",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 45
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhWUaqpKFod/"
+}
