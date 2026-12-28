@@ -19,8 +19,8 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 52,
-   "end": 54,
+   "start": 51,
+   "end": 52.5,
    "x": 960,
    "until": "Go"
   },
@@ -48,8 +48,8 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 54,
-   "end": 56,
+   "start": 53,
+   "end": 55,
    "x": 960,
    "until": ""
   }
@@ -59,7 +59,7 @@
   "badge": "CROSSTOWN",
   "key": {
    "src": "src/a.mp4",
-   "t": 53
+   "t": 52
   }
  },
  "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhbBfrPqyEc/"
