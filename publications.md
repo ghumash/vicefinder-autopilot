@@ -145,3 +145,4 @@
 | vf_155_palmisliquor | Palmis Liquor Back Room Code in GTA 6 (La Perle) | 2026-12-27 14:00 | youtube.com/shorts/mKiGEETX9qk |
 | vf_156_silenthill | Silent Hill Secret in GTA 6 (Marbelle Hotel, Crosstown) | 2026-12-28 11:00 | youtube.com/shorts/_nrNYH6PLr0 |
 | vf_157_augiewatch | Where to Find a Luxury Watch in GTA 6 (Augie's, Rockridge) | 2026-12-28 16:00 | youtube.com/shorts/S5ZdrB9O1Rw |
+| vf_158_saltongarages | Six Loot Garages in a Row in GTA 6 (Salton, Rare Phoenix) | 2026-12-28 21:00 | youtube.com/shorts/efDXvg4L254 |
