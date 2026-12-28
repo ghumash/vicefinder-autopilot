@@ -1,0 +1,80 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Deserted Home *Safe Code*",
+ "title": "Deserted Home Safe Code in GTA 6 (23554, Emerald Springs)",
+ "script": "How to open the deserted home safe in GTA 6. Go here. Emerald Springs, Kelly County. Climb onto the roof. Look across to the outhouse. The code, two three five five four, is painted on its roof. Drop down inside, open the safe and enter it. Inside are cash and a rare Quinton Allen card.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18137577586763950.mp4",
+   "game": "0,150,1080,1330"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 58,
+   "end": 60,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2650,
+    3318
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 39,
+   "end": 41,
+   "x": 960,
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 44,
+   "end": 46,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 48,
+   "end": 50,
+   "x": 960,
+   "until": "open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 58,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 69,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "SAFE *CODE* 23554",
+  "badge": "EMERALD SPRINGS",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 59
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/DhYeyxlxYX2/"
+}

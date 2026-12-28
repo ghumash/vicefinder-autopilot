@@ -1,0 +1,66 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Rare *Card* At Gas Station",
+ "title": "Rare Card at the Globe Oil Station in GTA 6 (Crosstown)",
+ "script": "Where to find a rare collectible card at the Globe Oil station in GTA 6. Go here. Crosstown, Vice City. Shoot out the camera behind the station. Head inside to the staff office. A cash box sits there, and the rare blue Educated Woman card is waiting. Grab both and leave.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18038842241677242.mp4",
+   "game": "0,440,1080,1130"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4030,
+    3900
+   ],
+   "until": "Shoot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 49,
+   "x": 960,
+   "until": "Head"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49,
+   "end": 51,
+   "x": 960,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "RARE *CARD* SPOT",
+  "badge": "CROSSTOWN",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 53
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhbBfrPqyEc/"
+}

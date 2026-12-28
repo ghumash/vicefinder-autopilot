@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Six *Garages* In A Row",
+ "title": "Six Loot Garages in a Row in GTA 6 (Salton, Rare Phoenix)",
+ "script": "How to loot six garages in a row in GTA 6. Go here. Salton, Vice City. Six garages stand side by side and every one opens. The first holds a rare Phoenix with Firebird plates. Others hide cash boxes, two motorbikes and a brick of coke. The last has a Demario Richardson card. Register the Phoenix for twelve thousand dollars.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18186069025451491.mp4",
+   "game": "0,440,1080,1130"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3590,
+    4250
+   ],
+   "until": "Six"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 6,
+   "end": 9,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11,
+   "end": 13,
+   "x": 960,
+   "until": "Others"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16,
+   "end": 18,
+   "x": 960,
+   "until": "two"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "coke"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 32,
+   "x": 960,
+   "until": "last"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 46,
+   "x": 960,
+   "until": "Register"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 55,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "SIX *GARAGES* LOOT",
+  "badge": "SALTON",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 49
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dhd08T6qa-s/"
+}
