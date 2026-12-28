@@ -35,11 +35,11 @@
   {
    "word": "jet",
    "start": 0.92,
-   "end": 1.2
+   "end": 1.18
   },
   {
    "word": "in",
-   "start": 1.2,
+   "start": 1.18,
    "end": 1.42
   },
   {
@@ -50,11 +50,11 @@
   {
    "word": "6.",
    "start": 1.96,
-   "end": 2.52
+   "end": 2.54
   },
   {
    "word": "Go",
-   "start": 2.44,
+   "start": 2.46,
    "end": 2.62
   },
   {
@@ -105,11 +105,11 @@
   {
    "word": "Cellerica",
    "start": 5.96,
-   "end": 6.26
+   "end": 6.28
   },
   {
    "word": "side",
-   "start": 6.26,
+   "start": 6.28,
    "end": 6.62
   },
   {
@@ -220,16 +220,16 @@
   {
    "word": "parked",
    "start": 11.94,
-   "end": 12.24
+   "end": 12.22
   },
   {
    "word": "there.",
-   "start": 12.24,
+   "start": 12.22,
    "end": 12.68
   },
   {
    "word": "Climb",
-   "start": 12.68,
+   "start": 12.66,
    "end": 13
   },
   {
