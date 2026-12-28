@@ -146,3 +146,5 @@
 | vf_156_silenthill | Silent Hill Secret in GTA 6 (Marbelle Hotel, Crosstown) | 2026-12-28 11:00 | youtube.com/shorts/_nrNYH6PLr0 |
 | vf_157_augiewatch | Where to Find a Luxury Watch in GTA 6 (Augie's, Rockridge) | 2026-12-28 16:00 | youtube.com/shorts/S5ZdrB9O1Rw |
 | vf_158_saltongarages | Six Loot Garages in a Row in GTA 6 (Salton, Rare Phoenix) | 2026-12-28 21:00 | youtube.com/shorts/efDXvg4L254 |
+| vf_159_globeoilcard | Rare Card at the Globe Oil Station in GTA 6 (Crosstown) | 2026-12-29 11:00 | youtube.com/shorts/lZPPrJfrlOQ |
+| vf_160_deserthomesafe | Deserted Home Safe Code in GTA 6 (23554, Emerald Springs) | 2026-12-29 16:00 | youtube.com/shorts/0IoTb4ivvkU |
