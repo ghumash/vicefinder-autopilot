@@ -1,0 +1,301 @@
+{
+ "key": "f81d75089185",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "How",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "word": "to",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "word": "get",
+   "start": 0.2,
+   "end": 0.26
+  },
+  {
+   "word": "a",
+   "start": 0.26,
+   "end": 0.4
+  },
+  {
+   "word": "free",
+   "start": 0.4,
+   "end": 0.5
+  },
+  {
+   "word": "private",
+   "start": 0.5,
+   "end": 0.92
+  },
+  {
+   "word": "jet",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "word": "in",
+   "start": 1.2,
+   "end": 1.42
+  },
+  {
+   "word": "GTA",
+   "start": 1.42,
+   "end": 1.96
+  },
+  {
+   "word": "6.",
+   "start": 1.96,
+   "end": 2.52
+  },
+  {
+   "word": "Go",
+   "start": 2.44,
+   "end": 2.62
+  },
+  {
+   "word": "here.",
+   "start": 2.62,
+   "end": 2.96
+  },
+  {
+   "word": "Chateau",
+   "start": 3.06,
+   "end": 3.414
+  },
+  {
+   "word": "Cellerica,",
+   "start": 3.414,
+   "end": 3.92
+  },
+  {
+   "word": "north",
+   "start": 3.92,
+   "end": 4.24
+  },
+  {
+   "word": "of",
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "word": "Belville.",
+   "start": 4.4,
+   "end": 4.82
+  },
+  {
+   "word": "First",
+   "start": 4.9,
+   "end": 5.16
+  },
+  {
+   "word": "finish",
+   "start": 5.16,
+   "end": 5.42
+  },
+  {
+   "word": "Andy's",
+   "start": 5.42,
+   "end": 5.96
+  },
+  {
+   "word": "Cellerica",
+   "start": 5.96,
+   "end": 6.26
+  },
+  {
+   "word": "side",
+   "start": 6.26,
+   "end": 6.62
+  },
+  {
+   "word": "quests",
+   "start": 6.62,
+   "end": 7
+  },
+  {
+   "word": "as",
+   "start": 7,
+   "end": 7.24
+  },
+  {
+   "word": "Lucia",
+   "start": 7.24,
+   "end": 7.54
+  },
+  {
+   "word": "in",
+   "start": 7.54,
+   "end": 7.74
+  },
+  {
+   "word": "Chapter",
+   "start": 7.74,
+   "end": 7.98
+  },
+  {
+   "word": "3.",
+   "start": 7.98,
+   "end": 8.56
+  },
+  {
+   "word": "Then",
+   "start": 8.64,
+   "end": 8.82
+  },
+  {
+   "word": "break",
+   "start": 8.82,
+   "end": 9.08
+  },
+  {
+   "word": "through",
+   "start": 9.08,
+   "end": 9.24
+  },
+  {
+   "word": "the",
+   "start": 9.24,
+   "end": 9.38
+  },
+  {
+   "word": "front",
+   "start": 9.38,
+   "end": 9.56
+  },
+  {
+   "word": "gate",
+   "start": 9.56,
+   "end": 9.84
+  },
+  {
+   "word": "and",
+   "start": 9.84,
+   "end": 10.08
+  },
+  {
+   "word": "ride",
+   "start": 10.08,
+   "end": 10.32
+  },
+  {
+   "word": "to",
+   "start": 10.32,
+   "end": 10.48
+  },
+  {
+   "word": "the",
+   "start": 10.48,
+   "end": 10.6
+  },
+  {
+   "word": "airstrip.",
+   "start": 10.6,
+   "end": 11.12
+  },
+  {
+   "word": "The",
+   "start": 11.14,
+   "end": 11.36
+  },
+  {
+   "word": "green",
+   "start": 11.36,
+   "end": 11.56
+  },
+  {
+   "word": "jet",
+   "start": 11.56,
+   "end": 11.78
+  },
+  {
+   "word": "is",
+   "start": 11.78,
+   "end": 11.94
+  },
+  {
+   "word": "parked",
+   "start": 11.94,
+   "end": 12.24
+  },
+  {
+   "word": "there.",
+   "start": 12.24,
+   "end": 12.68
+  },
+  {
+   "word": "Climb",
+   "start": 12.68,
+   "end": 13
+  },
+  {
+   "word": "in",
+   "start": 13,
+   "end": 13.22
+  },
+  {
+   "word": "and",
+   "start": 13.22,
+   "end": 13.36
+  },
+  {
+   "word": "it",
+   "start": 13.36,
+   "end": 13.48
+  },
+  {
+   "word": "stays",
+   "start": 13.48,
+   "end": 13.68
+  },
+  {
+   "word": "on",
+   "start": 13.68,
+   "end": 13.86
+  },
+  {
+   "word": "your",
+   "start": 13.86,
+   "end": 13.96
+  },
+  {
+   "word": "map.",
+   "start": 13.96,
+   "end": 14.2
+  },
+  {
+   "word": "If",
+   "start": 14.26,
+   "end": 14.44
+  },
+  {
+   "word": "you",
+   "start": 14.44,
+   "end": 14.52
+  },
+  {
+   "word": "crash",
+   "start": 14.52,
+   "end": 14.8
+  },
+  {
+   "word": "it,",
+   "start": 14.8,
+   "end": 15.02
+  },
+  {
+   "word": "it",
+   "start": 15.02,
+   "end": 15.14
+  },
+  {
+   "word": "respawns.",
+   "start": 15.14,
+   "end": 16.06
+  }
+ ]
+}
