@@ -1,0 +1,4 @@
+- Jet: Buckingham Cellerica Shamal; unlocked by finishing Andy's Cellerica side missions as Lucia, Chapter 3 (svg.com/2343048/gta-6-free-private-jet-explained, keengamer all-andys-cellerica-missions-walkthrough, gamepro.de Cellerica jet).
+- Location: private airstrip at Chateau Cellerica north of Belville (gamepro.de, magicgameworld, gtaboom cellerica-shamal-location); map label Chateau Cellerica ~ (3660,2990).
+- Respawns at the same spot if destroyed (svg.com). Reel: break through front gate, plane stays on map (own footage).
+- Not said: exact mission count (sources differ 4/5).
