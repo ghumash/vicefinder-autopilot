@@ -151,3 +151,4 @@
 | vf_162_peewees | How to Eat Free at Peewee's in GTA 6 (Mr Enigma Outfit) | 2026-12-29 21:00 | youtube.com/shorts/ah6UivCszdE |
 | vf_164_hamletgarage | Easy $10K Loot Spot in GTA 6 (Hamlet Garage) | 2026-12-30 11:00 | youtube.com/shorts/4Bif42ueGRc |
 | vf_163_walkerfarm | Where to Find the Shroom Farm Loot in GTA 6 (Frogswater) | 2026-12-30 16:00 | youtube.com/shorts/-UTuFThWFCQ |
+| vf_166_gangstore | Secret Gang Hideout in GTA 6 (24/7, Emerald Springs) | 2026-12-30 21:00 | youtube.com/shorts/CvuWW729QCQ |
