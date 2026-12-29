@@ -338,23 +338,33 @@
   "at": "2026-12-29T02:55:45+00:00"
  },
  "tw_2967943938": {
-  "until": 18000,
+  "until": 19165,
   "platform": "twitch",
   "streamer": "berleezy",
   "title": "GTA IV - HITTING 70% TODAY - CHAPTER 3",
   "url": "https://www.twitch.tv/videos/2967943938",
   "page": "https://www.twitch.tv/videos/2967943938",
   "duration": 19165,
-  "at": "2026-12-29T15:14:12+00:00"
+  "at": "2026-12-29T21:28:56+00:00"
  },
  "tw_2968750184": {
-  "until": 6043,
+  "until": 7843,
   "platform": "twitch",
   "streamer": "bailienvspredator",
   "title": "cozy christmas crime stream",
   "url": "https://www.twitch.tv/videos/2968750184",
   "page": "https://www.twitch.tv/videos/2968750184",
   "duration": 22959,
-  "at": "2026-12-29T15:16:25+00:00"
+  "at": "2026-12-29T21:29:15+00:00"
+ },
+ "tw_2967625381": {
+  "until": 635,
+  "platform": "twitch",
+  "streamer": "casasplays247",
+  "title": "24/7 @CasasPlays | VODS/YT | !DROPS | RPG & Singleplayer Playthroughs | Let's Plays | Good Vibes",
+  "url": "https://www.twitch.tv/videos/2967625381",
+  "page": "https://www.twitch.tv/videos/2967625381",
+  "duration": 172761,
+  "at": "2026-12-29T21:29:28+00:00"
  }
 }
