@@ -1,0 +1,23 @@
+{
+ "id": "sh_tw_2949106274_324m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "zackrawrr",
+ "title": "[DROPS ON] UNBANNED GTA 6 PC GAME SHOW FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+ "url": "https://www.twitch.tv/videos/2949106274",
+ "section": [
+  19405,
+  19585
+ ],
+ "hit_s": 19465.0,
+ "hit_text": "And select floor.",
+ "topic": "where to find helicopter (demand 18)",
+ "keys": [
+  "helicopter",
+  "helipad"
+ ],
+ "query": "gta 6 where to find helicopter",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*19405-19585', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2949106274_324m_raw",
+ "found": "2026-12-29T04:49:52+00:00"
+}

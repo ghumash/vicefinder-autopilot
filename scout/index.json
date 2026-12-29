@@ -5853,5 +5853,25 @@
   "status": "new",
   "found": "2026-12-29T02:54:54+00:00",
   "url": "https://www.instagram.com/reel/DhgO8x8hBUR/"
+ },
+ "sh_tw_2944931492_72m": {
+  "status": "new",
+  "found": "2026-12-29T04:49:52+00:00",
+  "url": "https://www.twitch.tv/videos/2944931492"
+ },
+ "sh_tw_2948867853_212m": {
+  "status": "error",
+  "found": "2026-12-29T04:49:52+00:00",
+  "url": "https://www.twitch.tv/videos/2948867853"
+ },
+ "sh_tw_2943959037_73m": {
+  "status": "new",
+  "found": "2026-12-29T04:49:52+00:00",
+  "url": "https://www.twitch.tv/videos/2943959037"
+ },
+ "sh_tw_2949106274_324m": {
+  "status": "error",
+  "found": "2026-12-29T04:49:52+00:00",
+  "url": "https://www.twitch.tv/videos/2949106274"
  }
 }
