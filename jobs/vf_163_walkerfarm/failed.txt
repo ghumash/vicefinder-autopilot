@@ -1,0 +1,4 @@
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_163_walkerfarm/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
+ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_163_walkerfarm/clip.mp4 (17.0 с, слов 63, -14.1 LUFS)
+check vf_163_walkerfarm: ОШИБКИ {'duration': 17.1, 'wps': 3.8, 'voice_tempo': 1.0, 'lufs': -14.1, 'true_peak': -1.5, 'game_under_voice': 42.0, 'cover': {'luma': 95, 'contrast': 49, 'sharp': 97}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
+  ✗ 9. фон обложки тёмный или мыльный {'luma': 95, 'contrast': 49, 'sharp': 97} (нужно {'luma': 55, 'contrast': 35, 'sharp': 120}) - другой кадр, светлее и чётче
