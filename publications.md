@@ -148,3 +148,5 @@
 | vf_158_saltongarages | Six Loot Garages in a Row in GTA 6 (Salton, Rare Phoenix) | 2026-12-28 21:00 | youtube.com/shorts/efDXvg4L254 |
 | vf_159_globeoilcard | Rare Card at the Globe Oil Station in GTA 6 (Crosstown) | 2026-12-29 11:00 | youtube.com/shorts/lZPPrJfrlOQ |
 | vf_160_deserthomesafe | Deserted Home Safe Code in GTA 6 (23554, Emerald Springs) | 2026-12-29 16:00 | youtube.com/shorts/0IoTb4ivvkU |
+| vf_162_peewees | How to Eat Free at Peewee's in GTA 6 (Mr Enigma Outfit) | 2026-12-29 21:00 | youtube.com/shorts/ah6UivCszdE |
+| vf_164_hamletgarage | Easy $10K Loot Spot in GTA 6 (Hamlet Garage) | 2026-12-30 11:00 | youtube.com/shorts/4Bif42ueGRc |
