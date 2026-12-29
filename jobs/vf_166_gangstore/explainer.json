@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Secret *Gang* Hideout",
+ "title": "Secret Gang Hideout in GTA 6 (24/7, Emerald Springs)",
+ "script": "Where to find the secret gang hideout in GTA 6. Go here. The 24/7 in Emerald Springs. Wait for a man to rush in, and the cashier buzzes him into the back. Ask her about the room at gunpoint, and she opens it. Take down four gang members, loot the products, then crack the safes for cash.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18393167974236159.mp4",
+   "game": "0,170,1080,1330"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 4,
+   "end": 6,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2650,
+    3318
+   ],
+   "until": "Wait"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 28,
+   "x": 960,
+   "until": "Ask"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38.5,
+   "x": 960,
+   "until": "opens"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 49,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55.5,
+   "x": 960,
+   "until": "loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 63,
+   "end": 65.5,
+   "x": 960,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 71,
+   "end": 74,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "SECRET *GANG* HIDEOUT",
+  "badge": "EMERALD SPRINGS",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 36
+  }
+ },
+ "credit": "Gameplay: @1chr1zz (Instagram) - https://www.instagram.com/reel/Dhb4vlvoPGD/"
+}

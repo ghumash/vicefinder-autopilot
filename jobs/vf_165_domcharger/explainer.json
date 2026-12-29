@@ -1,0 +1,73 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Where to find *Dom's Charger*",
+ "title": "Where to Find Dom's Charger in GTA 6 (Grayson Shed)",
+ "script": "Where to find Dom's Charger in GTA 6. Go here. Grayson. Behind a house near the railroad tracks sits a rusty Bravado Gauntlet. The engine is already sticking out of the hood. It is free to take. Respray it black and it becomes Dom Toretto's car.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18383509984208611.mp4",
+   "game": "0,360,1080,1000"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 2,
+   "end": 3.4,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2300,
+    1680
+   ],
+   "until": "Behind"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13.8,
+   "end": 15.8,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15.8,
+   "end": 17.8,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17.8,
+   "end": 19,
+   "x": 960,
+   "until": "Respray"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19,
+   "end": 20.5,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "DOM'S *CHARGER*",
+  "badge": "GRAYSON",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 17
+  }
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DhhcBxNNHUF/"
+}
