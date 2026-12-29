@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Eat *Free* At Peewee's",
+ "title": "How to Eat Free at Peewee's in GTA 6 (Mr Enigma Outfit)",
+ "script": "How to eat free at Peewee's in GTA 6. Wear the Mr Enigma cap and T-shirt. Like the Mr Enigma Snapmatic post and open the comments. Then scan four Peewee's billboards. Their hidden letters spell Belville. Go here. Belville Peewee's. Talk to the manager to get the outfit. Meals are free, drinks still cost.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18148864045526328.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 82,
+   "end": 84,
+   "x": 960,
+   "until": "Wear"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 58,
+   "x": 960,
+   "until": "Like"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 20,
+   "end": 23,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 28,
+   "end": 30,
+   "x": 960,
+   "until": "Their"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 50,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3790,
+    3150
+   ],
+   "until": "Talk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 53,
+   "end": 55.5,
+   "x": 960,
+   "until": "Meals"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 16,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "EAT *FREE* AT PEEWEE'S",
+  "badge": "MR ENIGMA",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 82
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/Dhf5KxgxdVm/"
+}

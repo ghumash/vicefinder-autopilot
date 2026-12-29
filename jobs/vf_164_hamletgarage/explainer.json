@@ -1,0 +1,80 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Easy *$10K* Loot Spot",
+ "title": "Easy $10K Loot Spot in GTA 6 (Hamlet Garage)",
+ "script": "Where to find an easy ten thousand dollar loot spot in GTA 6. Go here. Behind Hamlet Correctional Institution. Crouch under the half open garage door. Knock out the guard facing away, then the one asleep on the chair. Loot the pills and the purple drank. Then break open the safe for five thousand dollars.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18102163871673203.mp4",
+   "game": "0,440,1080,1130"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 26,
+   "end": 28,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3100,
+    5300
+   ],
+   "until": "Crouch"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9,
+   "end": 11.5,
+   "x": 960,
+   "until": "Knock"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 960,
+   "until": "the"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "x": 960,
+   "until": "Loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 22,
+   "end": 25,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29,
+   "end": 32,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "EASY *$10K* LOOT",
+  "badge": "HAMLET",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 27
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dhfw0nqK17n/"
+}

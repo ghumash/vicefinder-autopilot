@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Secret *Shroom* Farm",
+ "title": "Where to Find the Shroom Farm Loot in GTA 6 (Frogswater)",
+ "script": "Where to find the shroom farm in GTA 6. Go here. Frogswater, Kelly County. Slip through the hole in the fence and drop the guards outside. The shipping container holds body armor and a rifle. Inside, take out four more guards but spare the scientists. Grab the bags of shrooms on the tables, then crack the safe for about forty five hundred dollars.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18122031218036919.mp4",
+   "game": "0,440,1080,1130"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 52,
+   "end": 54,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2560,
+    2700
+   ],
+   "until": "Slip"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13,
+   "end": 15,
+   "x": 960,
+   "until": "Drop"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 35,
+   "end": 38,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "Then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 47,
+   "end": 50,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "SHROOM *FARM* LOOT",
+  "badge": "FROGSWATER",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 41
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhgfSrVqW6i/"
+}
