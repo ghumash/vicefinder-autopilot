@@ -5818,5 +5818,40 @@
   "status": "new",
   "found": "2026-12-28T21:40:36+00:00",
   "url": "https://www.twitch.tv/kaicenat/clip/BrightSpookyBananaJebaited-32GVptvAWZ06QuH0"
+ },
+ "sh_tw_2944931492_130m": {
+  "status": "new",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.twitch.tv/videos/2944931492"
+ },
+ "sh_tw_2948867853_25m": {
+  "status": "error",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.twitch.tv/videos/2948867853"
+ },
+ "sh_tw_2948190676_80m": {
+  "status": "error",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.twitch.tv/videos/2948190676"
+ },
+ "sh_tw_2943959037_71m": {
+  "status": "new",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.twitch.tv/videos/2943959037"
+ },
+ "ig_18661551154006689": {
+  "status": "new",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.instagram.com/reel/Dhggmp3BYeY/"
+ },
+ "ig_18043061303910850": {
+  "status": "error",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.instagram.com/reel/DhgO8b6P_QG/"
+ },
+ "ig_18363623332175252": {
+  "status": "new",
+  "found": "2026-12-29T02:54:54+00:00",
+  "url": "https://www.instagram.com/reel/DhgO8x8hBUR/"
  }
 }
