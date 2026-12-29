@@ -19,8 +19,8 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 4,
-   "end": 6,
+   "start": 19,
+   "end": 21,
    "x": 960,
    "until": "Go"
   },
