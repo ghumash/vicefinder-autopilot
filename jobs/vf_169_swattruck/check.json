@@ -1,17 +1,13 @@
 {
- "ok": false,
- "errors": [
-  "7. пик 0.9 дБ, нужно не выше -1"
- ],
- "warnings": [
-  "5. кусок исходника показан второй раз: ['11.4 с']"
- ],
+ "ok": true,
+ "errors": [],
+ "warnings": [],
  "info": {
   "duration": 14.9,
   "wps": 3.64,
   "voice_tempo": 1.0,
   "lufs": -14.1,
-  "true_peak": 0.9,
+  "true_peak": -1.4,
   "game_under_voice": 42.0,
   "cover": {
    "luma": 71,

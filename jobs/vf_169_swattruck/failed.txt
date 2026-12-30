@@ -1,5 +1,0 @@
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_169_swattruck/game_clean.wav - голос стримера убран, музыка заглушена 0.0 с
-ok: /home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/vf_169_swattruck/clip.mp4 (14.8 с, слов 54, -14.1 LUFS)
-check vf_169_swattruck: ОШИБКИ {'duration': 14.9, 'wps': 3.64, 'voice_tempo': 1.0, 'lufs': -14.1, 'true_peak': 0.9, 'game_under_voice': 42.0, 'cover': {'luma': 71, 'contrast': 47, 'sharp': 122}, 'watermark': {'text': '@VICEFINDER', 'box': [440, 667, 640, 702]}}
-  ✗ 7. пик 0.9 дБ, нужно не выше -1
-  ! 5. кусок исходника показан второй раз: ['11.4 с']
