@@ -1,0 +1,80 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Where to find the *SWAT Truck*",
+ "title": "Where to Find the SWAT Truck in GTA 6 (Grayson Raid)",
+ "script": "Where to find the SWAT truck in GTA 6. Go here. Grayson, in the evening or at night. Look for a police raid at a house down a dirt path. The Hauners Brigade is parked there. Sneak to the driver's door and get in. It has a military tracker, so you cannot register it.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18018512090763565.mp4",
+   "game": "0,360,1080,1000"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 2.6,
+   "end": 4.8,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2200,
+    1720
+   ],
+   "until": "Look"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 54,
+   "end": 56,
+   "x": 960,
+   "until": "at"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56,
+   "end": 57.2,
+   "x": 960,
+   "until": "The"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 61,
+   "end": 63.8,
+   "x": 960,
+   "until": "Sneak"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 58,
+   "end": 59.6,
+   "x": 960,
+   "until": "It"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59.6,
+   "end": 61,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "SWAT *TRUCK*",
+  "badge": "GRAYSON RAID",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 54.5
+  }
+ },
+ "credit": "Gameplay: @xpzup (Instagram) - https://www.instagram.com/reel/DhLY1cetYyN/"
+}

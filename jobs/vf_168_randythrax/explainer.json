@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Randy's *Thrax* Location",
+ "title": "Randy's Thrax Location in GTA 6 (Dalton Island Club)",
+ "script": "Where to find the Thrax from Randy's wish list in GTA 6. Go here. Dalton Island. Finish the list, and Randy texts you the Thrax job. Take the ferry from Waxman Island to the Dalton Island Club. Security guards watch the car. Clone the key, and drive it back on the ferry.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18202918210399443.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 25,
+   "end": 27,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4940,
+    4690
+   ],
+   "until": "Finish"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19.5,
+   "x": 960,
+   "until": "Take"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19.5,
+   "end": 21.5,
+   "x": 960,
+   "until": "to"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 21.5,
+   "end": 23.5,
+   "x": 960,
+   "until": "Security"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27.5,
+   "end": 29.5,
+   "x": 960,
+   "until": "Clone"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 29.5,
+   "end": 31.5,
+   "x": 960,
+   "until": "and"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 32.5,
+   "end": 35,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "FIND THE *THRAX*",
+  "badge": "DALTON ISLAND",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 26
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhjA9V9x8Q5/"
+}

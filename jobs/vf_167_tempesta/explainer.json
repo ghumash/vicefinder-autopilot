@@ -1,0 +1,87 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Free *Supercar* + Garage",
+ "title": "Free Supercar in GTA 6 (Raul's Tempesta, Balsero Garage)",
+ "script": "Where to find the free supercar in GTA 6. Go here. Balsero, Domestic Timbers. Finish Randy's wish list, every car and every follow-up job, then wait for his call. Open the red garage door, and Raul's Tempesta is yours, with the garage. Players say it is fast and handles dirt well.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18202918210399443.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 69,
+   "end": 71.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3390,
+    3950
+   ],
+   "until": "Finish"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 10,
+   "end": 12.5,
+   "x": 960,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 58.8,
+   "end": 61,
+   "x": 960,
+   "until": "Open"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 63,
+   "end": 65.5,
+   "x": 960,
+   "until": "and"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 65.5,
+   "end": 68,
+   "x": 960,
+   "until": "with"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 76.5,
+   "end": 79,
+   "x": 960,
+   "until": "Players"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 71.5,
+   "end": 74,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "FREE *SUPERCAR*",
+  "badge": "BALSERO GARAGE",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 70
+  }
+ },
+ "credit": "Gameplay: @chaz.sg (Instagram) - https://www.instagram.com/reel/DhjA9V9x8Q5/"
+}
