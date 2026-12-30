@@ -1,0 +1,25 @@
+{
+ "id": "sh_tw_2948190676_100m",
+ "kind": "streamhit",
+ "platform": "twitch",
+ "streamer": "zackrawrr",
+ "title": "[DROPS ON] UNBANNED GTA 6 PC GAME SHOW FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247",
+ "url": "https://www.twitch.tv/videos/2948190676",
+ "section": [
+  5951,
+  6131
+ ],
+ "hit_s": 6010.7,
+ "hit_text": "I remember the day Dark and Darker came out.",
+ "topic": "Hauners Brigade SWAT truck (Grayson raid)",
+ "keys": [
+  "swat truck",
+  "brigade",
+  "police raid",
+  "grayson"
+ ],
+ "query": "gta 6 hauners brigade swat truck grayson police raid",
+ "status": "error",
+ "error": "Command '['yt-dlp', '-q', '--no-warnings', '--download-sections', '*5951-6131', '-f', 'bv*[height<=1080][vcodec^=avc1]+ba/bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '-o', '/home/runner/work/vicefinder-autopilot/vicefinder-autopilot/work/scout/sh_tw_2948190676_100m_raw.m",
+ "found": "2026-12-30T03:26:35+00:00"
+}
