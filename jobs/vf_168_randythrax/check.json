@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [],
+ "info": {
+  "duration": 15.5,
+  "wps": 3.35,
+  "voice_tempo": 1.0,
+  "lufs": -14.1,
+  "true_peak": -1.5,
+  "game_under_voice": 42.0,
+  "cover": {
+   "luma": 68,
+   "contrast": 50,
+   "sharp": 443
+  },
+  "watermark": {
+   "text": "@VICEFINDER",
+   "box": [
+    440,
+    667,
+    640,
+    702
+   ]
+  }
+ }
+}

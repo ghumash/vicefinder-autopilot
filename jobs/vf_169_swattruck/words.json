@@ -1,0 +1,276 @@
+{
+ "key": "3e78be7047b7",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "to",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "word": "find",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "word": "the",
+   "start": 0.4,
+   "end": 0.54
+  },
+  {
+   "word": "SWAT",
+   "start": 0.54,
+   "end": 0.86
+  },
+  {
+   "word": "truck",
+   "start": 0.86,
+   "end": 1.24
+  },
+  {
+   "word": "in",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": "GTA",
+   "start": 1.44,
+   "end": 1.98
+  },
+  {
+   "word": "6.",
+   "start": 1.98,
+   "end": 2.62
+  },
+  {
+   "word": "Go",
+   "start": 2.2,
+   "end": 2.76
+  },
+  {
+   "word": "here.",
+   "start": 2.76,
+   "end": 3.2
+  },
+  {
+   "word": "Grayson,",
+   "start": 3.18,
+   "end": 3.68
+  },
+  {
+   "word": "in",
+   "start": 3.68,
+   "end": 3.88
+  },
+  {
+   "word": "the",
+   "start": 3.88,
+   "end": 4
+  },
+  {
+   "word": "evening",
+   "start": 4,
+   "end": 4.38
+  },
+  {
+   "word": "or",
+   "start": 4.38,
+   "end": 4.66
+  },
+  {
+   "word": "at",
+   "start": 4.66,
+   "end": 4.88
+  },
+  {
+   "word": "night.",
+   "start": 4.88,
+   "end": 5.1
+  },
+  {
+   "word": "Look",
+   "start": 5.1,
+   "end": 5.42
+  },
+  {
+   "word": "for",
+   "start": 5.42,
+   "end": 5.6
+  },
+  {
+   "word": "a",
+   "start": 5.6,
+   "end": 5.68
+  },
+  {
+   "word": "police",
+   "start": 5.68,
+   "end": 5.96
+  },
+  {
+   "word": "raid",
+   "start": 5.96,
+   "end": 6.3
+  },
+  {
+   "word": "at",
+   "start": 6.3,
+   "end": 6.48
+  },
+  {
+   "word": "a",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "word": "house",
+   "start": 6.56,
+   "end": 6.78
+  },
+  {
+   "word": "down",
+   "start": 6.78,
+   "end": 7.02
+  },
+  {
+   "word": "a",
+   "start": 7.02,
+   "end": 7.14
+  },
+  {
+   "word": "dirt",
+   "start": 7.14,
+   "end": 7.34
+  },
+  {
+   "word": "path.",
+   "start": 7.34,
+   "end": 7.88
+  },
+  {
+   "word": "The",
+   "start": 7.8,
+   "end": 8.02
+  },
+  {
+   "word": "Hauners",
+   "start": 8.02,
+   "end": 8.26
+  },
+  {
+   "word": "Brigade",
+   "start": 8.26,
+   "end": 8.68
+  },
+  {
+   "word": "is",
+   "start": 8.68,
+   "end": 8.84
+  },
+  {
+   "word": "parked",
+   "start": 8.84,
+   "end": 9.14
+  },
+  {
+   "word": "there.",
+   "start": 9.14,
+   "end": 9.64
+  },
+  {
+   "word": "Sneak",
+   "start": 9.62,
+   "end": 9.98
+  },
+  {
+   "word": "to",
+   "start": 9.98,
+   "end": 10.14
+  },
+  {
+   "word": "the",
+   "start": 10.14,
+   "end": 10.28
+  },
+  {
+   "word": "driver's",
+   "start": 10.28,
+   "end": 10.68
+  },
+  {
+   "word": "door",
+   "start": 10.68,
+   "end": 11
+  },
+  {
+   "word": "and",
+   "start": 11,
+   "end": 11.2
+  },
+  {
+   "word": "get",
+   "start": 11.2,
+   "end": 11.36
+  },
+  {
+   "word": "in.",
+   "start": 11.36,
+   "end": 11.68
+  },
+  {
+   "word": "It",
+   "start": 11.38,
+   "end": 11.88
+  },
+  {
+   "word": "has",
+   "start": 11.88,
+   "end": 11.98
+  },
+  {
+   "word": "a",
+   "start": 11.98,
+   "end": 12.1
+  },
+  {
+   "word": "military",
+   "start": 12.1,
+   "end": 12.52
+  },
+  {
+   "word": "tracker,",
+   "start": 12.52,
+   "end": 12.98
+  },
+  {
+   "word": "so",
+   "start": 12.98,
+   "end": 13.3
+  },
+  {
+   "word": "you",
+   "start": 13.3,
+   "end": 13.46
+  },
+  {
+   "word": "cannot",
+   "start": 13.46,
+   "end": 13.7
+  },
+  {
+   "word": "register",
+   "start": 13.7,
+   "end": 14.22
+  },
+  {
+   "word": "it.",
+   "start": 14.22,
+   "end": 14.82
+  }
+ ]
+}
