@@ -42,35 +42,35 @@
   {
    "src": "src/a.mp4",
    "start": 56,
-   "end": 57.2,
+   "end": 57,
    "x": 960,
    "until": "The"
   },
   {
    "src": "src/a.mp4",
-   "start": 61,
-   "end": 63,
+   "start": 61.3,
+   "end": 63.3,
    "x": 960,
    "until": "Sneak"
   },
   {
    "src": "src/a.mp4",
    "start": 58,
-   "end": 59.5,
+   "end": 59.4,
    "x": 960,
    "until": "It"
   },
   {
    "src": "src/a.mp4",
-   "start": 59.5,
-   "end": 60.5,
+   "start": 59.4,
+   "end": 60.3,
    "x": 960,
    "until": "register"
   },
   {
    "src": "src/a.mp4",
-   "start": 63,
-   "end": 64.2,
+   "start": 63.3,
+   "end": 64.3,
    "x": 960,
    "until": ""
   }
