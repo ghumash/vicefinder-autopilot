@@ -152,3 +152,5 @@
 | vf_164_hamletgarage | Easy $10K Loot Spot in GTA 6 (Hamlet Garage) | 2026-12-30 11:00 | youtube.com/shorts/4Bif42ueGRc |
 | vf_163_walkerfarm | Where to Find the Shroom Farm Loot in GTA 6 (Frogswater) | 2026-12-30 16:00 | youtube.com/shorts/-UTuFThWFCQ |
 | vf_166_gangstore | Secret Gang Hideout in GTA 6 (24/7, Emerald Springs) | 2026-12-30 21:00 | youtube.com/shorts/CvuWW729QCQ |
+| vf_167_tempesta | Free Supercar in GTA 6 (Raul's Tempesta, Balsero Garage) | 2026-12-31 11:00 | youtube.com/shorts/rzV6bC49GdM |
+| vf_168_randythrax | Randy's Thrax Location in GTA 6 (Dalton Island Club) | 2026-12-31 16:00 | youtube.com/shorts/hTjeImi0clk |
