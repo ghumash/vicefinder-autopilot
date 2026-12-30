@@ -48,29 +48,22 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 61.3,
-   "end": 63.3,
-   "x": 960,
-   "until": "Sneak"
-  },
-  {
-   "src": "src/a.mp4",
    "start": 58,
-   "end": 59.4,
+   "end": 59.5,
    "x": 960,
    "until": "It"
   },
   {
    "src": "src/a.mp4",
-   "start": 59.4,
-   "end": 60.3,
+   "start": 61.2,
+   "end": 62.4,
    "x": 960,
    "until": "register"
   },
   {
    "src": "src/a.mp4",
-   "start": 63.3,
-   "end": 64.3,
+   "start": 62.4,
+   "end": 63.2,
    "x": 960,
    "until": ""
   }
