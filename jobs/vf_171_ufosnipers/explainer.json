@@ -1,0 +1,101 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "UFO *Sniper* Rifles",
+ "title": "UFO Sniper Rifles in GTA 6 (Washington Beach, Night)",
+ "script": "Where to find the free UFO sniper rifles in GTA 6. Go here. Washington Beach, at night. On the car park roof by the Aichi Condominiums, a man gets shot and a UFO streaks past. Loot his convertible, then take the lifts up the nearby towers. Three rooftops hold three unique sniper rifles, one with a suppressor.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18121826792079215.mp4",
+   "game": "0,0,1080,1920"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 48.5,
+   "end": 51,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4940,
+    3510
+   ],
+   "until": "On"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 5,
+   "end": 7.5,
+   "x": 960,
+   "until": "a"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 8,
+   "end": 10.5,
+   "x": 960,
+   "until": "Loot"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14.5,
+   "x": 960,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 17,
+   "end": 19.5,
+   "x": 960,
+   "until": "Three"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 34,
+   "end": 36.5,
+   "x": 960,
+   "until": "rooftops"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 38,
+   "end": 40,
+   "x": 960,
+   "until": "three"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 59,
+   "end": 61.5,
+   "x": 960,
+   "until": "unique"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 60,
+   "end": 62,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "UFO *SNIPER* RIFLES",
+  "badge": "WASHINGTON BEACH",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 49
+  }
+ },
+ "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DgiSMbwggpj/"
+}

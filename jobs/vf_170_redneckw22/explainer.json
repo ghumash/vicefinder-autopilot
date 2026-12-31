@@ -1,0 +1,94 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Free *Legendary* Rifle",
+ "title": "Redneck W-22 Rifle in GTA 6 (Moreau Train Wreck)",
+ "script": "Where to find the legendary Redneck W-22 rifle in GTA 6. Go here. Moreau, the derailed train by the river. Climb onto the train, then step into the yellow train car. Inside, at the back, the scoped small game rifle sits on a dresser. Free to take, and you cannot miss it. Grab it and go.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18101301926697846.mp4",
+   "game": "146,400,788,1400"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 43,
+   "end": 45.5,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    2980,
+    1320
+   ],
+   "until": "Climb"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26.5,
+   "x": 960,
+   "until": "then"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30,
+   "end": 32.5,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 36,
+   "end": 38.5,
+   "x": 960,
+   "until": "at"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 41,
+   "end": 43,
+   "x": 960,
+   "until": "scoped"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48.5,
+   "x": 960,
+   "until": "Free"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 98.5,
+   "end": 101,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 48.5,
+   "end": 50.5,
+   "x": 960,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "FREE *LEGENDARY* RIFLE",
+  "badge": "MOREAU TRAIN",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 44
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhGw-jVIEOP/"
+}
