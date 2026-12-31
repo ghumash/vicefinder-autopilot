@@ -348,14 +348,14 @@
   "at": "2026-12-29T21:28:56+00:00"
  },
  "tw_2968750184": {
-  "until": 22243,
+  "until": 22959,
   "platform": "twitch",
   "streamer": "bailienvspredator",
   "title": "cozy christmas crime stream",
   "url": "https://www.twitch.tv/videos/2968750184",
   "page": "https://www.twitch.tv/videos/2968750184",
   "duration": 22959,
-  "at": "2026-12-31T03:50:05+00:00"
+  "at": "2026-12-31T13:25:04+00:00"
  },
  "tw_2967625381": {
   "until": 15035,
@@ -366,5 +366,25 @@
   "page": "https://www.twitch.tv/videos/2967625381",
   "duration": 172761,
   "at": "2026-12-31T03:50:45+00:00"
+ },
+ "tw_2969869690": {
+  "until": 1800,
+  "platform": "twitch",
+  "streamer": "brucedropemoff",
+  "title": "WAIT!!!!! YOU FORGOT A GIFT 😭🎄",
+  "url": "https://www.twitch.tv/videos/2969869690",
+  "page": "https://www.twitch.tv/videos/2969869690",
+  "duration": 22486,
+  "at": "2026-12-31T13:25:29+00:00"
+ },
+ "tw_2969247979": {
+  "until": 1084,
+  "platform": "twitch",
+  "streamer": "casasplays247",
+  "title": "24/7 @CasasPlays | VODS/YT | !DROPS | RPG & Singleplayer Playthroughs | Let's Plays | Good Vibes",
+  "url": "https://www.twitch.tv/videos/2969247979",
+  "page": "https://www.twitch.tv/videos/2969247979",
+  "duration": 172762,
+  "at": "2026-12-31T13:25:50+00:00"
  }
 }
