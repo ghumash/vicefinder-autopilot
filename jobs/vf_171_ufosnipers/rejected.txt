@@ -1,0 +1,1 @@
+2026-12-31 rejected: source Reel file is missing from release finds (purged, only Reels from 2026-12-20 on are stored); render cannot start. Topic is valid, retake if the scout re-downloads the Reel.
