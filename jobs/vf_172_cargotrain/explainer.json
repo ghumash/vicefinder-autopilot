@@ -1,0 +1,90 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Lootable *Cargo Train*",
+ "title": "Where to Find a Lootable Cargo Train in GTA 6 (Balsero)",
+ "script": "Where to find a lootable cargo train in GTA 6. Go here, to the train yard in Balsero. Walk along the tracks to the freight cars. Padlocked yellow SCOOP containers must be cut open. Others are just wooden crates that open by hand. Inside you find cannabis vape oil, ammo and anabolics. Grab it all before anyone sees you.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_18142582825644487.mp4",
+   "game": "0,420,1080,690"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 7,
+   "end": 9,
+   "x": 960,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    3400,
+    3960
+   ],
+   "until": "Walk"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 18,
+   "end": 20,
+   "x": 960,
+   "until": "Padlocked"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 12,
+   "end": 14,
+   "x": 960,
+   "until": "Others"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 24,
+   "end": 26,
+   "x": 960,
+   "until": "Inside"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 27,
+   "end": 29,
+   "x": 960,
+   "until": "ammo"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 46,
+   "end": 48,
+   "x": 960,
+   "until": "anabolics"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 63,
+   "end": 65,
+   "x": 960,
+   "until": "Grab"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 66,
+   "end": 68,
+   "x": 960,
+   "until": "sees"
+  }
+ ],
+ "cover": {
+  "text": "LOOT THE *TRAIN*",
+  "badge": "FREE LOOT"
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dhn60OLq5Z6/"
+}
