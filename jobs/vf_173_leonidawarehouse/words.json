@@ -1,341 +1,266 @@
 {
- "key": "8bc335bfc53e",
+ "key": "6365e1c2836b",
  "tempo": 1.0,
  "words": [
   {
    "word": "Where",
    "start": 0,
-   "end": 0.06
+   "end": 0.14
   },
   {
    "word": "to",
-   "start": 0.06,
-   "end": 0.18
+   "start": 0.14,
+   "end": 0.2
   },
   {
    "word": "find",
-   "start": 0.18,
-   "end": 0.34
+   "start": 0.2,
+   "end": 0.36
   },
   {
    "word": "a",
-   "start": 0.34,
-   "end": 0.44
+   "start": 0.36,
+   "end": 0.46
   },
   {
    "word": "hidden",
-   "start": 0.44,
-   "end": 0.68
+   "start": 0.46,
+   "end": 0.72
   },
   {
    "word": "loot",
-   "start": 0.68,
-   "end": 0.88
+   "start": 0.72,
+   "end": 0.96
   },
   {
    "word": "warehouse",
-   "start": 0.88,
-   "end": 1.34
+   "start": 0.96,
+   "end": 1.44
   },
   {
    "word": "in",
-   "start": 1.34,
-   "end": 1.56
+   "start": 1.44,
+   "end": 1.72
   },
   {
    "word": "GTA",
-   "start": 1.56,
-   "end": 2.08
+   "start": 1.72,
+   "end": 2.26
   },
   {
    "word": "6.",
-   "start": 2.08,
-   "end": 2.68
+   "start": 2.26,
+   "end": 2.9
   },
   {
    "word": "Go",
-   "start": 2.34,
-   "end": 2.82
+   "start": 2.46,
+   "end": 3.04
   },
   {
    "word": "here,",
-   "start": 2.82,
-   "end": 3.24
+   "start": 3.04,
+   "end": 3.42
   },
   {
    "word": "beside",
-   "start": 3.24,
-   "end": 3.44
+   "start": 3.42,
+   "end": 3.78
   },
   {
    "word": "Lake",
-   "start": 3.44,
-   "end": 3.7
+   "start": 3.78,
+   "end": 4.06
   },
   {
    "word": "Leonida.",
-   "start": 3.7,
-   "end": 4.16
+   "start": 4.06,
+   "end": 4.6
   },
   {
    "word": "The",
-   "start": 4.14,
-   "end": 4.3
+   "start": 4.52,
+   "end": 4.74
   },
   {
    "word": "run-down",
-   "start": 4.3,
-   "end": 4.66
+   "start": 4.74,
+   "end": 5.16
   },
   {
    "word": "warehouse",
-   "start": 4.66,
-   "end": 5.04
+   "start": 5.16,
+   "end": 5.64
   },
   {
    "word": "looks",
-   "start": 5.04,
-   "end": 5.34
+   "start": 5.64,
+   "end": 5.98
   },
   {
    "word": "locked.",
-   "start": 5.34,
-   "end": 5.88
+   "start": 5.98,
+   "end": 6.6
   },
   {
    "word": "Head",
-   "start": 5.88,
-   "end": 6
+   "start": 6.48,
+   "end": 6.76
   },
   {
    "word": "around",
-   "start": 6,
-   "end": 6.18
+   "start": 6.76,
+   "end": 7
   },
   {
    "word": "the",
-   "start": 6.18,
-   "end": 6.34
+   "start": 7,
+   "end": 7.16
   },
   {
    "word": "back,",
-   "start": 6.34,
-   "end": 6.64
-  },
-  {
-   "word": "climb",
-   "start": 6.64,
-   "end": 6.8
-  },
-  {
-   "word": "the",
-   "start": 6.8,
-   "end": 6.92
-  },
-  {
-   "word": "ladder",
-   "start": 6.92,
-   "end": 7.14
-  },
-  {
-   "word": "to",
-   "start": 7.14,
-   "end": 7.3
-  },
-  {
-   "word": "the",
-   "start": 7.3,
+   "start": 7.16,
    "end": 7.44
   },
   {
-   "word": "roof",
+   "word": "climb",
    "start": 7.44,
-   "end": 7.62
+   "end": 7.7
+  },
+  {
+   "word": "the",
+   "start": 7.7,
+   "end": 7.86
+  },
+  {
+   "word": "ladder",
+   "start": 7.86,
+   "end": 8.06
+  },
+  {
+   "word": "to",
+   "start": 8.06,
+   "end": 8.24
+  },
+  {
+   "word": "the",
+   "start": 8.24,
+   "end": 8.38
+  },
+  {
+   "word": "roof",
+   "start": 8.38,
+   "end": 8.64
   },
   {
    "word": "and",
-   "start": 7.62,
-   "end": 7.8
+   "start": 8.64,
+   "end": 8.82
   },
   {
    "word": "drop",
-   "start": 7.64,
-   "end": 8.04
-  },
-  {
-   "word": "inside.",
-   "start": 8.04,
-   "end": 8.7
-  },
-  {
-   "word": "In",
-   "start": 8.32,
-   "end": 8.8
-  },
-  {
-   "word": "the",
-   "start": 8.8,
-   "end": 8.9
-  },
-  {
-   "word": "staff",
-   "start": 8.9,
+   "start": 8.82,
    "end": 9.12
   },
   {
-   "word": "room",
+   "word": "inside.",
    "start": 9.12,
-   "end": 9.34
+   "end": 9.86
+  },
+  {
+   "word": "In",
+   "start": 9.46,
+   "end": 10.1
+  },
+  {
+   "word": "the",
+   "start": 10.1,
+   "end": 10.2
+  },
+  {
+   "word": "staff",
+   "start": 10.2,
+   "end": 10.46
+  },
+  {
+   "word": "room",
+   "start": 10.46,
+   "end": 10.72
   },
   {
    "word": "grab",
-   "start": 9.34,
-   "end": 9.58
+   "start": 10.72,
+   "end": 11
   },
   {
    "word": "the",
-   "start": 9.58,
-   "end": 9.78
+   "start": 11,
+   "end": 11.18
   },
   {
    "word": "cash",
-   "start": 9.78,
-   "end": 10.02
+   "start": 11.18,
+   "end": 11.58
   },
   {
    "word": "and",
-   "start": 10.02,
-   "end": 10.22
+   "start": 11.58,
+   "end": 11.76
   },
   {
    "word": "bricks",
-   "start": 10.22,
-   "end": 10.4
+   "start": 11.76,
+   "end": 12
   },
   {
    "word": "on",
-   "start": 10.4,
-   "end": 10.58
+   "start": 12,
+   "end": 12.16
   },
   {
    "word": "the",
-   "start": 10.58,
-   "end": 10.68
+   "start": 12.16,
+   "end": 12.26
   },
   {
    "word": "table.",
-   "start": 10.68,
-   "end": 11.16
+   "start": 12.26,
+   "end": 12.8
   },
   {
    "word": "Then",
-   "start": 11.16,
-   "end": 11.26
+   "start": 12.54,
+   "end": 12.9
   },
   {
    "word": "crack",
-   "start": 11.26,
-   "end": 11.52
+   "start": 12.9,
+   "end": 13.22
   },
   {
    "word": "the",
-   "start": 11.52,
-   "end": 11.74
-  },
-  {
-   "word": "safe",
-   "start": 11.74,
-   "end": 11.94
-  },
-  {
-   "word": "in",
-   "start": 11.94,
-   "end": 12.1
-  },
-  {
-   "word": "the",
-   "start": 12.1,
-   "end": 12.18
-  },
-  {
-   "word": "trailer.",
-   "start": 12.18,
-   "end": 12.68
-  },
-  {
-   "word": "Down",
-   "start": 12.62,
-   "end": 12.84
-  },
-  {
-   "word": "the",
-   "start": 12.84,
-   "end": 12.98
-  },
-  {
-   "word": "road,",
-   "start": 12.98,
-   "end": 13.3
-  },
-  {
-   "word": "a",
-   "start": 13.3,
+   "start": 13.22,
    "end": 13.4
   },
   {
-   "word": "toilet",
+   "word": "safe",
    "start": 13.4,
-   "end": 13.72
+   "end": 13.66
   },
   {
-   "word": "hides",
-   "start": 13.72,
-   "end": 14.04
+   "word": "in",
+   "start": 13.66,
+   "end": 13.86
   },
   {
-   "word": "a",
-   "start": 14.04,
-   "end": 14.2
+   "word": "the",
+   "start": 13.86,
+   "end": 13.94
   },
   {
-   "word": "Real",
-   "start": 14.2,
-   "end": 14.5
-  },
-  {
-   "word": "Louise",
-   "start": 14.5,
-   "end": 14.9
-  },
-  {
-   "word": "collectible",
-   "start": 14.9,
-   "end": 15.48
-  },
-  {
-   "word": "card",
-   "start": 15.48,
-   "end": 15.84
-  },
-  {
-   "word": "worth",
-   "start": 15.84,
-   "end": 16.144
-  },
-  {
-   "word": "ten",
-   "start": 16.144,
-   "end": 16.327
-  },
-  {
-   "word": "thousand",
-   "start": 16.327,
-   "end": 16.813
-  },
-  {
-   "word": "dollars.",
-   "start": 16.813,
-   "end": 17.3
+   "word": "trailer.",
+   "start": 13.94,
+   "end": 14.8
   }
  ]
 }
