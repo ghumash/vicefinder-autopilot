@@ -154,3 +154,5 @@
 | vf_166_gangstore | Secret Gang Hideout in GTA 6 (24/7, Emerald Springs) | 2026-12-30 21:00 | youtube.com/shorts/CvuWW729QCQ |
 | vf_167_tempesta | Free Supercar in GTA 6 (Raul's Tempesta, Balsero Garage) | 2026-12-31 11:00 | youtube.com/shorts/rzV6bC49GdM |
 | vf_168_randythrax | Randy's Thrax Location in GTA 6 (Dalton Island Club) | 2026-12-31 16:00 | youtube.com/shorts/hTjeImi0clk |
+| vf_172_cargotrain | Where to Find a Lootable Cargo Train in GTA 6 (Balsero) | 2027-01-01 11:00 | youtube.com/shorts/2WuO52S8l5I |
+| vf_173_leonidawarehouse | Where to Find a Hidden Loot Warehouse in GTA 6 (Lake Leonida) | 2027-01-01 16:00 | youtube.com/shorts/DljfdPAxj1Y |
