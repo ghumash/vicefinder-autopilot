@@ -8,7 +8,7 @@
  "layout": "full",
  "hook": "Free Loot *Warehouse*",
  "title": "Where to Find a Hidden Loot Warehouse in GTA 6 (Lake Leonida)",
- "script": "Where to find a hidden loot warehouse in GTA 6. Go here, beside Lake Leonida. The run-down warehouse looks locked. Head around the back, climb the ladder to the roof and drop inside. In the staff room grab the cash and bricks on the table. Then crack the safe in the trailer. Down the road, a toilet hides a Real Louise collectible card worth ten thousand dollars.",
+ "script": "Where to find a hidden loot warehouse in GTA 6. Go here, beside Lake Leonida. The run-down warehouse looks locked. Head around the back, climb the ladder to the roof and drop inside. In the staff room grab the cash and bricks on the table. Then crack the safe in the trailer.",
  "sources": [
   {
    "file": "src/a.mp4",
@@ -70,23 +70,9 @@
   {
    "src": "src/a.mp4",
    "start": 24.5,
-   "end": 26.5,
+   "end": 27,
    "x": 960,
-   "until": "Down"
-  },
-  {
-   "src": "src/a.mp4",
-   "start": 32,
-   "end": 34,
-   "x": 960,
-   "until": "Real"
-  },
-  {
-   "src": "src/a.mp4",
-   "start": 35.5,
-   "end": 37.5,
-   "x": 960,
-   "until": "dollars"
+   "until": "trailer"
   }
  ],
  "cover": {
@@ -94,7 +80,7 @@
   "badge": "HIDDEN WAREHOUSE",
   "key": {
    "src": "src/a.mp4",
-   "t": 21
+   "t": 26
   }
  },
  "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DhoA7rnteTP/"

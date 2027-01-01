@@ -84,7 +84,11 @@
  ],
  "cover": {
   "text": "LOOT THE *TRAIN*",
-  "badge": "FREE LOOT"
+  "badge": "FREE LOOT",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 27
+  }
  },
  "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dhn60OLq5Z6/"
 }
