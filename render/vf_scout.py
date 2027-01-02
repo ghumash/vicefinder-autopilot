@@ -669,6 +669,66 @@ def prep_vod(c: dict) -> dict:
 
 
 # ---------- сохранение: два запуска поиска записали одно и то же ----------
+def ig_refetch(ids: list[str], fetch=None, pages: int = 8) -> tuple[list[dict], list[str]]:
+    """Повторная загрузка Reels, чей файл уже стёрла уборка (scout/refetch.json: {"ig_<id>": "зачем"}): свежесть не важна,
+    тему уже выбрал редактор. Возвращает (кандидаты, не найденные у автора). API упал - id остаётся на следующий запуск.
+    2026-12-31: vf_170 и vf_171 отклонены только потому, что исходника уже не было (всего так потеряно 9 роликов)."""
+    tok, me = os.environ.get("VF_IG_TOKEN", "").strip(), os.environ.get("VF_IG_USER_ID", "").strip()
+    if fetch is None:
+        if not tok or not me:
+            return [], []
+
+        def fetch(u, after):
+            page = f".after({after})" if after else ""
+            fields = f"media.limit(50){page}{{id,media_url,permalink,timestamp,like_count,caption}}"
+            q = urllib.parse.urlencode({"fields": f"business_discovery.username({u}){{{fields}}}", "access_token": tok})
+            return get_json(f"{IG_API}/{me}?{q}", 60)["business_discovery"]["media"]
+    by_author, found, lost = {}, [], []
+    for cid in ids:
+        info = load(SCOUT / cid / "info.json", {})
+        if cid.startswith("ig_") and info.get("streamer"):
+            by_author.setdefault(info["streamer"], {})[cid] = info
+        else:
+            lost.append(cid)
+    for u, want in by_author.items():
+        after = None
+        try:
+            for _ in range(pages):
+                media = fetch(u, after)
+                for m in media.get("data", []):
+                    info = want.get(f"ig_{m['id']}")
+                    if info and m.get("media_url"):
+                        want.pop(f"ig_{m['id']}")
+                        found.append({**{k: info[k] for k in ("id", "title", "views", "url", "posted") if k in info},
+                                      "kind": "clip", "platform": "instagram", "streamer": u, "dl": m["media_url"]})
+                after = media.get("paging", {}).get("cursors", {}).get("after")
+                if not want or not after:
+                    break
+            lost += list(want)
+        except Exception as e:  # noqa: BLE001
+            print(f"instagram {u} (повтор): {str(e)[:200]}")
+    return found, lost
+
+
+def release_files() -> set[str]:
+    """Имена файлов в релизе «finds»."""
+    r = subprocess.run(["gh", "release", "view", RELEASE, "--json", "assets", "-q", ".assets[].name"],
+                       capture_output=True, text=True, encoding="utf-8")
+    return set(r.stdout.split()) if r.returncode == 0 else set()
+
+
+def expire(index: dict, files: set[str]) -> int:
+    """Находки «new», чей файл уже стёрла уборка (release_cleanup.py, 3 дня), -> «expired»: редактор не берёт в монтаж
+    то, чего нет. Записи без файла по задумке (эфир: url + section) не трогаем. Список файлов пуст (сбой gh) - тоже."""
+    n = 0
+    for cid, v in index.items() if files else []:
+        asset = load(SCOUT / cid / "info.json", {}).get("vf_asset")
+        if v.get("status") == "new" and asset and asset not in files:
+            v["status"] = "expired"
+            n += 1
+    return n
+
+
 def merge_versions(path: str, remote: bytes, mine: bytes) -> bytes:
     """Конфликт при сохранении (другой запуск успел запушить раньше): словари JSON объединяются (этот запуск
     важнее), расшифровки эфиров - строки обеих версий по времени, остальное (кадры, info.json) - этот запуск."""
@@ -723,10 +783,16 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"{fn.__name__}: {e}")
             return []
+    files = release_files()
+    print(f"файл стёрт уборкой: {expire(index, files)} находок -> expired")
+    refetch = load(SCOUT / "refetch.json", {})
+    again, lost = safe(ig_refetch, [i for i in refetch if f"{i}.mp4" not in files]) or ([], [])
+    if lost:
+        print("повтор: у автора больше нет:", ", ".join(lost))
     print(f"спрос: {len(safe(demand, seen))} подсказок поиска")
     pool = safe(stream_pool, src)
     print(f"эфиров GTA 6: {len(pool)}; переведено в текст {safe(index_streams, pool, a.index_min) or 0:.0f} мин")
-    todo = (safe(topic_hits, seen, known, a.hits)
+    todo = (again + safe(topic_hits, seen, known, a.hits)
             + (safe(wanted_candidates, seen, known, a.wanted)[:a.wanted] if a.wanted else [])
             + safe(ig_candidates, src, seen, known)[:a.ig]
             + safe(clip_candidates, src, seen, known)[:a.clips] + (safe(vod_candidates, src, seen, known)[:a.vod] if a.vod else []))
@@ -751,6 +817,10 @@ def main():
             seen[c["base"]] = {"until": c["t1"], "at": now}
         shutil.rmtree(WORK / c["id"], ignore_errors=True)
         (WORK / f"{c['id']}.mp4").unlink(missing_ok=True)
+    if refetch:                                      # остаются только те, что не вышло докачать сейчас
+        ready = files | {f"{c['id']}.mp4" for c in again if index.get(c["id"], {}).get("found") == now
+                         and index[c["id"]]["status"] == "new"}
+        save(SCOUT / "refetch.json", {i: w for i, w in refetch.items() if f"{i}.mp4" not in ready and i not in lost})
     save(SCOUT / "seen.json", seen)
     save(SCOUT / "index.json", index)
 
