@@ -159,3 +159,4 @@
 | vf_170_redneckw22 | Redneck W-22 Rifle in GTA 6 (Moreau Train Wreck) | 2027-01-02 12:00 | youtube.com/shorts/3GZEToABKoU |
 | vf_171_ufosnipers | UFO Sniper Rifles in GTA 6 (Washington Beach, Night) | 2027-01-02 13:00 | youtube.com/shorts/D-sRLGG-LzI |
 | vf_175_boatcoke | Washed-Up Cocaine Boat in GTA 6 (Vice Beach Island) | 2027-01-02 14:00 | youtube.com/shorts/_FFAAN6Hkhw |
+| vf_174_rvpistols | Two Legendary 1922 Pistols in GTA 6 (Moreau River RV) | 2027-01-03 11:00 | youtube.com/shorts/fwks2PSKFSE |
