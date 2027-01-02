@@ -1,0 +1,321 @@
+{
+ "key": "40375a39a26b",
+ "tempo": 1.0,
+ "words": [
+  {
+   "word": "Where",
+   "start": 0,
+   "end": 0.06
+  },
+  {
+   "word": "to",
+   "start": 0.06,
+   "end": 0.2
+  },
+  {
+   "word": "find",
+   "start": 0.2,
+   "end": 0.34
+  },
+  {
+   "word": "a",
+   "start": 0.34,
+   "end": 0.46
+  },
+  {
+   "word": "washed",
+   "start": 0.46,
+   "end": 0.775
+  },
+  {
+   "word": "up",
+   "start": 0.775,
+   "end": 0.88
+  },
+  {
+   "word": "boat",
+   "start": 0.88,
+   "end": 1.08
+  },
+  {
+   "word": "full",
+   "start": 1.08,
+   "end": 1.3
+  },
+  {
+   "word": "of",
+   "start": 1.3,
+   "end": 1.46
+  },
+  {
+   "word": "cocaine",
+   "start": 1.46,
+   "end": 1.82
+  },
+  {
+   "word": "in",
+   "start": 1.82,
+   "end": 2.04
+  },
+  {
+   "word": "GTA",
+   "start": 2.04,
+   "end": 2.46
+  },
+  {
+   "word": "6.",
+   "start": 2.46,
+   "end": 3.12
+  },
+  {
+   "word": "Go",
+   "start": 2.7,
+   "end": 3.24
+  },
+  {
+   "word": "here.",
+   "start": 3.24,
+   "end": 3.6
+  },
+  {
+   "word": "The",
+   "start": 3.26,
+   "end": 3.74
+  },
+  {
+   "word": "small",
+   "start": 3.74,
+   "end": 3.98
+  },
+  {
+   "word": "island",
+   "start": 3.98,
+   "end": 4.32
+  },
+  {
+   "word": "between",
+   "start": 4.32,
+   "end": 4.6
+  },
+  {
+   "word": "Washington",
+   "start": 4.6,
+   "end": 5.06
+  },
+  {
+   "word": "Island",
+   "start": 5.06,
+   "end": 5.44
+  },
+  {
+   "word": "and",
+   "start": 5.44,
+   "end": 5.64
+  },
+  {
+   "word": "Oldby",
+   "start": 5.64,
+   "end": 5.96
+  },
+  {
+   "word": "Island,",
+   "start": 5.96,
+   "end": 6.28
+  },
+  {
+   "word": "off",
+   "start": 6.28,
+   "end": 6.54
+  },
+  {
+   "word": "Vice",
+   "start": 6.54,
+   "end": 6.78
+  },
+  {
+   "word": "Beach.",
+   "start": 6.78,
+   "end": 7.22
+  },
+  {
+   "word": "Swim",
+   "start": 7.22,
+   "end": 7.5
+  },
+  {
+   "word": "across",
+   "start": 7.5,
+   "end": 7.84
+  },
+  {
+   "word": "and",
+   "start": 7.84,
+   "end": 8.08
+  },
+  {
+   "word": "run",
+   "start": 8.08,
+   "end": 8.3
+  },
+  {
+   "word": "to",
+   "start": 8.3,
+   "end": 8.44
+  },
+  {
+   "word": "the",
+   "start": 8.44,
+   "end": 8.52
+  },
+  {
+   "word": "middle.",
+   "start": 8.52,
+   "end": 8.82
+  },
+  {
+   "word": "A",
+   "start": 8.82,
+   "end": 9
+  },
+  {
+   "word": "washed",
+   "start": 9,
+   "end": 9.33
+  },
+  {
+   "word": "up",
+   "start": 9.33,
+   "end": 9.44
+  },
+  {
+   "word": "boat",
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "word": "holds",
+   "start": 9.68,
+   "end": 9.98
+  },
+  {
+   "word": "five",
+   "start": 9.98,
+   "end": 10.32
+  },
+  {
+   "word": "bricks",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "word": "of",
+   "start": 10.54,
+   "end": 10.72
+  },
+  {
+   "word": "coke,",
+   "start": 10.72,
+   "end": 10.98
+  },
+  {
+   "word": "worth",
+   "start": 10.98,
+   "end": 11.26
+  },
+  {
+   "word": "over",
+   "start": 11.26,
+   "end": 11.507
+  },
+  {
+   "word": "six",
+   "start": 11.507,
+   "end": 11.692
+  },
+  {
+   "word": "thousand",
+   "start": 11.692,
+   "end": 12.186
+  },
+  {
+   "word": "dollars.",
+   "start": 12.186,
+   "end": 12.68
+  },
+  {
+   "word": "A",
+   "start": 12.26,
+   "end": 12.88
+  },
+  {
+   "word": "yellow",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "word": "loot",
+   "start": 13.12,
+   "end": 13.32
+  },
+  {
+   "word": "box",
+   "start": 13.32,
+   "end": 13.66
+  },
+  {
+   "word": "beside",
+   "start": 13.66,
+   "end": 13.96
+  },
+  {
+   "word": "it",
+   "start": 13.96,
+   "end": 14.22
+  },
+  {
+   "word": "hides",
+   "start": 14.22,
+   "end": 14.44
+  },
+  {
+   "word": "rare",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "word": "sunglasses",
+   "start": 14.72,
+   "end": 15.22
+  },
+  {
+   "word": "and",
+   "start": 15.22,
+   "end": 15.6
+  },
+  {
+   "word": "jewelry.",
+   "start": 15.6,
+   "end": 16.08
+  },
+  {
+   "word": "Grab",
+   "start": 15.62,
+   "end": 16.36
+  },
+  {
+   "word": "it",
+   "start": 16.36,
+   "end": 16.52
+  },
+  {
+   "word": "and",
+   "start": 16.52,
+   "end": 16.64
+  },
+  {
+   "word": "go.",
+   "start": 16.64,
+   "end": 17.02
+  }
+ ]
+}
