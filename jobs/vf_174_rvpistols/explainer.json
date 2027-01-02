@@ -19,8 +19,8 @@
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 55.0,
-   "end": 56.3,
+   "start": 53.0,
+   "end": 54.3,
    "x": 540,
    "until": "Go"
   },
@@ -42,42 +42,49 @@
   {
    "src": "src/a.mp4",
    "start": 29.0,
-   "end": 31.0,
+   "end": 30.5,
    "x": 540,
    "until": "Follow"
   },
   {
    "src": "src/a.mp4",
-   "start": 35.0,
-   "end": 36.5,
+   "start": 35.5,
+   "end": 37.0,
    "x": 540,
    "until": "red"
   },
   {
    "src": "src/a.mp4",
    "start": 50.0,
-   "end": 51.5,
+   "end": 51.4,
    "x": 540,
    "until": "Two"
   },
   {
    "src": "src/a.mp4",
-   "start": 53.0,
-   "end": 54.2,
+   "start": 51.5,
+   "end": 52.9,
    "x": 540,
    "until": "and"
   },
   {
    "src": "src/a.mp4",
-   "start": 56.5,
-   "end": 57.8,
+   "start": 55.0,
+   "end": 56.3,
+   "x": 540,
+   "until": "on"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 56.6,
+   "end": 57.9,
    "x": 540,
    "until": "A"
   },
   {
    "src": "src/a.mp4",
-   "start": 59.8,
-   "end": 61.2,
+   "start": 60.0,
+   "end": 61.3,
    "x": 540,
    "until": "Take"
   },
@@ -94,7 +101,7 @@
   "badge": "MOREAU RV",
   "key": {
    "src": "src/a.mp4",
-   "t": 55.5,
+   "t": 53.4,
    "x": 540
   }
  },
