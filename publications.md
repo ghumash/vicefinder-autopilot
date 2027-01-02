@@ -156,3 +156,5 @@
 | vf_168_randythrax | Randy's Thrax Location in GTA 6 (Dalton Island Club) | 2026-12-31 16:00 | youtube.com/shorts/hTjeImi0clk |
 | vf_172_cargotrain | Where to Find a Lootable Cargo Train in GTA 6 (Balsero) | 2027-01-01 11:00 | youtube.com/shorts/2WuO52S8l5I |
 | vf_173_leonidawarehouse | Where to Find a Hidden Loot Warehouse in GTA 6 (Lake Leonida) | 2027-01-01 16:00 | youtube.com/shorts/DljfdPAxj1Y |
+| vf_170_redneckw22 | Redneck W-22 Rifle in GTA 6 (Moreau Train Wreck) | 2027-01-02 12:00 | youtube.com/shorts/3GZEToABKoU |
+| vf_171_ufosnipers | UFO Sniper Rifles in GTA 6 (Washington Beach, Night) | 2027-01-02 13:00 | youtube.com/shorts/D-sRLGG-LzI |
