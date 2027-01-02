@@ -1,0 +1,88 @@
+{
+ "voice": {
+  "engine": "kokoro",
+  "id": "am_puck",
+  "bass": 7,
+  "max_pause": 0.08
+ },
+ "layout": "full",
+ "hook": "Free *Cocaine* Boat",
+ "title": "Washed-Up Cocaine Boat in GTA 6 (Vice Beach Island)",
+ "script": "Where to find a washed up boat full of cocaine in GTA 6. Go here. The small island between Washington Island and Oldby Island, off Vice Beach. Swim across and run to the middle. A washed up boat holds five bricks of coke, worth over six thousand dollars. A yellow loot box beside it hides rare sunglasses and jewelry. Grab it and go.",
+ "sources": [
+  {
+   "file": "src/a.mp4",
+   "vf_asset": "ig_17997213464859175.mp4",
+   "game": "0,420,1080,790"
+  }
+ ],
+ "shots": [
+  {
+   "src": "src/a.mp4",
+   "start": 18.0,
+   "end": 19.2,
+   "x": 540,
+   "until": "Go"
+  },
+  {
+   "map": "@/assets/map/leonida.jpg",
+   "pin": [
+    4800,
+    3500
+   ],
+   "until": "Swim"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 9.0,
+   "end": 10.3,
+   "x": 540,
+   "until": "run"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 11.0,
+   "end": 12.3,
+   "x": 540,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 13.0,
+   "end": 14.4,
+   "x": 540,
+   "until": "worth"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 15.0,
+   "end": 16.2,
+   "x": 540,
+   "until": "A"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 16.4,
+   "end": 17.8,
+   "x": 540,
+   "until": "rare"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 19.4,
+   "end": 20.8,
+   "x": 540,
+   "until": ""
+  }
+ ],
+ "cover": {
+  "text": "FREE *COKE* BOAT",
+  "badge": "VICE BEACH",
+  "key": {
+   "src": "src/a.mp4",
+   "t": 15.5,
+   "x": 540
+  }
+ },
+ "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/Dhsbdg_qBcq/"
+}
