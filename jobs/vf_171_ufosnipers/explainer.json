@@ -13,15 +13,22 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18121826792079215.mp4",
-   "game": "0,0,1080,1920"
+   "game": "0,380,1080,950"
   }
  ],
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 48.5,
-   "end": 51,
-   "x": 960,
+   "start": 51.25,
+   "end": 52.35,
+   "x": 727,
+   "until": "sniper"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 49.45,
+   "end": 51.35,
+   "x": 911,
    "until": "Go"
   },
   {
@@ -35,57 +42,57 @@
   {
    "src": "src/a.mp4",
    "start": 5,
-   "end": 7.5,
-   "x": 960,
+   "end": 7.4,
+   "x": 837,
    "until": "a"
   },
   {
    "src": "src/a.mp4",
    "start": 8,
-   "end": 10.5,
-   "x": 960,
+   "end": 10,
+   "x": 837,
    "until": "Loot"
   },
   {
    "src": "src/a.mp4",
-   "start": 12,
-   "end": 14.5,
+   "start": 11.3,
+   "end": 12.6,
    "x": 960,
    "until": "then"
   },
   {
    "src": "src/a.mp4",
-   "start": 17,
-   "end": 19.5,
-   "x": 960,
+   "start": 17.6,
+   "end": 19.1,
+   "x": 776,
    "until": "Three"
   },
   {
    "src": "src/a.mp4",
-   "start": 34,
-   "end": 36.5,
-   "x": 960,
+   "start": 34.2,
+   "end": 34.9,
+   "x": 990,
    "until": "rooftops"
   },
   {
    "src": "src/a.mp4",
-   "start": 38,
-   "end": 40,
-   "x": 960,
+   "start": 38.45,
+   "end": 39.25,
+   "x": 714,
    "until": "three"
   },
   {
    "src": "src/a.mp4",
-   "start": 59,
-   "end": 61.5,
-   "x": 960,
-   "until": "unique"
+   "start": 36,
+   "end": 37.6,
+   "x": 990,
+   "until": "one"
   },
   {
    "src": "src/a.mp4",
-   "start": 60,
-   "end": 62,
-   "x": 960,
+   "start": 52.6,
+   "end": 53.9,
+   "x": 990,
    "until": ""
   }
  ],
@@ -94,7 +101,8 @@
   "badge": "WASHINGTON BEACH",
   "key": {
    "src": "src/a.mp4",
-   "t": 49
+   "t": 51.8,
+   "x": 727
   }
  },
  "credit": "Gameplay: @warnerreu (Instagram) - https://www.instagram.com/reel/DgiSMbwggpj/"

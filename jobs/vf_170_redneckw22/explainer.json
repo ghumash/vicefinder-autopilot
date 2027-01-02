@@ -13,15 +13,22 @@
   {
    "file": "src/a.mp4",
    "vf_asset": "ig_18101301926697846.mp4",
-   "game": "146,400,788,1400"
+   "game": "0,420,1080,790"
   }
  ],
  "shots": [
   {
    "src": "src/a.mp4",
-   "start": 43,
-   "end": 45.5,
-   "x": 960,
+   "start": 99.2,
+   "end": 101.5,
+   "x": 650,
+   "until": "rifle"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 30.3,
+   "end": 31.8,
+   "x": 628,
    "until": "Go"
   },
   {
@@ -34,51 +41,51 @@
   },
   {
    "src": "src/a.mp4",
-   "start": 24,
-   "end": 26.5,
-   "x": 960,
+   "start": 27.2,
+   "end": 28.4,
+   "x": 700,
    "until": "then"
   },
   {
    "src": "src/a.mp4",
-   "start": 30,
-   "end": 32.5,
-   "x": 960,
+   "start": 32.2,
+   "end": 33.9,
+   "x": 850,
    "until": "Inside"
   },
   {
    "src": "src/a.mp4",
-   "start": 36,
-   "end": 38.5,
-   "x": 960,
-   "until": "at"
-  },
-  {
-   "src": "src/a.mp4",
-   "start": 41,
-   "end": 43,
-   "x": 960,
+   "start": 37,
+   "end": 38.3,
+   "x": 886,
    "until": "scoped"
   },
   {
    "src": "src/a.mp4",
-   "start": 46,
-   "end": 48.5,
+   "start": 46.9,
+   "end": 48.2,
    "x": 960,
+   "until": "sits"
+  },
+  {
+   "src": "src/a.mp4",
+   "start": 40.5,
+   "end": 41.5,
+   "x": 923,
    "until": "Free"
   },
   {
    "src": "src/a.mp4",
-   "start": 98.5,
-   "end": 101,
-   "x": 960,
+   "start": 43,
+   "end": 44.7,
+   "x": 776,
    "until": "Grab"
   },
   {
    "src": "src/a.mp4",
-   "start": 48.5,
-   "end": 50.5,
-   "x": 960,
+   "start": 101.6,
+   "end": 103.0,
+   "x": 650,
    "until": ""
   }
  ],
@@ -87,7 +94,8 @@
   "badge": "MOREAU TRAIN",
   "key": {
    "src": "src/a.mp4",
-   "t": 44
+   "t": 100.0,
+   "x": 650
   }
  },
  "credit": "Gameplay: @millzaatv (Instagram) - https://www.instagram.com/reel/DhGw-jVIEOP/"
