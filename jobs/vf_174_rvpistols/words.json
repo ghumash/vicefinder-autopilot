@@ -115,11 +115,11 @@
   {
    "word": "cyclist",
    "start": 6.76,
-   "end": 7.26
+   "end": 7.24
   },
   {
    "word": "and",
-   "start": 7.26,
+   "start": 7.24,
    "end": 7.4
   },
   {
@@ -140,11 +140,11 @@
   {
    "word": "Drop",
    "start": 7.86,
-   "end": 8.14
+   "end": 8.16
   },
   {
    "word": "card",
-   "start": 8.14,
+   "start": 8.16,
    "end": 8.4
   },
   {
@@ -160,7 +160,7 @@
   {
    "word": "hand.",
    "start": 8.68,
-   "end": 9.04
+   "end": 9.1
   },
   {
    "word": "Follow",
@@ -185,16 +185,16 @@
   {
    "word": "the",
    "start": 9.66,
-   "end": 9.78
+   "end": 9.8
   },
   {
    "word": "red",
-   "start": 9.78,
-   "end": 9.92
+   "start": 9.8,
+   "end": 9.94
   },
   {
    "word": "and",
-   "start": 9.92,
+   "start": 9.94,
    "end": 10.06
   },
   {
@@ -205,11 +205,11 @@
   {
    "word": "RV",
    "start": 10.36,
-   "end": 10.68
+   "end": 10.66
   },
   {
    "word": "and",
-   "start": 10.68,
+   "start": 10.66,
    "end": 10.92
   },
   {
@@ -285,7 +285,7 @@
   {
    "word": "floor.",
    "start": 14.16,
-   "end": 14.62
+   "end": 14.6
   },
   {
    "word": "A",
@@ -325,7 +325,7 @@
   {
    "word": "card.",
    "start": 16.32,
-   "end": 16.78
+   "end": 16.8
   },
   {
    "word": "Take",

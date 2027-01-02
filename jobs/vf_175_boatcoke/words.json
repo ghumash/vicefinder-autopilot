@@ -1,5 +1,5 @@
 {
- "key": "40375a39a26b",
+ "key": "2fd9f1a01ed2",
  "tempo": 1.0,
  "words": [
   {
@@ -15,307 +15,292 @@
   {
    "word": "find",
    "start": 0.2,
-   "end": 0.34
+   "end": 0.32
   },
   {
    "word": "a",
-   "start": 0.34,
+   "start": 0.32,
    "end": 0.46
   },
   {
    "word": "washed",
    "start": 0.46,
-   "end": 0.775
+   "end": 0.7
   },
   {
    "word": "up",
-   "start": 0.775,
-   "end": 0.88
+   "start": 0.7,
+   "end": 0.9
   },
   {
    "word": "boat",
-   "start": 0.88,
-   "end": 1.08
+   "start": 0.9,
+   "end": 1.1
   },
   {
    "word": "full",
-   "start": 1.08,
-   "end": 1.3
+   "start": 1.1,
+   "end": 1.32
   },
   {
    "word": "of",
-   "start": 1.3,
+   "start": 1.32,
    "end": 1.46
   },
   {
    "word": "cocaine",
    "start": 1.46,
-   "end": 1.82
+   "end": 1.86
   },
   {
    "word": "in",
-   "start": 1.82,
-   "end": 2.04
+   "start": 1.86,
+   "end": 2.1
   },
   {
    "word": "GTA",
-   "start": 2.04,
-   "end": 2.46
+   "start": 2.1,
+   "end": 2.62
   },
   {
    "word": "6.",
-   "start": 2.46,
-   "end": 3.12
+   "start": 2.62,
+   "end": 3.26
   },
   {
    "word": "Go",
-   "start": 2.7,
-   "end": 3.24
+   "start": 2.8,
+   "end": 3.38
   },
   {
    "word": "here.",
-   "start": 3.24,
-   "end": 3.6
+   "start": 3.38,
+   "end": 3.8
   },
   {
-   "word": "The",
-   "start": 3.26,
-   "end": 3.74
+   "word": "A",
+   "start": 3.74,
+   "end": 3.92
   },
   {
    "word": "small",
-   "start": 3.74,
-   "end": 3.98
+   "start": 3.92,
+   "end": 4.18
   },
   {
    "word": "island",
-   "start": 3.98,
-   "end": 4.32
-  },
-  {
-   "word": "between",
-   "start": 4.32,
-   "end": 4.6
-  },
-  {
-   "word": "Washington",
-   "start": 4.6,
-   "end": 5.06
-  },
-  {
-   "word": "Island",
-   "start": 5.06,
-   "end": 5.44
-  },
-  {
-   "word": "and",
-   "start": 5.44,
-   "end": 5.64
-  },
-  {
-   "word": "Oldby",
-   "start": 5.64,
-   "end": 5.96
-  },
-  {
-   "word": "Island,",
-   "start": 5.96,
-   "end": 6.28
+   "start": 4.18,
+   "end": 4.54
   },
   {
    "word": "off",
-   "start": 6.28,
-   "end": 6.54
+   "start": 4.54,
+   "end": 4.74
   },
   {
    "word": "Vice",
-   "start": 6.54,
-   "end": 6.78
+   "start": 4.74,
+   "end": 4.98
   },
   {
-   "word": "Beach.",
-   "start": 6.78,
-   "end": 7.22
+   "word": "Beach,",
+   "start": 4.98,
+   "end": 5.24
+  },
+  {
+   "word": "by",
+   "start": 5.24,
+   "end": 5.48
+  },
+  {
+   "word": "Oldby",
+   "start": 5.48,
+   "end": 5.92
+  },
+  {
+   "word": "Island.",
+   "start": 5.92,
+   "end": 6.38
   },
   {
    "word": "Swim",
-   "start": 7.22,
-   "end": 7.5
+   "start": 6.42,
+   "end": 6.7
   },
   {
    "word": "across",
-   "start": 7.5,
-   "end": 7.84
+   "start": 6.7,
+   "end": 7.06
   },
   {
    "word": "and",
-   "start": 7.84,
-   "end": 8.08
+   "start": 7.06,
+   "end": 7.28
   },
   {
    "word": "run",
-   "start": 8.08,
-   "end": 8.3
+   "start": 7.28,
+   "end": 7.5
   },
   {
    "word": "to",
-   "start": 8.3,
-   "end": 8.44
+   "start": 7.5,
+   "end": 7.64
   },
   {
    "word": "the",
-   "start": 8.44,
-   "end": 8.52
+   "start": 7.64,
+   "end": 7.74
   },
   {
    "word": "middle.",
-   "start": 8.52,
-   "end": 8.82
+   "start": 7.74,
+   "end": 8.02
   },
   {
    "word": "A",
-   "start": 8.82,
-   "end": 9
+   "start": 7.76,
+   "end": 8.22
   },
   {
    "word": "washed",
-   "start": 9,
-   "end": 9.33
+   "start": 8.22,
+   "end": 8.52
   },
   {
    "word": "up",
-   "start": 9.33,
-   "end": 9.44
+   "start": 8.52,
+   "end": 8.66
   },
   {
    "word": "boat",
-   "start": 9.44,
-   "end": 9.68
+   "start": 8.66,
+   "end": 8.9
   },
   {
    "word": "holds",
-   "start": 9.68,
-   "end": 9.98
+   "start": 8.9,
+   "end": 9.2
   },
   {
    "word": "five",
-   "start": 9.98,
-   "end": 10.32
+   "start": 9.2,
+   "end": 9.54
   },
   {
    "word": "bricks",
-   "start": 10.32,
-   "end": 10.54
+   "start": 9.54,
+   "end": 9.76
   },
   {
    "word": "of",
-   "start": 10.54,
-   "end": 10.72
+   "start": 9.76,
+   "end": 9.94
   },
   {
    "word": "coke,",
-   "start": 10.72,
-   "end": 10.98
+   "start": 9.94,
+   "end": 10.22
   },
   {
    "word": "worth",
-   "start": 10.98,
-   "end": 11.26
+   "start": 10.22,
+   "end": 10.54
   },
   {
    "word": "over",
-   "start": 11.26,
-   "end": 11.507
+   "start": 10.54,
+   "end": 10.783
   },
   {
    "word": "six",
-   "start": 11.507,
-   "end": 11.692
+   "start": 10.783,
+   "end": 10.966
   },
   {
    "word": "thousand",
-   "start": 11.692,
-   "end": 12.186
+   "start": 10.966,
+   "end": 11.453
   },
   {
    "word": "dollars.",
-   "start": 12.186,
-   "end": 12.68
+   "start": 11.453,
+   "end": 11.94
   },
   {
    "word": "A",
-   "start": 12.26,
-   "end": 12.88
+   "start": 11.54,
+   "end": 12.14
   },
   {
    "word": "yellow",
-   "start": 12.88,
-   "end": 13.12
+   "start": 12.14,
+   "end": 12.4
   },
   {
    "word": "loot",
-   "start": 13.12,
-   "end": 13.32
+   "start": 12.4,
+   "end": 12.6
   },
   {
    "word": "box",
-   "start": 13.32,
-   "end": 13.66
+   "start": 12.6,
+   "end": 12.98
   },
   {
    "word": "beside",
-   "start": 13.66,
-   "end": 13.96
+   "start": 12.98,
+   "end": 13.34
   },
   {
    "word": "it",
-   "start": 13.96,
-   "end": 14.22
+   "start": 13.34,
+   "end": 13.54
   },
   {
    "word": "hides",
-   "start": 14.22,
-   "end": 14.44
+   "start": 13.54,
+   "end": 13.78
   },
   {
    "word": "rare",
-   "start": 14.44,
-   "end": 14.72
+   "start": 13.78,
+   "end": 14.04
   },
   {
    "word": "sunglasses",
-   "start": 14.72,
-   "end": 15.22
+   "start": 14.04,
+   "end": 14.54
   },
   {
    "word": "and",
-   "start": 15.22,
-   "end": 15.6
+   "start": 14.54,
+   "end": 14.94
   },
   {
    "word": "jewelry.",
-   "start": 15.6,
-   "end": 16.08
+   "start": 14.94,
+   "end": 15.48
   },
   {
    "word": "Grab",
-   "start": 15.62,
-   "end": 16.36
+   "start": 14.96,
+   "end": 15.68
   },
   {
    "word": "it",
-   "start": 16.36,
-   "end": 16.52
+   "start": 15.68,
+   "end": 15.88
   },
   {
    "word": "and",
-   "start": 16.52,
-   "end": 16.64
+   "start": 15.88,
+   "end": 16
   },
   {
    "word": "go.",
-   "start": 16.64,
-   "end": 17.02
+   "start": 16,
+   "end": 16.36
   }
  ]
 }
